@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'id-software',
+    sources: [
+      { title: 'Id Software', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Id_Software' },
+    ],
     name: 'id Software',
     foundedYear: 1991,
     founders: ['John Carmack', 'John Romero', 'Tom Hall', 'Adrian Carmack'],
@@ -30,6 +33,9 @@ module.exports = [
   },
   {
     id: 'rare',
+    sources: [
+      { title: 'Rare (company)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rare_(company)' },
+    ],
     name: 'Rare',
     foundedYear: 1985,
     founders: ['Tim Stamper', 'Chris Stamper'],
@@ -57,6 +63,9 @@ module.exports = [
   },
   {
     id: 'blizzard',
+    sources: [
+      { title: 'Blizzard Entertainment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Blizzard_Entertainment' },
+    ],
     name: 'Blizzard Entertainment',
     foundedYear: 1991,
     founders: ['Mike Morhaime', 'Frank Pearce', 'Allen Adham'],
@@ -84,6 +93,9 @@ module.exports = [
   },
   {
     id: 'bungie',
+    sources: [
+      { title: 'Bungie', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bungie' },
+    ],
     name: 'Bungie',
     foundedYear: 1991,
     founders: ['Alex Seropian', 'Jason Jones'],
@@ -111,6 +123,9 @@ module.exports = [
   },
   {
     id: 'bioware',
+    sources: [
+      { title: 'BioWare', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/BioWare' },
+    ],
     name: 'BioWare',
     foundedYear: 1995,
     founders: ['Ray Muzyka', 'Greg Zeschuk', 'Augustine Yip'],
@@ -138,6 +153,9 @@ module.exports = [
   },
   {
     id: 'naughty-dog',
+    sources: [
+      { title: 'Naughty Dog', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Naughty_Dog' },
+    ],
     name: 'Naughty Dog',
     foundedYear: 1984,
     founders: ['Andy Gavin', 'Jason Rubin'],
@@ -159,12 +177,15 @@ module.exports = [
       },
       {
         title: 'The Crash Bandicoot Engine',
-        html: '<p>Andy Gavin\'s decision to write a fully custom 3D engine for the PlayStation — rather than license available technology — was the technically audacious choice that made Crash Bandicoot possible as a visual product. The PlayStation\'s 3D hardware was capable but idiosyncratic; most developers worked with Sony\'s provided libraries and produced results that were technically correct but aesthetically muddy. Gavin\'s engine, developed over eighteen months, exploited the console\'s texture mapping and geometry pipeline in ways that Sony\'s own developers had not attempted, producing character animation and environmental detail that were visibly superior to most PlayStation games of 1996.</p><p>The game design was equally deliberate in its contrarianism. Where most 3D platformers of the era — Super Mario 64, Tomb Raider — used an over-the-shoulder or free-camera perspective to navigate open spaces, Gavin and Rubin designed Crash as a corridor game with the camera behind the character, reducing the 3D navigation problem to a nearly 2D one. The decision was partly pragmatic — it reduced the processing overhead of rendering a full 3D world in real time — but it produced a game that controlled with a precision that open-world 3D games of the era struggled to match. Crash Bandicoot sold over 6.8 million copies and became the game Sony used to compete directly with Nintendo\'s Mario 64 marketing.</p>',
+        html: '<p>Andy Gavin\'s decision to write a fully custom 3D engine for the PlayStation — rather than license available technology — was the technically audacious choice that made Crash Bandicoot possible as a visual product. The PlayStation\'s 3D hardware was capable but idiosyncratic; most developers worked with Sony\'s provided libraries and produced results that were technically correct but aesthetically muddy. Gavin\'s engine, developed over eighteen months, exploited the console\'s texture mapping and geometry pipeline in ways that Sony\'s own developers had not attempted, producing character animation and environmental detail that were visibly superior to most PlayStation games of 1996.</p><p>The game design was equally deliberate in its contrarianism. Where most 3D platformers of the era — Super Mario 64, Tomb Raider — used an over-the-shoulder or free-camera perspective to navigate open spaces, Gavin and Rubin designed Crash as a corridor game with the camera behind the character, reducing the 3D navigation problem to a nearly 2D one. The decision was partly pragmatic — it reduced the processing overhead of rendering a full 3D world in real time — but it produced a game that controlled with a precision that open-world 3D games of the era struggled to match. Crash Bandicoot sold over six million copies and became the game Sony used to compete directly with Nintendo\'s Mario 64 marketing.</p>',
       },
     ],
   },
   {
     id: 'valve',
+    sources: [
+      { title: 'Valve Corporation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Valve_Corporation' },
+    ],
     name: 'Valve',
     foundedYear: 1996,
     founders: ['Gabe Newell', 'Mike Harrington'],
@@ -186,12 +207,15 @@ module.exports = [
       },
       {
         title: 'Steam and the Platform Pivot',
-        html: '<p>Half-Life 2\'s development coincided with Valve\'s recognition that PC game distribution was a problem they were positioned to solve. Physical retail for PC games in 2003 involved long supply chains, physical media, and retail margins that reduced developer revenue substantially; digital distribution was nascent and fragmented. Steam launched in September 2003 as a system for automatically updating Valve\'s own games; by the time Half-Life 2 shipped in November 2004, it had expanded to include third-party games and anti-piracy authentication. The requirement that Half-Life 2 purchasers activate through Steam — controversial at launch, when internet connectivity was far from universal — established the platform\'s user base at scale on the day of release.</p><p>The subsequent growth of Steam transformed Valve\'s business model more fundamentally than any game the studio could have produced. By 2012 Steam held an estimated 70 percent of the PC digital distribution market; by 2019 it was processing approximately $4.3 billion in annual sales, of which Valve retained a 30 percent commission. The two former Microsoft employees who invested their savings in a game studio in Kirkland had, by the second decade of the 2000s, built a platform business that generated more revenue than most publishers. Half-Life remains the founding myth; Steam is the actual commercial legacy.</p>',
+        html: '<p>Half-Life 2\'s development coincided with Valve\'s recognition that PC game distribution was a problem they were positioned to solve. Physical retail for PC games in 2003 involved long supply chains, physical media, and retail margins that reduced developer revenue substantially; digital distribution was nascent and fragmented. Steam launched in September 2003 as a system for automatically updating Valve\'s own games; by the time Half-Life 2 shipped in November 2004, it had expanded to include third-party games and anti-piracy authentication. The requirement that Half-Life 2 purchasers activate through Steam — controversial at launch, when internet connectivity was far from universal — established the platform\'s user base at scale on the day of release.</p><p>The subsequent growth of Steam transformed Valve\'s business model more fundamentally than any game the studio could have produced. By 2012 Steam held an estimated 70 percent of the PC digital distribution market; by 2017 game purchases through it totalled about $4.3 billion a year by Steam Spy’s estimate, with Valve taking a standard 30 percent commission. The two former Microsoft employees who invested their savings in a game studio in Kirkland had, by the second decade of the 2000s, built a platform business that generated more revenue than most publishers. Half-Life remains the founding myth; Steam is the actual commercial legacy.</p>',
       },
     ],
   },
   {
     id: 'looking-glass',
+    sources: [
+      { title: 'Looking Glass Studios', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Looking_Glass_Studios' },
+    ],
     name: 'Looking Glass Studios',
     foundedYear: 1992,
     founders: ['Paul Neurath', 'Ned Lerner'],
@@ -201,15 +225,15 @@ module.exports = [
     description: 'Looking Glass Studios grew out of the Blue Sky Productions team at Origin Systems, where a group of developers had built a fully immersive 3D dungeon game that Origin published but did not fully understand.',
     longDescription: 'Paul Neurath founded Blue Sky Productions in Cambridge, Massachusetts in 1990, originally intending to build simulation software. The team pivoted to game development and produced Ultima Underworld: The Stygian Abyss — a fully first-person 3D dungeon with texture-mapped walls, physics, and genuine simulated systems — in close collaboration with Origin Systems, which published it in 1992. The game was technically years ahead of Doom and presented an immersive world simulation that would not be equalled in commercial game development until the late 1990s. Blue Sky renamed itself Looking Glass Technologies and then Looking Glass Studios as the team grew; alumni of the studio went on to found Irrational Games and shape projects such as Ion Storm\'s Deus Ex, while studios like Arkane built directly on its work, making Looking Glass\'s Cambridge office one of the most generative studios in game development history despite its modest commercial output and 2000 closure.',
     keyFacts: [
-      'Ultima Underworld (1992) featured a fully texture-mapped 3D world two years before Doom',
-      'John Romero visited and credited Ultima Underworld as an influence on Doom\'s development',
+      'Ultima Underworld (1992) featured a fully texture-mapped 3D world in March 1992, two months before Wolfenstein 3D and more than a year and a half before Doom',
+      'John Carmack and John Romero saw an early Ultima Underworld demo, and its texture mapping influenced id Software\'s Catacomb 3-D',
       'Looking Glass alumni founded Irrational Games (Ken Levine and Jonathan Chey); Arkane built directly on its design tradition',
       'The studio closed in 2000 despite critical acclaim; System Shock 2 (1999) was its final major release',
     ],
     sections: [
       {
         title: 'Before Doom, There Was Underworld',
-        html: '<p>The timeline of 3D game development is frequently told as a story in which id Software\'s Wolfenstein 3D (1992) and Doom (1993) invented immersive first-person games. Looking Glass Studios\' history is a corrective to that narrative. Ultima Underworld: The Stygian Abyss shipped in March 1992, two months before Wolfenstein 3D, and presented a game world that was more technically sophisticated in almost every respect: true vertical look (you could look up and down), texture mapping on both floors and ceilings as well as walls, physics that let objects slide on inclined surfaces, and a simulated world where enemies had their own territories and behaviours. John Romero has stated directly that Ultima Underworld influenced Doom\'s development; Carmack\'s initial engine design for Doom drew on techniques he studied in Neurath\'s game.</p><p>Origin Systems published Ultima Underworld but was not entirely equipped to market it. The Ultima brand carried associations with overhead-perspective RPGs; a first-person 3D dungeon was outside Origin\'s existing customer expectations. The game found its audience anyway — it sold well enough to warrant a sequel — but the commercial relationship between Blue Sky\'s technical ambitions and Origin\'s publishing infrastructure was always uneasy. The studio\'s independence, formalised when it became Looking Glass Studios, was the logical consequence of a team whose work consistently exceeded what its publishing partners could adequately represent to the market.</p>',
+        html: '<p>The timeline of 3D game development is frequently told as a story in which id Software\'s Wolfenstein 3D (1992) and Doom (1993) invented immersive first-person games. Looking Glass Studios\' history is a corrective to that narrative. Ultima Underworld: The Stygian Abyss shipped in March 1992, two months before Wolfenstein 3D, and presented a game world that was more technically sophisticated in almost every respect: true vertical look (you could look up and down), texture mapping on both floors and ceilings as well as walls, physics that let objects slide on inclined surfaces, and a simulated world where enemies had their own territories and behaviours. Looking Glass\'s Doug Church and Paul Neurath have both recalled John Carmack seeing an early demo of the game, and Underworld\'s texture mapping influenced id Software\'s Catacomb 3-D, the precursor to Wolfenstein 3D.</p><p>Origin Systems published Ultima Underworld but was not entirely equipped to market it. The Ultima brand carried associations with overhead-perspective RPGs; a first-person 3D dungeon was outside Origin\'s existing customer expectations. The game found its audience anyway — it sold well enough to warrant a sequel — but the commercial relationship between Blue Sky\'s technical ambitions and Origin\'s publishing infrastructure was always uneasy. The studio\'s independence, formalised when it became Looking Glass Studios, was the logical consequence of a team whose work consistently exceeded what its publishing partners could adequately represent to the market.</p>',
       },
       {
         title: 'The Studio That Trained Everyone Else',
@@ -219,6 +243,9 @@ module.exports = [
   },
   {
     id: 'black-isle',
+    sources: [
+      { title: 'Black Isle Studios', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Black_Isle_Studios' },
+    ],
     name: 'Black Isle Studios',
     foundedYear: 1996,
     founders: ['Feargus Urquhart'],
@@ -246,6 +273,9 @@ module.exports = [
   },
   {
     id: 'bullfrog',
+    sources: [
+      { title: 'Bullfrog Productions', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bullfrog_Productions' },
+    ],
     name: 'Bullfrog Productions',
     foundedYear: 1987,
     founders: ['Peter Molyneux', 'Les Edgar'],
@@ -273,6 +303,9 @@ module.exports = [
   },
   {
     id: 'westwood',
+    sources: [
+      { title: 'Westwood Studios', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Westwood_Studios' },
+    ],
     name: 'Westwood Studios',
     foundedYear: 1985,
     founders: ['Brett Sperry', 'Louis Castle'],
@@ -300,6 +333,9 @@ module.exports = [
   },
   {
     id: 'double-fine',
+    sources: [
+      { title: 'Double Fine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Double_Fine' },
+    ],
     name: 'Double Fine Productions',
     foundedYear: 2000,
     founders: ['Tim Schafer'],
@@ -327,6 +363,9 @@ module.exports = [
   },
   {
     id: 'treasure',
+    sources: [
+      { title: 'Treasure (company)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Treasure_(company)' },
+    ],
     name: 'Treasure',
     foundedYear: 1992,
     founders: ['Masato Maegawa'],
@@ -354,6 +393,9 @@ module.exports = [
   },
   {
     id: 'dma-design',
+    sources: [
+      { title: 'Rockstar North', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rockstar_North' },
+    ],
     name: 'DMA Design',
     foundedYear: 1988,
     founders: ['David Jones', 'Russell Kay', 'Steve Hammond', 'Mike Dailly'],
@@ -361,10 +403,10 @@ module.exports = [
     firstGame: 'Menace (1988)',
     era: '16-bit / 32-bit',
     description: 'A Dundee bedroom studio that made Lemmings, then invented the modern open-world game with Grand Theft Auto — and became Rockstar North.',
-    longDescription: 'DMA Design began with a redundancy cheque. David Jones lost his job at the Timex factory in Dundee in 1987 and used the severance pay to buy an Amiga 1000, on which he developed the shoot-\'em-up Menace alongside friends Russell Kay, Steve Hammond, and Mike Dailly. The company was founded in 1988 in Jones\'s hometown of Dundee, and Menace, released that October under a six-game publishing deal with Psygnosis, sold 15,000 copies and earned Jones £20,000 — enough to prove the venture was real.\n\nThe studio\'s first phenomenon arrived in 1991. Lemmings was an ingenious puzzle game whose streams of suicidally oblivious creatures had to be guided to safety by assigning them specialised roles, and it sold 55,000 copies on its first day on the Amiga alone. Psygnosis pushed DMA hard to capitalise, and the studio produced Oh No! More Lemmings (1991), Lemmings 2: The Tribes (1993), and All New World of Lemmings (1994) as the franchise was ported to more than thirty platforms and sold millions.\n\nThe second phenomenon was larger still, and stranger in origin. The project began in 1995 as Race\'n\'Chase, a cops-and-robbers driving game, and grew into a "living city" in which the player played the criminal. The result was Grand Theft Auto, an enormously successful and enormously controversial title that spawned one of the biggest franchises in entertainment, and whose third instalment would go on to define the 3D open-world genre for the entire industry.\n\nSuccess made DMA an acquisition target. The studio was bought by Gremlin Interactive, beginning a chain of ownership changes that eventually delivered it into the hands of Take-Two, whereupon it was renamed Rockstar North — the studio it remains today. Few developers have created two franchises as culturally significant as Lemmings and Grand Theft Auto, and fewer still have done it from a bedroom in Dundee.',
+    longDescription: 'DMA Design began with a redundancy cheque. David Jones lost his job at the Timex factory in Dundee in 1987 and used the severance pay to buy an Amiga 1000, on which he developed the shoot-\'em-up Menace alongside friends Russell Kay, Steve Hammond, and Mike Dailly. The company was founded in 1988 in Jones\'s hometown of Dundee, and Menace, released that October under a six-game publishing deal with Psygnosis, sold 20,000 copies, earning Jones about £15,000 at 75p a copy — enough to prove the venture was real.\n\nThe studio\'s first phenomenon arrived in 1991. Lemmings was an ingenious puzzle game whose streams of suicidally oblivious creatures had to be guided to safety by assigning them specialised roles, and it sold 55,000 copies on its first day on the Amiga alone. Psygnosis pushed DMA hard to capitalise, and the studio produced Oh No! More Lemmings (1991), Lemmings 2: The Tribes (1993), and All New World of Lemmings (1994) as the franchise was ported to more than thirty platforms and sold millions.\n\nThe second phenomenon was larger still, and stranger in origin. The project began in 1995 as Race\'n\'Chase, a cops-and-robbers driving game, and grew into a "living city" in which the player played the criminal. The result was Grand Theft Auto, an enormously successful and enormously controversial title that spawned one of the biggest franchises in entertainment, and whose third instalment would go on to define the 3D open-world genre for the entire industry.\n\nSuccess made DMA an acquisition target. The studio was bought by Gremlin Interactive, beginning a chain of ownership changes that eventually delivered it into the hands of Take-Two, whereupon it was renamed Rockstar North — the studio it remains today. Few developers have created two franchises as culturally significant as Lemmings and Grand Theft Auto, and fewer still have done it from a bedroom in Dundee.',
     keyFacts: [
       'Founded 1988 in Dundee after David Jones bought an Amiga with Timex redundancy pay',
-      'Debut game Menace (1988) sold 15,000 copies under a six-game Psygnosis deal',
+      'Debut game Menace (1988) sold 20,000 copies under a six-game Psygnosis deal',
       'Lemmings (1991) sold 55,000 copies on its first day on the Amiga',
       'Acquired by Gremlin Interactive and eventually renamed Rockstar North',
     ],
@@ -381,6 +423,9 @@ module.exports = [
   },
   {
     id: 'sega-am2',
+    sources: [
+      { title: 'Sega AM2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_AM2' },
+    ],
     name: 'Sega AM2',
     foundedYear: 1984,
     founders: ['Yu Suzuki'],
@@ -408,6 +453,9 @@ module.exports = [
   },
   {
     id: 'ensemble-studios',
+    sources: [
+      { title: 'Ensemble Studios', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ensemble_Studios' },
+    ],
     name: 'Ensemble Studios',
     foundedYear: 1994,
     founders: [
@@ -440,6 +488,9 @@ module.exports = [
   },
   {
     id: 'core-design',
+    sources: [
+      { title: 'Core Design', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Core_Design' },
+    ],
     name: 'Core Design',
     foundedYear: 1988,
     founders: [
@@ -478,6 +529,9 @@ module.exports = [
   },
   {
     id: 'neversoft',
+    sources: [
+      { title: 'Neversoft', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neversoft' },
+    ],
     name: 'Neversoft',
     foundedYear: 1994,
     founders: [

@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'nintendo-power-issue-1',
+    sources: [
+      { title: 'Nintendo Power', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Power' },
+    ],
     title: 'Nintendo Power Issue 1 — Super Mario Bros. 2',
     magazine: 'Nintendo Power',
     issue: 'Issue 1, July/August 1988',
@@ -30,6 +33,10 @@ module.exports = [
   },
   {
     id: 'egm-mortal-kombat-blood',
+    sources: [
+      { title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' },
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: 'Electronic Gaming Monthly — Mortal Kombat Blood Code Reveal',
     magazine: 'Electronic Gaming Monthly',
     issue: 'Issue 52, November 1993',
@@ -58,6 +65,9 @@ module.exports = [
   },
   {
     id: 'edge-issue-1',
+    sources: [
+      { title: 'Edge (magazine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Edge_(magazine)' },
+    ],
     title: 'Edge Issue 1 — The Future of Interactive Entertainment',
     magazine: 'Edge',
     issue: 'Issue 1, October 1993',
@@ -85,6 +95,9 @@ module.exports = [
   },
   {
     id: 'nintendo-power-zelda-oot',
+    sources: [
+      { title: 'Nintendo Power', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Power' },
+    ],
     title: 'Nintendo Power — The Legend of Zelda: Ocarina of Time',
     magazine: 'Nintendo Power',
     issue: 'Issue 114, November 1998',
@@ -113,6 +126,9 @@ module.exports = [
   },
   {
     id: 'egm-final-fantasy-vii',
+    sources: [
+      { title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' },
+    ],
     title: 'Electronic Gaming Monthly — Final Fantasy VII Western Debut',
     magazine: 'Electronic Gaming Monthly',
     issue: 'Issue 94, May 1997',
@@ -141,6 +157,9 @@ module.exports = [
   },
   {
     id: 'gamepro-street-fighter-ii',
+    sources: [
+      { title: 'GamePro', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GamePro' },
+    ],
     title: 'GamePro — Street Fighter II Home Console Coverage',
     magazine: 'GamePro',
     issue: 'Issue 34, May 1992',
@@ -169,6 +188,9 @@ module.exports = [
   },
   {
     id: 'computer-gaming-world-doom',
+    sources: [
+      { title: 'Computer Gaming World', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Computer_Gaming_World' },
+    ],
     title: 'Computer Gaming World — DOOM Cover Story',
     magazine: 'Computer Gaming World',
     issue: 'Issue 115, February 1994',
@@ -178,7 +200,7 @@ module.exports = [
     description: 'Computer Gaming World\'s extensive DOOM coverage documented id Software\'s genre-defining first-person shooter at the moment of its cultural detonation, providing the critical framework and technical context that helped PC gaming audiences understand what they were experiencing.',
     longDescription: 'DOOM\'s December 1993 release as shareware on FTP servers was unprecedented in gaming distribution, and Computer Gaming World\'s coverage helped contextualize an event that had no real precedent. The game spread through university networks and BBS systems at a speed that confounded traditional media, and CGW\'s thoughtful analysis of both its technical achievement and its cultural implications arrived as the gaming world was still processing what id Software had done. The magazine\'s coverage addressed the violence controversy with more nuance than most outlets, examined the game\'s multiplayer deathmatching as a genuinely new social phenomenon, and accurately predicted that DOOM\'s engine licensing and mod support would create an ecosystem of derivative products. CGW\'s role as the serious PC gaming publication of record made its DOOM coverage definitive for the PC gaming audience.',
     keyFacts: [
-      'DOOM was initially distributed as shareware via FTP, downloaded by an estimated 10 million people in its first two years',
+      'DOOM was initially distributed as shareware via FTP, played by up to an estimated 20 million people within two years of launch',
       'id Software\'s DOOM engine was licensed to numerous other developers, creating an entire genre of "DOOM clones"',
       'Multiplayer deathmatching was popularised by DOOM, laying the groundwork for online competitive gaming culture',
       'DOOM\'s WAD file format and moddability created one of the earliest large-scale game modification communities'
@@ -197,6 +219,10 @@ module.exports = [
   },
   {
     id: 'egm-playstation-reveal',
+    sources: [
+      { title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' },
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'Electronic Gaming Monthly — PlayStation Reveal and Preview',
     magazine: 'Electronic Gaming Monthly',
     issue: 'Issue 72, July 1995',
@@ -225,6 +251,9 @@ module.exports = [
   },
   {
     id: 'nintendo-power-pokemon',
+    sources: [
+      { title: 'Nintendo Power', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Power' },
+    ],
     title: 'Nintendo Power — First Pokémon Coverage',
     magazine: 'Nintendo Power',
     issue: 'Issue 101, October 1997',
@@ -234,7 +263,7 @@ module.exports = [
     description: 'Nintendo Power\'s first substantial North American coverage of Pokémon — arriving ahead of the September 1998 launch — introduced millions of American players to a phenomenon that had already reshaped Japanese gaming culture and was about to do the same globally.',
     longDescription: 'Pokémon Red and Green had launched in Japan in February 1996 and spent two years gradually consuming Japanese youth culture before Nintendo of America decided to localise them. By the time Nintendo Power began significant coverage in late 1997 and through 1998, Pokémon had already proven itself in Japan — the anime was in production, the trading card game was an established phenomenon, and Pokémon had sold millions of Game Boy cartridges without a single advertisement aimed at Western markets. Nintendo Power\'s coverage was the primary source of information for American players who had heard the word "Pokémon" through import channels and Japanese gaming press and wanted to understand what was coming. The magazine\'s enthusiasm, combined with Nintendo\'s unprecedented marketing push and the simultaneous launch of the anime, produced a cultural event that overwhelmed every existing framework for understanding a game\'s success.',
     keyFacts: [
-      'Pokémon Red and Blue sold 9.85 million copies in North America — a Game Boy record',
+      'Pokémon Red and Blue had sold 9.85 million copies in the United States by 2007',
       'The "Gotta Catch \'Em All" slogan was created specifically for Western markets by Nintendo of America',
       'Nintendo Power\'s coverage included pull-out Pokédex reference sheets that became essential collecting tools',
       'The North American launch followed the anime\'s US premiere by weeks; the trading card game arrived in January 1999'
@@ -253,6 +282,9 @@ module.exports = [
   },
   {
     id: 'mean-machines-launch',
+    sources: [
+      { title: 'Mean Machines', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mean_Machines' },
+    ],
     title: 'Mean Machines Launch Issue — Mega Drive and Super Famicom Preview',
     magazine: 'Mean Machines',
     issue: 'Issue 1, October 1990',
@@ -281,13 +313,16 @@ module.exports = [
   },
   {
     id: 'gamefan-launch',
+    sources: [
+      { title: 'GameFan', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GameFan' },
+    ],
     title: 'GameFan Launch Issue — Import Gaming Revolution',
     magazine: 'GameFan',
-    issue: 'Volume 1, Issue 1, November 1992',
+    issue: 'Volume 1, Issue 1, October 1992',
     year: 1992,
     game: 'Japanese Import Titles / Virtua Racing',
     era: '1990s',
-    description: 'GameFan\'s November 1992 debut introduced a radically different visual and editorial approach to gaming journalism — full-bleed screenshots, import coverage months ahead of Western releases, and unapologetic enthusiasm — that influenced game magazine design for the rest of the decade.',
+    description: 'GameFan\'s October 1992 debut introduced a radically different visual and editorial approach to gaming journalism — full-bleed screenshots, import coverage months ahead of Western releases, and unapologetic enthusiasm — that influenced game magazine design for the rest of the decade.',
     longDescription: 'GameFan arrived as something genuinely new: a gaming magazine that treated its subject matter as an art form worthy of the same visual presentation as fashion or music publications. Where most gaming magazines used screenshots as documentation, GameFan used them as design elements — full-bleed images, creative layouts, Japanese import games featured without apology as the most interesting games available regardless of regional availability. The magazine\'s editorial team, led by Dave Halverson, built a publication that was as much a design object as an information source. Its import coverage — reviewing games that Western players couldn\'t legally purchase without a modified console — was controversial with publishers but invaluable to the hardcore enthusiast audience that became GameFan\'s devoted readership. The magazine\'s visual influence is visible in virtually every gaming publication that followed it through the 1990s.',
     keyFacts: [
       'GameFan was among the first US gaming publications to provide extensive coverage of Japanese import titles',
@@ -308,35 +343,10 @@ module.exports = [
     ]
   },
   {
-    id: 'egm-doom-pc-breakthrough',
-    title: 'Electronic Gaming Monthly — PC Gaming Comes of Age',
-    magazine: 'Electronic Gaming Monthly',
-    issue: 'Issue 56, March 1994',
-    year: 1994,
-    game: 'DOOM / Star Wars: X-Wing',
-    era: '1990s',
-    description: 'EGM\'s 1994 feature on the PC gaming explosion — anchored by DOOM\'s unprecedented shareware success and the growing power of consumer PC hardware — documented a pivotal moment when PC gaming began to seriously challenge consoles for the attention of the hardcore gaming audience.',
-    longDescription: 'Electronic Gaming Monthly was primarily a console publication in 1994, but the PC gaming explosion triggered by DOOM and the concurrent rise of CD-ROM could not be ignored. EGM\'s coverage of the PC gaming surge was unusual for the magazine and reflected a genuine shift in the gaming landscape: suddenly, PC games like DOOM, Star Wars: X-Wing, and Myst were generating cultural conversation that rivaled anything on SNES or Genesis. The magazine\'s coverage gave console-focused readers a framework for understanding what was happening on a platform many of them owned but didn\'t game on seriously. The issue also documented the CD-ROM revolution that would soon transform console gaming as well, providing context for the arriving 32-bit platforms that would make optical media central to the next generation of gaming hardware.',
-    keyFacts: [
-      'DOOM\'s success inspired hundreds of "first-person shooter" games from both major publishers and small development teams',
-      'The CD-ROM drive market expanded dramatically in 1993-1994, with prices falling to levels that made the technology mainstream',
-      'Myst (1993) demonstrated that CD-ROM games could achieve commercial success with non-violent, puzzle-focused design',
-      'The 486 processor and then the Pentium created PC hardware powerful enough to compete with dedicated gaming hardware'
-    ],
-    notableFor: 'Documenting the moment PC gaming emerged as a genuine competitor to console gaming and providing EGM\'s console-focused readership with a framework for understanding the platform\'s growing importance.',
-    sections: [
-      {
-        title: 'The CD-ROM Revolution',
-        html: '<p>The CD-ROM\'s arrival in mainstream consumer computing in 1993 and 1994 was a technological shift whose implications extended beyond storage capacity. Games could now include full-motion video, recorded speech, orchestrated music, and vastly more content than any floppy disk collection could accommodate. Myst — a game whose pre-rendered environments required the storage density only CD-ROM could provide — sold over six million copies between 1993 and 2000, demonstrating that the format\'s expanded capacity could reach audiences that neither console gaming nor traditional PC gaming had previously captured.</p><p>EGM\'s coverage of this transition was valuable for console players trying to understand why their platform-aligned gaming press was suddenly discussing PC games extensively. The answer was that CD-ROM technology was about to arrive on consoles — the Sega CD was already in the market, the 3DO was built around optical media, and both PlayStation and Saturn would use CDs as their primary format. Understanding what CD-ROM meant for PC gaming was preparation for understanding what it would mean for the next console generation.</p><p>The FMV game genre that flourished briefly in the mid-1990s — Night Trap, Rebel Assault, the Seventh Guest — was a CD-ROM phenomenon built on the format\'s ability to store video data. EGM covered these games with appropriate skepticism, recognising that video storage was being used as a substitute for gameplay rather than as an enhancement to it, but the coverage also acknowledged that the technology enabling these experiments was the same technology that would power genuinely transformative games when developers learned how to use it effectively.</p>'
-      },
-      {
-        title: 'Platform Convergence',
-        html: '<p>EGM\'s 1994 PC gaming coverage arrived at a moment when the lines between PC and console gaming were beginning to blur in interesting ways. DOOM\'s deathmatching required networking infrastructure — modems, BBS systems, eventually the internet — that consoles could not yet provide, but the game\'s success demonstrated an appetite for multiplayer competition that console manufacturers were watching carefully. The online gaming features that would become central to Xbox Live and PlayStation Network in the following decade were visible in embryo in DOOM\'s networked deathmatching.</p><p>The Pentium processor\'s arrival in 1993 also created PC hardware that surpassed the graphical capabilities of existing consoles. For the first time since the early 1980s, the most powerful gaming hardware was on a general-purpose computer rather than a dedicated console. This shift was temporary — the PlayStation and Saturn would partially close the gap — but it signaled a changing relationship between the platforms that EGM\'s console-focused readership needed to understand. The magazine\'s willingness to cover PC gaming seriously in 1994 reflected an editorial maturity about the gaming landscape that serves its archive well as a historical record of the period.</p>'
-      }
-    ]
-  },
-  {
     id: 'famitsu-first-perfect-score',
+    sources: [
+      { title: 'Famitsu', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Famitsu' },
+    ],
     title: 'Famitsu\'s First Perfect 40/40',
     magazine: 'Weekly Famitsu',
     issue: '#519',
@@ -365,6 +375,9 @@ module.exports = [
   },
   {
     id: 'egm-sheng-long-hoax',
+    sources: [
+      { title: 'Sheng Long', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sheng_Long' },
+    ],
     title: 'The Sheng Long Hoax',
     magazine: 'Electronic Gaming Monthly',
     issue: 'April 1992',
@@ -393,6 +406,9 @@ module.exports = [
   },
   {
     id: 'next-generation-launch',
+    sources: [
+      { title: 'Next Generation (magazine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Next_Generation_(magazine)' },
+    ],
     title: 'Next Generation Issue 1',
     magazine: 'Next Generation',
     issue: '#1',
@@ -421,6 +437,9 @@ module.exports = [
   },
   {
     id: 'electronic-games-issue-1',
+    sources: [
+      { title: 'Electronic Games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Games' },
+    ],
     title: 'The First Video Game Magazine',
     magazine: 'Electronic Games',
     issue: 'Issue 1 (Winter 1981)',
@@ -450,6 +469,10 @@ module.exports = [
   },
   {
     id: 'crash-magazine-oliver-frey',
+    sources: [
+      { title: 'Crash (magazine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Crash_(magazine)' },
+      { title: 'Oliver Frey', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Oliver_Frey' },
+    ],
     title: 'Crash and the Airbrush',
     magazine: 'Crash',
     issue: 'Issue 1 (February 1984)',
@@ -479,6 +502,9 @@ module.exports = [
   },
   {
     id: 'zzap64-issue-1',
+    sources: [
+      { title: 'Zzap!64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zzap!64' },
+    ],
     title: 'Zzap!64 and the Reviewers\' Faces',
     magazine: 'Zzap!64',
     issue: 'Issue 1 (May 1985)',

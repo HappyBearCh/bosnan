@@ -8,9 +8,9 @@ module.exports = [
     country: 'Japan',
     era: '1986 – present',
     role: 'Composer',
-    description: 'Nobuo Uematsu scored every mainline Final Fantasy from I to IX and co-composed X and XI, creating the most recognisable body of work in JRPG history.',
-    longDescription: 'Nobuo Uematsu joined Square in 1986 without formal musical training — he was largely self-taught on piano and learned synthesiser programming on the job. His first major work was the original Final Fantasy (1987) soundtrack, composed under extreme memory constraints using the Famicom\'s five-channel sound chip. Over the following decade, Uematsu grew alongside the hardware, exploiting each new platform\'s capabilities to expand his compositional range. The NES gave him simple but memorable themes; the SNES\'s SPC700 chip allowed him to approach orchestral scoring with sampled instruments; the PlayStation\'s CD audio enabled him to compose without technical compromise for the first time.\n\nHis peak is widely considered to span Final Fantasy IV through Final Fantasy VII (1991–1997): each game features a complete original soundtrack of thirty to sixty pieces, each with distinct character, range, and emotional ambition. The Final Fantasy VII soundtrack — over eighty pieces across four CDs — includes the operatic "One-Winged Angel," the first piece in the series with a sung choir, and "Aerith\'s Theme," among the most emotionally affecting pieces of game music ever written. Uematsu left Square in 2004 to found his own company, Smile Please, continuing to compose for games and leading concert performances of his work worldwide.',
-    notableGameIds: ['final-fantasy-iv', 'final-fantasy-vi', 'chrono-trigger', 'final-fantasy-vii'],
+    description: 'Nobuo Uematsu is the self-taught composer of the Final Fantasy series, who joined Square in 1986 as a side job while working at a music rental shop and left in 2004 to go freelance.',
+    longDescription: 'Nobuo Uematsu was born in Kōchi on 21 March 1959. He began playing piano at twelve without formal lessons, graduated from Kanagawa University with a degree in English, played keyboards in amateur bands and wrote for television commercials. He was working at a music rental shop in Tokyo when a Square employee asked if he would make music for the company\'s games. He agreed, treating it as a side job while keeping his part-time work at the shop.\n\nHe joined Square in 1986, starting with a few tracks for Cruise Chaser Blassty, and soon met designer Hironobu Sakaguchi. A year of little-noticed games followed, including King\'s Knight, 3-D WorldRunner and Rad Racer. In 1987 the two made what was originally to be Sakaguchi\'s last project for Square, Final Fantasy. Its popularity launched Uematsu\'s career, and he went on to compose for over 30 titles. He scored The Final Fantasy Legend (1989) and, in late 1994, finished Chrono Trigger after Yasunori Mitsuda fell ill. "One-Winged Angel" from Final Fantasy VII drew its lyrics from the medieval poetry behind Carl Orff\'s Carmina Burana.\n\nFeeling increasingly uninspired, he asked Masashi Hamauzu and Junya Nakano to help on Final Fantasy X, the first main-series game he did not score alone, and on Final Fantasy XI Naoshi Mizuta wrote the majority of the music. In 2002 colleagues Kenichiro Fukui and Tsuyoshi Sekito drew him into The Black Mages, a rock band that reworked his compositions.\n\nHe left Square Enix in 2004 and formed Smile Please, saying he was uncomfortable with the company\'s move from Meguro to Shinjuku and felt it was time to take his life into his own hands. He founded Dog Ear Records in 2006, and has continued to freelance, including for Sakaguchi\'s studio Mistwalker on Blue Dragon, Lost Odyssey and The Last Story. Elton John is his biggest influence. Britain\'s Classic FM has called him the Beethoven of game music, and "Aerith\'s Theme" reached 16 in its 2012 Hall of Fame chart.',
+    notableGameIds: ['final-fantasy-iv', 'final-fantasy-vi', 'chrono-trigger', 'final-fantasy-vii', 'final-fantasy-ix', 'final-fantasy-legend-ii'],
     notableSoundtracks: [
       'Final Fantasy (1987) — NES',
       'Final Fantasy IV (1991) — SNES',
@@ -20,10 +20,14 @@ module.exports = [
       'Final Fantasy IX (2000) — PlayStation',
     ],
     keyFacts: [
-      'Self-taught; joined Square with no formal music education',
-      'Scored Final Fantasy I–IX and co-composed X and XI',
-      'One-Winged Angel (FF VII) was the first piece in the series with a sung choir',
-      'Founded Smile Please in 2004 after leaving Square',
+      'Self-taught; began piano at twelve with no formal lessons',
+      'Was working at a music rental shop when Square approached him',
+      'Composed for over 30 titles, most prominently Final Fantasy',
+      'Left in 2004 to form Smile Please, then founded Dog Ear Records in 2006',
+      'Named Elton John as his biggest musical influence',
+    ],
+    sources: [
+      { title: 'Nobuo Uematsu', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nobuo_Uematsu' },
     ],
   },
   {
@@ -31,11 +35,11 @@ module.exports = [
     name: 'Yuzo Koshiro',
     born: 1967,
     country: 'Japan',
-    era: '1985 – present',
+    era: '1986 – present',
     role: 'Composer / Developer',
-    description: 'Yuzo Koshiro composed the Streets of Rage and ActRaiser soundtracks — widely regarded as the finest FM synthesis music ever written for a game console.',
-    longDescription: 'Yuzo Koshiro began composing game music while still a teenager, working on Dragon Slayer (1985) for Falcom before founding Ancient with his sister Ayano Koshiro in 1990. His early work on the Ys series demonstrated an extraordinary grasp of the PC-88\'s sound hardware; the Ys I & II soundtracks are among the most acclaimed of the 8-bit era. When the Sega Genesis became his primary platform, Koshiro\'s compositional style evolved to exploit the YM2612 FM synthesis chip in ways that Sega\'s own composers had not attempted. He programmed his own custom music driver rather than using Sega\'s standard tools, allowing him to produce sounds and rhythmic patterns that the hardware was not intended to generate.\n\nThe Streets of Rage 2 soundtrack (1992) is the definitive statement of his Genesis work: a fusion of house, techno, and industrial music that sounded nothing like other game scores of the era and genuinely competed with contemporary dance music for sonic sophistication. ActRaiser (1990) on SNES took a different approach — classical and orchestral pastiche for a game about a god rebuilding civilisation — demonstrating Koshiro\'s range across electronic and pseudo-acoustic styles. He has continued composing through multiple hardware generations, adapting to each platform\'s capabilities with the same technical mastery that defined his Genesis work.',
-    notableGameIds: [],
+    description: 'Yuzo Koshiro, a pupil of Joe Hisaishi, began at Falcom at 18, scored Ys, ActRaiser and The Revenge of Shinobi, and made Streets of Rage with PC-8801 hardware and his own programming language.',
+    longDescription: 'Yuzo Koshiro was born in Hino, Tokyo, on 12 December 1967. His mother Tomo, a pianist, taught him from the age of three, and from 1975 he took lessons for three years from Joe Hisaishi. In high school he composed on the NEC PC-8801 as a hobby, making mockups of arcade music from Namco, Konami and Sega, and The Tower of Druaga, Space Harrier and Gradius inspired him to become a game composer.\n\nHis first job came in 1986, at 18, when Nihon Falcom used compositions from a demo tape he had sent in Xanadu Scenario II. His best-known Falcom work is Sorcerian and the early Ys games, rock and fusion scores produced on the PC-8801\'s FM chip, and now widely regarded as some of the most influential RPG music. Going freelance, he scored The Revenge of Shinobi (1989) for Sega, fusing electronic dance music with traditional Japanese music. ActRaiser (1990) was mainly classical and orchestral, and to get around the Super NES\'s 64 KB sound memory he developed a system that swapped samples from the cartridge on the fly, allowing music to load gradually and change quickly. A similar system was later used in Trials of Mana and Tales of Phantasia.\n\nIn 1990 he helped found Ancient with his mother Tomo and sister Ayano, who has designed graphics for many of his games. He remains its president. He scored the 8-bit Sonic the Hedgehog in 1991, adapting pieces from the 16-bit game alongside his own originals. The Streets of Rage soundtracks drew on house, techno, hardcore techno, breakbeat, funk and ethnic music, and were composed using the by then outdated PC-8801 and an original programming language he developed himself. Critics have called them "revolutionary" and "ahead of their time".\n\nHe kept moving between styles, with a late romantic score for Beyond Oasis and trance, previously unfamiliar to him, for the Wangan Midnight series from 2001, and he continued to use old PC-8801 hardware as late as Etrian Odyssey.',
+    notableGameIds: ['shinobi-ii-the-silent-fury', 'legacy-of-the-wizard'],
     notableSoundtracks: [
       'Ys I & II (1987/1988) — PC-88',
       'ActRaiser (1990) — SNES',
@@ -45,10 +49,14 @@ module.exports = [
       'Streets of Rage 4 (2020) — Multi-platform',
     ],
     keyFacts: [
-      'Programmed a custom music driver to exceed the Genesis chip\'s standard capabilities',
-      'Began composing professionally at age 17 for Nihon Falcom',
-      'Founded Ancient with sister Ayano Koshiro in 1990',
-      'Streets of Rage 2 OST is frequently cited as the greatest FM synthesis game soundtrack',
+      'Studied with Joe Hisaishi for three years from 1975',
+      'First composing job came at 18, for Nihon Falcom in 1986',
+      'Developed a sample-swapping system for ActRaiser on the Super NES',
+      'Made Streets of Rage on the PC-8801 with his own programming language',
+      'Co-founded Ancient in 1990 with his mother and sister',
+    ],
+    sources: [
+      { title: 'Yuzo Koshiro', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yuzo_Koshiro' },
     ],
   },
   {
@@ -56,10 +64,10 @@ module.exports = [
     name: 'David Wise',
     born: 1967,
     country: 'UK',
-    era: '1987 – present',
+    era: '1985 – present',
     role: 'Composer',
-    description: 'David Wise composed the Donkey Kong Country trilogy soundtracks, pioneering an atmospheric, layered approach to game music that matched Rare\'s pre-rendered visuals with equally unprecedented audio.',
-    longDescription: 'David Wise joined Rare in 1987 as the company\'s first in-house composer, initially working on NES titles before the SNES era expanded his creative possibilities. The Donkey Kong Country commission in 1994 defined his reputation: Wise created soundtracks using sampled real-world instruments — steel drums, marimba, synthesised ambience — blended in ways that were unlike any game music being produced at the time. Where most SNES composers worked within the instrument samples Rare\'s other composers had used, Wise selected and modified his own sample sets, creating a sonic palette specific to each game environment. The underwater level music from the original DKC, "Aquatic Ambience," became one of the most discussed pieces of SNES music for its atmospheric depth.\n\nDonkey Kong Country 2\'s soundtrack (1995) pushed further: "Stickerbrush Symphony," which plays in the Bramble stages, uses layered melodic lines and a distant, melancholic quality that made it one of the most emotionally resonant pieces in SNES game music. Wise\'s approach — treating game music as environmental sound design as much as melodic composition — anticipated the ambient game soundtracks that became standard in the open-world era. He left Rare in 2009 but returned for Donkey Kong Country: Tropical Freeze (2014), producing a soundtrack that many critics considered his finest work.',
+    description: 'David Wise was demonstrating a Yamaha computer in a music shop when the Stamper brothers offered him a job. He was Rare\'s sole musician until 1994 and scored the Donkey Kong Country series.',
+    longDescription: 'David Wise learned piano first, then trumpet, and took up drums during adolescence, playing in bands in his youth. His career at Rare began by chance. He was working in a music shop, demonstrating a Yamaha CX5 Music Computer with music he had written and programmed himself, to a couple of people who turned out to be Tim and Chris Stamper. They offered him a job. He stayed from 1985 to 2009, and was the company\'s sole musician until 1994. His first game score was the 1986 NES skiing game Slalom.\n\nThe Donkey Kong Country series brought him wide attention. Its music mixes natural environmental sounds with prominent melodic and percussive parts, with percussive and ambient jungle influences running beneath a wide range of styles suited to each area. Rather than use standardised MIDI instruments, Wise coded custom instruments to realise his vision, leading Pitchfork\'s Billie Bugara to describe him as Rare\'s "most ambitious composer". The influences identified in the book Playing with Super Power include Koji Kondo\'s Mario and Zelda music, Tim and Geoff Follin\'s score for Plok, synthesised film scores, and early-1980s rock and dance music.\n\n"Aquatic Ambience" from the first game has attracted particular attention, and Wise said it was inspired by a failed relationship. He told Electronic Gaming Monthly in 1996 that his travels largely shaped each soundtrack\'s sound and mood, and that Donkey Kong Country 2 was written during what he called his "experimental Paris phase". He later scored the Game Boy Advance version of Donkey Kong Country 3 and Star Fox Adventures (2002), Rare\'s last project for Nintendo.\n\nWise resigned from Rare in November 2009, feeling the company had "changed a great deal", and set up the David Wise Sound Studio in 2010. A call from Retro Studios president Michael Kelbaugh, a former Rare colleague, brought him back for Donkey Kong Country: Tropical Freeze, and he also wrote for Yooka-Laylee alongside Grant Kirkhope and Steve Burke.',
     notableGameIds: [],
     notableSoundtracks: [
       'Donkey Kong Country (1994) — SNES',
@@ -69,10 +77,14 @@ module.exports = [
       'Donkey Kong Country: Tropical Freeze (2014) — Wii U',
     ],
     keyFacts: [
-      'Rare\'s first in-house music composer, joined 1987',
-      'Aquatic Ambience from DKC used sampled steel drums and bass guitar',
-      'Stickerbrush Symphony (DKC2) is consistently ranked among the greatest game music pieces',
-      'Created his own sample libraries rather than using standard SNES sound fonts',
+      'Hired by the Stampers after demonstrating a Yamaha CX5 in a music shop',
+      'Rare\'s sole musician until 1994',
+      'His first game score was the 1986 NES game Slalom',
+      'Coded custom instruments for Donkey Kong Country instead of using standard MIDI ones',
+      'Said "Aquatic Ambience" was inspired by a failed relationship',
+    ],
+    sources: [
+      { title: 'David Wise (composer)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/David_Wise_(composer)' },
     ],
   },
   {
@@ -82,8 +94,8 @@ module.exports = [
     country: 'Japan',
     era: '1992 – present',
     role: 'Composer',
-    description: 'Yasunori Mitsuda composed Chrono Trigger and Xenogears at Square, then Xenosaga and various other acclaimed RPG soundtracks as an independent, blending Celtic folk, orchestral, and electronic elements.',
-    longDescription: 'Yasunori Mitsuda joined Square in 1992 as a sound programmer rather than a composer, working on technical audio implementation while Nobuo Uematsu composed the actual music. Frustrated by his support role, Mitsuda reportedly threatened to leave the company unless given a composing opportunity; producer Hironobu Sakaguchi assigned him to Chrono Trigger (1995). Mitsuda worked so intensively on the soundtrack — reportedly sleeping in the studio — that he developed serious stomach ulcers and had to hand the final portions of the score to Uematsu to complete. The resulting soundtrack, 64 pieces spanning multiple time periods each with distinct musical character, is considered one of the greatest game soundtracks ever composed.\n\nMitsuda left Square in 1998 to work freelance, founding Procyon Studio in 2001. His later work — Xenogears (1998), Chrono Cross, the Xenosaga trilogy, Xenoblade Chronicles — maintained the quality that Chrono Trigger had established. His compositional voice combines Celtic folk instrumentation (pennywhistle, bodhrán, uilleann pipes), orchestral arrangement, and electronic production in ways that feel both timeless and specific to him. Mitsuda has collaborated with orchestras worldwide and his music has been performed at major concert venues, reflecting the crossover between game music and classical concert programming that his generation of composers helped establish.',
+    description: 'Yasunori Mitsuda spent two years making sound effects at Square before an ultimatum won him Chrono Trigger. He went on to Xenogears and Chrono Cross, and founded Procyon Studio in 2001.',
+    longDescription: 'Yasunori Mitsuda was born in Tokuyama on 21 January 1972. He took piano from five but quit by six, and for a while wanted to become a professional golfer. By high school the scores for Blade Runner and The Pink Panther had made him want to compose, and when his father bought him a computer he began programming games and writing music for them. He moved to Tokyo for the Junior College of Music, where teachers took him to gigs to carry equipment, and he interned at Wolf Team under Motoi Sakuraba. A Square advertisement in Famitsu led to a job in April 1992.\n\nAlthough his title was composer, he mostly worked as a sound engineer, making effects for Final Fantasy V, Secret of Mana and Romancing SaGa 2. In 1994, worried about his low pay and his prospects, he gave vice president Hironobu Sakaguchi an ultimatum: let him compose, or he would quit. Sakaguchi put him on Chrono Trigger, saying "after you finish it, maybe your salary will go up". Mitsuda was sole composer and created 54 tracks, frequently working until he passed out, and waking with ideas such as the ending theme. He developed stomach ulcers and was hospitalised, and Nobuo Uematsu finished the remaining tracks. Mitsuda calls it his "landmark" title, and credits its success to folk and jazz rather than the semi-orchestral style then popular.\n\nXenogears (1998) featured the first ballad in a Square game, the Celtic ending theme "Small Two of Pieces", sung by Joanne Hogg. In July 1998 he left to go freelance, the first of several Square composers to do so, and returned for just one more original game with the company, Chrono Cross (1999).\n\nHe has since worked on over a dozen games, including Xenosaga Episode I, Shadow Hearts and Luminous Arc, as well as the Inazuma Eleven anime. On 22 November 2001 he formed Procyon Studio and the record label Sleigh Bells, which started with only Mitsuda as composer and later expanded to include others.',
     notableGameIds: [],
     notableSoundtracks: [
       'Chrono Trigger (1995) — SNES',
@@ -93,10 +105,13 @@ module.exports = [
       'Xenoblade Chronicles (2010) — Wii',
     ],
     keyFacts: [
-      'Threatened to quit Square if not given a composing assignment, leading to Chrono Trigger',
-      'Developed stomach ulcers from overwork during Chrono Trigger composition',
-      'Left Square in 1998 and founded Procyon Studio in 2001',
-      'Chrono Trigger OST spans 64 pieces across prehistoric, medieval, and futuristic settings',
+      'Worked two years on sound effects at Square before composing',
+      'Gave Sakaguchi an ultimatum: let him compose, or he would quit',
+      'Created 54 tracks for Chrono Trigger; ulcers put him in hospital and Uematsu finished the rest',
+      'Left Square in July 1998 and founded Procyon Studio in 2001',
+    ],
+    sources: [
+      { title: 'Yasunori Mitsuda', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yasunori_Mitsuda' },
     ],
   },
   {
@@ -106,9 +121,9 @@ module.exports = [
     country: 'UK',
     era: '1984 – 2014',
     role: 'Composer / Programmer',
-    description: 'Rob Hubbard was the most celebrated composer of the Commodore 64 SID chip era, writing music for Monty on the Run, Commando, and dozens of other C64 games that demonstrated what the SID chip\'s three voices could achieve.',
-    longDescription: 'Rob Hubbard came to game music from a background in jazz and classical music performance, joining the games industry in 1984 when the Commodore 64 was at its commercial peak. The SID chip — MOS 6581, with three independent synthesiser voices, selectable waveforms including noise, and a programmable filter — was more capable than any other home computer sound hardware of its era, but extracting its full potential required programming expertise as much as musical ability. Hubbard wrote music in 6510 machine code, directly manipulating the SID registers at the sample level to produce sounds that other composers achieved through higher-level programming tools.\n\nHis most celebrated works — Monty on the Run (1985), Commando (1985), Delta (1987), and Sanxion (1986) — used the SID chip\'s filter capabilities and ring modulation to create music that sounded genuinely sophisticated rather than merely functional. The SID chip community regarded Hubbard\'s compositions as benchmarks, and his work is still downloaded and listened to through the High Voltage SID Collection archive, which preserves C64 music in its original machine format. Hubbard joined Electronic Arts in 1988, relocating to California and transitioning to professional studio recording, but his C64 catalogue remains the definitive statement of what SID chip music could achieve.',
-    notableGameIds: [],
+    description: 'Rob Hubbard, a studio musician who taught himself machine code, wrote or converted music for over 75 games from 1985 to 1989, then became the first person devoted to sound at Electronic Arts.',
+    longDescription: 'Rob Hubbard was born in Kingston upon Hull in 1955. He began playing music at seven, played in school bands and went to music college, and in the late 1970s he was a professional studio musician. Hearing that musicians would have to get into computers, he bought a Commodore 64, chosen because the others he knew of had only 8k or 16k of memory, and taught himself BASIC and machine code.\n\nBetween 1985 and 1989 he wrote or converted music for over 75 games from a variety of publishers, mainly for the machine\'s SID sound chip. He worked freelance and turned down offers of in-house jobs. His first game theme was Thing on a Spring, and his most popular tunes include Commando, Monty on the Run, Sanxion, International Karate, Crazy Comets, Delta, Thrust, Lightforce and Spellbound. Knucklebusters contains his longest piece, a 17-minute opus. His personal favourites were Sanxion, Kentilla, W.A.R., International Karate and Crazy Comets. His least favourite was Samantha Fox Strip Poker, which he admitted doing purely for money, under the alias John York.\n\nHe joined Electronic Arts in America in 1988 to develop as a musician, choosing it over Microsoft, which then had no gaming platform. He was the first person there devoted to sound and music, handling everything from low-level programming to composing. His loading music for the C64 version of Skate or Die! used sampled electric guitar and organ chords, produced by altering the SID\'s volume register thousands of times a second. He later became Audio Technical Director, and his soundtracks for other systems included Populous, Road Rash and Desert Strike.\n\nHubbard left EA in 2002 and returned to England, where he has played in a band and performed his old music in concert. In 2005 he arranged and orchestrated music from International Karate for a full orchestra at the third Symphonic Game Music Concert in Leipzig. He appeared in and composed for the 2014 documentary From Bedrooms to Billions, and Abertay University awarded him an honorary degree in 2016.',
+    notableGameIds: ['skate-or-die', 'monty-on-the-run', 'john-madden-football-93', 'indianapolis-500-the-simulation', 'sanxion', 'thing-on-a-spring', 'saboteur-ii-avenging-angel', 'international-karate', 'the-immortal', 'knight-tyme'],
     notableSoundtracks: [
       'Monty on the Run (1985) — Commodore 64',
       'Commando (1985) — Commodore 64',
@@ -117,10 +132,14 @@ module.exports = [
       'Thrust (1986) — Commodore 64',
     ],
     keyFacts: [
-      'Wrote music in 6510 machine code, directly programming SID chip registers',
-      'Joined Electronic Arts in 1988, one of gaming\'s first high-profile composer hires',
-      'High Voltage SID Collection preserves over 50,000 C64 SID music files',
-      'Background in jazz and classical music performance before entering games',
+      'Professional studio musician before teaching himself machine code',
+      'Wrote or converted music for over 75 games between 1985 and 1989',
+      'Knucklebusters contains his longest tune, a 17-minute opus',
+      'First person devoted to sound and music at Electronic Arts, from 1988',
+      'Received an honorary degree from Abertay University in 2016',
+    ],
+    sources: [
+      { title: 'Rob Hubbard', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rob_Hubbard' },
     ],
   },
   {
@@ -130,21 +149,26 @@ module.exports = [
     country: 'Japan',
     era: '1980 – present',
     role: 'Composer / Sound Designer',
-    description: 'Hirokazu Tanaka composed the Metroid and Tetris (Game Boy) soundtracks at Nintendo, pioneering atmospheric sound design in games and demonstrating that silence and restraint could be as expressive as melody.',
-    longDescription: 'Hirokazu Tanaka joined Nintendo in 1980, becoming one of the company\'s earliest music staff, years before Koji Kondo arrived in 1984. While Kondo gravitated toward melody and musical joy — the bouncing energy of Mario\'s world — Tanaka explored the atmospheric and abstract possibilities of the hardware. His Metroid soundtrack (1986 in Japan) used the Famicom\'s capabilities not to produce memorable tunes but to generate sustained alien dread: long droning notes, sparse sound effects used as musical elements, and musical silences that made the sounds that followed more disquieting. Metroid\'s soundtrack is arguably the first game score to function primarily as psychological sound design rather than entertainment music.\n\nThe Tetris Game Boy soundtrack (1989) presented a different challenge: music for a puzzle game that players would hear for hours continuously without the music becoming unbearable. Tanaka\'s arrangement of the Russian folk song "Korobeiniki" — now universally known as the Tetris theme — achieved exactly this, creating a piece that remained energising through repetition rather than growing tiresome. He also composed Punch-Out!! (1984) and various other Nintendo titles before leaving to become president of Creatures Inc., a key company in the Pokémon business. His career demonstrates that the sound designer and the composer are not always distinct roles — that the most effective game audio emerges from treating music and sound effects as a unified sonic environment.',
-    notableGameIds: [],
+    description: 'Hirokazu "Hip" Tanaka, an electronics engineer and reggae fan, helped design Nintendo\'s audio hardware, scored Metroid, Tetris and EarthBound, and later ran Creatures Inc., part of the Pokémon business.',
+    longDescription: 'Hirokazu Tanaka was born on 13 December 1957 and had piano lessons from his schoolteacher mother. He formed a Beatles and Elton John cover band in middle school and developed a longstanding obsession with reggae. In his teens he played in a reggae band, the Shampoos, which opened for Sly and Robbie more than once. After a degree in electronics engineering he applied to Nintendo in 1980, thinking toys would be relatively stress-free.\n\nHis first game was Space Firebird (1980), for which he also built a new sound chip. On Donkey Kong (1981) he provided the effects for Mario\'s footsteps and jumps, inventing subtle variations where the same sound would usually be repeated. His attempt at voice synthesis for the damsel in distress was vetoed by Hiroshi Yamauchi\'s daughter, who did not think it sounded like "help me!". Donkey Kong 3 was the first game he both composed and designed effects for. His love of dub shaped his approach: in Wrecking Crew he cut between melody and drums-and-bass passages to work around the hardware\'s limits. He also helped design and program the audio hardware of the Famicom and Game Boy, as well as the NES Zapper, Game Boy Camera and Game Boy Printer, and recalled working as late as 2 or 3 in the morning because it was fun.\n\nFor Metroid (1986) he wanted to avoid repeating game melody clichés. Inspired by the film Birdy, he made a dark score that gave the player a strong melody only at the very end. It was not well received within Nintendo because of its atmosphere, but he was allowed full creative freedom. His credits also include Kid Icarus, Super Mario Land, Tetris, Mother, Dr. Mario and EarthBound.\n\nHe went on to write songs for the Pokémon anime. When Nintendo forbade him to continue, under its policy against employees working for other companies, he resigned and joined Creatures full-time in 1999. He became its president in 2001, stepping down in 2023 to remain as a Creative Fellow.',
+    notableGameIds: ['radar-scope'],
     notableSoundtracks: [
-      'Donkey Kong (1981) — Arcade',
       'Metroid (1986) — NES',
-      'Punch-Out!! (1984) — Arcade / NES',
+      'Kid Icarus (1986) — NES',
+      'Mother (1989) — Famicom',
       'Tetris (1989) — Game Boy',
-      'EarthBound (1994) — SNES (co-composed)',
+      'Dr. Mario (1990) — NES',
+      'EarthBound (1994) — SNES',
     ],
     keyFacts: [
-      'One of Nintendo\'s earliest music employees, joining in 1980',
-      'Metroid\'s soundtrack prioritised atmosphere over melody — unusual for NES era',
-      'Arranged Korobeiniki for Game Boy Tetris, creating the most recognised game theme after Mario',
-      'Left Nintendo to become president of Creatures Inc., part of the Pokémon business',
+      'Joined Nintendo in 1980 with an electronics engineering degree',
+      'Helped design the Famicom and Game Boy audio hardware',
+      'Used dub structure in game scores such as Wrecking Crew',
+      'Metroid\'s dark score was not well received inside Nintendo',
+      'President of Creatures Inc. from 2001 to 2023',
+    ],
+    sources: [
+      { title: 'Hirokazu Tanaka', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hirokazu_Tanaka' },
     ],
   },
   {
@@ -154,9 +178,9 @@ module.exports = [
     country: 'UK',
     era: '1985 – 1990',
     role: 'Composer / Programmer',
-    description: 'Martin Galway was one of the most technically innovative SID chip composers of the Commodore 64 era, creating the soundtracks for Arkanoid, Rambo, Miami Vice, and Time Crystal using programming techniques that pushed the hardware beyond its intended limits.',
-    longDescription: 'Martin Galway was a teenage programmer in Manchester when he began writing music for Ocean Software in 1985. Like Rob Hubbard, Galway worked directly with the SID chip\'s registers rather than through higher-level music tools, and his programming background allowed him to implement techniques that most composers could not execute. His most celebrated technical achievement was playing digitised samples through the SID chip, heard in his Arkanoid music (1987) — something the chip was never designed to do. His Wizball (1987) score is regarded as one of the finest on the machine. The Ocean loading screen music — a brief piece that played while C64 games loaded from cassette — became culturally iconic in the British gaming community because players heard it hundreds of times during the lengthy loading process and it was consistently worth hearing. Galway later moved to the United States, where he worked on game audio at Origin Systems and Digital Anvil, making his C64 catalogue a contained body of work whose technical achievements are still analysed by the SID music community.',
-    notableGameIds: [],
+    description: 'Martin Galway is one of the best-known Commodore 64 composers, the first to get sampled sound published on the machine, in the Arkanoid theme. He also scored Rambo, Comic Bakery and Wizball.',
+    longDescription: 'Martin Galway was born in Belfast on 3 January 1966 and became one of the best-known composers of chiptune music for the Commodore 64 and ZX Spectrum. His works include Rambo: First Blood Part II, Comic Bakery and Wizball, as well as the loader music for the C64 version of Arkanoid.\n\nThat Arkanoid theme made him the first musician to get published with sampled sounds on the Commodore, and his own account of it is unusually frank. He said he worked out how samples were played by hacking into a drum synthesizer package called Digidrums, and he never claimed to have invented the technique: "I just got it published first." He could not work out where the original sample data came from, only that the program was "wiggling the volume register", so he tried to make up his own drum sounds in real time. The result that shipped in Arkanoid was, in his words, "kind of a collage of farts & burps". Later he acquired proper drum samples, and by Game Over the technique had grown quite sophisticated.\n\nGalway became Audio Director at Origin Systems in 1990 and moved to Digital Anvil in 1996, following a path that later linked him again with Chris Roberts of Wing Commander: he worked as Audio Director at Cloud Imperium Games on Star Citizen, a post he has since left.',
+    notableGameIds: ['wing-commander-ii'],
     notableSoundtracks: [
       'Arkanoid (1987) — Commodore 64',
       'Rambo: First Blood Part II (1986) — Commodore 64',
@@ -165,10 +189,13 @@ module.exports = [
       'Ocean Loader Theme (1986) — Commodore 64',
     ],
     keyFacts: [
-      'Played digitised samples through the SID chip in Arkanoid (1987)',
-      'Began professional game composing at age 18 for Ocean Software',
-      'Ocean loading screen music became one of the most-heard pieces of C64 audio',
-      'Moved to the USA, working on game audio at Origin Systems',
+      'Born in Belfast on 3 January 1966',
+      'First musician published with sampled sounds on the Commodore, in the Arkanoid theme',
+      'Learned the trick by hacking into a drum package called Digidrums',
+      'Audio Director at Origin Systems from 1990, then at Digital Anvil from 1996',
+    ],
+    sources: [
+      { title: 'Martin Galway', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Martin_Galway' },
     ],
   },
   {
@@ -178,9 +205,9 @@ module.exports = [
     country: 'Japan',
     era: '1984 – present',
     role: 'Composer / Sound Designer',
-    description: 'Nintendo\'s first dedicated music employee, Koji Kondo composed the Super Mario Bros. and Legend of Zelda themes — two of the most recognised melodies in popular culture — and went on to define Nintendo\'s sonic identity across four decades.',
-    longDescription: 'Koji Kondo studied organ at Osaka University of Arts and joined Nintendo in 1984 as the company\'s first in-house music composer. His debut score, Super Mario Bros. (1985), had to fit within the NES\'s five audio channels and the game\'s ROM budget, but produced the "Ground Theme" — an upbeat jazz-influenced loop that has been heard billions of times and remains instantly recognisable worldwide. The Zelda main theme, composed for the same year\'s Legend of Zelda in Japan, achieved a different emotional register: sweeping, mysterious, immediately communicating epic adventure. These two pieces, composed within months of each other, established Kondo as the most important game composer of his generation before his career had properly begun.\n\nKondo\'s compositional philosophy centres on what he calls "functional music" — scores designed to enhance gameplay rather than be noticed in isolation. He designs music the way a level designer designs levels: every element communicates information to the player. The change in Mario\'s music when the timer runs low, the dungeon themes that signal danger in Zelda, the specific musical motifs that identify different areas of a game world — these are design decisions as much as artistic ones. Kondo has supervised Nintendo\'s music production across every subsequent console generation, working on GameCube, Wii, and Switch titles while mentoring a generation of Nintendo composers.',
-    notableGameIds: ['super-mario-bros', 'legend-of-zelda'],
+    description: 'Koji Kondo, hired in 1984 as Nintendo\'s first dedicated composer, wrote the Super Mario Bros. and Legend of Zelda scores. The Mario theme was the first game music in the US National Recording Registry.',
+    longDescription: 'Koji Kondo was born in Nagoya on 13 August 1961. He learned electronic organ from the age of five through Yamaha classes, played marimba in his elementary school band and later played jazz and rock in a cover band. He studied in the Art Planning Department of Osaka University of Arts, but was never classically trained. He said games such as Space Invaders were the only place he could find the kind of sound creation he was looking for. He saw Nintendo\'s advertisement on the school\'s job board, and it was the one company he interviewed with.\n\nHired in 1984, he was the third person brought in to make music and sound effects, after Hirokazu Tanaka and Yukio Kaneoka, but the first to specialise in composition. He began with audio for the arcade game Punch-Out!!, and also wrote a manual on programming popular music with Family BASIC.\n\nSuper Mario Bros. (1985) was his first major score. Its melodies were written so that short segments could repeat endlessly without causing boredom, and were designed around a feeling of motion mirroring the player\'s experience, as Shigeru Miyamoto demanded audio made "with substance" and synchronised with the game. Kondo therefore based most of it on music made for dancing, such as Latin music and the waltz. The theme became the first video game music in the American National Recording Registry. For The Legend of Zelda he produced four main pieces, contrasting the overworld theme with the dungeon theme so that players knew almost immediately where they were.\n\nHe scored Super Mario Bros. 3, the SNES launch title Super Mario World and Yoshi\'s Island, handled sound programming for Pilotwings, and created the sound effects for Star Fox. The Legend of Zelda: Ocarina of Time was the last score he wrote alone. Since the early 2000s he has advised and supervised other staff at Nintendo while providing additional compositions for games including Super Mario Galaxy and Skyward Sword. He was lead composer of Super Mario Maker and a consultant on The Super Mario Bros. Movie (2023).',
+    notableGameIds: ['super-mario-bros', 'legend-of-zelda', 'golf-1984'],
     notableSoundtracks: [
       'Super Mario Bros. (1985) — NES',
       'The Legend of Zelda (1986) — NES',
@@ -190,10 +217,14 @@ module.exports = [
       'The Legend of Zelda: Ocarina of Time (1998) — N64',
     ],
     keyFacts: [
-      'Nintendo\'s first dedicated music employee, hired 1984',
-      'Super Mario Bros. theme composed to fit in 40KB of total ROM alongside the entire game',
-      'Ground Theme is among the most recognised melodies in popular culture',
-      'Has supervised Nintendo\'s music production for four decades',
+      'Nintendo\'s first dedicated composer, hired in 1984',
+      'Third person hired for sound, after Hirokazu Tanaka and Yukio Kaneoka',
+      'Never classically trained; learned electronic organ from age five',
+      'Super Mario Bros. theme was the first game music in the US National Recording Registry',
+      'Ocarina of Time was the last score he wrote alone',
+    ],
+    sources: [
+      { title: 'Koji Kondo', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Koji_Kondo' },
     ],
   },
   {
@@ -203,9 +234,9 @@ module.exports = [
     country: 'Japan',
     era: '1986 – 2021',
     role: 'Composer',
-    description: 'Koichi Sugiyama composed the music for every mainline Dragon Quest game, bringing full orchestral arrangements to video games decades before it became standard practice. His classical training produced soundtracks that stood among Japan\'s most beloved compositions of any medium.',
-    longDescription: 'Koichi Sugiyama was already an established television and commercial music composer when Enix, having noticed his enthusiastic feedback on one of its PC games, invited him to score the original Dragon Quest (1986). His classical sensibility — Sugiyama, a University of Tokyo graduate, was largely self-taught as a composer — was immediately evident in compositions that treated the Famicom\'s simple sound hardware as an orchestral sketch pad rather than a limitation.\n\nSugiyama\'s approach to game music was fundamentally different from contemporaries who composed specifically for chip hardware. He wrote full orchestral scores and then arranged them for the available hardware — the inverse of the typical approach. This philosophy produced music that could be performed by live orchestras without arrangement, a property Sugiyama demonstrated from the mid-1980s onward by personally conducting live performances of Dragon Quest music with the Tokyo Metropolitan Symphony Orchestra.\n\nThe Dragon Quest concert performances — the "Family Classic Concerts" initiated in 1987 — were the first regular concert series dedicated to video game music, predating the broader industry trend by nearly two decades. Sugiyama personally conducted these concerts until his death at 90 in 2021, giving him one of the longest active careers in game music history.\n\nHis compositions for Dragon Quest III (1988) and Dragon Quest V (1992) are considered among the finest video game scores ever written. The Dragon Quest franchise sold over 85 million games globally, and Sugiyama\'s music was a significant factor in its Japanese cultural penetration: the games\' fan communities organised supplementary concert recordings and maintained the music\'s presence in Japanese culture across multiple generations.',
-    notableGameIds: [],
+    description: 'Koichi Sugiyama, a television composer who won Enix\'s attention with a fan letter, scored Dragon Quest from 1986. His eight-part first score set a template, and his 1987 concert was among the first of game music.',
+    longDescription: 'Koichi Sugiyama was born in Tokyo on 11 April 1931 and graduated from the University of Tokyo in 1956. He worked in the reporting and entertainment sections of Nippon Cultural Broadcasting, joined Fuji TV as a director in 1958, and left in 1965 to freelance. By 1968 he was concentrating on composition, writing for musicals, commercials, pop artists, animated films and television, including Cyborg 009, and the 1976 single Heart Dorobō for Candies.\n\nHis first contact with Enix was a fan letter about a PC shogi game in the early 1980s, and its staff asked him to compose for their games. After Wing-Man 2 he scored Dragon Quest in 1986. His classical score was considered revolutionary for console music, and its eight melodies, Opening, Castle, Town, Field, Dungeon, Battle, Final Battle and Ending, set a template for many later RPG soundtracks. He was one of the first game composers to record with a live orchestra, and the Tokyo Strings Ensemble performed the 1986 Dragon Quest Suite.\n\nThe same ensemble played his symphonic suites from the first two games at Suntory Hall on 20 August 1987, at one of the first game music concerts, the Family Classic Concert. He held these annually until 2019. From 1991 to 1996 he also ran five Orchestral Game Concerts featuring music by over eighteen composers, among them Koji Kondo and Nobuo Uematsu, and his Dragon Quest Ballet premiered in 1996. In 2005 his music was performed by a live symphony orchestra outside Japan for the first time. He went on to score Dragon Quest X and XI, writing more than 500 pieces over 35 years, and used recurring motifs such as the "Overture" for consistency across the series.\n\nHe was honoured with the Order of the Rising Sun in 2018 and named a Person of Cultural Merit in 2020. He was also active in politics, promoting Japanese nationalism and engaging in denial of Japanese war crimes, including the Nanjing Massacre. He died of septic shock on 30 September 2021, aged 90.',
+    notableGameIds: ['evo-search-for-eden', 'torneko-the-last-hope'],
     notableSoundtracks: [
       'Dragon Quest (1986) — Famicom',
       'Dragon Quest III (1988) — Famicom',
@@ -214,10 +245,14 @@ module.exports = [
       'Dragon Quest VIII (2004) — PlayStation 2',
     ],
     keyFacts: [
-      'Was already a professional composer when Enix brought him onto Dragon Quest',
-      'Conducted the first regular video game music concert series in 1987 with the Tokyo Metropolitan Symphony Orchestra',
-      'Composed music for every mainline Dragon Quest title through Dragon Quest XI (2017)',
-      'Died in September 2021 at age 90, having maintained an active composing career until near the end',
+      'Contacted Enix through a fan letter about a PC shogi game',
+      'Dragon Quest\'s eight melodies set a template for RPG soundtracks',
+      'Held the Family Classic Concerts annually from 1987 until 2019',
+      'Wrote more than 500 pieces over 35 years of Dragon Quest',
+      'Died on 30 September 2021, aged 90',
+    ],
+    sources: [
+      { title: 'Koichi Sugiyama', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Koichi_Sugiyama' },
     ],
   },
   {
@@ -227,9 +262,9 @@ module.exports = [
     country: 'Japan',
     era: '1990 – present',
     role: 'Composer',
-    description: 'Motoi Sakuraba is the most prolific composer in JRPG history — responsible for the soundtracks of Star Ocean, Valkyrie Profile, Golden Sun, Dark Souls, and dozens of other games across a career spanning three decades.',
-    longDescription: 'Motoi Sakuraba began his game music career at Wolf Team, a Telenet Japan studio that developed Tales of Phantasia for Namco. His early work on the Tales of Phantasia soundtrack (1995) established his compositional style: complex progressive rock and jazz fusion structures adapted for game hardware, with rhythmic complexity that exceeded what most contemporary game composers attempted.\n\nSakuraba\'s collaboration with tri-Ace, a developer spun off from Wolf Team, produced the soundtracks that define his reputation. Star Ocean: The Second Story (1998) and Valkyrie Profile (1999) — both PlayStation RPGs — demonstrated his ability to produce hour-long soundtracks with consistent high compositional quality. Valkyrie Profile\'s Norse mythology setting inspired music of unusual darkness and gravity; its boss battle themes used time signatures and harmonic structures that game music had rarely explored.\n\nThe sheer volume of Sakuraba\'s output is remarkable: he has composed music for over 80 games, a productivity rate that reflects his working method of composing continuously rather than in concentrated sessions. Critics have noted that this productivity occasionally produces music of uneven quality — the Star Ocean and Valkyrie Profile series contain some of the finest JRPG music written alongside tracks that fall below that standard.\n\nHis unexpected collaboration with FromSoftware produced the Dark Souls (2011) and Dark Souls II (2014) soundtracks — atmospheric orchestral works quite different from his progressive rock JRPG style, demonstrating compositional versatility that his reputation for a single genre had obscured.',
-    notableGameIds: [],
+    description: 'Motoi Sakuraba moved from progressive rock to Wolf Team in 1989, and friendships formed there led to his work on Tales, Star Ocean, Valkyrie Profile, Golden Sun, Mario Tennis and Dark Souls.',
+    longDescription: 'Motoi Sakuraba was born in Akita Prefecture on 5 August 1965. At Meiji University he began taking composition seriously, forming the progressive rock duo Clashed Ice in 1984 with Genta Kudo on drums and vocals. After producer Shingo Ueno noticed them they signed with Made in Japan Records, added bassist Tetsuya Nagatsuma and became Deja Vu. Their only album, Baroque in the Future (1988), was composed by Sakuraba. The band split in 1989, and he released a solo album, Gikyokuonsou, in 1991.\n\nIn late 1989 he began composing for Wolf Team, and the professional friendships formed there shaped the rest of his career. Former Wolf Team composer Masaaki Uno became a sound director at Camelot Software Planning in 1994, and Sakuraba has since written for all the Mario Golf, Mario Tennis and Golden Sun games. Wolf Team\'s Tales of Phantasia for Namco appeared in 1995, and he wrote for it and other early Tales games with Shinji Tamura. That same year Jun Asanuma and Yoshiharu Gotanda left to found tri-Ace, and Sakuraba has composed nearly all of its games, including the Star Ocean and Valkyrie Profile series. His former sound programmer Hiroya Hatsushiba then founded tri-Crescendo, and called on him for Baten Kaitos and Eternal Sonata.\n\nSakuraba also carried on with the Tales series through Zestiria and Berseria, and contributed to the Dark Souls series, Kid Icarus: Uprising and Phantasy Star Nova. He arranged music for Super Smash Bros. Brawl in 2007 and again for the 2014 Smash Bros. games, including his arrangement of the "Menu Theme" from Melee. In the 2020s he has scored One Piece Odyssey and Eiyuden Chronicle: Hundred Heroes.\n\nHis rock background has stayed with him on stage. In July 2003 he performed progressive rock versions of his Star Ocean and Valkyrie Profile music in Tokyo with Atsushi Hasegawa and Toshihiko Nakamura, released on CD and DVD, and in September 2011 his band joined Nobuo Uematsu\'s Earthbound Papas at Fantasy Rock Fest in Kawasaki.',
+    notableGameIds: ['el-viento', 'everybodys-golf', 'beyond-the-beyond'],
     notableSoundtracks: [
       'Tales of Phantasia (1995) — Super Famicom',
       'Star Ocean: The Second Story (1998) — PlayStation',
@@ -239,10 +274,14 @@ module.exports = [
       'Dark Souls II (2014) — Multi-platform',
     ],
     keyFacts: [
-      'Has composed music for over 80 games across a career spanning more than 30 years',
-      'Valkyrie Profile\'s soundtrack used uncommon time signatures and harmonic structures for the JRPG genre',
-      'His collaboration with FromSoftware produced the Dark Souls and Dark Souls II soundtracks in a markedly different style from his JRPG work',
-      'Began career at Wolf Team, a Telenet Japan studio, before working with tri-Ace',
+      'Led the progressive rock groups Clashed Ice and Deja Vu before games',
+      'Joined Wolf Team as a composer in late 1989',
+      'Composed all the Mario Golf, Mario Tennis and Golden Sun games',
+      'Composed nearly all of tri-Ace\'s games',
+      'Contributed to the Dark Souls series',
+    ],
+    sources: [
+      { title: 'Motoi Sakuraba', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Motoi_Sakuraba' },
     ],
   },
   {
@@ -250,27 +289,35 @@ module.exports = [
     name: 'Tim Follin',
     born: 1970,
     country: 'UK',
-    era: '1986 – 2004',
+    era: '1986 – 2005',
     role: 'Composer',
-    description: 'Tim Follin produced technically impossible-sounding music from the most constrained hardware of the 8-bit era — his Spectrum, C64, and NES compositions pushed hardware audio capabilities beyond what engineers had designed them to produce.',
-    longDescription: 'Tim Follin\'s reputation rests on a specific technical achievement: producing music from hardware that contemporaries believed could not produce it. His 1987 ZX Spectrum work on Chronos compressed melodically complex, harmonically sophisticated music from a single-channel beeper. The ZX Spectrum\'s speaker could produce only one frequency at a time at fixed volume; Follin\'s rapid frequency switching created the perception of multiple simultaneous voices, chords, and dynamics that hardware documentation gave no indication was possible.\n\nHis subsequent work on the NES and SNES demonstrated the same pattern: whatever the hardware constraint, Follin\'s compositions seemed to exceed it. Silver Surfer (1990) on NES produced sounds that few thought the console\'s sound chip could make; Plok! (1993) on SNES, composed with his brother Geoff Follin, is frequently cited alongside the best SNES soundtracks despite being a mid-tier licensed game that received little commercial attention.\n\nFollin worked primarily on licensed games — movie tie-ins and comic properties — rather than on celebrated franchises, which meant his music reached players who rarely sought it out deliberately and was often encountered by accident in games purchased for their licence rather than their quality. This circumstance created a secondary appreciation industry: players who encountered his work were often sufficiently surprised by the audio quality to investigate the composer, leading to a community of enthusiasts who catalogued and preserved his work before it was otherwise documented.\n\nHe retired from game music composition in 2004, leaving a body of work disproportionately impressive relative to its commercial context. The game music community\'s retrospective appreciation of Follin\'s technical achievements has grown substantially in the decades since his active career.',
-    notableGameIds: [],
+    description: 'Tim Follin began writing game music at 15 and wrote his own multi-channel sound routines for the ZX Spectrum. He scored Solstice, Silver Surfer and Plok! before quitting game music in 2005.',
+    longDescription: 'Tim Follin had no significant music training as a child and left Liverpool\'s Sandown Music College after a year. His career began at 15 at Insight Studios, where his older brother Mike had found work programming the ZX Spectrum. After developing a pulse-width modulation effect, he wrote the music driver and soundtrack for Subterranean Stryker, then an arrangement of Stravinsky\'s "The Firebird" for Star Firebirds. He next developed a three-channel sound routine for Vectron, and went on to 4- and 5-channel music for games such as Chronos and Agent X, and his music was praised in magazine reviews.\n\nHe followed Mike to Software Creations in 1987, his first full-time job. His Bubble Bobble arrangement was his first soundtrack written for a sound chip, and his arcade conversions such as Bionic Commando and Ghouls \'n Ghosts added a richer palette and sometimes new songs. He wrote the music for Black Lamp in one night after a bout of writer\'s block. The NES game Solstice was, he said, "a very inspiring game to do music for", and he composed it without a keyboard or any instrument, thinking along the lines of the computer. His final Commodore 64 release was Gauntlet III in 1991. With his brother Geoff he worked on titles such as Plok! and Thomas the Tank Engine & Friends, recording live sound effects for the latter. Citing a declining work environment he left in 1993, his last game there being Rock N\' Roll Racing.\n\nAfter 18 months at Malibu Interactive he freelanced. Sega UK producer David Nulty, a fan of his C64 work, offered him Ecco the Dolphin: Defender of the Future, and the soundtrack was well reviewed by Edge and DC-UK. He gave Starsky & Hutch (2003) a funk score.\n\nAround August 2005 Follin announced "with much delight" that he had stopped composing for games, as the irregular work did not provide a substantial income and projects were often shelved. He co-founded ABF Pictures and Baggy Cat Ltd, and from 2012 reworked an old idea into the video-based adventure Contradiction, which he designed, scripted, filmed and programmed, also composing its soundtrack.',
+    notableGameIds: ['ecco-defender-of-the-future'],
     notableSoundtracks: [
       'Chronos (1987) — ZX Spectrum',
-      'Ghouls \'n Ghosts (1989) — Commodore 64',
-      'Plok! (1993) — SNES (with Mike Follin)',
+      'Ghouls \'n Ghosts (1989) — Commodore 64 / Amiga',
+      'Solstice (1990) — NES',
       'Silver Surfer (1990) — NES',
-      'Pictionary (1990) — NES',
+      'Plok! (1993) — SNES (with Geoff Follin)',
+      'Ecco the Dolphin: Defender of the Future (2000) — Dreamcast',
     ],
     keyFacts: [
-      'Produced polyphonic music from the ZX Spectrum\'s single-channel beeper speaker — hardware designed only for single-tone output',
-      'Worked primarily on licensed games, meaning his work was rarely sought deliberately by players',
-      'Retired from game music in 2004; has a devoted retrospective fan community',
-      'His brother Geoff Follin also composed game music and collaborated with him on projects including Plok!',
+      'Began at 15 at Insight Studios, where his brother Mike programmed',
+      'Wrote his own 3-, 4- and 5-channel sound routines for the ZX Spectrum',
+      'Composed Solstice with no keyboard or instrument',
+      'Stopped composing for games around August 2005',
+      'Later designed, filmed and scored the video-based game Contradiction',
+    ],
+    sources: [
+      { title: 'Tim Follin', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Follin' },
     ],
   },
   {
     id: 'yoko-shimomura',
+    sources: [
+      { title: 'Yoko Shimomura', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yoko_Shimomura' },
+    ],
     name: 'Yoko Shimomura',
     born: 1967,
     country: 'Japan',
@@ -278,7 +325,7 @@ module.exports = [
     role: 'Composer',
     description: 'Yoko Shimomura composed the Street Fighter II and Kingdom Hearts soundtracks, bringing a classically trained sensibility to arcade action and fantasy RPG equally, and writing music of rare emotional resonance in both genres.',
     longDescription: 'Yoko Shimomura studied piano at the Osaka College of Music and joined Capcom in 1988 immediately after graduating — one of the few composers of her generation to enter the games industry with a formal conservatory background. Her early Capcom work spanned a variety of genres, but it was Street Fighter II: The World Warrior (1991) that gave her the platform to demonstrate her range. Each of the game\'s eight world warriors required a stage theme reflecting their nationality and fighting style; Shimomura composed eight distinct musical portraits — Guile\'s militaristic trumpet fanfare, Chun-Li\'s Shaanxi folk-inflected pentatonics, Dhalsim\'s sitar-textured meditation — using the CPS-1 arcade board\'s YM2151 FM synthesiser. The soundtrack drew unusual analytical attention for an arcade fighter, with each theme becoming as recognisable as the character it accompanied.\n\nShimomura left Capcom in 1993 and joined Square, where she worked across multiple projects before receiving the commission that defined the second major period of her career. Kingdom Hearts (2002) required music that could serve simultaneously as Disney nostalgia, Japanese action game energy, and original emotional scoring for what was, at its core, a game about friendship and loss told through the idiom of Disney\'s animated classics. Her solution — a main theme, "Dearly Beloved," built on simple piano figures that recurred in orchestrated, distorted, and fragmented forms throughout the game — gave the franchise its emotional continuity. The Kingdom Hearts series spans over a dozen titles, and Shimomura has composed the music for every one of them, an achievement in sustained franchise coherence comparable to Uematsu\'s Final Fantasy run.\n\nHer work on the Mario & Luigi RPG series (beginning with Superstar Saga, 2003) demonstrated a lighter compositional side: jaunty, characterful music built around wordplay and comic timing, perfectly matched to the series\' tone of affectionate parody. Live A Live (1994) on Super Famicom, one of her earliest Square works, is a cult RPG whose soundtrack features a different musical style for each of the game\'s seven historical vignettes — ranging from prehistoric percussion through samurai ballads to sci-fi electronics — and received a full orchestral reimagining when the game was remade in 2022.\n\nShimomura\'s compositional language draws on Western classical technique — her piano writing in particular reflects conservatory training in a way that self-taught game composers\' work often does not — but her music never feels academic. The melancholy of "Roxas" from Kingdom Hearts II, and the devastating fragmentation of "Dearly Beloved" in later entries of the series are achieved through restraint and harmonic awareness rather than technical display.',
-    notableGameIds: [],
+    notableGameIds: ['street-fighter-ii-turbo', 'the-king-of-dragons'],
     notableSoundtracks: [
       'Street Fighter II: The World Warrior (1991) — Arcade / SNES',
       'Live A Live (1994) — Super Famicom',
@@ -295,6 +342,9 @@ module.exports = [
   },
   {
     id: 'michiru-yamane',
+    sources: [
+      { title: 'Michiru Yamane', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Michiru_Yamane' },
+    ],
     name: 'Michiru Yamane',
     born: 1963,
     country: 'Japan',
@@ -302,7 +352,7 @@ module.exports = [
     role: 'Composer',
     description: 'Michiru Yamane composed the Castlevania: Symphony of the Night soundtrack, combining Baroque counterpoint, heavy metal guitar, and jazz harmony into a score that defined the Metroidvania genre\'s sonic identity.',
     longDescription: 'Michiru Yamane studied music at the Kunitachi College of Music in Tokyo before joining Konami. Her early work included compositions for various arcade and console titles before she was assigned to Castlevania: Bloodlines (1994) for the Sega Genesis — a game that required music appropriate to World War I-era Europe, with stages set in Germany, France, Italy, Greece, and Romania. The Genesis\'s Yamaha YM2612 FM synthesis chip gave her a harder-edged palette than the SNES\'s sample-based audio, and she used it to produce music with a heavy, driving quality that matched the game\'s darker tone.\n\nHer assignment to Castlevania: Symphony of the Night (1997) on PlayStation presented a fundamentally different challenge. Where the classic Castlevania games were linear action titles requiring driving, energetic music, Symphony of the Night was a free-roaming exploration game whose tone alternated between gothic atmosphere, melancholy romance, and intense combat. Yamane\'s 40-track soundtrack addressed this variety by composing in a range of styles unified by her distinctive harmonic language: "Lost Painting" used classical guitar and strings for the game\'s most emotionally resonant corridor; "Dance of Illusions" combined Baroque counterpoint with electric guitar for Dracula\'s final confrontation; "Wandering Ghosts" used jazz harmony over a stride piano accompaniment that made no attempt to feel period-appropriate and was exactly right for its moment. The soundtrack is now considered a landmark of game music history, cited alongside Final Fantasy VI and Chrono Trigger as a work that elevated game music to compositional art.\n\nYamane composed music for subsequent Castlevania titles including Lament of Innocence (2003), and Curse of Darkness (2005), maintaining the gothic orchestral identity she had established while adapting to three-dimensional settings. She later worked on Skullgirls (2012), an independent fighting game whose soundtrack demonstrated that her stylistic range — jazz, swing, big band, and classical pastiche — could find expression outside the gothic horror genre that had defined her reputation.\n\nYamane\'s compositional legacy is inseparable from the Metroidvania genre she helped sonically define. Every exploration-based action game that followed Symphony of the Night either consciously drew on its sonic palette or defined itself in reaction to it. Her willingness to combine tonally incongruous influences — Baroque counterpoint and metal guitar, jazz harmony and church organ — without producing incoherence demonstrated a musical intelligence that both her conservatory training and her fluency in popular styles equally enabled.',
-    notableGameIds: [],
+    notableGameIds: ['nemesis-game-boy'],
     notableSoundtracks: [
       'Castlevania: Bloodlines (1994) — Sega Genesis',
       'Castlevania: Symphony of the Night (1997) — PlayStation',
@@ -318,6 +368,9 @@ module.exports = [
   },
   {
     id: 'masashi-hamauzu',
+    sources: [
+      { title: 'Masashi Hamauzu', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Masashi_Hamauzu' },
+    ],
     name: 'Masashi Hamauzu',
     born: 1971,
     country: 'Japan',
@@ -325,7 +378,7 @@ module.exports = [
     role: 'Composer',
     description: 'Masashi Hamauzu composed the Final Fantasy XIII trilogy and SaGa Frontier 2 soundtracks at Square, bringing a modern classical piano sensibility to game music that distinguished him from the orchestral and electronic approaches of his contemporaries.',
     longDescription: 'Masashi Hamauzu was born in Munich and studied at the Kunitachi College of Music in Tokyo, giving him a deep grounding in the European classical tradition. He joined Square in 1996, contributing initially to the SaGa series before receiving his first sole compositional credit on SaGa Frontier 2 (1999). That game\'s soundtrack, built around acoustic piano, was immediately identifiable as something distinct in the Square catalogue: where Nobuo Uematsu wrote for orchestral forces and Yasunori Mitsuda combined Celtic folk with electronic production, Hamauzu\'s language was that of the concert pianist writing impressionist character pieces. The SaGa Frontier 2 soundtrack attracted listeners beyond the game\'s modest commercial reach.\n\nHamauzu\'s assignment to Final Fantasy XIII (2009) gave him the largest canvas of his career. The game\'s futuristic, crystalline aesthetic called for music unlike the heroic fantasy of earlier Final Fantasy titles, and he composed a soundtrack that used orchestral forces with a modernist harmonic sensibility — dense cluster chords, unresolved dissonances, and piano writing of genuine concert complexity — alongside more conventional battle music and lyrical set pieces. "Blinded by Light," the game\'s main battle theme, became one of the most performed pieces of game music in subsequent years, a technically demanding work whose rhythmic drive and harmonic interest rewarded repeated listening. The trilogy he completed with Lightning Returns: Final Fantasy XIII (2013) represented a sustained compositional project of unusual ambition for a commercial franchise.\n\nHis collaboration with Nobuo Uematsu and Junya Nakano on Final Fantasy X (2001) — he contributed roughly a third of the soundtrack — produced some of that game\'s most emotionally precise moments, including the haunting "Thunder Plains." The contrast between his piano-centred writing and Uematsu\'s more overtly melodic approach gives Final Fantasy X a compositional variety that single-composer soundtracks rarely achieve.\n\nHamauzu left Square Enix in 2010 to found his own studio, MonoMusik, through which he has continued composing for games, concert performance, and commissioned work. His concert piano pieces, composed independently of game projects, confirm that his game work is not a commercial adaptation of a concert voice but an extension of it.',
-    notableGameIds: [],
+    notableGameIds: ['chocobos-mysterious-dungeon'],
     notableSoundtracks: [
       'SaGa Frontier 2 (1999) — PlayStation',
       'Final Fantasy X (2001) — PlayStation 2 (co-composed)',
@@ -342,6 +395,9 @@ module.exports = [
   },
   {
     id: 'jake-kaufman',
+    sources: [
+      { title: 'Jake Kaufman', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jake_Kaufman' },
+    ],
     name: 'Jake Kaufman (virt.)',
     born: 1981,
     country: 'USA',
@@ -366,6 +422,9 @@ module.exports = [
   },
   {
     id: 'hiroki-kikuta',
+    sources: [
+      { title: 'Hiroki Kikuta', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hiroki_Kikuta' },
+    ],
     name: 'Hiroki Kikuta',
     born: 1962,
     country: 'Japan',
@@ -389,6 +448,9 @@ module.exports = [
   },
   {
     id: 'chris-huelsbeck',
+    sources: [
+      { title: 'Chris Huelsbeck', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chris_Huelsbeck' },
+    ],
     name: 'Chris Hülsbeck',
     born: 1968,
     country: 'Germany',
@@ -396,7 +458,7 @@ module.exports = [
     role: 'Composer, Sound Programmer',
     description: 'Europe\'s answer to the great Japanese game composers — a German teenager who won a magazine competition, then wrote the Turrican soundtracks and built the music tools that half the Amiga scene ran on.',
     longDescription: 'Chris Hülsbeck\'s career began with a competition. At seventeen he entered a music contest run by the German Commodore magazine 64\'er and took first prize with a composition called "Shades," which led directly to a job in music production at Rainbow Arts. From that start he became the defining voice of European game music, occupying a position on the Commodore 64 and Amiga comparable to the one Koji Kondo and Nobuo Uematsu held in Japan.\n\nHis two most celebrated bodies of work are The Great Giana Sisters — the notorious Super Mario Bros. imitator whose soundtrack is regarded as one of the finest ever written for the C64 — and, above all, the Turrican series. The Turrican scores, sprawling and melodic and unashamedly epic, are among the most beloved soundtracks of the 16-bit era, and their reputation has only grown; Hülsbeck has since funded orchestral recordings of them through several of the highest-grossing music campaigns ever run on Kickstarter.\n\nHis contribution was not only compositional but technical, and this is what sets him apart from most of his peers. In 1986 he released SoundMonitor, a music editor for the Commodore 64, and he later created TFMX — "The Final Musicsystem eXtended" — a music replay routine for the Amiga that offered far more musically expressive features than the rival Soundtracker, including logarithmic pitch bends, sound macros, and individual tempos for each track. He was writing the instruments as well as playing them.\n\nAcross a career spanning more than seventy titles, Hülsbeck built the European counterpart to the Japanese game-music tradition: melodic, ambitious, technically sophisticated, and produced on hardware most Japanese composers never touched. For a generation of players raised on the C64 and Amiga rather than the NES and SNES, his music is the sound of the era.',
-    notableGameIds: [],
+    notableGameIds: ['katakis', 'apidya', 'super-turrican-2'],
     notableSoundtracks: [
       'The Great Giana Sisters (1987) — Commodore 64',
       'Turrican (1990) — Commodore 64 / Amiga',
@@ -414,6 +476,9 @@ module.exports = [
   },
   {
     id: 'kenji-yamamoto',
+    sources: [
+      { title: 'Kenji Yamamoto (composer, born 1964)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kenji_Yamamoto_(composer%2C_born_1964)' },
+    ],
     name: 'Kenji Yamamoto',
     born: 1964,
     country: 'Japan',
@@ -438,6 +503,9 @@ module.exports = [
   },
   {
     id: 'manami-matsumae',
+    sources: [
+      { title: 'Manami Matsumae', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Manami_Matsumae' },
+    ],
     name: 'Manami Matsumae',
     born: 1964,
     country: 'Japan',
@@ -445,7 +513,7 @@ module.exports = [
     role: 'Composer',
     description: 'Manami Matsumae wrote almost the entire soundtrack to the original Mega Man (1987) — including the endlessly covered Cut Man stage — under NES memory limits, then left the industry\'s day-to-day and became one of chiptune\'s most revered elder figures.',
     longDescription: 'Manami Matsumae — born Manami Gotoh, and credited at Capcom under the alias "Chanchacorin" — joined the company in April 1987 at the age of 22, straight out of the Osaka University of Arts, where she had studied piano and expected to become a piano teacher. Her first significant assignment turned out to be one of the most consequential debuts in game music: the original Mega Man (Rockman) in 1987, for which she composed nearly the entire score as well as contributing sound effects and some design work. Writing within the Famicom\'s narrow sound channels and tiny memory budget, she produced a set of driving, hummable stage themes that fixed the melodic identity of the entire series before it had one.\n\nHer superior at Capcom told her, when she started, that her melodies had to be memorable, and she has said three decades later that she never forgot the instruction. That priority — catchy, singable lines that survive the harsh timbres of early hardware — is the throughline of her work. During her brief Capcom tenure she also contributed to arcade titles including U.N. Squadron, Mercs, Magic Sword, and the Final Fight-era output, before leaving the company in 1990 to go freelance.\n\nAs a freelancer she scored a long and eclectic list of games over the following decades, from the popular Derby Stallion horse-racing series to Game Boy titles and later work like Dragon Quest Swords. For years she was an under-recognised figure outside Japan — the Mega Man music was famous, but its composer was not. That changed in the 2010s, when a renewed interest in chiptune and NES-era composition brought her forward: she joined the Tokyo label Brave Wave Productions, returned to the Mega Man series as a guest arranger via Inti Creates, and contributed a Robot Master theme to Mega Man 10 alongside other returning series composers.\n\nMatsumae\'s late-career rediscovery made her one of the most respected living figures in retro game music, sought out for interviews, concerts, and collaborations by a generation that grew up with the melodies she wrote in her early twenties. She has spoken candidly about not missing the corporate grind of a games-company salary job, and about the freedom of composing on her own terms — a fitting position for someone whose most enduring work was made under the tightest possible constraints.',
-    notableGameIds: [],
+    notableGameIds: ['dynasty-wars'],
     notableSoundtracks: [
       'Mega Man / Rockman (1987) — NES',
       'U.N. Squadron (1989) — Arcade',
@@ -462,6 +530,9 @@ module.exports = [
   },
   {
     id: 'frank-klepacki',
+    sources: [
+      { title: 'Frank Klepacki', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Frank_Klepacki' },
+    ],
     name: 'Frank Klepacki',
     born: 1974,
     country: 'United States',
@@ -469,7 +540,7 @@ module.exports = [
     role: 'Composer',
     description: 'A professional drummer from age 11, Frank Klepacki joined Westwood Studios at 17 and scored its strategy games — his aggressive "Hell March" for Command & Conquer: Red Alert beat Trent Reznor\'s Quake music for PC Gamer\'s best-soundtrack award.',
     longDescription: 'Frank Klepacki had been a professional drummer since the age of 11, and he brought that rhythmic, percussion-forward sensibility to Westwood Studios when he joined as a composer in 1991, at the age of 17, just before his senior year of high school. Over the following decade he became the defining musical voice of one of the most important strategy-game studios in the world, scoring the Lands of Lore and Legend of Kyrandia series, Westwood\'s Dune games, and the noir adventure Blade Runner (1997) — but above all the Command & Conquer series.\n\nIn 1992 he handled the audio for Dune II, the game widely credited with codifying the real-time strategy template, complementing the earlier Dune soundtrack. When he scored the first Command & Conquer in 1994, he built a style that fused orchestral, house, heavy metal, and hip-hop influences into something no strategy game had sounded like before — music with the aggression and drive of a rock record rather than the ambient wallpaper typical of the genre. The approach reached its most famous expression in "Hell March," the main theme of Command & Conquer: Red Alert: a stomping, martial anthem built on a drum-machine pulse and a shouted cadence.\n\n"Hell March" won the 1996 PC Gamer award for Best Game Soundtrack, beating — memorably — the Quake soundtrack composed by Nine Inch Nails\' Trent Reznor. Klepacki went on to write two direct successors, "Hell March 2" and "Hell March 3," as the main themes of Red Alert 2 and Red Alert 3, making the piece one of the few pieces of game music to define a franchise across three separate installments.\n\nAfter the consolidation of Westwood Studios in the mid-2000s, Klepacki became audio director at Petroglyph, the studio founded by former Westwood staff, where he scored Star Wars: Empire at War. He has continued to work as a composer and audio director while remaining an active drummer, and in 2019 launched "Frank Klepacki & The Tiberian Sons," a live band performing his Command & Conquer catalogue — a rare case of a game composer\'s work sustaining a touring concert act of its own.',
-    notableGameIds: [],
+    notableGameIds: ['dune-2000'],
     notableSoundtracks: [
       'Dune II (1992) — PC',
       'The Legend of Kyrandia (1992) — PC',
@@ -486,6 +557,9 @@ module.exports = [
   },
   {
     id: 'tim-wright-cold-storage',
+    sources: [
+      { title: 'Tim Wright (Welsh musician)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Wright_(Welsh_musician)' },
+    ],
     name: 'Tim Wright (CoLD SToRAGE)',
     born: 1967,
     country: 'United Kingdom',
@@ -493,7 +567,7 @@ module.exports = [
     role: 'Composer',
     description: 'Working under the name CoLD SToRAGE, Welsh composer Tim Wright scored Psygnosis\' Amiga hits and then WipEout — whose big-beat electronic soundtrack helped bring 1990s club music into the mainstream of video games.',
     longDescription: 'Tim Wright, born in Cymau, Flintshire, Wales in 1967, is better known by his professional alias CoLD SToRAGE — a name taken from the poorly-insulated, tin-sheeted little studio room he worked in at Psygnosis\' Wavertree Technology Park in Liverpool. His early commercial music was made on the Commodore Amiga, and a demo piece called "Puggs in Space" brought him to the attention of Psygnosis managing director Ian Hetherington, who hired him to score the company\'s Amiga and Atari ST catalogue.\n\nHis first decade of work is a tour through the Amiga\'s most celebrated games. He contributed to Shadow of the Beast II and Agony — showcases for the machine\'s audio — and to Lemmings (1991), where his involvement began as a rescue job: when a work-in-progress version of the game arrived using tunes that turned out to be copyrighted, Hetherington asked Wright to quickly compose replacement music, and he did. Working within the Amiga\'s four-channel sample playback, he developed a strong command of getting rich, melodic music out of limited hardware.\n\nHis defining work came with the transition to the PlayStation. As senior sound artist at Psygnosis, Wright scored WipEout (1995) and especially WipEout 2097 (1996), the futuristic anti-gravity racers whose soundtracks drew directly on the mid-1990s UK electronic scene — big beat and techno in the vein of The Chemical Brothers. The games paired his original tracks (and, in 2097, licensed dance acts) with a sleek Designers Republic visual identity, and the result did as much as any single game to establish electronic club music as a natural fit for the medium. WipEout was marketed almost as a piece of rave culture, and Wright\'s music was central to that positioning.\n\nWright left Psygnosis and in 2003 formed his own multimedia company, Tantrumedia. As CoLD SToRAGE he retained a devoted following, particularly among fans of the WipEout series and the Amiga demo-adjacent music scene, and his work is regularly cited as a bridge between the tracker-music culture of the 16-bit home computers and the dance-music sensibility that defined a certain strand of 1990s console gaming. He remains one of the most recognisable names in British game music.',
-    notableGameIds: [],
+    notableGameIds: ['shadow-of-the-beast-ii'],
     notableSoundtracks: [
       'Shadow of the Beast II (1990) — Amiga',
       'Lemmings (1991) — Amiga',
@@ -518,8 +592,9 @@ module.exports = [
     description: 'Composed her first game soundtrack straight out of university: Castlevania, whose opening theme "Vampire Killer" became the most recurring melody in Konami\'s horror series.',
     longDescription: 'Kinuyo Yamashita was born on 31 December 1965 in Amagasaki, Hyōgo. She studied electronic engineering at Osaka Electro-Communication University, graduated in 1986 and joined Konami the same year. Her first assignment was Castlevania (1986), which she scored with Satoe Terashima. In the credits she appears as "James Banana", a pun on James Bernard, the composer of Hammer\'s 1958 Dracula — a fitting nod for a game built from the iconography of horror cinema.\n\nThe Castlevania soundtrack is driven by fast tempos and strong melodies that suit the game\'s deliberate, punishing action. Its first-stage theme, "Vampire Killer", has been rearranged in many later games in the series and is one of the most recognisable pieces of 8-bit music. Yamashita went on to compose for other Konami titles including Esper Dream, King Kong 2: Ikari no Megaton Punch, Arumana no Kiseki and The Maze of Galious, and was a member of the original line-up of the Konami Kukeiha Club, the company\'s in-house sound team.\n\nShe left Konami in 1989 to work freelance. Her later credits include Mega Man X3, the Power Blade games and the Medabot series, along with many Game Boy titles. In 2010 she moved to the United States.',
     notableGameIds: [
+      'power-blade',
       'castlevania',
-    ],
+    , 'pocky-and-rocky-2'],
     notableSoundtracks: [
       'Castlevania (1986) — NES / Famicom Disk System',
       'Esper Dream (1987) — Famicom Disk System',
@@ -614,7 +689,7 @@ module.exports = [
       'goldeneye-007',
       'banjo-kazooie',
       'donkey-kong-64',
-    ],
+    , 'donkey-kong-land-2'],
     notableSoundtracks: [
       'GoldenEye 007 (1997) — Nintendo 64 (contributions)',
       'Banjo-Kazooie (1998) — Nintendo 64',
@@ -644,7 +719,7 @@ module.exports = [
     role: 'Composer & Sound Programmer',
     description: 'Wrote his own sound driver as a teenager, then gave the strategy RPG its orchestral voice with Ogre Battle, Tactics Ogre and Final Fantasy Tactics, before scoring Radiant Silvergun and Vagrant Story.',
     longDescription: 'Hitoshi Sakimoto was born in Tokyo on 26 February 1969 and began composing for games at sixteen. His professional debut came in 1988 with Revolter, for which he also wrote a sound driver, Terpsichorean, that was later used in many Japanese games of the early 1990s. That technical background shaped his music: Sakimoto knew how to make limited sound hardware produce dense, layered, orchestral-sounding arrangements. His first solo score was Bubble Ghost (1990), and he worked frequently with fellow composer Masaharu Iwata, beginning with the PC Engine shooter Magical Chase (1991).\n\nHis reputation was made by Quest\'s strategy RPGs. Ogre Battle: March of the Black Queen (1993) and Tactics Ogre (1995) gave the genre a grand, martial and melancholy sound, and when Tactics Ogre\'s director Yasumi Matsuno moved to Square, Sakimoto and Iwata scored Final Fantasy Tactics (1997). He also wrote the soundtrack for Treasure\'s shooter Radiant Silvergun (1998), then Matsuno\'s Vagrant Story (2000) and Final Fantasy XII (2006).\n\nAfter leaving Square in 2000, Sakimoto founded his own music production company, Basiscape, in October 2002, with Iwata and Manabu Namiki among its first members. The studio has since scored a long list of games, carrying the dense, orchestral approach Sakimoto developed on 16-bit hardware into the modern era.',
-    notableGameIds: [],
+    notableGameIds: ['magical-chase', 'soukyugurentai', 'treasure-hunter-g'],
     notableSoundtracks: [
       'Magical Chase (1991, with Masaharu Iwata) — PC Engine',
       'Ogre Battle: March of the Black Queen (1993) — SNES',
@@ -701,7 +776,7 @@ module.exports = [
     role: 'Composer',
     description: 'One of the defining Commodore 64 composers, half of the duo W.E.M.U.S.I.C. with Tony Crowther, and the writer of music for The Last Ninja, Gauntlet and more than a hundred other games.',
     longDescription: 'Ben Daglish was born in London on 31 July 1966 and grew up in Sheffield, where at Bradfield Comprehensive School he met the programmer Tony Crowther. The two formed W.E.M.U.S.I.C. — "We Make Use of Sound In Computers" — to supply music for games, and Daglish became one of the most prolific composers of the 8-bit home computer era.\n\nMuch of his best-known work was for the Commodore 64, whose SID chip suited his melodic, often folk-influenced writing. His credits include The Last Ninja (with Anthony Lees), the home versions of Gauntlet and Gauntlet II, Trap, Deflektor and Krakout. He worked mostly as a freelancer but was employed for a time by Sheffield\'s Gremlin Graphics, and he wrote for the Amstrad CPC, ZX Spectrum, Atari ST and Amiga as well as the C64. His compositions run to more than a hundred game soundtracks.\n\nDaglish remained a performer throughout his life. He lived in Derbyshire, played with local bands including Loscoe State Opera, and appeared live with violinist Mark Knight and with the C64 tribute band Press Play On Tape, taking his game music to retro gaming events. He died on 1 October 2018, aged 52, from complications of lung cancer.',
-    notableGameIds: [],
+    notableGameIds: ['switchblade-1989', 'deflektor', 'firelord'],
     notableSoundtracks: [
       'The Last Ninja (1987, with Anthony Lees) — C64',
       'Gauntlet (1986) — C64',
@@ -730,9 +805,9 @@ module.exports = [
     description: 'He programmed music directly in machine code for the C64 and Spectrum, scored Shadow of the Beast on the Amiga — and wrote the Lazy Jones tune that became the club hit "Kernkraft 400".',
     longDescription: 'David Whittaker was born in Bury, Lancashire, on 24 April 1957. Before games he played in a new romantic band, Beu Leisure, and he cited David Bowie, Kraftwerk and Yazoo among his influences. In the 8-bit era he wrote music the hard way, programming it directly into the machine with a machine-code monitor and later an assembler rather than using composition software.\n\nHis Commodore 64 and ZX Spectrum work includes Lazy Jones, Glider Rider, Armageddon Man, Amaurote, BraveStarr and Elektra Glide. Lazy Jones produced his most unexpected legacy: its subtune 21, known as "Star Dust", became the basis of "Kernkraft 400" by Zombie Nation, a dance hit later chanted in sports stadiums. On the Amiga he composed for Shadow of the Beast (1989), whose atmospheric score was a key part of that game\'s reputation as a showcase for the machine, along with Obliterator, Beyond the Ice Palace and the Bitmap Brothers\' Speedball.\n\nWhittaker later moved to the United States and spent eight years at Electronic Arts in Redwood Shores. In September 2004 he joined the British developer Traveller\'s Tales in Knutsford, Cheshire, as head of audio.',
     notableGameIds: [
-      'shadow-of-the-beast',
+      'shadow-of-the-beast-amiga',
       'speedball',
-    ],
+    , 'super-swiv', 'knight-tyme', 'stormbringer'],
     notableSoundtracks: [
       'Lazy Jones (1984) — C64',
       'Glider Rider (1986) — C64 / ZX Spectrum',
@@ -761,9 +836,10 @@ module.exports = [
     description: 'A founding Game Freak employee who composed Pokémon Red and Green and wrote the code that played their music — then rose to direct and produce the series.',
     longDescription: 'Junichi Masuda was born in Yokohama on 12 January 1968 and joined Game Freak when it became a company in 1989, hired as a music composer. His first project was the NES puzzle game Mendel Palace (1989), followed by work on Yoshi.\n\nMasuda was one of the original developers of Pokémon. On Pokémon Red and Green (1996) he was both composer and programmer, writing not only the music and sound effects but the program that played audio in the games. The soundtrack — bright, memorable themes for towns, routes and battles, built from the Game Boy\'s four sound channels — became one of the most recognised in gaming as the series spread worldwide. He continued as a composer on Pokémon Gold and Silver.\n\nFrom Pokémon Ruby and Sapphire onward Masuda took on the role of director and later producer, became a member of Game Freak\'s board, and was one of the main people responsible for approving new Pokémon designs. On 1 June 2022 he moved from Game Freak to The Pokémon Company as its Chief Creative Fellow.',
     notableGameIds: [
+      'mendel-palace',
       'pokemon-red-blue',
       'pokemon-gold-and-silver',
-    ],
+    , 'yoshi-1991'],
     notableSoundtracks: [
       'Mendel Palace (1989) — NES',
       'Pokémon Red and Green (1996) — Game Boy',
@@ -789,7 +865,7 @@ module.exports = [
     role: 'Composer & Sound Designer',
     description: 'A Dutch teenager who co-founded Maniacs of Noise in 1987 and became one of the defining Commodore 64 composers, with Cybernoid, Myth and the award-winning Turbo Outrun.',
     longDescription: 'Jeroen Tel was born in Eindhoven on 19 May 1972, and he also works under the name WAVE. While still a teenager he met Charles Deenen at computer gatherings in Venlo, and together they founded Maniacs of Noise, a group devoted to composing music and designing sound effects for video games, which has worked in that field since 1987.\n\nTel\'s reputation rests above all on the Commodore 64. Writing for its SID chip, he produced some of the most admired music of the machine\'s later years, including Cybernoid and Cybernoid II, Myth: History in the Making, Supremacy and RoboCop 3. His score for Turbo Outrun won a Best Music award at the ECTS trade show. Like other leading SID composers of the period, he wrote fast, dense pieces that made the three-voice chip sound much larger than it was.\n\nHe continued working as consoles took over, composing for NES games and for Game Boy Color titles such as Warlocked (2000), and he spent several years at the Norwegian developer Funcom. In 2015 he ran a crowdfunding campaign for "Tel Me More", an album of remixes of his C64 music, which raised $27,420 from 699 backers.',
-    notableGameIds: [],
+    notableGameIds: ['cybernoid', 'turbo-outrun', 'stormlord', 'warlocked'],
     notableSoundtracks: [
       'Cybernoid (1988) — C64',
       'Cybernoid II (1988) — C64',
@@ -819,11 +895,12 @@ module.exports = [
     description: 'The Sega composer who sang his own songs: he wrote and performed the vocals of Daytona USA, scored Virtua Racing and Shenmue, and voiced Akira and Kage-Maru in Virtua Fighter.',
     longDescription: 'Takenobu Mitsuyoshi was born in Fukuoka on 25 December 1967 and studied at Tohoku Gakuin University before joining Sega in 1990. He has worked as a composer, vocalist and keyboardist across chiptune, rock and jazz fusion, and he performed with Sega\'s in-house band S.S.T. Band from 1988 to 1993 and later with the group [H.].\n\nHis early work was on Sega\'s arcade breakthrough into 3D: he composed music for Virtua Racing (1992). He gained wide recognition with Daytona USA, for which he not only wrote the music but sang the vocals himself — the racing game\'s exuberant, chanted songs became some of the most recognisable in arcade history, and players still associate the game with his voice. He also worked on Sega Rally Championship (1995) and Shenmue (1999).\n\nMitsuyoshi\'s voice reached players in another way too. In the Virtua Fighter series he has voiced characters including Akira Yuki and Kage-Maru, making him one of the few game composers who is also a long-running character voice in the games he works on.',
     notableGameIds: [
+      'virtua-fighter-3',
       'daytona-usa',
       'virtua-fighter',
       'sega-rally',
       'shenmue',
-    ],
+    , 'sonic-the-fighters'],
     notableSoundtracks: [
       'Virtua Racing (1992) — Arcade',
       'Daytona USA — Arcade (music and vocals)',
@@ -850,7 +927,7 @@ module.exports = [
     role: 'Composer',
     description: 'The Sega composer behind the music of Out Run, Space Harrier and After Burner — the sound of Yu Suzuki\'s mid-1980s arcade hits.',
     longDescription: 'Hiroshi Kawaguchi, known as Hiro, was born in Choshi, Chiba, on 12 April 1965. He joined Sega in 1984 as a programmer and moved to the sound department the following year, which makes him one of the most senior members of Sega\'s sound team. In 1985 and 1986 he wrote the music for a run of Yu Suzuki\'s arcade games: the main theme of Hang-On, the score of Space Harrier with Suzuki, and the soundtrack of Out Run. He also scored Fantasy Zone and Enduro Racer in 1986 and After Burner and After Burner II in 1987. Kawaguchi was a member of Sega\'s S.S.T. Band and later led his own sound unit, [H.]. He has continued to work at Sega, as a sound director and as a composer on recent Like a Dragon and Sonic games.',
-    notableGameIds: ['hang-on', 'space-harrier', 'outrun', 'outrun-arcade', 'fantasy-zone', 'after-burner'],
+    notableGameIds: ['hang-on', 'space-harrier', 'outrun', 'fantasy-zone', 'after-burner', 'dynamite-dux', 'g-loc-air-battle', 'turbo-outrun', 'segasonic-the-hedgehog'],
     notableSoundtracks: [
       'Hang-On (1985) — main theme',
       'Space Harrier (1985) — with Yu Suzuki',
@@ -904,7 +981,7 @@ module.exports = [
     role: 'Composer',
     description: 'The Sunsoft composer behind Blaster Master, Batman, Journey to Silius and the Albert Odyssey series.',
     longDescription: 'Naoki Kodaka spent so much of his spare time in arcades that Sunsoft hired him, and he became the composer of many of the company\'s best-known games. His work for the NES includes Blaster Master (1988), Batman (1989), Fester\'s Quest (1989), Journey to Silius (1990) and Gremlins 2: The New Batch (1990), and he also scored Batman: The Video Game on the Mega Drive, Super Fantasy Zone (1992) and the Albert Odyssey series. Kodaka wrote his music on traditional sheet music, and Sunsoft\'s sound programmers, including Nobuyuki Hara, Shinichi Seya and Naohisa Morota, adapted it for the NES hardware. He retired from game music in 2002 to teach, first as a professor at Nagoya College of Music and later at Daido University, where he teaches music theory and computer music.',
-    notableGameIds: ['blaster-master', 'batman-1989'],
+    notableGameIds: ['blaster-master', 'batman-1989', 'festers-quest', 'gremlins-2-the-new-batch-nes', 'batman-return-of-the-joker'],
     notableSoundtracks: [
       'Blaster Master (1988) — NES',
       'Batman (1989) — NES',
@@ -931,7 +1008,7 @@ module.exports = [
     role: 'Composer, Audio Programmer',
     description: 'LucasArts\' first in-house audio programmer and musician, who scored The Secret of Monkey Island and co-designed the iMUSE interactive music system.',
     longDescription: 'Michael Land grew up north of Boston, studied music at Harvard and graduated from Mills College in 1987, then worked for the audio processor maker Lexicon before joining Lucasfilm Games in April 1990 as its first in-house audio programmer and musician. His first project was The Secret of Monkey Island (1990). To solve the problem of keeping music synchronised with the game, he began iMUSE, an interactive music system he designed with Peter McConnell. He scored Monkey Island 2: LeChuck\'s Revenge (1991) with McConnell and Clint Bajakian. He went on to work on The Dig, The Curse of Monkey Island and LucasArts\' Star Wars games, and returned to the series for Tales of Monkey Island (2009) and Return to Monkey Island (2022).',
-    notableGameIds: ['monkey-island-amiga'],
+    notableGameIds: ['monkey-island-amiga', 'escape-from-monkey-island'],
     notableSoundtracks: [
       'The Secret of Monkey Island (1990)',
       'Monkey Island 2: LeChuck\'s Revenge (1991) — with Clint Bajakian and Peter McConnell',

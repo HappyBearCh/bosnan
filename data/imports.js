@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'final-fantasy-v-import',
+    sources: [
+      { title: 'Final Fantasy V', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_V' },
+    ],
     title: 'The Game Japan Kept for Seven Years',
     game: 'Final Fantasy V',
     originalRegion: 'Japan',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'policenauts-import',
+    sources: [
+      { title: 'Policenauts', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Policenauts' },
+    ],
     title: 'Kojima\'s Other Game',
     game: 'Policenauts',
     originalRegion: 'Japan',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'dragon-quest-v-import',
+    sources: [
+      { title: 'Dragon Quest V', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dragon_Quest_V' },
+    ],
     title: 'The JRPG That Never Came West',
     game: 'Dragon Quest V: Hand of the Heavenly Bride',
     originalRegion: 'Japan',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-import',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'The Quarter a Play Game You Could Own',
     game: 'Street Fighter II: The World Warrior',
     originalRegion: 'Japan',
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'shenmue-import',
+    sources: [
+      { title: 'Shenmue (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shenmue_(video_game)' },
+    ],
     title: 'The Most Expensive Game in the World, in Japanese',
     game: 'Shenmue',
     originalRegion: 'Japan',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'neo-geo-aes-import',
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
+    ],
     title: 'The Console That Cost as Much as a Car',
     game: 'Neo Geo AES Home System',
     originalRegion: 'Japan',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'rondo-of-blood-import',
+    sources: [
+      { title: 'Castlevania: Rondo of Blood', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Rondo_of_Blood' },
+    ],
     title: 'The Castlevania That America Never Got',
     game: 'Castlevania: Rondo of Blood',
     originalRegion: 'Japan',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'earthbound-import',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'Mother\'s American Adventure',
     game: 'EarthBound (Mother 2)',
     originalRegion: 'Japan',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'puyo-puyo-import',
+    sources: [
+      { title: 'Puyo Puyo', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Puyo_Puyo' },
+    ],
     title: 'The Puzzle Game Behind Dr. Robotnik\'s Machine',
     game: 'Puyo Puyo',
     originalRegion: 'Japan',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'bahamut-lagoon-import',
+    sources: [
+      { title: 'Bahamut Lagoon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bahamut_Lagoon' },
+    ],
     title: 'Square\'s Hidden Masterpiece',
     game: 'Bahamut Lagoon',
     originalRegion: 'Japan',
@@ -263,10 +293,10 @@ module.exports = [
     year: 1996,
     era: 'Super Famicom / SNES',
     description: 'Bahamut Lagoon was a tactical RPG developed by Square in 1996 that combined strategy-RPG grid combat with JRPG party management and dragon-raising systems — a late-era Super Famicom release that Square never localised, leaving it as the most discussed "missing" Square game of the 16-bit era.',
-    longDescription: 'Square released Bahamut Lagoon in February 1996, late in the Super Famicom\'s commercial life, as a tactical RPG that drew on the traditions of Fire Emblem and Final Fantasy Tactics in a game that predated the latter by a year. The game combined grid-based strategy combat with a dragon-companion system — each party member bonded with a dragon whose type and abilities could be influenced by the items fed to it — and a story involving dragon knights, a fallen kingdom, and an empire of conquest. Square\'s American arm had been selectively localising the company\'s output and chose not to bring Bahamut Lagoon West, possibly because the tactical RPG genre had no proven Western market and the Super Famicom was approaching the end of its commercial window. A fan translation was completed in 1999 by DeJap Translations, making Bahamut Lagoon one of the earlier complete fan-translated Super Famicom RPGs and bringing it to the attention of the Western tactical RPG community that Final Fantasy Tactics (1997) had begun to develop.',
+    longDescription: 'Square released Bahamut Lagoon in February 1996, late in the Super Famicom\'s commercial life, as a tactical RPG that drew on the traditions of Fire Emblem and Final Fantasy Tactics in a game that predated the latter by more than a year. The game combined grid-based strategy combat with a dragon-companion system — each party member bonded with a dragon whose type and abilities could be influenced by the items fed to it — and a story involving dragon knights, a fallen kingdom, and an empire of conquest. Square\'s American arm had been selectively localising the company\'s output and chose not to bring Bahamut Lagoon West, possibly because the tactical RPG genre had no proven Western market and the Super Famicom was approaching the end of its commercial window. A fan translation was completed in 1999 by DeJap Translations, making Bahamut Lagoon one of the earlier complete fan-translated Super Famicom RPGs and bringing it to the attention of the Western tactical RPG community that Final Fantasy Tactics (1997) had begun to develop.',
     keyFacts: [
       'Released in Japan in February 1996; never officially localised for any Western market',
-      'Predated Final Fantasy Tactics by nearly two years, with a similar grid-based strategy-RPG structure',
+      'Predated Final Fantasy Tactics by more than a year, with a similar grid-based strategy-RPG structure',
       'The dragon-raising system allowed players to influence dragon types through feeding — a mechanic without equivalent in other 16-bit tactical RPGs',
       'DeJap Translations completed an English fan translation in 1999, three years after the Japanese release',
     ],
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'live-a-live-import',
+    sources: [
+      { title: 'Live A Live', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Live_A_Live' },
+    ],
     title: 'Square\'s Anthology Experiment',
     game: 'Live A Live',
     originalRegion: 'Japan',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-demo-import',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+    ],
     title: 'The Disc That Came Before the Game',
     game: 'Metal Gear Solid (Preview Demo)',
     originalRegion: 'Japan',
@@ -339,6 +375,9 @@ module.exports = [
   },
   {
     id: 'radiant-silvergun-import',
+    sources: [
+      { title: 'Radiant Silvergun', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Radiant_Silvergun' },
+    ],
     title: 'Radiant Silvergun',
     game: 'Radiant Silvergun',
     originalRegion: 'Japan',
@@ -367,6 +406,9 @@ module.exports = [
   },
   {
     id: 'sakura-wars-import',
+    sources: [
+      { title: 'Sakura Wars (1996 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sakura_Wars_(1996_video_game)' },
+    ],
     title: 'Sakura Wars',
     game: 'Sakura Wars (Sakura Taisen)',
     originalRegion: 'Japan',
@@ -374,7 +416,7 @@ module.exports = [
     platform: 'Sega Saturn',
     year: 1996,
     era: '32-bit',
-    description: 'A Saturn killer app that sold out within hours in Japan and topped the charts, Sakura Wars was never localised because Sega doubted the West would embrace its blend of strategy, dating sim, and steampunk theatre.',
+    description: 'A Saturn hit that sold over 205,000 copies in its first week in Japan and topped the charts, Sakura Wars was never localised because Sega doubted the West would embrace its blend of strategy, dating sim, and steampunk theatre.',
     longDescription: 'Sakura Wars — Sakura Taisen in Japan — arrived on the Sega Saturn in 1996 and was an immediate sensation. It sold out in many stores within hours of release, and Famitsu\'s data recorded an estimated 205,270 units sold in its first week, placing it at the top of the sales charts. It is widely considered a killer app for the Saturn in Japan, one of the games that justified the console\'s existence in its home market even as the system struggled elsewhere.\n\nThe game\'s appeal lay in an unusual and audacious fusion of genres. Set in a steampunk alternate Tokyo, it combined turn-based tactical mecha combat with an extensive adventure and dating-sim component, in which the player, as the commander of an all-female combat troupe who moonlight as a theatre company, builds relationships with the cast through timed dialogue choices. The bonds forged in conversation directly affect performance in battle, tying the two halves of the game together in a way few titles had attempted. Rich character art, full voice acting, and animated cutscenes gave it a lavish presentation that made it feel like an interactive anime series.\n\nDespite this success, Sakura Wars never received an English release. Creator Oji Hiroi wanted a Western localisation, but Sega declined to pursue one, uncertain whether the game\'s idiosyncratic genre blend — heavy on Japanese theatrical and romantic conventions, and dependent on enormous quantities of voiced dialogue — could find an audience large enough in the West to be profitable. The cost and cultural risk of translating it appeared, to Sega, to outweigh the likely return.\n\nThe result was a game that Western enthusiasts could only reach as importers. Contemporary English-language coverage was scarce, though GameFan, which specialised in import games, reviewed it in 1996; most English reviews appeared years after release. The series became legendary among import fans as the great untranslated treasure, and in 1999 IGN\'s Anoop Gantayat described it as "probably the greatest series of games to never make their way stateside." It stands as the definitive example of a game lost to Western audiences not through technical barriers but through a publisher\'s judgement that its culture would not travel.',
     keyFacts: [
       'Sold an estimated 205,270 units in its first week, topping the Japanese charts',
@@ -385,7 +427,7 @@ module.exports = [
     sections: [
       {
         title: 'A Killer App Japan Kept',
-        html: '<p>Sakura Wars was an unqualified phenomenon in its home market: it sold out within hours in many stores, moved over 205,000 copies in its first week, and topped the Japanese sales charts, becoming one of the titles that made owning a Saturn worthwhile. Its fusion of turn-based mecha combat with an elaborate dating-sim adventure — in which the relationships the player builds through conversation directly influence battlefield performance — was genuinely novel, and its voice acting, character art, and animated sequences gave it the feel of a playable anime series. Yet none of this success translated into a Western release.</p>',
+        html: '<p>Sakura Wars was an unqualified phenomenon in its home market: it moved over 205,000 copies in its first week, and topped the Japanese sales charts, becoming one of the titles that made owning a Saturn worthwhile. Its fusion of turn-based mecha combat with an elaborate dating-sim adventure — in which the relationships the player builds through conversation directly influence battlefield performance — was genuinely novel, and its voice acting, character art, and animated sequences gave it the feel of a playable anime series. Yet none of this success translated into a Western release.</p>',
       },
       {
         title: 'The Great Untranslated Treasure',
@@ -395,6 +437,9 @@ module.exports = [
   },
   {
     id: 'terranigma-import',
+    sources: [
+      { title: 'Terranigma', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Terranigma' },
+    ],
     title: 'Terranigma',
     game: 'Terranigma',
     originalRegion: 'Japan / Europe',
@@ -423,6 +468,9 @@ module.exports = [
   },
   {
     id: 'seiken-densetsu-3-import',
+    sources: [
+      { title: 'Trials of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Trials_of_Mana' },
+    ],
     title: 'Seiken Densetsu 3',
     game: 'Seiken Densetsu 3 (Trials of Mana)',
     originalRegion: 'Japan',
@@ -452,6 +500,9 @@ module.exports = [
   },
   {
     id: 'tokimeki-memorial-import',
+    sources: [
+      { title: 'Tokimeki Memorial', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tokimeki_Memorial' },
+    ],
     title: 'Tokimeki Memorial',
     game: 'Tokimeki Memorial',
     originalRegion: 'Japan',
@@ -481,6 +532,9 @@ module.exports = [
   },
   {
     id: 'segagaga-import',
+    sources: [
+      { title: 'Segagaga', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Segagaga' },
+    ],
     title: 'Segagaga',
     game: 'Segagaga',
     originalRegion: 'Japan',
@@ -510,6 +564,9 @@ module.exports = [
   },
   {
     id: 'sin-and-punishment-import',
+    sources: [
+      { title: 'Sin and Punishment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sin_and_Punishment' },
+    ],
     title: 'Sin and Punishment',
     game: 'Sin and Punishment: Successor of the Earth',
     originalRegion: 'Japan',
@@ -538,6 +595,9 @@ module.exports = [
   },
   {
     id: 'moon-remix-rpg-import',
+    sources: [
+      { title: 'Moon: Remix RPG Adventure', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Moon%3A_Remix_RPG_Adventure' },
+    ],
     title: 'Moon: Remix RPG Adventure',
     game: 'Moon: Remix RPG Adventure',
     originalRegion: 'Japan',
@@ -566,6 +626,9 @@ module.exports = [
   },
   {
     id: 'lsd-dream-emulator-import',
+    sources: [
+      { title: 'LSD: Dream Emulator', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/LSD%3A_Dream_Emulator' },
+    ],
     title: 'LSD: Dream Emulator',
     game: 'LSD: Dream Emulator',
     originalRegion: 'Japan',

@@ -12,11 +12,11 @@ module.exports = [
     platform: 'Atari 2600',
     year: 1980,
     discoveredYear: 1980,
-    description: 'A secret room containing the message "Created by Warren Robinett" — the first Easter egg in video game history.',
+    description: 'A secret room containing the message "Created by Warren Robinett" — the Easter egg that made the practice famous, though earlier hidden credits exist.',
     longDescription: 'Atari had a policy of not crediting game developers on cartridges or in documentation, fearing that competitors would poach talent. Warren Robinett, the sole programmer of Adventure, hid his name in a secret room accessible only through a specific series of steps involving a tiny one-pixel dot. Robinett had already left Atari by the time the egg was discovered, making it impossible for the company to remove it before the cartridge shipped in massive quantities. Rather than remove it, Atari embraced the idea, and the discovery inspired virtually every game developer who followed to hide their own secrets in software.',
     howToFind: 'Find the invisible one-pixel \'grey dot\' in the Black Castle\'s catacombs and carry it to the corridor just east of the Yellow Castle. With the dot and at least two other objects in that room, the eastern wall becomes passable, leading to a room that displays "Created by Warren Robinett."',
     keyFacts: [
-      'Widely recognised as the first Easter egg in any commercial video game',
+      'Long cited as the first video game Easter egg, though Video Whizball (1978) and Moonlander (1973) had hidden content earlier',
       'Robinett hid it to protest Atari\'s policy of denying programmer credits',
       'Atari discovered it after Robinett had already resigned, too late to remove it',
       'Atari left it in, and executive Steve Wright likened it to an Easter egg hunt — giving the concept its name',
@@ -34,7 +34,7 @@ module.exports = [
     year: 1986,
     discoveredYear: 1986,
     description: 'Entering Up, Up, Down, Down, Left, Right, Left, Right, B, A at the title screen grants the player a full set of power-ups — the origin of the most famous cheat code in gaming history.',
-    longDescription: 'Kazuhisa Hashimoto, the programmer responsible for porting Gradius to the Famicom, created the code because he found the game too difficult to test in its default state. He programmed a shortcut that granted the player all power-ups simultaneously, intended only for internal use during development, but accidentally left it active in the final retail cartridge. The code became public knowledge almost immediately — whether through word of mouth or gaming magazines — and Konami subsequently incorporated it into dozens of their titles. Its most famous appearance is in Contra (1988), where it grants 30 lives and transformed an impossibly hard game into something a casual player could finish.',
+    longDescription: 'Kazuhisa Hashimoto, the programmer responsible for porting Gradius to the Famicom, created the code because he found the game too difficult to test in its default state. He programmed a shortcut that granted the player all power-ups simultaneously, intended only for internal use during development. It was meant to be removed before release, but was only noticed as the game was being prepared for mass production, and the developers decided to leave it in. The code became public knowledge almost immediately — whether through word of mouth or gaming magazines — and Konami subsequently incorporated it into dozens of their titles. Its most famous appearance is in Contra (1988), where it grants 30 lives and transformed an impossibly hard game into something a casual player could finish.',
     howToFind: 'At the title screen or pause menu (varies by game), press: Up, Up, Down, Down, Left, Right, Left, Right, B, A, then Start. In Gradius this activates all power-up options. In Contra it grants 30 lives.',
     keyFacts: [
       'Created by programmer Kazuhisa Hashimoto as a testing shortcut for the NES port of Gradius, and left in by mistake',

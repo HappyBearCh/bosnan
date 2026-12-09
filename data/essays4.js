@@ -3,8 +3,11 @@
 module.exports = [
   {
     id: 'console-wars',
+    sources: [
+      { title: 'Console war', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Console_war' },
+    ],
     title: 'The Console Wars',
-    subtitle: 'How Sega took Nintendo from 100 percent to 45 percent in three years — and what both companies did wrong',
+    subtitle: 'How Sega took the lead from Nintendo in under three years — and what both companies did wrong',
     category: 'history',
     summary: 'Between 1989 and 1994, the 16-bit console market staged the most intense commercial battle in the history of consumer electronics. Sega nearly won. Then both lost to a company that hadn\'t been in gaming at all.',
     readTime: '14 min read',
@@ -25,7 +28,7 @@ module.exports = [
         title: 'Blast Processing and the marketing of performance',
         html: `<p>The most famous claim of the console wars was Blast Processing — a Sega marketing term that appeared in advertising beginning in 1992. The claim was that the Genesis used Blast Processing to deliver superior graphics, and that the SNES couldn't do Blast Processing at all. The technical reality was more complicated than the advertising suggested.</p>
 <p>The Genesis CPU ran at 7.67 MHz. The SNES CPU ran at 3.58 MHz. This was a real difference. What the advertising didn't explain was that the SNES compensated for its slower CPU through specialised co-processor chips that handled specific graphical tasks — Mode 7 transformations, SuperFX polygon rendering — independently of the main processor. "Blast Processing" was not a trademarked technology, a patented process, or even a formal engineering term. It was a marketing name loosely borrowed from a real but obscure DMA technique, presented as if it described a technology the SNES fundamentally lacked.</p>
-<p>The marketing worked because it was directionally true and because consumers had no way to evaluate the claim technically. The Genesis did handle certain scrolling effects and certain types of animation more smoothly than the SNES, particularly in fast-action games. Sega's Sonic games looked faster on screen than anything on the SNES. Whether this was because of CPU clock speed or because of Sonic's specific design was a distinction that advertising had no interest in drawing. By 1992, Sega had captured approximately 55 percent of the 16-bit console market in North America — a reversal from two years earlier when Nintendo held near-total dominance.</p>`
+<p>The marketing worked because it was directionally true and because consumers had no way to evaluate the claim technically. The Genesis did handle certain scrolling effects and certain types of animation more smoothly than the SNES, particularly in fast-action games. Sega's Sonic games looked faster on screen than anything on the SNES. Whether this was because of CPU clock speed or because of Sonic's specific design was a distinction that advertising had no interest in drawing. By January 1992, Sega had captured 65 percent of the 16-bit console market in North America — a reversal from two years earlier when Nintendo held near-total dominance.</p>`
       },
       {
         title: 'Mortal Kombat and the blood decision',
@@ -35,7 +38,7 @@ module.exports = [
       },
       {
         title: 'The end of both companies',
-        html: `<p>Sega never converted its 16-bit success into a lasting competitive position. The Sega CD add-on (1992) failed commercially. The 32X (1994), another add-on intended to extend the Genesis's life into the 32-bit era, sold approximately 665,000 units and was discontinued within a year. The Saturn (1995) launched at $399 with a surprise announcement at the first E3 — ambushing retailers who had not been told about the early launch — and was immediately undercut by Sony's $299 launch price, announced on the same day. The Saturn's architecture was complex in ways that made multiplatform development difficult; developers chose PlayStation instead. Sega's internal divisions between Japan and America, which had been manageable during the Genesis years under Kalinske, became structurally damaging as strategic decisions were made and reversed across the ocean.</p>
+        html: `<p>Sega never converted its 16-bit success into a lasting competitive position. The Sega CD add-on (1992) failed commercially. The 32X (1994), another add-on intended to extend the Genesis's life into the 32-bit era, sold approximately 665,000 units by the end of 1994 and was discontinued in 1996. The Saturn (1995) launched at $399 with a surprise announcement at the first E3 — ambushing retailers who had not been told about the early launch — and was immediately undercut by Sony's $299 launch price, announced on the same day. The Saturn's architecture was complex in ways that made multiplatform development difficult; developers chose PlayStation instead. Sega's internal divisions between Japan and America, which had been manageable during the Genesis years under Kalinske, became structurally damaging as strategic decisions were made and reversed across the ocean.</p>
 <p>Nintendo's response to Sega during the 16-bit era had been partially successful — the SNES outsold the Genesis over the full lifecycle of both platforms, roughly 49 million to 29 million units — but Nintendo's strategic conservatism during the transition to 32-bit was more damaging. The N64 launched in 1996 on cartridge rather than CD-ROM, a decision driven by concerns about loading times and piracy. The cartridge format meant higher manufacturing costs, which translated to higher game prices and a disincentive for publishers with catalogue-heavy CD businesses. Square, maker of the Final Fantasy series, moved to PlayStation. Enix followed. The third-party publisher relationships that Nintendo had dominated through the 1980s eroded rapidly.</p>
 <p>By 1997, the PlayStation held dominant market share in a market that neither Sega nor Nintendo had seen coming when they were fighting each other for the 16-bit crown. The console wars produced a winner. It wasn't either of the combatants.</p>`
       }
@@ -43,6 +46,9 @@ module.exports = [
   },
   {
     id: 'how-sony-entered-gaming',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'How Sony Entered Gaming',
     subtitle: 'The broken partnership, the internal rebel, and the $299 price point that changed everything',
     category: 'history',
@@ -70,13 +76,16 @@ module.exports = [
       {
         title: 'What the PlayStation changed permanently',
         html: `<p>The PlayStation sold 100 million units over its lifetime — more than any gaming platform before it. By 2000, the platform's market share in the US and Europe was dominant in a way that made Nintendo's NES peak look modest. Several things had combined to produce this result beyond the price advantage.</p>
-<p>Sony had invested heavily in developer relations, building development tools that made PlayStation programming significantly easier than Saturn programming. The Saturn's architecture required developers to work with two SH-2 processors simultaneously — a design choice that made sense for 2D sprite-pushing but complicated 3D polygon rendering, which was where the industry was going. PlayStation's single RISC processor was more straightforward. When publishers had to choose between the two platforms for multiplatform releases, PlayStation's development environment was the natural choice. The software catalogue diverged rapidly. Square's Final Fantasy VII — a game anticipated by millions of SNES fans who had followed the series — launched on PlayStation in 1997. It sold 9.8 million copies.</p>
+<p>Sony had invested heavily in developer relations, building development tools that made PlayStation programming significantly easier than Saturn programming. The Saturn's architecture required developers to work with two SH-2 processors simultaneously — a design choice that made sense for 2D sprite-pushing but complicated 3D polygon rendering, which was where the industry was going. PlayStation's single RISC processor was more straightforward. When publishers had to choose between the two platforms for multiplatform releases, PlayStation's development environment was the natural choice. The software catalogue diverged rapidly. Square's Final Fantasy VII — a game anticipated by millions of SNES fans who had followed the series — launched on PlayStation in 1997. By May 2010 it had sold over 10 million copies.</p>
 <p>Sony also introduced the gaming market to CD audio in ways that changed what players expected from game music, and to pre-rendered cinematic cutscenes that established a visual language for storytelling in games. These were not intrinsically Sony innovations — the CD format was mature, and FMV had been attempted on platforms including the Sega CD — but Sony deployed them at scale, with software that used them well. The PlayStation redefined what a game console was: not a dedicated toy but a consumer electronics platform for multimedia entertainment, sold at a price that made the decision to buy it uncomplicated.</p>`
       }
     ]
   },
   {
     id: 'rise-of-id-software',
+    sources: [
+      { title: 'Id Software', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Id_Software' },
+    ],
     title: 'The Rise of id Software',
     subtitle: 'How four programmers in Shreveport invented the first-person shooter, the shareware business model, and the game engine industry simultaneously',
     category: 'history',
@@ -92,7 +101,7 @@ module.exports = [
       {
         title: 'Wolfenstein 3D and what it proved',
         html: `<p>Wolfenstein 3D (1992) was not the first game with a first-person perspective, and id Software knew it. Maze War (1974) had a first-person view. MIDI Maze (1987) allowed networked first-person play. Ultima Underworld (1992), released two months before Wolfenstein, had a genuine 3D engine with texture mapping and level geometry more sophisticated than Wolfenstein's. What Wolfenstein 3D had that none of its predecessors had was speed.</p>
-<p>Carmack's raycasting engine — which rendered the world by casting rays from the player's position and calculating wall distances rather than managing full 3D geometry — ran at a frame rate that made movement feel immediate and continuous. Wolfenstein was not technically superior to Ultima Underworld, but it was viscerally faster, and visceral speed was what defined the experience. Players moved through the castle at a pace that no previous game had matched. Enemies fell with satisfying weight. The sound of machine guns in enclosed corridors communicated through the PC speaker in ways that felt aggressive and immediate. The game sold around 100,000 copies in its first year through the shareware model.</p>
+<p>Carmack's raycasting engine — which rendered the world by casting rays from the player's position and calculating wall distances rather than managing full 3D geometry — ran at a frame rate that made movement feel immediate and continuous. Wolfenstein was not technically superior to Ultima Underworld, but it was viscerally faster, and visceral speed was what defined the experience. Players moved through the castle at a pace that no previous game had matched. Enemies fell with satisfying weight. The sound of machine guns in enclosed corridors communicated through the PC speaker in ways that felt aggressive and immediate. By the end of 1995 the game had sold more than 250,000 copies through the shareware model.</p>
 <p>The shareware model that id used for Wolfenstein established a pattern they would use for Doom and Quake: the first episode (typically six to nine levels) was distributed freely on floppy disks, uploaded to bulletin board systems, and included on magazine cover disks in Europe. Players who wanted more had to purchase. The model relied on the first episode being good enough to sell the remainder, which meant the beginning of each id game received disproportionate design attention. It also meant the games reached players who would never have found them through traditional retail distribution.</p>`
       },
       {
@@ -111,6 +120,9 @@ module.exports = [
   },
   {
     id: 'origins-of-online-gaming',
+    sources: [
+      { title: 'Online game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Online_game' },
+    ],
     title: 'The Origins of Online Gaming',
     subtitle: 'From ARPANET experiments to BBS door games to the first graphical worlds — how networked play was invented before the internet existed',
     category: 'history',
@@ -144,6 +156,9 @@ module.exports = [
   },
   {
     id: 'john-carmack',
+    sources: [
+      { title: 'John Carmack', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/John_Carmack' },
+    ],
     title: 'John Carmack',
     subtitle: 'The self-taught programmer who built Doom\'s engine, licensed it to the industry, then decided games were a solved problem and moved on',
     category: 'profile',
@@ -178,6 +193,10 @@ module.exports = [
   },
   {
     id: 'ken-and-roberta-williams',
+    sources: [
+      { title: 'Ken Williams (gaming)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ken_Williams_(gaming)' },
+      { title: 'Roberta Williams', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Roberta_Williams' },
+    ],
     title: 'Ken and Roberta Williams',
     subtitle: 'The couple who built the first graphical adventure game in a kitchen and turned it into a $100 million company — then watched it destroyed',
     category: 'profile',
@@ -187,7 +206,7 @@ module.exports = [
       {
         title: 'Mystery House',
         html: `<p>In 1980, Ken Williams was a contract programmer and Roberta Williams was a homemaker with no technical background and a strong enthusiasm for text adventures — specifically for Crowther and Woods' Colossal Cave Adventure and Scott Adams' commercial adventure games. She found the text-only format limiting. She wanted to see the rooms she was reading about. She told Ken that someone should make an adventure game with pictures.</p>
-<p>Ken wrote the program. Roberta designed the game. Mystery House was an Apple II adventure in which a woman arrives at a Victorian mansion and discovers a series of murders. The game displayed simple line-drawn graphics alongside text input — not interactively sophisticated by the standards of what Sierra would later produce, but unprecedented: it was the first adventure game with graphics. They made 50 copies, put them in plastic bags with handwritten labels, and sent them to computer stores. The first month's revenue was $11,000.</p>
+<p>Ken wrote the program. Roberta designed the game. Mystery House was an Apple II adventure in which a woman arrives at a Victorian mansion and discovers a series of murders. The game displayed simple line-drawn graphics alongside text input — not interactively sophisticated by the standards of what Sierra would later produce, but unprecedented: it was the first adventure game with graphics. They sold it by mail order, Roberta packing the disks in Ziploc bags, and it soon sold ten thousand copies.</p>
 <p>They founded On-Line Systems — later renamed Sierra On-Line — and soon moved it from Simi Valley to the foothills of the Sierra Nevada, initially working out of their home, eventually from a converted warehouse. The company's location in Oakhurst, California — rural, cheap, not Silicon Valley — gave it a character distinct from the Bay Area companies that dominated early PC software. Employees who joined Sierra relocated to a mountain community. The culture that developed was insular in productive ways: people who were there were there because they wanted to be there specifically, not because Sierra was convenient.</p>`
       },
       {
@@ -212,6 +231,9 @@ module.exports = [
   },
   {
     id: 'ron-gilbert',
+    sources: [
+      { title: 'Ron Gilbert', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ron_Gilbert' },
+    ],
     title: 'Ron Gilbert',
     subtitle: 'The designer who invented the SCUMM engine, made Monkey Island, wrote a manifesto against adventure games, and was right about all of it',
     category: 'profile',
@@ -245,6 +267,9 @@ module.exports = [
   },
   {
     id: 'trip-hawkins',
+    sources: [
+      { title: 'Trip Hawkins', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Trip_Hawkins' },
+    ],
     title: 'Trip Hawkins',
     subtitle: 'The founder who wanted to treat game designers like rock stars, built EA into an empire, then left to build a $699 console that nobody bought',
     category: 'profile',
@@ -266,13 +291,16 @@ module.exports = [
       {
         title: 'The 3DO and the fall',
         html: `<p>Hawkins left EA in 1991 to found the 3DO Company — his attempt to build a gaming platform that would function as an open standard, licensed to multiple hardware manufacturers rather than controlled by a single company. The vision was technically coherent: an open hardware specification, licensable to any electronics manufacturer, with a software royalty model that would fund the platform without requiring 3DO to manufacture hardware directly. The business model was analogous to how VHS had beaten Betamax — broad licensing creating rapid market penetration.</p>
-<p>The problem was price. The 3DO launched in October 1993 at $699. At a time when the Super Nintendo and Sega Genesis sold for $99 and $149 respectively, $699 positioned the 3DO as a premium device for enthusiasts willing to pay for next-generation technology. The enthusiasts existed — around two million 3DO units sold over its life — but not in numbers that attracted the third-party publisher support required to build a software library. Without a software library, the $699 price point couldn't be justified to mainstream consumers. Without mainstream consumers, the software library didn't grow.</p>
+<p>The problem was price. The 3DO launched in October 1993 at $699. At a time when the Super Nintendo and Sega Genesis sold for between $99 and $149, $699 positioned the 3DO as a premium device for enthusiasts willing to pay for next-generation technology. The enthusiasts existed — around two million 3DO units sold over its life — but not in numbers that attracted the third-party publisher support required to build a software library. Without a software library, the $699 price point couldn't be justified to mainstream consumers. Without mainstream consumers, the software library didn't grow.</p>
 <p>The 3DO was still struggling when Sony's PlayStation and Sega's Saturn launched in 1994 and 1995, demonstrating that the 32-bit console market was viable at the right price point, and it was discontinued in 1996. 3DO's failure was not a failure of the underlying technical premise — the hardware was competitive — but a failure to solve the distribution and pricing problems that open hardware standards face when they compete with closed platforms. Hawkins founded Digital Chocolate in 2003 and worked on mobile games through the 2000s. EA grew, under subsequent management, into the largest game publisher in the world. The company Hawkins founded on the principle that creative artists should be recognised became the company most often associated with the industrialisation of game development. The distance between those two things is the history of the industry in a single story.</p>`
       }
     ]
   },
   {
     id: 'how-snes-worked',
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
+    ],
     title: 'How the SNES Actually Worked',
     subtitle: 'Mode 7, the SuperFX chip, and the hardware tricks that kept Nintendo competitive when the Genesis had a faster processor',
     category: 'technology',
@@ -307,6 +335,9 @@ module.exports = [
   },
   {
     id: 'sound-chip-wars',
+    sources: [
+      { title: 'Video game music', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_music' },
+    ],
     title: 'The Sound Chip Wars',
     subtitle: 'Why the Commodore 64 sounds different from the NES, the Genesis, and the SNES — and what the people who composed on them learned to do with the difference',
     category: 'technology',
@@ -341,6 +372,9 @@ module.exports = [
   },
   {
     id: 'cd-rom-revolution',
+    sources: [
+      { title: 'CD-ROM', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/CD-ROM' },
+    ],
     title: 'The CD-ROM Revolution',
     subtitle: 'What 650 megabytes unlocked, why the FMV era was a disaster, and how the disc changed game design permanently',
     category: 'technology',
@@ -375,6 +409,9 @@ module.exports = [
   },
   {
     id: 'rating-system-wars',
+    sources: [
+      { title: 'Entertainment Software Rating Board', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board' },
+    ],
     title: 'The Rating System Wars',
     subtitle: 'How Night Trap, Mortal Kombat, and two US senators created the ESRB — and what the ratings system they built actually does',
     category: 'culture',
@@ -409,6 +446,9 @@ module.exports = [
   },
   {
     id: 'twin-galaxies',
+    sources: [
+      { title: 'Twin Galaxies', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Twin_Galaxies' },
+    ],
     title: 'Twin Galaxies and the High Score Era',
     subtitle: 'Walter Day, the Donkey Kong record, and the specific form of competitive gaming that existed before the internet made it global',
     category: 'culture',
@@ -437,6 +477,9 @@ module.exports = [
   },
   {
     id: 'rental-market',
+    sources: [
+      { title: 'Video rental shop', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_rental_shop' },
+    ],
     title: 'The Rental Market',
     subtitle: 'How Blockbuster changed game design, why Nintendo\'s lawsuit failed, and what happened to games when you could borrow them without keeping the manual',
     category: 'culture',
@@ -465,6 +508,9 @@ module.exports = [
   },
   {
     id: 'point-and-click-adventure',
+    sources: [
+      { title: 'Adventure game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Adventure_game' },
+    ],
     title: 'The Point-and-Click Adventure',
     subtitle: 'How adventure games went from text to graphics to voice acting to extinction — and then came back',
     category: 'design',
@@ -499,6 +545,9 @@ module.exports = [
   },
   {
     id: 'permadeath-roguelike',
+    sources: [
+      { title: 'Roguelike', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Roguelike' },
+    ],
     title: 'Permadeath and the Roguelike',
     subtitle: 'Why Rogue (1980) designed death as a feature, what forty years of the genre discovered about permanent consequence, and why the idea came back',
     category: 'design',
@@ -532,6 +581,9 @@ module.exports = [
   },
   {
     id: 'ed-logg',
+    sources: [
+      { title: 'Ed Logg', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ed_Logg' },
+    ],
     title: 'Ed Logg and the Atari Coin-Op Method',
     subtitle: 'A hardware engineer from Control Data ended up designing Asteroids, Centipede, and Gauntlet — three games with almost nothing in common except that they worked',
     category: 'profile',
@@ -562,6 +614,9 @@ module.exports = [
   },
   {
     id: 'sega-super-scaler',
+    sources: [
+      { title: 'Sega Super Scaler', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Super_Scaler' },
+    ],
     title: 'Sega\'s Super Scaler and the 3D That Wasn\'t',
     subtitle: 'Yu Suzuki\'s arcade boards did the arithmetic of 3D and drew the results as flat sprites — years before anyone could afford real polygons',
     category: 'technology',
@@ -592,6 +647,9 @@ module.exports = [
   },
   {
     id: 'lan-party',
+    sources: [
+      { title: 'LAN party', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/LAN_party' },
+    ],
     title: 'The LAN Party',
     subtitle: 'For about a decade, playing games with your friends meant physically carrying a desktop computer to their house',
     category: 'culture',

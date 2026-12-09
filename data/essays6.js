@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'dreamcast-story',
+    sources: [
+      { title: 'Dreamcast', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dreamcast' },
+    ],
     title: 'The Dreamcast\'s Brief Life',
     subtitle: 'Sega\'s last console had online gaming, a built-in modem, and some of the best games of its era — and it still failed in eighteen months',
     category: 'history',
@@ -11,7 +14,7 @@ module.exports = [
     sections: [
       {
         title: 'After the Saturn',
-        html: `<p>The Sega Saturn had failed to hold the position the Mega Drive had established. The Saturn's dual-processor architecture was powerful for 2D graphics — its two SH-2 CPUs and eight separate processing units were capable of sprite operations that the PlayStation couldn't match — but it was poorly suited to the 3D polygon rendering that Tomb Raider, Gran Turismo, and Final Fantasy VII had established as the primary metric of console capability. Sega's internal teams struggled to extract 3D performance from the Saturn's architecture; third-party developers found the PlayStation easier to develop for and focused their resources accordingly. The Saturn sold approximately 9.5 million units worldwide, compared to the PlayStation's 102 million.</p>
+        html: `<p>The Sega Saturn had failed to hold the position the Mega Drive had established. The Saturn's dual-processor architecture was powerful for 2D graphics — its two SH-2 CPUs and eight separate processing units were capable of sprite operations that the PlayStation couldn't match — but it was poorly suited to the 3D polygon rendering that Tomb Raider, Gran Turismo, and Final Fantasy VII had established as the primary metric of console capability. Sega's internal teams struggled to extract 3D performance from the Saturn's architecture; third-party developers found the PlayStation easier to develop for and focused their resources accordingly. The Saturn sold about 9.26 million units worldwide, compared to the PlayStation's 102 million.</p>
 <p>Sega's leadership understood that the company's survival required a successful follow-up. The Dreamcast project — internally called Katana during development — was designed with specific lessons from the Saturn's failure: a single coherent CPU (the Hitachi SH-4, running at 200 MHz), a PowerVR Series2 GPU capable of competitive 3D rendering, and a unified development environment that third-party studios could learn without hardware-specific expertise. The development kit was designed to be accessible; the hardware was designed to be programmable without requiring Sega-specific knowledge. Both decisions reflected the understanding that the Saturn's third-party support failure had been partly architectural.</p>`,
       },
       {
@@ -35,6 +38,9 @@ module.exports = [
   },
   {
     id: 'rise-of-blizzard',
+    sources: [
+      { title: 'Blizzard Entertainment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Blizzard_Entertainment' },
+    ],
     title: 'How Blizzard Defined PC Gaming',
     subtitle: 'Warcraft, Diablo, and StarCraft didn\'t just succeed — they established the genre templates that the PC gaming industry spent the following decade building on',
     category: 'history',
@@ -43,7 +49,7 @@ module.exports = [
     sections: [
       {
         title: 'Silicon and Synapse to Blizzard',
-        html: `<p>Blizzard Entertainment began as Silicon and Synapse, founded in 1991 by three UCLA graduates — Michael Morhaime, Frank Pearce, and Allen Adham — in Morhaime's apartment. The company's initial work was game porting: adapting existing titles to new platforms, a service that generated steady revenue without requiring the capital investment of original game development. Rock N' Roll Racing (1993) and The Lost Vikings (1992), both developed under the Interplay relationship, were original games that demonstrated the team's design capability, but they were modest commercial successes rather than defining works.</p>
+        html: `<p>Blizzard Entertainment began as Silicon and Synapse, founded in 1991 by three UCLA graduates — Michael Morhaime, Frank Pearce, and Allen Adham — in Morhaime's apartment. The company's initial work was game porting: adapting existing titles to new platforms, a service that generated steady revenue without requiring the capital investment of original game development. Rock N' Roll Racing (1993) and The Lost Vikings (1993), both developed under the Interplay relationship, were original games that demonstrated the team's design capability, but they were modest commercial successes rather than defining works.</p>
 <p>The company renamed itself Blizzard Entertainment in 1994, the same year Warcraft: Orcs and Humans launched. The renaming was partly about marketing — "Blizzard" communicated energy and scale that "Silicon and Synapse" didn't — and partly about identity: the team was transitioning from a studio that executed other people's designs to one with a distinctive design voice of its own. Warcraft was the demonstration of that voice: a real-time strategy game built with a visual clarity and unit responsiveness that its competitors lacked, and, from Diablo in 1996 onward, the Battle.net online service that made Blizzard's games community experiences rather than solitary ones.</p>`,
       },
       {
@@ -67,6 +73,9 @@ module.exports = [
   },
   {
     id: 'handheld-wars',
+    sources: [
+      { title: 'Handheld game console', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Handheld_game_console' },
+    ],
     title: 'The Handheld Wars',
     subtitle: 'The Game Boy had the worst hardware specs of its three competitors. It sold 118 million units. The Atari Lynx and Sega Game Gear sold a fraction of that between them. What the hardware war got wrong about what players actually needed',
     category: 'history',
@@ -97,6 +106,9 @@ module.exports = [
   },
   {
     id: 'tim-schafer',
+    sources: [
+      { title: 'Tim Schafer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Schafer' },
+    ],
     title: 'Tim Schafer',
     subtitle: 'From Maniac Mansion to Grim Fandango to Psychonauts — the designer who made comedy work in games and paid the price for trying to make everything else work too',
     category: 'profile',
@@ -129,6 +141,9 @@ module.exports = [
   },
   {
     id: 'satoshi-tajiri',
+    sources: [
+      { title: 'Satoshi Tajiri', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Satoshi_Tajiri' },
+    ],
     title: 'Satoshi Tajiri',
     subtitle: 'The entomologist who turned collecting bugs in rice paddies into the highest-grossing media franchise in history',
     category: 'profile',
@@ -160,6 +175,9 @@ module.exports = [
   },
   {
     id: 'warren-spector',
+    sources: [
+      { title: 'Warren Spector', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Warren_Spector' },
+    ],
     title: 'Warren Spector',
     subtitle: 'The designer of System Shock and Deus Ex spent thirty years arguing that games should respect player choices. The argument produced some of the most influential games ever made and a genre — the immersive sim — that remains a small commercial category with an enormous critical footprint',
     category: 'profile',
@@ -186,6 +204,9 @@ module.exports = [
   },
   {
     id: 'amy-hennig',
+    sources: [
+      { title: 'Amy Hennig', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Amy_Hennig' },
+    ],
     title: 'Amy Hennig',
     subtitle: 'From Soul Reaver to Uncharted — the designer who made cinematic storytelling work in action games and then watched the industry she influenced struggle to credit her for it',
     category: 'profile',
@@ -212,6 +233,9 @@ module.exports = [
   },
   {
     id: 'how-playstation-worked',
+    sources: [
+      { title: 'PlayStation technical specifications', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_technical_specifications' },
+    ],
     title: 'How the PlayStation Actually Worked',
     subtitle: 'The GTE, the MDEC, the CD drive that was also a timing mechanism, and why Sony\'s first console architecture beat the Sega Saturn at 3D despite launching in the same year',
     category: 'technology',
@@ -242,6 +266,9 @@ module.exports = [
   },
   {
     id: 'mouse-keyboard-gaming',
+    sources: [
+      { title: 'Mouse and keyboard', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mouse_and_keyboard' },
+    ],
     title: 'How Mouse and Keyboard Shaped PC Gaming',
     subtitle: 'The real-time strategy, the point-and-click adventure, and the PC first-person shooter all exist because of specific input device capabilities. Without the mouse, the 1990s PC game market would have been a console game market with worse graphics',
     category: 'technology',
@@ -275,6 +302,9 @@ module.exports = [
   },
   {
     id: 'pseudo-3d-techniques',
+    sources: [
+      { title: '2.5D', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/2.5D' },
+    ],
     title: 'The Art of Fake 3D',
     subtitle: 'Mode 7, Super Scaler, ray casting, and the other tricks that made 2D hardware look three-dimensional before polygon rendering arrived',
     category: 'technology',
@@ -307,15 +337,18 @@ module.exports = [
   },
   {
     id: 'arcade-decline',
+    sources: [
+      { title: 'Arcade video game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Arcade_video_game' },
+    ],
     title: 'Why Arcades Died in the West',
-    subtitle: 'The American arcade peaked in 1982 at $7 billion in annual revenue and was commercially irrelevant by 1998. What happened in between is a story about home hardware catching up, and about the specific American conditions that made arcades vulnerable when it did',
+    subtitle: 'The American arcade peaked in 1982 at $8 billion in annual revenue and was commercially irrelevant by 1998. What happened in between is a story about home hardware catching up, and about the specific American conditions that made arcades vulnerable when it did',
     category: 'culture',
     summary: 'Arcades didn\'t die everywhere simultaneously. Japan\'s game centres remain a significant industry. American arcades did not survive the home console improvement cycle. Understanding why requires understanding what arcades were actually selling beyond the games themselves.',
     readTime: '11 min read',
     sections: [
       {
         title: 'The peak and the crash',
-        html: `<p>American arcade revenue peaked at approximately $7 billion in 1982 — a figure that exceeded the combined box office of the American film industry in the same year. The revenue came from coin-operated machines that maintained a technology and visual capability gap over home consoles: an arcade Space Invaders or Pac-Man played on hardware purpose-built for that game, with a dedicated monitor, proprietary controls, and processing power concentrated entirely on one task. The Atari 2600 home version of a game was an approximation of the arcade experience, and players who had played the arcade original knew the difference. The gap between arcade and home was wide enough that players paid quarters to access the arcade version even if they owned the home version.</p>
+        html: `<p>American arcade revenue peaked at an estimated $8 billion in 1982 — more than the pop music industry and Hollywood films combined that year. The revenue came from coin-operated machines that maintained a technology and visual capability gap over home consoles: an arcade Space Invaders or Pac-Man played on hardware purpose-built for that game, with a dedicated monitor, proprietary controls, and processing power concentrated entirely on one task. The Atari 2600 home version of a game was an approximation of the arcade experience, and players who had played the arcade original knew the difference. The gap between arcade and home was wide enough that players paid quarters to access the arcade version even if they owned the home version.</p>
 <p>Arcade revenue also fell steeply after 1982, but arcades survived the 1983 home console crash because the product they sold — the specific hardware of the arcade cabinet — was genuinely superior to anything available at home. The crash depressed the home market without eliminating the arcade market's technological advantage. What eventually closed that advantage was the improvement of home console hardware through the late 1980s and particularly the early 1990s, as 16-bit home consoles (the SNES and Genesis) produced ports of arcade games that were genuinely comparable to the originals rather than clearly inferior approximations.</p>`,
       },
       {
@@ -337,6 +370,9 @@ module.exports = [
   },
   {
     id: 'speedrunning',
+    sources: [
+      { title: 'Speedrun', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Speedrun' },
+    ],
     title: 'The Speedrun',
     subtitle: 'How players found that completing games as fast as possible required deeper game knowledge than completing them at all — and how that discovery built a community that changed what we understand about the games we thought we knew',
     category: 'culture',
@@ -369,6 +405,9 @@ module.exports = [
   },
   {
     id: 'strategy-guide-industry',
+    sources: [
+      { title: 'Strategy guide', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Strategy_guide' },
+    ],
     title: 'The Strategy Guide',
     subtitle: 'How BradyGames, Prima, and Nintendo Power turned game knowledge into a publishing industry — and why the internet ended it in under a decade',
     category: 'culture',
@@ -396,6 +435,9 @@ module.exports = [
   },
   {
     id: 'stealth-game-design',
+    sources: [
+      { title: 'Stealth game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Stealth_game' },
+    ],
     title: 'The Grammar of Stealth',
     subtitle: 'How Thief, Metal Gear Solid, and Splinter Cell built game tension not from action but from information — and why "can they see me?" is one of design\'s most effective questions',
     category: 'design',
@@ -430,6 +472,9 @@ module.exports = [
   },
   {
     id: 'health-bar',
+    sources: [
+      { title: 'Health (game terminology)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Health_(game_terminology)' },
+    ],
     title: 'The Health Bar',
     subtitle: 'From arcade lives to HP pools to regenerating shields — how games decided what it costs to be hit, and what each decision reveals about design philosophy',
     category: 'design',
@@ -464,6 +509,9 @@ module.exports = [
   },
   {
     id: 'fighting-game-depth',
+    sources: [
+      { title: 'Fighting game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fighting_game' },
+    ],
     title: 'The Fighting Game\'s Hidden Language',
     subtitle: 'Frame data, execution barriers, and the 33-year debate about whether fighting games are too hard to learn — and who they should actually be designed for',
     category: 'design',
@@ -498,6 +546,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-name-origin',
+    sources: [
+      { title: 'Final Fantasy (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)' },
+    ],
     title: 'Why Final Fantasy Is Called Final Fantasy',
     subtitle: 'The famous story is that Square was going bankrupt and this was the last roll of the dice. Sakaguchi says that is not what happened',
     category: 'history',
@@ -528,6 +579,9 @@ module.exports = [
   },
   {
     id: 'ps1-texture-warping',
+    sources: [
+      { title: 'Texture mapping', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Texture_mapping' },
+    ],
     title: 'Why PlayStation Graphics Wobble',
     subtitle: 'The warping textures and the jittering polygons are two separate defects with two separate causes, and both are consequences of arithmetic the console could not afford',
     category: 'technology',
@@ -558,6 +612,9 @@ module.exports = [
   },
   {
     id: 'doom-modding-community',
+    sources: [
+      { title: 'Doom modding', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_modding' },
+    ],
     title: 'Doom and the Invention of the Mod',
     subtitle: 'id Software separated the game from the engine on purpose, and a thirty-year community formed in the gap',
     category: 'culture',

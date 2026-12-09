@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.js",
     "lastmod": "node scripts/update-lastmod.js",
-    "validate": "node scripts/validate-data.js"
+    "validate": "node scripts/validate-data.js",
+    "wikidata": "node scripts/sync-wikidata.js"
   },
   "dependencies": {
     "compression": "^1.8.1",

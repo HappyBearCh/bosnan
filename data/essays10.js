@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'lucasarts-adventure-games',
+    sources: [
+      { title: 'LucasArts', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/LucasArts' },
+    ],
     title: 'LucasArts and the Golden Age of the Adventure Game',
     subtitle: 'How a film company\'s game division invented a kinder, funnier, and more humane form of interactive fiction',
     category: 'History',
@@ -32,21 +35,16 @@ module.exports = [
     title: 'The Game Boy and How Nintendo Won the Handheld Wars',
     subtitle: 'Why the technically inferior portable with the dim green screen dominated every better-equipped competitor for a decade',
     category: 'History',
-    summary: 'The original Game Boy launched in 1989 with hardware that Sega\'s Game Gear and Atari\'s Lynx outclassed on every specification. It sold 118 million units anyway. The reasons explain more about the games industry than any spec sheet.',
+    summary: 'The original Game Boy launched in 1989 with hardware that Sega\'s Game Gear and Atari\'s Lynx outclassed on every specification. Together with the Game Boy Color, it sold about 118 million units anyway. The reasons explain more about the games industry than any spec sheet.',
     readTime: '8 min read',
     sections: [
-      {
-        title: 'Gunpei Yokoi\'s Deliberate Downgrade',
-        html: '<p>Gunpei Yokoi designed the Game Boy according to his philosophy of "lateral thinking with withered technology" — the principle that proven, cheap components assembled imaginatively outperformed cutting-edge hardware assembled conventionally. The Game Boy\'s Z80-derived 8-bit processor, four-colour passive LCD, and four AA batteries were not limitations Yokoi had failed to avoid. They were deliberate choices made in full knowledge of what competitors would bring to market.</p><p>The Game Boy ran for around thirty hours on four AA batteries. The Atari Lynx ran for four hours on six. The Sega Game Gear ran for four hours on six. Both competitors had colour backlit screens that were immediately superior to the Game Boy\'s grey-green display; both ran on more powerful hardware. In the store, every specification favoured the competitors. Outside the store — in a car, on a plane, in a classroom — battery life was the only specification that mattered, and the Game Boy\'s advantage was absolute.</p>',
-      },
-      {
-        title: 'Tetris and the Launch Strategy',
-        html: '<p>The Game Boy launched in Japan in April 1989 alongside Super Mario Land. The North American launch in July 1989 was bundled with Tetris — Henk Rogers had secured the handheld rights from the Soviet licensor Elorg on Nintendo\'s behalf in a negotiation that excluded Atari, which had believed itself to own those rights. Tetris was not merely a good game for the bundle; it was the optimal game. It required no instruction, rewarded any session length from two minutes to two hours, and had no analogue in the existing handheld software market.</p><p>The Tetris bundle gave the Game Boy a killer application that justified the purchase for adults who had never considered owning a game device — the commuter market, the waiting-room market, the "I\'m not a gamer" market. These buyers were invisible to competitors focused on the core gaming demographic. Nintendo\'s first million US Game Boys sold out within weeks. The Lynx and Game Gear launched with hardware advantages and no equivalent software justification, and neither recovered the deficit.</p>',
-      },
-      {
-        title: 'Pokémon and the Second Wind',
-        html: '<p>The Game Boy\'s commercial dominance was secure by 1991, but the system received its most significant software in 1996 with Pokémon Red and Green in Japan. Satoshi Tajiri\'s design was built around the Game Boy\'s hardware constraint that had seemed most limiting: the Link Cable. Collecting all 151 Pokémon required trading with another player; some species were exclusive to Red, others to Blue. The game was unsatisfiable alone.</p><p>This design produced the first genuinely viral game phenomenon of the handheld era. Pokémon\'s social mechanics — trading, battling, the schoolyard economy of rare species — spread through peer groups at a velocity no prior handheld game had achieved. It sold 31 million copies across its initial releases and extended the Game Boy\'s commercial life by several years. By the time the Game Boy Color (1998) and Game Boy Advance (2001) arrived, the platform had established a software library and brand loyalty that no subsequent competitor has displaced.</p>',
-      },
+      { title: 'Gunpei Yokoi\'s Deliberate Downgrade', html: '<p>Gunpei Yokoi designed the Game Boy according to his philosophy of "lateral thinking with withered technology" — the principle that proven, cheap components assembled imaginatively outperformed cutting-edge hardware assembled conventionally. The Game Boy\'s Z80-derived 8-bit processor, four-colour passive LCD, and four AA batteries were not limitations Yokoi had failed to avoid. They were deliberate choices made in full knowledge of what competitors would bring to market.</p><p>The Game Boy ran for around thirty hours on four AA batteries. The Atari Lynx ran for four hours on six. The Sega Game Gear ran for four hours on six. Both competitors had colour backlit screens that were immediately superior to the Game Boy\'s grey-green display; both ran on more powerful hardware. In the store, every specification favoured the competitors. Outside the store — in a car, on a plane, in a classroom — battery life was the only specification that mattered, and the Game Boy\'s advantage was absolute.</p>' },
+      { title: 'Tetris and the Launch Strategy', html: '<p>The Game Boy launched in Japan in April 1989 alongside Super Mario Land. The North American launch in July 1989 was bundled with Tetris — Henk Rogers had secured the handheld rights from the Soviet licensor Elorg on Nintendo\'s behalf in a negotiation that excluded Atari, which had believed itself to own those rights. Tetris was not merely a good game for the bundle; it was the optimal game. It required no instruction, rewarded any session length from two minutes to two hours, and had no analogue in the existing handheld software market.</p><p>The Tetris bundle gave the Game Boy a killer application that justified the purchase for adults who had never considered owning a game device — the commuter market, the waiting-room market, the "I\'m not a gamer" market. These buyers were invisible to competitors focused on the core gaming demographic. The Lynx and Game Gear launched with hardware advantages and no equivalent software justification, and neither recovered the deficit.</p>' },
+      { title: 'Pokémon and the Second Wind', html: '<p>The Game Boy\'s commercial dominance was secure by 1991, but the system received its most significant software in 1996 with Pokémon Red and Green in Japan. Satoshi Tajiri\'s design was built around the Game Boy\'s hardware constraint that had seemed most limiting: the Link Cable. Collecting all 151 Pokémon required trading with another player; some species were exclusive to Red, others to Blue. The game was unsatisfiable alone.</p><p>This design produced the first genuinely viral game phenomenon of the handheld era. Pokémon\'s social mechanics — trading, battling, the schoolyard economy of rare species — spread through peer groups at a velocity no prior handheld game had achieved. It sold 31 million copies across its initial releases and extended the Game Boy\'s commercial life by several years. By the time the Game Boy Color (1998) and Game Boy Advance (2001) arrived, the platform had established a software library and brand loyalty that no subsequent competitor has displaced.</p>' },
+    ],
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+      { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
     ],
   },
   {
@@ -54,25 +52,22 @@ module.exports = [
     title: 'The Making of Final Fantasy VII',
     subtitle: 'How Squaresoft moved a series from Nintendo to PlayStation and produced the JRPG that changed everything',
     category: 'History',
-    summary: 'Final Fantasy VII (1997) was the product of a production crisis, a platform switch, a 200-person development team, and a decision to use pre-rendered backgrounds that made the world feel larger than any 3D game had managed. It sold 13 million copies and defined a generation\'s experience of the RPG.',
+    summary: 'Final Fantasy VII (1997) was the product of a production crisis, a platform switch, a development team of 100 to 150 people, and a decision to use pre-rendered backgrounds that made the world feel larger than any 3D game had managed. It had sold over 11 million copies by 2015 and defined a generation\'s experience of the RPG.',
     readTime: '9 min read',
     sections: [
-      {
-        title: 'The Nintendo 64 Decision',
-        html: '<p>Final Fantasy VI (1994) was the Super Nintendo\'s most ambitious RPG — a 14-character ensemble story told across a world that ended and rebuilt itself. Hironobu Sakaguchi had planned Final Fantasy VII for the Nintendo 64. Pre-production began with that platform in mind, and in 1995 Square showed a SIGGRAPH tech demo — a 3D battle scene with Final Fantasy VI\'s characters — running on Silicon Graphics hardware of the kind used for N64 development.</p><p>The Nintendo 64\'s cartridge format killed the plan. Final Fantasy VII\'s pre-rendered environments and full-motion video sequences required storage that cartridges could not provide at any reasonable cost. Square calculated that the game would need three or four CD-ROM discs; the equivalent cartridge capacity was not financially viable. Square moved to PlayStation, shocking Nintendo and providing Sony\'s most prestigious third-party title at the critical moment when PlayStation was establishing its position against Nintendo 64.</p>',
-      },
-      {
-        title: 'Pre-rendered Backgrounds and the Illusion of Scale',
-        html: '<p>The production solution that defined Final Fantasy VII\'s visual identity was the pre-rendered background. 3D characters — rendered in real-time as blocky polygonal figures — moved across static backgrounds that had been rendered at much higher fidelity and stored as video frames. Midgar\'s industrial skyways, the Cosmo Canyon fire-lit canyon, the Temple of the Ancients\' recursive stone corridors — these environments had a visual richness that no PlayStation game\'s real-time renderer could match, because they were not generated in real-time.</p><p>Players adapted to the uncanny collision of high-detail environments with low-polygon characters, filling in the gap with imagination the pre-rendered world invited. The backgrounds were exceptional pieces of art — Kazuyuki Hashimoto\'s environment team rendered each scene with cinematographic attention to depth, lighting, and composition that remains impressive. What the game sacrificed in spatial coherence it recovered in visual ambition.</p>',
-      },
-      {
-        title: 'Aerith and the Question of Permanent Loss',
-        html: '<p>The death of Aerith Gainsborough in disc one was the moment when a generation of players understood that games could deliver the emotional weight of serious literature. Aerith was one of the first characters to join the party; her interactions with Cloud formed the emotional core of the game\'s first third; her murder by Sephiroth — swift, unannounced, unreversible — arrived without the structural warning that narrative convention would have supplied. Players had levelled her, equipped her, formed attachments through forty hours of play. The game deleted her without ceremony.</p><p>Death in JRPGs was conventionally reversible — a Phoenix Down would restore any fallen party member. Aerith was immune to revival items after her death, a technical enforcement of a narrative decision. Players who had saved Phoenix Downs for exactly this contingency discovered that the rules had changed. The sequence produced the first widely discussed instance of players reporting genuine grief in response to a game event — a phenomenon that established JRPG storytelling as a subject for cultural discussion rather than subcultural enthusiasm.</p>',
-      },
+      { title: 'The Nintendo 64 Decision', html: '<p>Final Fantasy VI (1994) was the Super Nintendo\'s most ambitious RPG — a 14-character ensemble story told across a world that ended and rebuilt itself. Hironobu Sakaguchi had planned Final Fantasy VII for the Nintendo 64. Pre-production began with that platform in mind, and a highly successful tech demo based on Final Fantasy VI, made with the new Softimage 3D software, helped push the team towards 3D. Tests were even made for a Nintendo 64 version that would have used the planned 64DD disk drive, though no 64DD development kits existed yet and an early test, in which the 2,000 polygons of a Behemoth monster strained the hardware, ran at a low frame rate. Running the game properly would have needed an estimated thirty 64DD disks.</p><p>The Nintendo 64\'s cartridge format killed the plan. Final Fantasy VII\'s pre-rendered environments and full-motion video sequences required storage that cartridges could not provide at any reasonable cost. The escalating price of cartridge games was also limiting Square\'s audience; the finished game shipped on three CD-ROM discs. Square moved to PlayStation, shocking Nintendo and providing Sony\'s most prestigious third-party title at the critical moment when PlayStation was establishing its position against Nintendo 64.</p>' },
+      { title: 'Pre-rendered Backgrounds and the Illusion of Scale', html: '<p>The production solution that defined Final Fantasy VII\'s visual identity was the pre-rendered background. 3D characters — rendered in real-time as blocky polygonal figures — moved across static backgrounds that had been rendered at much higher fidelity and stored as video frames. Midgar\'s industrial skyways, the Cosmo Canyon fire-lit canyon, the Temple of the Ancients\' recursive stone corridors — these environments had a visual richness that no PlayStation game\'s real-time renderer could match, because they were not generated in real-time.</p><p>Players adapted to the uncanny collision of high-detail environments with low-polygon characters, filling in the gap with imagination the pre-rendered world invited. The backgrounds were exceptional pieces of art — Under art director Yusuke Naora, with Kazuyuki Hashimoto as general supervisor of the 3D presentation and Square\'s new Los Angeles office working mainly on city backgrounds, the team rendered each scene with cinematographic attention to depth, lighting, and composition that remains impressive. What the game sacrificed in spatial coherence it recovered in visual ambition.</p>' },
+      { title: 'Aerith and the Question of Permanent Loss', html: '<p>The death of Aerith Gainsborough in disc one was the moment when a generation of players understood that games could deliver the emotional weight of serious literature. Aerith was one of the first characters to join the party; her interactions with Cloud formed the emotional core of the game\'s first third; her murder by Sephiroth — swift, unannounced, unreversible — arrived without the structural warning that narrative convention would have supplied. Players had levelled her, equipped her, formed attachments through forty hours of play. The game deleted her without ceremony.</p><p>Death in JRPGs was conventionally reversible — a Phoenix Down would restore any fallen party member. Aerith was immune to revival items after her death, a technical enforcement of a narrative decision. Players who had saved Phoenix Downs for exactly this contingency discovered that the rules had changed. The sequence produced the first widely discussed instance of players reporting genuine grief in response to a game event — a phenomenon that established JRPG storytelling as a subject for cultural discussion rather than subcultural enthusiasm.</p>' },
+    ],
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
     ],
   },
   {
     id: 'metroidvania-template',
+    sources: [
+      { title: 'Metroidvania', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metroidvania' },
+    ],
     title: 'The Metroidvania Template',
     subtitle: 'How two games from different companies defined a genre by sharing the same insight about exploration and ability-gating',
     category: 'Design',
@@ -95,28 +90,25 @@ module.exports = [
   },
   {
     id: 'cheat-codes-culture',
+    sources: [
+      { title: 'Cheating in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cheating_in_video_games' },
+    ],
     title: 'The Cheat Code Era',
     subtitle: 'How a debugging tool became a gaming ritual, a magazine commodity, and a cultural institution',
     category: 'Culture',
     summary: 'The Konami Code appeared in 1986 and became the most famous sequence in gaming. The culture of cheat codes — their discovery, publication, and social use — tells a specific story about how players related to games before the internet reorganised that relationship.',
     readTime: '7 min read',
     sections: [
-      {
-        title: 'The Konami Code and Its Origins',
-        html: '<p>Kazuhisa Hashimoto inserted the code — Up, Up, Down, Down, Left, Right, Left, Right, B, A — into Gradius (1986) for the Famicom during quality assurance testing. The game was extremely difficult; testing it without assistance was impractical. The code granted players a full set of power-ups from the start. Hashimoto forgot to remove it before the game shipped. The code\'s canonical status came from its inclusion in Contra (1988), where it granted thirty lives — a benefit significant enough that players who discovered it shared it with every acquaintance who owned the game. The sequence spread through playgrounds, gaming magazines, and word of mouth faster than any subsequent cheat code, achieving a cultural ubiquity that no game mechanic of its era matched.</p><p>The code\'s persistence in subsequent Konami games — and eventually in games from every publisher, as a reference or tribute — transformed it from a debugging shortcut into a cultural symbol. It appears in Castlevania: Harmony of Dissonance (2002), BioShock Infinite (2013), Fortnite, and hundreds of other games from non-Konami developers as a token of membership in the shared culture of gaming.</p>',
-      },
-      {
-        title: 'Game Magazines as Cheat Brokers',
-        html: '<p>Before the internet, printed gaming magazines were the primary distribution channel for cheat codes, and the codes were a significant part of why players subscribed. Nintendo Power, GamePro, Electronic Gaming Monthly, and their equivalents in Europe and Japan maintained multi-page code sections in each issue — tables of game titles, platform icons, and sequences of button presses or passwords organised for rapid consultation. The most valuable single pages in any gaming household\'s magazine collection were those containing codes for games currently in the rotation.</p><p>The discovery of codes — before magazines had printed them — was a secondary economy of gaming culture. Players who found codes through experimentation could trade the knowledge socially; knowing a code that classmates did not gave its holder a specific kind of status. Nintendo\'s Game Counselor hotline — later a pay-per-minute 1-900 number in the United States — employed operators who provided codes and solutions — a telephone service for game assistance that generated significant revenue from players whose need for a specific code outweighed the cost of the call.</p>',
-      },
-      {
-        title: 'The Internet and the Code\'s Decline',
-        html: '<p>GameFAQs launched in 1995 and aggregated cheat codes, FAQs, and walkthrough documents submitted by players — making the magazine\'s code sections redundant within a few years. A code that would once have justified a month\'s subscription and a phone call could be found in under a minute; the scarcity that had given codes their social value evaporated. Cheat codes as a cultural practice survived into the sixth console generation but the internet had dissolved the conditions — controlled information, social gatekeeping, magazine dependencies — that had made them culturally significant.</p><p>Modern games rarely contain cheat codes. Online connectivity has made them technically impractical in multiplayer contexts; achievement systems have made them commercially undesirable, since codes would allow players to unlock achievements without the effort the systems are designed to reward. What replaced them — walkthrough videos, community wikis, official companion apps — serve the same functional purpose without the social rituals that the code-sharing era had organised around scarce information.</p>',
-      },
+      { title: 'The Konami Code and Its Origins', html: '<p>Kazuhisa Hashimoto inserted the code — Up, Up, Down, Down, Left, Right, Left, Right, B, A — into Gradius (1986) for the Famicom during quality assurance testing. The game was extremely difficult; testing it without assistance was impractical. The code granted players a full set of power-ups from the start. It was meant to be removed before release, but was only noticed as the game went to mass production, and the team left it in rather than risk new bugs. The code\'s canonical status came from its inclusion in Contra (1988), where it granted thirty lives — a benefit significant enough that players who discovered it shared it with every acquaintance who owned the game. The sequence spread through playgrounds, gaming magazines, and word of mouth faster than any subsequent cheat code, achieving a cultural ubiquity that no game mechanic of its era matched.</p><p>The code\'s persistence in subsequent Konami games — and eventually in games from every publisher, as a reference or tribute — transformed it from a debugging shortcut into a cultural symbol. It has since been reused in many of Konami\'s own games and in countless others from different developers, as a token of membership in the shared culture of gaming.</p>' },
+      { title: 'Game Magazines as Cheat Brokers', html: '<p>Before the internet, printed gaming magazines were the primary distribution channel for cheat codes, and the codes were a significant part of why players subscribed. Nintendo Power, GamePro, Electronic Gaming Monthly, and their equivalents in Europe and Japan maintained multi-page code sections in each issue — tables of game titles, platform icons, and sequences of button presses or passwords organised for rapid consultation. The most valuable single pages in any gaming household\'s magazine collection were those containing codes for games currently in the rotation.</p><p>The discovery of codes — before magazines had printed them — was a secondary economy of gaming culture. Players who found codes through experimentation could trade the knowledge socially; knowing a code that classmates did not gave its holder a specific kind of status. Nintendo\'s Game Counselor hotline — later a pay-per-minute 1-900 number in the United States — employed operators who provided codes and solutions — a telephone service for game assistance that generated significant revenue from players whose need for a specific code outweighed the cost of the call.</p>' },
+      { title: 'The Internet and the Code\'s Decline', html: '<p>GameFAQs launched in 1995 and aggregated cheat codes, FAQs, and walkthrough documents submitted by players — making the magazine\'s code sections redundant within a few years. A code that would once have justified a month\'s subscription and a phone call could be found in under a minute; the scarcity that had given codes their social value evaporated. Cheat codes as a cultural practice survived into the sixth console generation but the internet had dissolved the conditions — controlled information, social gatekeeping, magazine dependencies — that had made them culturally significant.</p><p>Modern games rarely contain cheat codes. Online connectivity has made them technically impractical in multiplayer contexts; achievement systems have made them commercially undesirable, since codes would allow players to unlock achievements without the effort the systems are designed to reward. What replaced them — walkthrough videos, community wikis, official companion apps — serve the same functional purpose without the social rituals that the code-sharing era had organised around scarce information.</p>' },
     ],
   },
   {
     id: 'speedrunning-as-art',
+    sources: [
+      { title: 'Speedrun', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Speedrun' },
+    ],
     title: 'Speedrunning as Art',
     subtitle: 'How the practice of completing games as fast as possible became a discipline with its own aesthetics, ethics, and community',
     category: 'Culture',
@@ -139,6 +131,9 @@ module.exports = [
   },
   {
     id: 'sound-chip-history',
+    sources: [
+      { title: 'Video game music', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_music' },
+    ],
     title: 'The Golden Age of Sound Chips',
     subtitle: 'SID, YM2612, APU, SPC700 — the hardware that gave the 8-bit and 16-bit eras their sound',
     category: 'Technology',
@@ -161,6 +156,9 @@ module.exports = [
   },
   {
     id: 'mode7-illusion-of-3d',
+    sources: [
+      { title: 'Mode 7', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mode_7' },
+    ],
     title: 'Mode 7 and the Illusion of 3D',
     subtitle: 'How the Super Nintendo\'s background rotation hardware produced the console generation\'s most iconic visual trick',
     category: 'Technology',
@@ -185,22 +183,20 @@ module.exports = [
     summary: 'The CD-ROM\'s adoption as a game medium in the early 1990s — by PC gaming first, then by Sega CD, 3DO, PlayStation, and Saturn — dissolved the storage constraint that had defined game design since the medium\'s beginning.',
     readTime: '8 min read',
     sections: [
-      {
-        title: 'Storage as Design Constraint',
-        html: '<p>Every creative decision in a cartridge-based game was made in the shadow of storage. A Famicom cartridge typically held 256KB to 512KB of data, with bank-switching extending this to several megabytes in later titles. Every byte was contested: a longer piece of music displaced a background tile set; additional enemy types reduced space available for narrative text. Developers who worked in this environment developed extraordinary compression expertise, but they were compressing a fixed physical budget that could not be expanded regardless of creative ambition.</p><p>A CD-ROM held 650MB — a storage increase of three to four orders of magnitude over the cartridges it displaced. When storage ceased to be the primary constraint on game design, the constraints that had shaped the medium\'s first decade became optional rather than mandatory. Games could include spoken dialogue for every character, recorded orchestral soundtracks, hours of full-motion video, multiple alternate endings. The designers who had spent careers achieving maximum expressiveness within minimum bytes found themselves with a material that, by prior standards, was essentially unlimited.</p>',
-      },
-      {
-        title: 'The FMV Experiment',
-        html: '<p>Full-motion video — digitised recordings of live actors, played back from the disc — was the CD-ROM feature that the early 1990s games industry pursued most aggressively and deployed most unsuccessfully. The 3DO, Sega CD, and early PC CD-ROM games filled their discs with compressed video at small resolutions and low frame rates; the games built around this video — Night Trap (1992), Sewer Shark (1992), Ground Zero Texas (1993) — were interactive films in which gameplay consisted of correctly timing button presses to branch video sequences. They were expensive to produce and weak as games, since the fundamental activity — watching video and occasionally pressing a button — offered neither the challenge of a game nor the narrative coherence of a film.</p><p>The FMV genre collapsed by the mid-1990s as CD-ROM\'s novelty value declined. The lesson absorbed by the industry — that storage volume does not substitute for design quality — took until the PlayStation 2 era to fully penetrate a production culture that had chased gigabytes as though they were intrinsically valuable.</p>',
-      },
-      {
-        title: 'What CD-ROM Actually Enabled',
-        html: '<p>The CD-ROM\'s genuine contribution was not FMV but music and audio fidelity. A cartridge game\'s soundtrack was generated by the console\'s sound chip from data small enough to fit alongside game logic; a CD game could stream a recorded orchestral performance directly from the disc while gameplay data remained in RAM. Wipeout\'s (1995) licensed club tracks, the CD-audio soundtracks of Sega CD and PC games, the voice acting in Wing Commander III (1994) — these required CD storage not for video but for audio data that chip synthesis could not reproduce.</p><p>The second genuine contribution was game length and narrative complexity. Cartridge RPGs were constrained in the amount of text the storage budget permitted. CD-ROM RPGs could include text in quantities that would have required multiple cartridges; Xenogears (1998) ran so long that its second disc consisted almost entirely of narrated exposition — a structural problem, but one that required a disc\'s worth of storage to produce. The JRPG\'s expansion into multi-disc epic storytelling was a direct consequence of optical media\'s arrival.</p>',
-      },
+      { title: 'Storage as Design Constraint', html: '<p>Every creative decision in a cartridge-based game was made in the shadow of storage. Early Famicom cartridges held only tens of kilobytes, and even with bank-switching mappers most later titles stayed well under a megabyte. Every byte was contested: a longer piece of music displaced a background tile set; additional enemy types reduced space available for narrative text. Developers who worked in this environment developed extraordinary compression expertise, but they were compressing a fixed physical budget that could not be expanded regardless of creative ambition.</p><p>A CD-ROM held 650MB — a storage increase of three to four orders of magnitude over the cartridges it displaced. When storage ceased to be the primary constraint on game design, the constraints that had shaped the medium\'s first decade became optional rather than mandatory. Games could include spoken dialogue for every character, recorded orchestral soundtracks, hours of full-motion video, multiple alternate endings. The designers who had spent careers achieving maximum expressiveness within minimum bytes found themselves with a material that, by prior standards, was essentially unlimited.</p>' },
+      { title: 'The FMV Experiment', html: '<p>Full-motion video — digitised recordings of live actors, played back from the disc — was the CD-ROM feature that the early 1990s games industry pursued most aggressively and deployed most unsuccessfully. The 3DO, Sega CD, and early PC CD-ROM games filled their discs with compressed video at small resolutions and low frame rates; the games built around this video — Night Trap (1992), Sewer Shark (1992), Ground Zero Texas (1993) — were interactive films in which gameplay consisted of correctly timing button presses to branch video sequences. They were expensive to produce and weak as games, since the fundamental activity — watching video and occasionally pressing a button — offered neither the challenge of a game nor the narrative coherence of a film.</p><p>The FMV genre collapsed by the mid-1990s as CD-ROM\'s novelty value declined. The lesson absorbed by the industry — that storage volume does not substitute for design quality — took until the PlayStation 2 era to fully penetrate a production culture that had chased gigabytes as though they were intrinsically valuable.</p>' },
+      { title: 'What CD-ROM Actually Enabled', html: '<p>The CD-ROM\'s genuine contribution was not FMV but music and audio fidelity. A cartridge game\'s soundtrack was generated by the console\'s sound chip from data small enough to fit alongside game logic; a CD game could stream a recorded orchestral performance directly from the disc while gameplay data remained in RAM. Wipeout\'s (1995) licensed club tracks, the CD-audio soundtracks of Sega CD and PC games, the voice acting in Wing Commander III (1994) — these required CD storage not for video but for audio data that chip synthesis could not reproduce.</p><p>The second genuine contribution was game length and narrative complexity. Cartridge RPGs were constrained in the amount of text the storage budget permitted. CD-ROM RPGs could include text in quantities that would have required multiple cartridges; Xenogears (1998) ran so long that its second disc consisted almost entirely of narrated exposition — a structural problem, but one that required a disc\'s worth of storage to produce. The JRPG\'s expansion into multi-disc epic storytelling was a direct consequence of optical media\'s arrival.</p>' },
+    ],
+    sources: [
+      { title: 'CD-ROM', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/CD-ROM' },
+      { title: 'Full-motion video', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Full-motion_video' },
     ],
   },
   {
     id: 'warren-spector-immersive-sim',
+    sources: [
+      { title: 'Immersive sim', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Immersive_sim' },
+    ],
     title: 'Warren Spector and the Immersive Sim',
     subtitle: 'How the designer of System Shock and Deus Ex defined a genre built on player agency over scripted spectacle',
     category: 'Profile',
@@ -219,6 +215,9 @@ module.exports = [
   },
   {
     id: 'demo-scene-culture',
+    sources: [
+      { title: 'Demoscene', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Demoscene' },
+    ],
     title: 'The Demo Scene',
     subtitle: 'The programmers who pushed hardware past its limits not to sell games, but to prove it could be done',
     category: 'Culture',
@@ -237,6 +236,9 @@ module.exports = [
   },
   {
     id: 'save-systems-death-design',
+    sources: [
+      { title: 'Saved game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Saved_game' },
+    ],
     title: 'Save Systems and the Design of Death',
     subtitle: 'How the choice of when and how players can save their progress shapes the emotional register of every game that uses it',
     category: 'Design',
@@ -262,17 +264,15 @@ module.exports = [
     title: 'The Commodore 64 and the Bedroom Coder',
     subtitle: 'How the world\'s best-selling home computer of the early 1980s created a generation of self-taught programmers',
     category: 'History',
-    summary: 'The Commodore 64 sold 17 million units between 1982 and 1994. Its open architecture, comprehensive manual, and the economics of home software distribution created conditions where teenagers across Europe and North America taught themselves to program by making games.',
+    summary: 'The Commodore 64, listed by Guinness as the best-selling desktop computer model of all time, sold an estimated 12.5 to 17 million units. Its open architecture, comprehensive manual, and the economics of home software distribution created conditions where teenagers across Europe and North America taught themselves to program by making games.',
     readTime: '8 min read',
     sections: [
-      {
-        title: 'The Machine and Its Manual',
-        html: '<p>Jack Tramiel\'s Commodore designed the 64 to a price point — $595 at launch, dropping rapidly — and shipped it with a BASIC interpreter and a comprehensive programmers\' reference guide that documented the machine\'s hardware at the register level. The guide described the SID chip\'s registers, the VIC-II video processor\'s sprite and character mode functions, and the 6510 CPU\'s memory map in sufficient detail that a motivated owner could understand how the hardware worked without additional resources. This documentation was not intentionally educational — it was a technical reference — but it functioned as a self-teaching resource for the teenagers who read it.</p><p>The path from BASIC to assembly was well-documented in books and magazines; Simon\'s BASIC, an extended BASIC interpreter available as a cartridge, smoothed the learning curve. Players who wanted to make games like the ones they played discovered that the knowledge was accessible, the tools were available, and the hardware invited experimentation in ways that consoles of the same era did not.</p>',
-      },
-      {
-        title: 'The Software Distribution Economy',
-        html: '<p>The Commodore 64 software market had an unusual structure: a commercial tier of professionally developed games sold at retail alongside a grey market of copied software distributed through playground exchanges. This copying culture had a secondary effect on game development: it made the barrier to distribution nearly zero. A teenager who wrote a game on their C64 could copy it to a cassette tape and distribute it to friends; if the game was good enough, it would propagate through the copying network and reach players across the country without the developer doing anything except producing it.</p><p>This informal distribution system produced the first wave of British games developers who became commercially significant in the late 1980s: Julian Gollop, who wrote the first Rebelstar games as a teenager before creating the original X-COM series; Jeff Minter, whose Llamasoft games were distributed by mail order; the teenage teams behind early Codemasters titles. The Commodore 64 created a development culture where entry was determined by competence and willingness to learn rather than by access to professional tools or commercial backing — conditions that produced an unusually large number of self-taught developers in a short period.</p>',
-      },
+      { title: 'The Machine and Its Manual', html: '<p>Jack Tramiel\'s Commodore designed the 64 to a price point — $595 at launch, dropping rapidly — and shipped it with a BASIC interpreter, while Commodore\'s Programmer\'s Reference Guide documented the machine\'s hardware at the register level. The guide described the SID chip\'s registers, the VIC-II video processor\'s sprite and character mode functions, and the 6510 CPU\'s memory map in sufficient detail that a motivated owner could understand how the hardware worked without additional resources. This documentation was not intentionally educational — it was a technical reference — but it functioned as a self-teaching resource for the teenagers who read it.</p><p>The path from BASIC to assembly was well-documented in books and magazines; Simon\'s BASIC, an extended BASIC interpreter available as a cartridge, smoothed the learning curve. Players who wanted to make games like the ones they played discovered that the knowledge was accessible, the tools were available, and the hardware invited experimentation in ways that consoles of the same era did not.</p>' },
+      { title: 'The Software Distribution Economy', html: '<p>The Commodore 64 software market had an unusual structure: a commercial tier of professionally developed games sold at retail alongside a grey market of copied software distributed through playground exchanges. This copying culture had a secondary effect on game development: it made the barrier to distribution nearly zero. A teenager who wrote a game on their C64 could copy it to a cassette tape and distribute it to friends; if the game was good enough, it would propagate through the copying network and reach players across the country without the developer doing anything except producing it.</p><p>This informal distribution system produced the first wave of British games developers who became commercially significant in the late 1980s: Julian Gollop, who wrote his early games, including the Rebelstar series, on the ZX Spectrum before creating X-COM; Jeff Minter, whose Llamasoft games were distributed by mail order; the teenage teams behind early Codemasters titles. The Commodore 64 created a development culture where entry was determined by competence and willingness to learn rather than by access to professional tools or commercial backing — conditions that produced an unusually large number of self-taught developers in a short period.</p>' },
+    ],
+    sources: [
+      { title: 'Commodore 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Commodore_64' },
+      { title: 'Julian Gollop', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Julian_Gollop' },
     ],
   },
   {
@@ -283,18 +283,20 @@ module.exports = [
     summary: 'The PlayStation launched in Japan in December 1994. Within two years it had displaced Nintendo as the dominant console platform. The story of how this happened is as much about business relationships, pricing decisions, and third-party strategy as about hardware.',
     readTime: '8 min read',
     sections: [
-      {
-        title: 'The SNES CD-ROM Fallout',
-        html: '<p>Sony and Nintendo announced a partnership in 1988 to develop a CD-ROM add-on for the Super Famicom. Ken Kutaragi, a Sony engineer who had worked on the SNES\'s SPC700 sound chip, drove the project internally. The partnership collapsed in 1991: Sony announced a standalone CD-ROM console at CES in June 1991; Nintendo announced the following day that it had signed with Philips instead. Sony was left with a near-complete game console technology and no commercial use for it.</p><p>Kutaragi persuaded Sony\'s executive board to develop the console as a product rather than abandon the investment. The Sony Computer Entertainment division was formed, and the PlayStation was designed around the polygon-processing capability that the fifth generation would demand — a custom 32-bit RISC processor paired with a GPU capable of processing 360,000 polygons per second.</p>',
-      },
-      {
-        title: 'The Third-Party Strategy',
-        html: '<p>PlayStation\'s commercial success was built on third-party software relationships that Sony cultivated with specific awareness of Nintendo\'s vulnerabilities. Nintendo\'s licensing terms required developers to purchase cartridges from Nintendo at fixed prices and accept quality review processes that delayed releases; Sony\'s CD-ROM manufacturing was cheaper, and Sony\'s licensing terms were more developer-friendly. Square, Enix, Capcom, Konami, and Namco moved their primary development to PlayStation during the 1995–1997 period, often exclusively.</p><p>The most significant defection was Square\'s. Final Fantasy VII (1997), announced for PlayStation after a period of N64 development, was the most anticipated Japanese RPG of the decade. Squaresoft and Nintendo had a relationship stretching from Final Fantasy (1987) through Final Fantasy VI (1994) — six major releases over seven years. Final Fantasy VII\'s PlayStation release confirmed PlayStation\'s position as the platform of record for Japanese RPG development. The third-party strategy had achieved its intended result: the software relationships that had sustained Nintendo\'s dominance had shifted to Sony\'s platform.</p>',
-      },
+      { title: 'The SNES CD-ROM Fallout', html: '<p>Sony and Nintendo announced a partnership in 1988 to develop a CD-ROM add-on for the Super Famicom. Ken Kutaragi, a Sony engineer who had worked on the SNES\'s SPC700 sound chip, drove the project internally. The partnership collapsed in 1991: Hiroshi Yamauchi had come to see the original 1988 contract as handing Sony control of every game written for the SNES CD-ROM format, and sent Minoru Arakawa and Howard Lincoln to Amsterdam to agree a more favourable deal with Philips; the "Play Station" was to be announced at the 1991 Consumer Electronics Show, and Nintendo announced its Philips deal instead. Sony was left with a near-complete game console technology and no commercial use for it.</p><p>Kutaragi persuaded Sony\'s executive board to develop the console as a product rather than abandon the investment. The Sony Computer Entertainment division was formed, and the PlayStation was designed around the polygon-processing capability that the fifth generation would demand — a custom 32-bit RISC processor paired with a geometry engine rated at 360,000 flat-shaded polygons per second.</p>' },
+      { title: 'The Third-Party Strategy', html: '<p>PlayStation\'s commercial success was built on third-party software relationships that Sony cultivated with specific awareness of Nintendo\'s vulnerabilities. Nintendo\'s licensing terms required developers to purchase cartridges from Nintendo at fixed prices and accept quality review processes that delayed releases; Sony\'s CD-ROM manufacturing was cheaper, and Sony\'s licensing terms were more developer-friendly. Square, Enix, Capcom, Konami, and Namco moved their primary development to PlayStation during the 1995–1997 period, often exclusively.</p><p>The most significant defection was Square\'s. Final Fantasy VII (1997), announced for PlayStation after a period of N64 development, was the most anticipated Japanese RPG of the decade. Squaresoft and Nintendo had a relationship stretching from Final Fantasy (1987) through Final Fantasy VI (1994) — six major releases over seven years. Final Fantasy VII\'s PlayStation release confirmed PlayStation\'s position as the platform of record for Japanese RPG development. The third-party strategy had achieved its intended result: the software relationships that had sustained Nintendo\'s dominance had shifted to Sony\'s platform.</p>' },
+    ],
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+      { title: 'Ken Kutaragi', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ken_Kutaragi' },
+      { title: 'PlayStation technical specifications', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_technical_specifications' },
     ],
   },
   {
     id: 'roguelike-randomness-design',
+    sources: [
+      { title: 'Roguelike', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Roguelike' },
+    ],
     title: 'The Roguelike and the Design of Randomness',
     subtitle: 'How a 1980 mainframe game established that procedural generation and permanent death could produce more compelling experiences than handcrafted levels',
     category: 'Design',
@@ -313,6 +315,9 @@ module.exports = [
   },
   {
     id: 'gaming-magazines-print-era',
+    sources: [
+      { title: 'Video game journalism', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_journalism' },
+    ],
     title: 'Gaming Magazines and the End of Print',
     subtitle: 'Nintendo Power, Edge, and the printed intermediaries who shaped how an industry understood itself before the internet',
     category: 'Culture',
@@ -331,6 +336,9 @@ module.exports = [
   },
   {
     id: 'inventory-design-limited-space',
+    sources: [
+      { title: 'Glossary of video game terms', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Glossary_of_video_game_terms' },
+    ],
     title: 'Inventory Design and the Art of Limited Space',
     subtitle: 'From the Adventure text parser to Resident Evil\'s grid to Diablo — why managing what you carry is a game in itself',
     category: 'Design',
@@ -355,18 +363,18 @@ module.exports = [
     summary: 'The PC Engine (TurboGrafx-16 in North America) launched in 1987 with hardware that outperformed both the NES and Mega Drive in specific respects. It dominated Japan\'s market alongside the Famicom until the Super Famicom arrived. Its North American story was a commercial failure.',
     readTime: '7 min read',
     sections: [
-      {
-        title: 'The Hardware',
-        html: '<p>NEC and Hudson Soft designed the PC Engine around a compromise: an 8-bit 6502-derived CPU paired with a 16-bit graphics processor and a 512-colour palette. The architecture gave the machine its North American marketing name — TurboGrafx-16, implying 16-bit capability — while concealing the 8-bit CPU. The graphics hardware was the machine\'s genuine strength: the HuC6270 VDP supported 64 simultaneous sprites, producing arcade ports of exceptional quality for 1987 hardware.</p><p>The CD-ROM² add-on, released in 1988, was the first console CD-ROM peripheral, predating the Sega CD by three years. The combination of compact hardware and CD-ROM capability made the PC Engine the most technically sophisticated console available in Japan from 1988 to 1990, with a software library that included Castlevania: Rondo of Blood (1993) — a PC Engine CD exclusive considered the finest Castlevania game by the community for over a decade.</p>',
-      },
-      {
-        title: 'North America and the NEC Failure',
-        html: '<p>NEC launched the TurboGrafx-16 in North America in August 1989 with hardware technically superior to the NES. The launch was commercially unsuccessful for reasons that were not primarily technical: NEC had no experience in the North American consumer electronics market; its retail relationships were weak; the marketing budget was insufficient to challenge Nintendo\'s established presence; the launch software lacked the brand-recognition titles that Nintendo had accumulated across five years of NES dominance.</p><p>NEC cancelled North American PC Engine operations in 1994 having sold approximately 2.5 million units — respectable for the era but dramatically below the NES\'s 30 million. The Japan-only Castlevania: Rondo of Blood and the broader Japan-only library became legendary among import gamers, accessible only through Japanese hardware and specialist retailers. The PC Engine\'s legacy is that of a genuinely excellent platform that failed to translate its Japanese success to the market where the console war was decided.</p>',
-      },
+      { title: 'The Hardware', html: '<p>NEC and Hudson Soft designed the PC Engine around a compromise: an 8-bit 6502-derived CPU paired with a 16-bit graphics processor and a 512-colour palette. The architecture gave the machine its North American marketing name — TurboGrafx-16, implying 16-bit capability — while concealing the 8-bit CPU. The graphics hardware was the machine\'s genuine strength: the HuC6270 VDP supported 64 simultaneous sprites, producing arcade ports of exceptional quality for 1987 hardware.</p><p>The CD-ROM² add-on, released in 1988, was the first console CD-ROM peripheral, predating the Sega CD by three years. The combination of compact hardware and CD-ROM capability made the PC Engine the most technically sophisticated console available in Japan from 1988 to 1990, with a software library that included Castlevania: Rondo of Blood (1993) — a PC Engine CD exclusive considered the finest Castlevania game by the community for over a decade.</p>' },
+      { title: 'North America and the NEC Failure', html: '<p>NEC launched the TurboGrafx-16 in North America in August 1989 with hardware technically superior to the NES. The launch was commercially unsuccessful for reasons that were not primarily technical: NEC had no experience in the North American consumer electronics market; its retail relationships were weak; the marketing budget was insufficient to challenge Nintendo\'s established presence; the launch software lacked the brand-recognition titles that Nintendo had accumulated across five years of NES dominance.</p><p>NEC\'s American operation in Chicago, overhyped about the machine\'s potential, quickly produced 750,000 units, far above actual demand, and production of the final model ended in 1994. In Japan, by contrast, the PC Engine had sold 500,000 units in its first week, and by 1989 NEC had sold more than 1.2 million consoles and 80,000 CD-ROM units there. The Japan-only Castlevania: Rondo of Blood and the broader Japan-only library became legendary among import gamers, accessible only through Japanese hardware and specialist retailers. The PC Engine\'s legacy is that of a genuinely excellent platform that failed to translate its Japanese success to the market where the console war was decided.</p>' },
+    ],
+    sources: [
+      { title: 'TurboGrafx-16', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/TurboGrafx-16' },
     ],
   },
   {
     id: 'hub-world-evolution',
+    sources: [
+      { title: 'Hub world', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hub_world' },
+    ],
     title: 'The Hub World and How 3D Games Learned to Breathe',
     subtitle: 'From Super Mario 64\'s paintings to Dark Souls\' bonfires — the design structure that let three-dimensional games manage scale without losing players',
     category: 'Design',

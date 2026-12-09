@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'crash-of-1983',
+    sources: [
+      { title: 'Video game crash of 1983', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_crash_of_1983' },
+    ],
     title: 'The Crash of 1983',
     subtitle: 'How the world\'s fastest-growing industry destroyed itself in eighteen months — and what actually caused it',
     category: 'history',
@@ -24,7 +27,7 @@ module.exports = [
         title: 'The games that became symbols',
         html: `<p>Two games became symbols of the crash: Pac-Man for the 2600 (1982) and E.T. the Extra-Terrestrial (1982). Both are worth examining carefully, because neither was actually the cause of anything — they were symptoms of structural problems that would have produced a crash regardless.</p>
 <p>Pac-Man for the 2600 was a bad port. The arcade original had been ported to hardware that couldn't handle its colour palette or smooth animation. Players who expected the arcade experience were disappointed. Atari shipped twelve million cartridges into a market of ten million consoles, assuming every owner would buy it on brand recognition alone. About seven million copies sold. The five million surplus units became the most visible emblem of the industry's hubris.</p>
-<p>E.T. was worse. Atari paid $21 million to licence the film — then an unprecedented sum — and gave designer Howard Scott Warshaw five weeks to make the game. The result was confusing, mechanically broken, and a commercial failure. Atari manufactured five million cartridges; roughly 1.5 million sold. The unsold inventory, along with Pac-Man surplus and other titles, was eventually buried in a New Mexico landfill — an event that became a cultural myth, the physical monument to hubris. Excavations in 2014 confirmed the burial was real but much smaller than the legend suggested.</p>
+<p>E.T. was worse. Atari paid a reported $20–25 million to licence the film — then an unprecedented sum — and gave designer Howard Scott Warshaw five weeks to make the game. The result was confusing, mechanically broken, and a commercial failure. Atari manufactured about four million cartridges, and according to Ray Kassar some three and a half million came back as unsold stock or returns. The unsold inventory, along with Pac-Man surplus and other titles, was eventually buried in a New Mexico landfill — an event that became a cultural myth, the physical monument to hubris. Excavations in 2014 confirmed the burial was real but much smaller than the legend suggested.</p>
 <p>What the Pac-Man and E.T. stories obscure is that the market was already failing before those games came out. The actual problem was not that specific bad games had destroyed consumer confidence. The problem was that the market had been flooded with hundreds of titles of inconsistent quality, with no reliable way for consumers to distinguish good from bad before purchasing.</p>`
       },
       {
@@ -46,6 +49,9 @@ module.exports = [
   },
   {
     id: 'golden-age-arcades',
+    sources: [
+      { title: 'Golden age of arcade video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games' },
+    ],
     title: 'The Golden Age of Arcades',
     subtitle: 'Five years when a quarter and a cabinet defined popular culture — and why it ended',
     category: 'history',
@@ -54,7 +60,7 @@ module.exports = [
     sections: [
       {
         title: 'The numbers that don\'t seem real',
-        html: `<p>In 1982, at the peak of the golden age, American arcades generated $8 billion in revenue — more than Hollywood box office and the recorded music industry combined. There were approximately 1.5 million arcade machines operating in North America. Pac-Man alone had earned $1 billion in quarters by 1982, the fastest any entertainment product had reached that figure. The average American teenager spent $4 a week on arcade games. These are real numbers. They strain credulity because nothing in the subsequent history of gaming has quite recaptured the specific cultural intensity of those five years.</p>
+        html: `<p>In 1982, at the peak of the golden age, American arcades generated $8 billion in revenue — more than Hollywood box office and the recorded music industry combined. There were approximately 1.5 million arcade machines operating in North America. Pac-Man alone had earned over $1 billion in quarters by 1981, the fastest any entertainment product had reached that figure. The average American teenager spent $4 a week on arcade games. These are real numbers. They strain credulity because nothing in the subsequent history of gaming has quite recaptured the specific cultural intensity of those five years.</p>
 <p>The golden age is usually dated from 1978 — the North American release of Space Invaders — to 1983, when the coin-op market began its decline alongside the home market collapse. Within that window, arcade gaming was not a niche hobby or an entertainment option. It was the dominant youth entertainment medium in the United States and Japan, generating more spending than cinema for its peak demographic.</p>`
       },
       {
@@ -86,6 +92,9 @@ module.exports = [
   },
   {
     id: 'japan-takeover',
+    sources: [
+      { title: 'Video games in Japan', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_games_in_Japan' },
+    ],
     title: 'How Japan Took Over Gaming',
     subtitle: 'Why Taito, Namco, Nintendo and Konami displaced Atari so completely — and what it tells us about how industries change',
     category: 'history',
@@ -114,7 +123,7 @@ module.exports = [
         title: 'The NES and the reorganisation of the home market',
         html: `<p>The 1983 crash eliminated Atari's home console dominance overnight. Atari had spent five years as the default definition of home gaming. After the crash, they were a discredited brand in a market that had stopped believing in itself. When Nintendo approached North American retailers in 1985 with the NES, they had to physically demonstrate that it worked in stores — the retail sector's confidence in game hardware had collapsed so thoroughly that no one would stock it on faith.</p>
 <p>Nintendo's solution was methodical and deliberate. The licensing system — the 10NES lockout chip — meant that publishers had to pay Nintendo for approval of every title. The approval process gave Nintendo quality control and revenue. The "Official Nintendo Seal of Quality" was a promise to consumers that the platform holder stood behind the content. This was a direct Japanese corporate philosophy applied to an American market that had just been destroyed by its absence.</p>
-<p>The NES succeeded because it was positioned, packaged, and sold as a toy rather than a computer peripheral or a game console. Nintendo sold it with R.O.B. — the Robotic Operating Buddy — to get it into toy stores during the Christmas 1985 pilot launch. The repositioning worked. By 1987, the NES controlled roughly 90 percent of the American home game console market. That was a Japanese company's deliberate strategic decision executed almost perfectly.</p>`
+<p>The NES succeeded because it was positioned, packaged, and sold as a toy rather than a computer peripheral or a game console. Nintendo sold it with R.O.B. — the Robotic Operating Buddy — to get it into toy stores during the Christmas 1985 pilot launch. The repositioning worked. By 1988, the NES controlled roughly 90 percent of the American home game console market. That was a Japanese company's deliberate strategic decision executed almost perfectly.</p>`
       },
       {
         title: 'What the transition meant',
@@ -126,6 +135,9 @@ module.exports = [
   },
   {
     id: 'shigeru-miyamoto',
+    sources: [
+      { title: 'Shigeru Miyamoto', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shigeru_Miyamoto' },
+    ],
     title: 'Shigeru Miyamoto',
     subtitle: 'The man who invented modern game design — and why his methods are more radical than they appear',
     category: 'profile',
@@ -166,6 +178,9 @@ module.exports = [
   },
   {
     id: 'eugene-jarvis',
+    sources: [
+      { title: 'Eugene Jarvis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Eugene_Jarvis' },
+    ],
     title: 'Eugene Jarvis',
     subtitle: 'The man who made arcade games deliberately brutal — and why players loved him for it',
     category: 'profile',
@@ -199,6 +214,9 @@ module.exports = [
   },
   {
     id: 'yu-suzuki',
+    sources: [
+      { title: 'Yu Suzuki', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yu_Suzuki' },
+    ],
     title: 'Yu Suzuki',
     subtitle: 'Four years, four masterpieces — how one designer defined what an arcade could be',
     category: 'profile',
@@ -230,6 +248,9 @@ module.exports = [
   },
   {
     id: 'carol-shaw-women',
+    sources: [
+      { title: 'Carol Shaw', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Carol_Shaw' },
+    ],
     title: 'Carol Shaw and the Women Who Built Gaming',
     subtitle: 'A history that was written by far more women than the official record acknowledges',
     category: 'profile',
@@ -268,6 +289,9 @@ module.exports = [
   },
   {
     id: 'dan-bunten-berry',
+    sources: [
+      { title: 'Danielle Bunten Berry', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Danielle_Bunten_Berry' },
+    ],
     title: 'Dan Bunten Berry',
     subtitle: 'The designer who invented multiplayer before the internet — and what she said about it at the end of her life',
     category: 'profile',
@@ -299,6 +323,9 @@ module.exports = [
   },
   {
     id: 'arcade-hardware',
+    sources: [
+      { title: 'Arcade system board', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Arcade_system_board' },
+    ],
     title: 'How Arcade Hardware Actually Worked',
     subtitle: 'The custom chips, competing standards, and engineering heroics behind the games of the golden age',
     category: 'technology',
@@ -338,6 +365,9 @@ module.exports = [
   },
   {
     id: 'sound-golden-age',
+    sources: [
+      { title: 'Video game music', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_music' },
+    ],
     title: 'The Sound of the Golden Age',
     subtitle: 'SID chips, FM synthesis, and the composers who made machines sing',
     category: 'technology',
@@ -371,6 +401,9 @@ module.exports = [
   },
   {
     id: 'nes-hardware',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: 'How the NES Actually Worked',
     subtitle: 'The PPU, the lockout chip, and why Nintendo\'s hardware choices changed the entire industry',
     category: 'technology',
@@ -405,6 +438,9 @@ module.exports = [
   },
   {
     id: 'moral-panics',
+    sources: [
+      { title: 'Video game controversies', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_controversies' },
+    ],
     title: 'Moral Panics',
     subtitle: 'Death Race, Night Trap, Mortal Kombat — why the same panic repeated every five years and what it actually meant',
     category: 'culture',
@@ -439,6 +475,9 @@ module.exports = [
   },
   {
     id: 'british-bedroom-coder',
+    sources: [
+      { title: 'Video games in the United Kingdom', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_games_in_the_United_Kingdom' },
+    ],
     title: 'The British Bedroom Coder',
     subtitle: 'How the UK built an entire games industry in spare rooms, on machines that were barely computers',
     category: 'culture',
@@ -479,6 +518,9 @@ module.exports = [
   },
   {
     id: 'coin-op-economy',
+    sources: [
+      { title: 'Arcade video game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Arcade_video_game' },
+    ],
     title: 'The Coin-Op Economy',
     subtitle: 'What operators actually earned, how location deals worked, and why certain games were designed to eat quarters',
     category: 'culture',
@@ -517,6 +559,9 @@ module.exports = [
   },
   {
     id: 'invention-of-difficulty',
+    sources: [
+      { title: 'Game difficulty', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_difficulty' },
+    ],
     title: 'The Invention of Difficulty',
     subtitle: 'From unwinnable arcade loops to lives to continues to saves — how the industry slowly stopped punishing players',
     category: 'design',
@@ -557,6 +602,9 @@ module.exports = [
   },
   {
     id: 'open-world-history',
+    sources: [
+      { title: 'Open world', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Open_world' },
+    ],
     title: 'The Open World Before Open Worlds',
     subtitle: 'Adventure, Zork, Ultima, Zelda — how the concept of a persistent, explorable space evolved over a decade',
     category: 'design',
@@ -597,6 +645,9 @@ module.exports = [
   },
   {
     id: 'ralph-baer',
+    sources: [
+      { title: 'Ralph H. Baer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ralph_H._Baer' },
+    ],
     title: 'Ralph Baer and the Brown Box',
     subtitle: 'An engineer at a military contractor decided in 1966 that televisions should be played with, and built the thing every console descends from',
     category: 'profile',
@@ -627,6 +678,9 @@ module.exports = [
   },
   {
     id: 'chris-sawyer-assembly',
+    sources: [
+      { title: 'Chris Sawyer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chris_Sawyer' },
+    ],
     title: 'Chris Sawyer Wrote a Blockbuster in Assembly',
     subtitle: 'RollerCoaster Tycoon was 99 percent x86 assembly language, built almost single-handedly, and it earned him around $30 million',
     category: 'technology',
@@ -657,6 +711,9 @@ module.exports = [
   },
   {
     id: 'elite-procedural-galaxy',
+    sources: [
+      { title: 'Elite (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Elite_(video_game)' },
+    ],
     title: 'Elite Fit a Galaxy in 22 Kilobytes',
     subtitle: 'Braben and Bell could not store eight galaxies of 256 planets, so they generated them from a number instead',
     category: 'technology',

@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'first-console-war',
+    sources: [
+      { title: 'Console war', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Console_war' },
+    ],
     title: 'The First Console War',
     subtitle: 'How Mattel challenged Atari in 1979, Coleco gatecrashed in 1982, and the three-way fight ended when all of them lost',
     category: 'history',
@@ -29,13 +32,16 @@ module.exports = [
       {
         title: 'What the first war established',
         html: `<p>The Atari-Intellivision-ColecoVision conflict established several patterns that recurred in every subsequent console generation. Hardware specification comparison as marketing — a faster processor, more colours, better arcade conversions — became the standard vocabulary of console advertising. The sports game versus arcade action split that differentiated Intellivision and 2600 became the template for how consoles could be differentiated by game type rather than just hardware. The third-party publisher as a dependent variable — whoever had the better software licenses had the better console, independent of hardware — was established when Coleco's Donkey Kong license gave them a launch title that no amount of hardware specification could duplicate.</p>
-<p>The failure mode of all three companies also established a pattern. Each invested in hardware capable of sustaining a business built on software royalties, then discovered that the software market's collapse eliminated the royalty revenue that hardware pricing was premised upon. Mattel Electronics, which had been profitable at the peak, reported losses of $300 million in 1983 and 1984 and was shut down by Mattel Inc. in 1984. Coleco abandoned the ColecoVision and launched the Adam home computer, which failed commercially; the company went bankrupt in 1988. Atari's story is more complex but equally terminal for the 2600-era management.</p>
+<p>The failure mode of all three companies also established a pattern. Each invested in hardware capable of sustaining a business built on software royalties, then discovered that the software market's collapse eliminated the royalty revenue that hardware pricing was premised upon. Mattel Electronics, which had been profitable at the peak, caused Mattel to take a $394 million loss and was shut down by Mattel Inc. in 1984. in 1984. Coleco abandoned the ColecoVision and launched the Adam home computer, which failed commercially; the company went bankrupt in 1988. Atari's story is more complex but equally terminal for the 2600-era management.</p>
 <p>The companies that survived the crash — Nintendo and eventually Sega — learned different lessons from the first console war than the participants had. The survivor's lesson was not "build better hardware" but "control the software": Nintendo's licensing system, designed specifically to prevent the publisher proliferation that had destroyed consumer trust in the 2600 era, was the direct application of the first war's most important lesson.</p>`,
       },
     ],
   },
   {
     id: 'turbografx-sixteen',
+    sources: [
+      { title: 'TurboGrafx-16', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/TurboGrafx-16' },
+    ],
     title: 'The PC Engine and the Forgotten Console',
     subtitle: 'How NEC and Hudson Soft built the third most successful console of its era and still lost — and why it matters anyway',
     category: 'history',
@@ -70,6 +76,10 @@ module.exports = [
   },
   {
     id: 'amiga-vs-atari-st',
+    sources: [
+      { title: 'Amiga', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Amiga' },
+      { title: 'Atari ST', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_ST' },
+    ],
     title: 'The Amiga and the Atari ST',
     subtitle: 'Two 16-bit computers, one origin story, and the hardware war that defined European computing in the 1980s',
     category: 'history',
@@ -104,6 +114,9 @@ module.exports = [
   },
   {
     id: 'peter-molyneux',
+    sources: [
+      { title: 'Peter Molyneux', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Peter_Molyneux' },
+    ],
     title: 'Peter Molyneux',
     subtitle: 'The designer who invented the god game, built Bullfrog, sold it to EA, and spent thirty years making promises that games couldn\'t keep',
     category: 'profile',
@@ -136,6 +149,9 @@ module.exports = [
   },
   {
     id: 'jordan-mechner',
+    sources: [
+      { title: 'Jordan Mechner', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jordan_Mechner' },
+    ],
     title: 'Jordan Mechner',
     subtitle: 'The animator who rotoscoped his brother\'s movements to make Prince of Persia, then spent thirty years watching the industry catch up to what he understood in 1989',
     category: 'profile',
@@ -164,6 +180,9 @@ module.exports = [
   },
   {
     id: 'hironobu-sakaguchi',
+    sources: [
+      { title: 'Hironobu Sakaguchi', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hironobu_Sakaguchi' },
+    ],
     title: 'Hironobu Sakaguchi',
     subtitle: 'The man who made Final Fantasy as his last attempt — then made twelve more, a film that nearly destroyed him, and games that nobody played',
     category: 'profile',
@@ -182,7 +201,7 @@ module.exports = [
       },
       {
         title: 'Final Fantasy VII and what it changed',
-        html: `<p>Final Fantasy VII (1997) is the game most associated with Sakaguchi's legacy, though its production involved a large team and multiple directors. It was the first PlayStation Final Fantasy, the first rendered in 3D environments, and the first to reach a mass global audience. It sold 9.8 million copies worldwide, making it the best-selling Final Fantasy until Final Fantasy XV surpassed it decades later. Players who had grown up with 16-bit RPGs encountered something that looked and felt more like cinema than any game they had previously experienced: pre-rendered backgrounds of extraordinary visual quality, fully three-dimensional character models in battle, and a narrative that dealt with environmentalism, corporate power, identity, and grief with a seriousness that its competitors hadn't attempted.</p>
+        html: `<p>Final Fantasy VII (1997) is the game most associated with Sakaguchi's legacy, though its production involved a large team and multiple directors. It was the first PlayStation Final Fantasy, the first rendered in 3D environments, and the first to reach a mass global audience. By May 2010 it had sold over 10 million copies worldwide, making it one of the best-selling games in the series. Players who had grown up with 16-bit RPGs encountered something that looked and felt more like cinema than any game they had previously experienced: pre-rendered backgrounds of extraordinary visual quality, fully three-dimensional character models in battle, and a narrative that dealt with environmentalism, corporate power, identity, and grief with a seriousness that its competitors hadn't attempted.</p>
 <p>The game's most famous moment — the death of Aerith Gainsborough at the midpoint of the story — became the reference point for emotional impact in games for a generation. Players who had spent thirty or forty hours with the character were not warned and had no opportunity to prevent the outcome. The death was permanent and was not revealed as reversible later in the story. Its cultural impact was proportionate to its unexpectedness: the games industry had conditioned players to expect that important characters could be saved, that death was a temporary state of game mechanics rather than a narrative fact. Final Fantasy VII demonstrated otherwise at a scale that millions of players experienced simultaneously.</p>`,
       },
       {
@@ -195,6 +214,9 @@ module.exports = [
   },
   {
     id: 'yuji-naka',
+    sources: [
+      { title: 'Yuji Naka', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yuji_Naka' },
+    ],
     title: 'Yuji Naka',
     subtitle: 'The programmer who built Sonic in eighteen months, spent a decade defining Sega\'s identity, and ended his career in ways that complicated the story',
     category: 'profile',
@@ -222,6 +244,9 @@ module.exports = [
   },
   {
     id: 'how-amiga-worked',
+    sources: [
+      { title: 'Original Chip Set', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Original_Chip_Set' },
+    ],
     title: 'How the Amiga Actually Worked',
     subtitle: 'The Copper, the Blitter, the four-channel audio, and why Jay Miner\'s custom chips were ten years ahead of everything around them',
     category: 'technology',
@@ -256,6 +281,9 @@ module.exports = [
   },
   {
     id: 'gpu-revolution',
+    sources: [
+      { title: 'Graphics processing unit', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Graphics_processing_unit' },
+    ],
     title: 'The GPU Revolution',
     subtitle: 'How 3dfx and the Voodoo graphics card moved 3D rendering from the CPU to dedicated silicon — and what that meant for games',
     category: 'technology',
@@ -290,6 +318,9 @@ module.exports = [
   },
   {
     id: 'how-genesis-worked',
+    sources: [
+      { title: 'Sega Genesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+    ],
     title: 'How the Sega Genesis Actually Worked',
     subtitle: 'The 68000, the VDP, Blast Processing\'s reality, and why the Genesis sounded and looked the way it did',
     category: 'technology',
@@ -323,6 +354,9 @@ module.exports = [
   },
   {
     id: 'demo-scene',
+    sources: [
+      { title: 'Demoscene', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Demoscene' },
+    ],
     title: 'The Demo Scene',
     subtitle: 'How software pirates became artists, why competitive coding became an art form, and what the demoscene built that games couldn\'t',
     category: 'culture',
@@ -356,6 +390,9 @@ module.exports = [
   },
   {
     id: 'cheat-codes',
+    sources: [
+      { title: 'Cheating in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cheating_in_video_games' },
+    ],
     title: 'The Cheat Code',
     subtitle: 'From developer backdoors and the Konami Code to Game Genie court cases and GameShark — the hidden language that ran underneath game culture',
     category: 'culture',
@@ -389,6 +426,9 @@ module.exports = [
   },
   {
     id: 'game-manual',
+    sources: [
+      { title: 'Instruction manual (gaming)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Instruction_manual_(gaming)' },
+    ],
     title: 'The Game Manual',
     subtitle: 'When game documentation was an art form, a world-building tool, and sometimes the game itself — and what its disappearance says about how games changed',
     category: 'culture',
@@ -422,6 +462,9 @@ module.exports = [
   },
   {
     id: 'save-system',
+    sources: [
+      { title: 'Saved game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Saved_game' },
+    ],
     title: 'The Save System',
     subtitle: 'Passwords, battery saves, memory cards, and autosaves — how games solved the problem of remembering where you were, and what each solution revealed about design philosophy',
     category: 'design',
@@ -456,6 +499,9 @@ module.exports = [
   },
   {
     id: 'metroidvania',
+    sources: [
+      { title: 'Metroidvania', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metroidvania' },
+    ],
     title: 'The Metroidvania',
     subtitle: 'How Super Metroid\'s connected world and Symphony of the Night\'s RPG layer combined into a genre — and why the combination worked',
     category: 'design',
@@ -490,6 +536,9 @@ module.exports = [
   },
   {
     id: 'shoot-em-up-grammar',
+    sources: [
+      { title: 'Shoot ’em up', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shoot_%27em_up' },
+    ],
     title: 'The Shoot-em-up\'s Grammar',
     subtitle: 'Wave patterns, power-up systems, bullet curtains, and what forty years of shmup design discovered about the relationship between control and chaos',
     category: 'design',
@@ -524,6 +573,9 @@ module.exports = [
   },
   {
     id: 'dona-bailey',
+    sources: [
+      { title: 'Dona Bailey', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dona_Bailey' },
+    ],
     title: 'Dona Bailey and Centipede',
     subtitle: 'The only woman in Atari\'s coin-op division programmed half of the game that brought women into arcades',
     category: 'profile',
@@ -554,6 +606,9 @@ module.exports = [
   },
   {
     id: 'copper-raster-effects',
+    sources: [
+      { title: 'Original Chip Set', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Original_Chip_Set' },
+    ],
     title: 'The Copper and the Raster Interrupt',
     subtitle: 'How 1980s programmers made the display hardware do things it could not do, by changing its mind mid-scanline',
     category: 'technology',
@@ -584,6 +639,9 @@ module.exports = [
   },
   {
     id: 'checkpoint-design',
+    sources: [
+      { title: 'Checkpoint (video games)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Checkpoint_(video_games)' },
+    ],
     title: 'The Checkpoint',
     subtitle: 'Where a game puts you after it kills you is the single design decision that determines how much failure is worth',
     category: 'design',

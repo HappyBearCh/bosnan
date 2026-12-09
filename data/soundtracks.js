@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'chrono-trigger-ost',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Chrono Trigger Original Soundtrack',
     game: 'Chrono Trigger',
     platform: 'SNES',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vi-ost',
+    sources: [
+      { title: 'Final Fantasy VI', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VI' },
+    ],
     title: 'Final Fantasy VI Original Soundtrack',
     game: 'Final Fantasy VI',
     platform: 'SNES',
@@ -38,10 +44,10 @@ module.exports = [
     composer: 'Nobuo Uematsu',
     era: '1990s',
     trackCount: 68,
-    description: 'Nobuo Uematsu\'s 68-track score for Final Fantasy VI is the largest and most ambitious single-composer game soundtrack of the 16-bit era, encompassing an in-game opera sequence, a seventeen-minute boss composition, and a cast theme system that gave each of the game\'s fourteen playable characters their own musical identity.',
+    description: 'Nobuo Uematsu\'s 61-track score for Final Fantasy VI is the largest and most ambitious single-composer game soundtrack of the 16-bit era, encompassing an in-game opera sequence, a seventeen-minute boss composition, and a cast theme system that gave each of the game\'s fourteen playable characters their own musical identity.',
     longDescription: 'Uematsu composed the entire Final Fantasy VI score alone over approximately a year, working within the SNES hardware\'s constraints to produce music that functioned as a genuine dramatic score rather than background accompaniment. "Maria and Draco," the in-game opera staged at the Jidoor Opera House, is a four-movement vocal piece with synthesised soprano that was the most ambitious in-game musical event on any console to that point. "Dancing Mad," the final boss theme, runs seventeen minutes and is structured in four movements — waltz, march, organ fugue, orchestral climax — each corresponding to a phase of the battle. The individual character themes — Terra\'s soaring melody, Locke\'s adventurous brass figure, Kefka\'s dissonant music-box cackle — were integrated into the score\'s structure so that character moments triggered their associated themes regardless of party composition.',
     keyFacts: [
-      'Uematsu composed all 68 tracks without assistance',
+      'Uematsu composed all 61 tracks of the original soundtrack album himself',
       '"Dancing Mad" runs seventeen minutes and is structured as a four-movement classical composition, each movement corresponding to a floor of Kefka\'s tower',
       'The in-game opera "Maria and Draco" uses synthesised soprano voice — a technique that pushed the SNES SPC700 to its absolute limit',
       'Every playable character has a dedicated theme integrated into the score\'s structure, triggering contextually throughout the game',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'super-metroid-ost',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: 'Super Metroid Original Soundtrack',
     game: 'Super Metroid',
     platform: 'SNES',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'castlevania-sotn-ost',
+    sources: [
+      { title: 'Castlevania: Symphony of the Night', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night' },
+    ],
     title: 'Castlevania: Symphony of the Night Original Soundtrack',
     game: 'Castlevania: Symphony of the Night',
     platform: 'PlayStation',
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'sonic-the-hedgehog-ost',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'Sonic the Hedgehog Original Soundtrack',
     game: 'Sonic the Hedgehog',
     platform: 'Sega Genesis / Mega Drive',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-ost',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: 'Super Mario Bros. Original Soundtrack',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-ost',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Street Fighter II Original Soundtrack',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'earthbound-ost',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound Original Soundtrack',
     game: 'EarthBound',
     platform: 'SNES',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'mega-man-2-ost',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Mega Man 2 Original Soundtrack',
     game: 'Mega Man 2',
     platform: 'NES',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'legend-of-zelda-ost',
+    sources: [
+      { title: 'The Legend of Zelda (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)' },
+    ],
     title: 'The Legend of Zelda Original Soundtrack',
     game: 'The Legend of Zelda',
     platform: 'NES',
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-country-ost',
+    sources: [
+      { title: 'Donkey Kong Country', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_Country' },
+    ],
     title: 'Donkey Kong Country Original Soundtrack',
     game: 'Donkey Kong Country',
     platform: 'SNES',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'doom-ost',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom Original Soundtrack',
     game: 'Doom',
     platform: 'PC (DOS)',
@@ -339,6 +375,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-ost',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII Original Soundtrack',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -367,6 +406,9 @@ module.exports = [
   },
   {
     id: 'secret-of-mana-ost',
+    sources: [
+      { title: 'Secret of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Secret_of_Mana' },
+    ],
     title: 'Secret of Mana Original Soundtrack',
     game: 'Secret of Mana',
     platform: 'Super Nintendo',
@@ -395,6 +437,9 @@ module.exports = [
   },
   {
     id: 'streets-of-rage-2-ost',
+    sources: [
+      { title: 'Streets of Rage 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Streets_of_Rage_2' },
+    ],
     title: 'Streets of Rage 2 Original Soundtrack',
     game: 'Streets of Rage 2 (Bare Knuckle II)',
     platform: 'Sega Genesis / Mega Drive',
@@ -423,6 +468,9 @@ module.exports = [
   },
   {
     id: 'actraiser-ost',
+    sources: [
+      { title: 'ActRaiser', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ActRaiser' },
+    ],
     title: 'ActRaiser Original Soundtrack',
     game: 'ActRaiser',
     platform: 'SNES',
@@ -452,6 +500,9 @@ module.exports = [
   },
   {
     id: 'super-mario-64-ost',
+    sources: [
+      { title: 'Super Mario 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_64' },
+    ],
     title: 'Super Mario 64 Original Soundtrack',
     game: 'Super Mario 64',
     platform: 'Nintendo 64',
@@ -481,6 +532,9 @@ module.exports = [
   },
   {
     id: 'silent-hill-2-ost',
+    sources: [
+      { title: 'Silent Hill 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Silent_Hill_2' },
+    ],
     title: 'Silent Hill 2 Original Soundtrack',
     game: 'Silent Hill 2',
     platform: 'PlayStation 2',

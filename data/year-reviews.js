@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'year-1977',
+    sources: [
+      { title: '1977 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1977_in_video_games' },
+    ],
     year: 1977,
     headline: 'The Living Room Becomes a Battleground',
     summary: 'Atari launched the Video Computer System in September 1977, bringing interchangeable cartridges to a mass-market home console for the first time. Nine launch titles and a price tag of $199 established a commercial template that the industry still follows. The console war, the killer app, and the third-party developer were all born in the shadow of this one brown-and-wood-grain machine.',
@@ -36,17 +39,21 @@ module.exports = [
   },
   {
     id: 'year-1980',
+    sources: [
+      { title: '1980 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1980_in_video_games' },
+    ],
     year: 1980,
     headline: 'The Golden Age Explodes: Pac-Man, Space Invaders, and the Arcade at Its Peak',
-    summary: 'By 1980, the arcade industry was generating more than $5 billion annually in the United States alone — more than Hollywood box-office receipts. Pac-Man debuted in Japan in May and instantly became the highest-grossing arcade game ever made. Space Invaders had arrived in North American arcades in 1978 and was still printing money. The golden age of the arcade was not just a cultural moment; it was a full-blown economic phenomenon.',
+    summary: 'By 1981 the US arcade industry was generating more than $5 billion a year, and 1980 was the year it took off. Pac-Man debuted in Japan in May and instantly became the highest-grossing arcade game ever made. Space Invaders had arrived in North American arcades in 1978 and was still printing money. The golden age of the arcade was not just a cultural moment; it was a full-blown economic phenomenon.',
     topGames: [
       'Pac-Man (Arcade)',
       'Space Invaders (Atari 2600)',
       'Battlezone (Arcade)',
       'Missile Command (Arcade)',
-      'Centipede (Arcade)',
       'Berzerk (Arcade)',
+      'Rally-X (Arcade)',
       'Crazy Climber (Arcade)',
+      'Star Raiders (Atari 8-bit)',
     ],
     topEvents: [
       { title: 'Pac-Man Debuts in Japan (May 1980)', desc: 'Namco\'s Pac-Man went on location test in Tokyo in May 1980 and entered full Japanese distribution in July. Midway licensed the game for North America later that year, beginning its journey to becoming the best-selling arcade game of all time.' },
@@ -59,7 +66,7 @@ module.exports = [
     sections: [
       {
         title: 'The Arcade at Its Commercial Peak',
-        html: '<p>The year 1980 represented something close to the platonic ideal of the arcade era. The machines were becoming more sophisticated — Battlezone introduced first-person perspective and vector graphics, Missile Command gave players a trackball and an existential terror of nuclear war, Centipede layered a shooter atop a progressively hostile insect ecology — but the business model was still elegantly simple. You inserted a quarter and you played until you died. Arcades multiplied across the United States at a rate that alarmed shopping-mall developers and delighted coin-op operators in roughly equal measure.</p><p>The key technological shift underlying the golden age was the move from discrete logic hardware to programmable microprocessors. Games could now be designed around software rather than around purpose-built circuit boards, which meant that a single manufacturing run could produce a cabinet that could theoretically be updated, and that the barrier to creating original game designs was primarily imagination rather than electronics expertise. The result was an explosion of original intellectual property: Pac-Man, Missile Command, Centipede, and Berzerk all debuted or spread widely in 1980, and each established genre conventions that persist to this day.</p><p>Pac-Man deserves special examination because its success was not a matter of degree but of kind. Namco designer Toru Iwatani deliberately designed a game for non-traditional arcade users — specifically women, who he believed were alienated by the violence-adjacent shooting games that dominated the floor. The resulting maze-chase game, with its rounded protagonist, its catchy intermission jingles, and its cast of named ghost antagonists, generated a level of cultural penetration that no game had previously achieved. Pac-Man was not just popular; it was omnipresent.</p>',
+        html: '<p>The year 1980 represented something close to the platonic ideal of the arcade era. The machines were becoming more sophisticated — Battlezone introduced first-person perspective and vector graphics, Missile Command gave players a trackball and an existential terror of nuclear war, Berzerk gave its robots synthesised speech — but the business model was still elegantly simple. You inserted a quarter and you played until you died. Arcades multiplied across the United States at a rate that alarmed shopping-mall developers and delighted coin-op operators in roughly equal measure.</p><p>The key technological shift underlying the golden age was the move from discrete logic hardware to programmable microprocessors. Games could now be designed around software rather than around purpose-built circuit boards, which meant that a single manufacturing run could produce a cabinet that could theoretically be updated, and that the barrier to creating original game designs was primarily imagination rather than electronics expertise. The result was an explosion of original intellectual property: Pac-Man, Missile Command, Battlezone and Berzerk all debuted or spread widely in 1980, and each established genre conventions that persist to this day.</p><p>Pac-Man deserves special examination because its success was not a matter of degree but of kind. Namco designer Toru Iwatani deliberately designed a game for non-traditional arcade users — specifically women, who he believed were alienated by the violence-adjacent shooting games that dominated the floor. The resulting maze-chase game, with its rounded protagonist, its catchy intermission jingles, and its cast of named ghost antagonists, generated a level of cultural penetration that no game had previously achieved. Pac-Man was not just popular; it was omnipresent.</p>',
       },
       {
         title: 'Home Consoles Begin Their Rise',
@@ -69,6 +76,9 @@ module.exports = [
   },
   {
     id: 'year-1983',
+    sources: [
+      { title: '1983 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1983_in_video_games' },
+    ],
     year: 1983,
     headline: 'The Great Crash: $3 Billion Evaporates and the Industry Resets',
     summary: 'The North American video game market collapsed catastrophically in 1983 and 1984, shedding an estimated $3 billion in revenue and nearly destroying the home console industry. The causes were structural — a flooded market, no quality control, and consumer loss of confidence — and the consequences were permanent. When the industry recovered, it did so under Japanese leadership and with a licensing regime designed to ensure the crash could never happen again.',
@@ -101,6 +111,9 @@ module.exports = [
   },
   {
     id: 'year-1985',
+    sources: [
+      { title: '1985 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1985_in_video_games' },
+    ],
     year: 1985,
     headline: 'Nintendo Revives the Console: Super Mario Bros. and the NES Change Everything',
     summary: 'Nintendo launched the NES in New York City in October 1985 and, defying widespread industry scepticism, sold 50,000 units in time for Christmas. The pack-in title, Super Mario Bros., was unlike anything the home gaming market had previously seen: a vast, non-linear world of exploration, secrets, and escalating challenge. Within two years, the NES had done what virtually every analyst said was impossible — it had rebuilt the North American console market from zero.',
@@ -134,6 +147,9 @@ module.exports = [
   },
   {
     id: 'year-1986',
+    sources: [
+      { title: '1986 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1986_in_video_games' },
+    ],
     year: 1986,
     headline: 'Nintendo Expands Its Universe: Zelda, Metroid, and the Birth of the Adventure Game',
     summary: 'If 1985 established the NES as the dominant home platform, 1986 defined what the NES was for. The Legend of Zelda and Metroid introduced open-world exploration and atmospheric isolation to a medium that had been dominated by left-to-right progression. Meanwhile, Sega launched the Master System in North America in an attempt to break Nintendo\'s grip — an attempt that would succeed only in Europe and Brazil, but whose failure shaped Sega\'s entire strategy for the decade ahead.',
@@ -167,6 +183,9 @@ module.exports = [
   },
   {
     id: 'year-1989',
+    sources: [
+      { title: '1989 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1989_in_video_games' },
+    ],
     year: 1989,
     headline: 'The Portable Revolution: Game Boy, Tetris, and the Future in Your Pocket',
     summary: 'Nintendo launched the Game Boy in Japan in April 1989, and the decision to bundle it with Tetris in North America and Europe was one of the most consequential product decisions in gaming history. The Sega Genesis launched in North America in August, beginning the 16-bit era. Between the Game Boy\'s mass-market portable gaming and the Genesis\'s promise of console gaming at a new level of fidelity, 1989 defined the next five years of the industry.',
@@ -181,7 +200,7 @@ module.exports = [
     ],
     topEvents: [
       { title: 'Game Boy Launches in Japan (April 1989)', desc: 'Nintendo launched the Game Boy on 21 April 1989 with a launch price of ¥12,500. It sold 300,000 units in Japan in its first two weeks.' },
-      { title: 'Sega Genesis Launches in North America (August 1989)', desc: 'Sega launched the Mega Drive (renamed Genesis for North America) with a $199 price point and the tagline "Genesis does what Nintendon\'t." The 16-bit processor and arcade-style library created genuine excitement for a new generation of hardware.' },
+      { title: 'Sega Genesis Launches in North America (August 1989)', desc: 'Sega launched the Mega Drive (renamed Genesis for North America) at $189.99 with the tagline "Genesis does what Nintendon\'t." The 16-bit processor and arcade-style library created genuine excitement for a new generation of hardware.' },
       { title: 'Atari Lynx Launches — the First Colour Handheld', desc: 'Atari launched the Lynx in September 1989 as the world\'s first colour LCD handheld console. Though technically superior to the Game Boy in almost every respect, it was larger, shorter on battery life, and had no Tetris.' },
       { title: 'Nintendo Holds 80% of Console Market', desc: 'By 1989, Nintendo controlled approximately 80% of the North American video game market, a dominance that attracted regulatory scrutiny and motivated every rival to aggressively target the company\'s weaknesses.' },
       { title: 'PC Engine/TurboGrafx-16 Arrives in North America', desc: 'NEC launched the TurboGrafx-16 in the US in August 1989, giving North American consumers a third 16-bit option. The system would find a cult following but never threatened Nintendo or, eventually, Sega.' },
@@ -200,6 +219,9 @@ module.exports = [
   },
   {
     id: 'year-1991',
+    sources: [
+      { title: '1991 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1991_in_video_games' },
+    ],
     year: 1991,
     headline: 'The Console War Starts in Earnest: SNES, Sonic, and Street Fighter II',
     summary: 'The Super Nintendo launched in North America in August 1991, directly confronting a Sega Genesis that had been building market share for two years. Sonic the Hedgehog gave the Genesis a mascot to rival Mario. Street Fighter II redefined the arcade and would transform both consoles\' fortunes. The battle between Nintendo and Sega was not merely commercial; it was cultural — a proxy war between rival visions of what a video game should be.',
@@ -233,6 +255,9 @@ module.exports = [
   },
   {
     id: 'year-1992',
+    sources: [
+      { title: '1992 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1992_in_video_games' },
+    ],
     year: 1992,
     headline: 'Mortal Kombat, Blood, and the First Reckoning with Game Violence',
     summary: 'Mortal Kombat arrived in arcades in 1992 and in living rooms in 1993, and its digitised gore — especially the finishing-move Fatalities — triggered a United States Senate hearing that would lead directly to the creation of the Entertainment Software Rating Board. Wolfenstein 3D invented the first-person shooter on the PC. The industry was bigger, more diverse, and more politically exposed than at any previous point in its history.',
@@ -266,6 +291,9 @@ module.exports = [
   },
   {
     id: 'year-1993',
+    sources: [
+      { title: '1993 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1993_in_video_games' },
+    ],
     year: 1993,
     headline: 'Doom Arrives, the CD-ROM Opens Up, and the Next Generation Stumbles In',
     summary: 'id Software released Doom as shareware in December 1993 and redefined what a video game could be: terrifying, viscerally kinetic, and networked for multiplayer deathmatch. The CD-ROM drive arrived as standard equipment on new PCs and gave developers storage capacities that enabled full-motion video, recorded speech, and orchestral music. The 3DO and Atari Jaguar launched as the first would-be 32-bit home consoles, both failing to crack the market but establishing the competitive pressure that would force Sony and Sega to accelerate their own 32-bit plans.',
@@ -299,6 +327,9 @@ module.exports = [
   },
   {
     id: 'year-1994',
+    sources: [
+      { title: '1994 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1994_in_video_games' },
+    ],
     year: 1994,
     headline: 'The PlayStation Arrives in Japan and the Rating System Is Born',
     summary: 'Sony launched the PlayStation in Japan on 3 December 1994 at ¥39,800, entering the console market as a credible challenger for the first time. Donkey Kong Country demonstrated that pre-rendered 3D graphics could transform 16-bit software. The ESRB rating system was established in September, giving parents a framework for evaluating game content. The industry was simultaneously reinventing its hardware, its software aesthetics, and its relationship with public accountability.',
@@ -332,6 +363,9 @@ module.exports = [
   },
   {
     id: 'year-1995',
+    sources: [
+      { title: '1995 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1995_in_video_games' },
+    ],
     year: 1995,
     headline: 'The 32-Bit Generation Goes Global and Nintendo Reveals Its Future',
     summary: 'The PlayStation launched in North America in September 1995 at $299, undercutting the Saturn\'s surprise $399 price announcement by a full $100 in one of the most devastating competitive moves in gaming history. Nintendo\'s Ultra 64 was officially revealed as the Nintendo 64 at Shoshinkai in November, with Super Mario 64 shown for the first time. Windows 95 launched in August, and DirectX followed weeks later, setting the PC on a path toward DirectX and hardware-accelerated 3D gaming. The industry\'s entire technological and competitive landscape shifted within six months.',
@@ -355,7 +389,7 @@ module.exports = [
     sections: [
       {
         title: 'The $100 Moment That Decided the Console War',
-        html: '<p>E3 1995 produced one of the most consequential competitive moments in the history of the games business. Sega\'s Tom Kalinske opened the day by announcing that the Saturn was already on sale in North America at $399 — a surprise launch designed to get Sega hardware into retail before Sony\'s PlayStation arrived. The logic was defensible: a head start of several months in a new generation could establish software library dominance that would be difficult to overcome. The execution was disastrous. Retailers not included in the surprise launch — most notably KB Toys — were openly furious, and some removed Sega products from their stores entirely in retaliation.</p><p>Sony\'s response came from Steve Race, the head of Sony Computer Entertainment America, who walked to the microphone at Sony\'s E3 presentation and said a single word: "$299." The audience understood immediately. At $100 less than the Saturn, the PlayStation was not merely competitive; it was dominant before a single game had shipped in North America. The crowd\'s reaction — sustained applause in a business context — was itself a news event. Race\'s single-word speech is still cited as one of the most effective competitive presentations in tech industry history.</p><p>The PlayStation launched on 9 September 1995 with Ridge Racer, Battle Arena Toshinden, and a library of Japanese launch titles that had already been tested in the market. It sold 100,000 units on launch day. Within six months, it had established the sales velocity that would make it the best-selling console of its generation, eventually moving 102 million units worldwide. Sega\'s Saturn would peak at approximately 9.5 million units, mostly in Japan. The E3 moment had crystallised a competitive dynamic that years of subsequent software releases would confirm rather than reverse.</p>',
+        html: '<p>E3 1995 produced one of the most consequential competitive moments in the history of the games business. Sega\'s Tom Kalinske opened the day by announcing that the Saturn was already on sale in North America at $399 — a surprise launch designed to get Sega hardware into retail before Sony\'s PlayStation arrived. The logic was defensible: a head start of several months in a new generation could establish software library dominance that would be difficult to overcome. The execution was disastrous. Retailers not included in the surprise launch — most notably KB Toys — were openly furious, and some removed Sega products from their stores entirely in retaliation.</p><p>Sony\'s response came from Steve Race, the head of Sony Computer Entertainment America, who walked to the microphone at Sony\'s E3 presentation and said a single word: "$299." The audience understood immediately. At $100 less than the Saturn, the PlayStation was not merely competitive; it was dominant before a single game had shipped in North America. The crowd\'s reaction — sustained applause in a business context — was itself a news event. Race\'s single-word speech is still cited as one of the most effective competitive presentations in tech industry history.</p><p>The PlayStation launched on 9 September 1995 with Ridge Racer, Battle Arena Toshinden, and a library of Japanese launch titles that had already been tested in the market. It sold 100,000 units on launch day. Within six months, it had established the sales velocity that would make it the best-selling console of its generation, eventually moving 102 million units worldwide. Sega\'s Saturn would finish at about 9.26 million units, 5.75 million of them in Japan. The E3 moment had crystallised a competitive dynamic that years of subsequent software releases would confirm rather than reverse.</p>',
       },
       {
         title: 'Nintendo 64 and the Future Glimpsed',
@@ -365,6 +399,9 @@ module.exports = [
   },
   {
     id: 'year-1996',
+    sources: [
+      { title: '1996 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1996_in_video_games' },
+    ],
     year: 1996,
     headline: 'Mario Enters the Third Dimension and Pokémon Begins to Conquer Japan',
     summary: 'The Nintendo 64 launched in Japan in June 1996 with Super Mario 64, a game so fundamentally different from everything that preceded it that it effectively invented the language of 3D game design. Quake redefined the PC first-person shooter. Pokémon Red and Green launched in Japan in February, beginning a franchise that would become one of the highest-grossing entertainment properties in history. The year was a collision of futures arriving simultaneously.',
@@ -378,7 +415,7 @@ module.exports = [
       'Diablo (PC)',
     ],
     topEvents: [
-      { title: 'Nintendo 64 Launches in Japan (June 1996)', desc: 'The N64 launched on 23 June 1996 in Japan with Super Mario 64 and Pilotwings 64. It sold 500,000 units on launch day, immediately selling out, despite a price of ¥25,000 and competition from an entrenched PlayStation user base.' },
+      { title: 'Nintendo 64 Launches in Japan (June 1996)', desc: 'The N64 launched on 23 June 1996 in Japan with Super Mario 64 and Pilotwings 64. Its initial shipment of 300,000 units sold out on the first day, despite a price of ¥25,000 and competition from an entrenched PlayStation user base.' },
       { title: 'Pokémon Red and Green Launch (February 1996)', desc: 'Nintendo and Game Freak launched Pokémon Red and Green in Japan on 27 February 1996 after six years of development. Initial sales were modest but word-of-mouth, supported by the trading mechanic requiring two Game Boys and a link cable, built the audience steadily through the year.' },
       { title: 'Quake Ships and Redefines the PC FPS', desc: 'id Software released Quake on 22 June 1996, the first true fully-3D first-person shooter: polygonal enemies, real-time lighting, and a physics engine that could be exploited for movement techniques — bunny-hopping, rocket jumping — that created a thriving competitive scene.' },
       { title: 'Resident Evil Creates the Survival-Horror Genre', desc: 'Capcom\'s Resident Evil launched on PlayStation in March 1996, combining Alone in the Dark\'s cinematic camera angles with action gameplay, inventory management, and genuine tension to create the survival-horror genre as a commercial and critical force.' },
@@ -398,6 +435,9 @@ module.exports = [
   },
   {
     id: 'year-1997',
+    sources: [
+      { title: '1997 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1997_in_video_games' },
+    ],
     year: 1997,
     headline: 'Final Fantasy VII and the JRPG Go Global',
     summary: 'Final Fantasy VII launched on PlayStation in January 1997 in Japan and in September in North America, selling over 2 million copies in Japan in three days and establishing the JRPG as a prestige genre for Western audiences. GoldenEye 007 on the N64 invented the console first-person shooter. Age of Empires defined the real-time strategy genre for a mainstream audience. The medium was producing works of genuine artistic ambition at every level of the market.',
@@ -431,6 +471,9 @@ module.exports = [
   },
   {
     id: 'year-1998',
+    sources: [
+      { title: '1998 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1998_in_video_games' },
+    ],
     year: 1998,
     headline: 'The Greatest Year: Ocarina, Half-Life, StarCraft, and Metal Gear Solid',
     summary: 'By any measure, 1998 produced the densest concentration of all-time masterworks in gaming history. The Legend of Zelda: Ocarina of Time launched in November and received the highest aggregate critical score of any game ever released. Half-Life redefined the narrative first-person shooter. StarCraft established real-time strategy as a global competitive sport. Metal Gear Solid proved that a cinematic video game narrative could rival film. No other year before or since has delivered four genre-defining titles of this calibre simultaneously.',
@@ -444,10 +487,10 @@ module.exports = [
       'Thief: The Dark Project (PC)',
     ],
     topEvents: [
-      { title: 'Ocarina of Time: The Highest-Reviewed Game Ever', desc: 'Zelda: Ocarina of Time launched on 23 November 1998 and received a Metacritic score of 99/100 — the highest aggregate score ever recorded for a game. Gamerankings, the predecessor to Metacritic, listed it at 97.6% from 23 reviews.' },
+      { title: 'Ocarina of Time: The Highest-Reviewed Game Ever', desc: 'Zelda: Ocarina of Time launched on 23 November 1998 and received a Metacritic score of 99/100 — the highest aggregate score ever recorded for a game.' },
       { title: 'Half-Life Reinvents the FPS Campaign', desc: 'Valve\'s Half-Life launched on 19 November 1998 without a single cutscene, delivering its entire narrative through the player\'s first-person perspective and shipping with a modding toolset that would produce Counter-Strike within a year.' },
       { title: 'StarCraft Becomes a National Sport in South Korea', desc: 'Blizzard\'s StarCraft launched in March 1998 and within a few years had become a professional spectator sport in South Korea, with dedicated television channels broadcasting matches between professional players to audiences of millions.' },
-      { title: 'Metal Gear Solid Sells 6 Million Copies', desc: 'Hideo Kojima\'s Metal Gear Solid launched on PlayStation in September 1998 and sold 6 million copies worldwide, establishing Kojima as the medium\'s most prominent auteur and the stealth-action genre as a commercially viable alternative to straightforward action games.' },
+      { title: 'Metal Gear Solid Sells 6 Million Copies', desc: 'Hideo Kojima\'s Metal Gear Solid launched on PlayStation in September 1998 and had sold 6 million copies worldwide by early 2001 (more than 7 million in all), establishing Kojima as the medium\'s most prominent auteur and the stealth-action genre as a commercially viable alternative to straightforward action games.' },
       { title: 'Pokémon Red and Blue Launch in North America', desc: 'Nintendo launched Pokémon Red and Blue in North America on 28 September 1998, two and a half years after the Japanese release. The accompanying anime series, which began airing that month, had helped build audience anticipation to extraordinary levels.' },
     ],
     quote: '',
@@ -464,6 +507,9 @@ module.exports = [
   },
   {
     id: 'year-1999',
+    sources: [
+      { title: '1999 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1999_in_video_games' },
+    ],
     year: 1999,
     headline: 'The Dreamcast Arrives, and the Medium Reaches Its Millennium',
     summary: 'Sega launched the Dreamcast in North America on 9 September 1999 — the largest launch day in gaming history to that point — with a machine that was ahead of its competition in almost every technical respect, including a built-in modem for online gaming. Planescape: Torment and EverQuest demonstrated that deep, narrative-rich gaming experiences had a large and underserved adult audience on PC. Soulcalibur launched to perfect critical scores. The industry was approaching the millennium not with anxiety but with confidence.',
@@ -497,6 +543,9 @@ module.exports = [
   },
   {
     id: 'year-1982',
+    sources: [
+      { title: '1982 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1982_in_video_games' },
+    ],
     year: 1982,
     headline: 'Eight Billion Quarters, and the Ground Giving Way',
     summary: 'The arcade industry took in $8 billion in coins in 1982 — twice what the entire recorded music business earned and nearly three times Hollywood\'s box office. It was the peak of the golden age and the peak of the second console generation simultaneously. Pac-Man was the highest-grossing arcade game for the third consecutive year, the Atari 2600 was the best-selling home system, and the Commodore 64 arrived to become one of the best-selling computers ever made. It was also the year Atari shipped E.T. and its own botched 2600 Pac-Man, and the year its troubles began the slide that would break the industry within twelve months.',
@@ -545,6 +594,9 @@ module.exports = [
   },
   {
     id: 'year-1990',
+    sources: [
+      { title: '1990 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1990_in_video_games' },
+    ],
     year: 1990,
     headline: 'The 16-Bit Era Begins in Japan, and the Game Boy Wins Anyway',
     summary: 'Nintendo launched the Super Famicom in Japan on 21 November 1990 alongside Super Mario World, and the first 300,000 units sold out within hours. But the year\'s best-selling hardware worldwide was not 16-bit at all: the Game Boy shipped roughly five million units in 1990, passing eight million cumulative by early 1991. Nintendo also took its NES catalogue on the road with the Nintendo World Championships, a twenty-nine-city competition built around a custom cartridge that became one of the most sought-after objects in the hobby.',
@@ -553,7 +605,7 @@ module.exports = [
       'F-Zero (Super Famicom)',
       'Dr. Mario (NES / Game Boy)',
       'Final Fantasy III (Famicom)',
-      'Phantasy Star II (Mega Drive)',
+      'The Secret of Monkey Island (PC)',
       'Castlevania III: Dracula\'s Curse (NES)',
       'Wing Commander (PC)',
     ],
@@ -593,6 +645,9 @@ module.exports = [
   },
   {
     id: 'year-2001',
+    sources: [
+      { title: '2001 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/2001_in_video_games' },
+    ],
     year: 2001,
     headline: 'Two New Consoles, and Three Games That Rewrote Their Genres',
     summary: 'The sixth console generation reached full strength in 2001: Nintendo\'s GameCube arrived on 14 September in Japan and 18 November in North America, and Microsoft entered the hardware business with the Xbox on 15 November. The software was even more consequential. Grand Theft Auto III (22 October) invented the modern open world, Halo: Combat Evolved shipped as the Xbox\'s launch title on 15 November and rebuilt the console first-person shooter, and Konami\'s Silent Hill 2 arrived in September as the most psychologically sophisticated horror game yet made.',
@@ -695,7 +750,6 @@ module.exports = [
       'Galaxian (Arcade)',
       'Lunar Lander (Arcade)',
       'Head On (Arcade)',
-      'Star Raiders (Atari 8-bit)',
       'Akalabeth (Apple II)',
     ],
     topEvents: [
@@ -724,7 +778,7 @@ module.exports = [
       },
       {
         title: 'The Home Gets Serious',
-        html: '<p>The Atari VCS sold about a million units in 1979, and the home market reached $330 million in the United States. Atari\'s 400 and 800 computers launched in November, and Star Raiders became a reason to buy one. Role-playing games were also taking shape on home computers: Automated Simulations released Temple of Apshai, and Richard Garriott\'s Akalabeth on the Apple II laid the groundwork for Ultima. The founding of Activision mattered most in the long run — it proved that console games could be made and sold by companies other than the console\'s manufacturer.</p>',
+        html: '<p>The Atari VCS sold about a million units in 1979, and the home market reached $330 million in the United States. Atari\'s 400 and 800 computers launched in November, and Star Raiders, released for them in March 1980, became a reason to buy one. Role-playing games were also taking shape on home computers: Automated Simulations released Temple of Apshai, and Richard Garriott\'s Akalabeth on the Apple II laid the groundwork for Ultima. The founding of Activision mattered most in the long run — it proved that console games could be made and sold by companies other than the console\'s manufacturer.</p>',
       },
     ],
     sources: [

@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'starfox-2-snes',
+    sources: [
+      { title: 'Star Fox 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_2' },
+    ],
     title: 'Star Fox 2',
     platform: 'Super Nintendo Entertainment System',
     year: 1995,
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'earthbound-64-mother-3-n64',
+    sources: [
+      { title: 'EarthBound 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound_64' },
+    ],
     title: 'EarthBound 64 / Mother 3 (N64)',
     platform: 'Nintendo 64',
     year: 2000,
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'dinosaur-planet-n64',
+    sources: [
+      { title: 'Dinosaur Planet (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dinosaur_Planet_(video_game)' },
+    ],
     title: 'Dinosaur Planet',
     platform: 'Nintendo 64',
     year: 2000,
@@ -81,12 +90,15 @@ module.exports = [
       },
       {
         title: 'The 2021 Leak and the Original Vision',
-        html: '<p>The leak of the N64 Dinosaur Planet ROM in 2021 gave the gaming community its first opportunity to assess the original game in playable form rather than through Space World footage and retrospective accounts. The build was found to be in an advanced state — Sabre and Krystal\'s sections were largely functional, the world was navigable, and the central design concept was legible. Players who had grown up with Star Fox Adventures could now compare the game they knew against the game it had started as.</p><p>The comparison confirmed that the Star Fox Adventures version retained the core gameplay systems of Dinosaur Planet: the staff combat, the exploration structure, the puzzle design. What it had lost was the original character dynamic — a game with two protagonists of equal narrative weight, one of whom was a female lead who carried her own weapon and her own story thread. The GameCube version\'s Krystal, imprisoned for most of the game and requiring rescue, was not the Krystal of the N64 build. The leak made visible what Miyamoto\'s request had cost in creative terms.</p><p>Star Fox Adventures sold approximately 1.4 million copies and is generally considered a commercial success. Whether Dinosaur Planet as originally conceived would have done better or worse is unknowable. What the 2021 leak established was that the original game was not an unfinished prototype but a developed creative vision that was redirected rather than abandoned.</p>',
+        html: '<p>The leak of the N64 Dinosaur Planet ROM in 2021 gave the gaming community its first opportunity to assess the original game in playable form rather than through Space World footage and retrospective accounts. The build was found to be in an advanced state — Sabre and Krystal\'s sections were largely functional, the world was navigable, and the central design concept was legible. Players who had grown up with Star Fox Adventures could now compare the game they knew against the game it had started as.</p><p>The comparison confirmed that the Star Fox Adventures version retained the core gameplay systems of Dinosaur Planet: the staff combat, the exploration structure, the puzzle design. What it had lost was the original character dynamic — a game with two protagonists of equal narrative weight, one of whom was a female lead who carried her own weapon and her own story thread. The GameCube version\'s Krystal, imprisoned for most of the game and requiring rescue, was not the Krystal of the N64 build. The leak made visible what Miyamoto\'s request had cost in creative terms.</p><p>Star Fox Adventures sold 800,000 copies in the United States by July 2006 and more than 200,000 in Japan, and is generally considered a commercial success. Whether Dinosaur Planet as originally conceived would have done better or worse is unknowable. What the 2021 leak established was that the original game was not an unfinished prototype but a developed creative vision that was redirected rather than abandoned.</p>',
       },
     ],
   },
   {
     id: 'thrill-kill-ps1',
+    sources: [
+      { title: 'Thrill Kill', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Thrill_Kill' },
+    ],
     title: 'Thrill Kill',
     platform: 'PlayStation',
     year: 1998,
@@ -95,11 +107,11 @@ module.exports = [
     status: 'Leaked ROM',
     era: '1990s',
     description: 'Thrill Kill was a completed four-player PlayStation fighting game featuring extreme violence that Electronic Arts refused to publish after acquiring developer Virgin Interactive, cancelling a finished and gold-mastered product weeks before its scheduled release.',
-    longDescription: 'Thrill Kill was developed by Paradox Development for Virgin Interactive with a late 1998 target release. The game was a four-player simultaneous fighting game — genuinely innovative for the era, as the PlayStation\'s Multitap adapter could support four combatants simultaneously — set in Hell, where condemned sinners fought to earn reincarnation. The cast comprised extreme character archetypes drawn from exploitation horror, including a cannibal named Cleetus, a surgeon called Dr. Faustus and a contortionist named Violet. Finishing moves included dismemberment, impalement, and sexual acts rendered in PlayStation-era polygons. The ESRB had rated the game Adults Only, effectively meaning most retailers would not stock it — but Virgin planned a direct-channel release.\n\nIn 1998 Electronic Arts acquired Virgin Interactive. EA\'s leadership reviewed Thrill Kill and refused to publish it under any circumstances. EA made clear the decision was made on content grounds rather than commercial ones. The cancellation came when the game was complete, gold-mastered, and reportedly within weeks of shipping. Virgin\'s development team was dissolved.\n\nEA retained the underlying engine rights and repurposed the four-player fighting system and some character animations for Wu-Tang: Shaolin Style (1999), a licensed game based on the rap group. Thrill Kill\'s characters, story, and tone were gone; its technical infrastructure had a second commercial life. Within months of the cancellation, the ROM image appeared online and circulated widely. The game turned out to be a competent but unremarkable fighting game beneath its provocative surface — functional four-player combat, reasonable character variety, and unexceptional mechanical depth. Its reputation had always outpaced its quality.',
+    longDescription: 'Thrill Kill was developed by Paradox Development for Virgin Interactive with a late 1998 target release. The game was a four-player simultaneous fighting game — genuinely innovative for the era, as the PlayStation\'s Multitap adapter could support four combatants simultaneously — set in Hell, where condemned sinners fought to earn reincarnation. The cast comprised extreme character archetypes drawn from exploitation horror, including a cannibal named Cleetus, a surgeon called Dr. Faustus and a contortionist named Violet. Finishing moves included dismemberment, impalement, and sexual acts rendered in PlayStation-era polygons. The ESRB had rated the game Adults Only, effectively meaning most retailers would not stock it — but Virgin planned a direct-channel release.\n\nIn 1998 Electronic Arts acquired Virgin Interactive. EA\'s leadership reviewed Thrill Kill and refused to publish it under any circumstances. EA made clear the decision was made on content grounds rather than commercial ones. The cancellation came when the game was complete, gold-mastered, and reportedly within weeks of shipping. Virgin\'s development team was dissolved.\n\nDeveloper Paradox reskinned the four-player fighting engine for Wu-Tang: Shaolin Style (1999), published by Activision and based on the rap group. Thrill Kill\'s characters, story, and tone were gone; its technical infrastructure had a second commercial life. Within months of the cancellation, the ROM image appeared online and circulated widely. The game turned out to be a competent but unremarkable fighting game beneath its provocative surface — functional four-player combat, reasonable character variety, and unexceptional mechanical depth. Its reputation had always outpaced its quality.',
     keyFacts: [
       'Four-player simultaneous fighting via PlayStation Multitap — a genuinely innovative multiplayer format for 1998',
       'EA acquired publisher Virgin Interactive and refused to release the completed, gold-mastered game',
-      'EA repurposed the engine and animation work for Wu-Tang: Shaolin Style (1999)',
+      'Paradox reused the engine for Wu-Tang: Shaolin Style (1999), published by Activision',
       'A ROM leaked shortly after cancellation and remains the only way to experience the game',
     ],
     sections: [
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'sonic-xtreme-saturn',
+    sources: [
+      { title: 'Sonic X-treme', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_X-treme' },
+    ],
     title: 'Sonic X-treme',
     platform: 'Sega Saturn',
     year: 1996,
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'castlevania-resurrection-dreamcast',
+    sources: [
+      { title: 'Castlevania: Resurrection', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Resurrection' },
+    ],
     title: 'Castlevania: Resurrection',
     platform: 'Sega Dreamcast',
     year: 2000,
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'duke-nukem-forever-development-hell',
+    sources: [
+      { title: 'Development of Duke Nukem Forever', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Development_of_Duke_Nukem_Forever' },
+    ],
     title: 'Duke Nukem Forever (Development Era 1997–2001)',
     platform: 'PC',
     year: 2001,
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'sim-mars-maxis',
+    sources: [
+      { title: 'Maxis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Maxis' },
+    ],
     title: 'SimMars',
     platform: 'PC',
     year: 1997,
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'project-dream-n64',
+    sources: [
+      { title: 'Banjo-Kazooie', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Banjo-Kazooie' },
+    ],
     title: 'Project Dream (Banjo-Kazooie Origins)',
     platform: 'Super Nintendo Entertainment System / Nintendo 64',
     year: 1996,
@@ -250,90 +277,6 @@ module.exports = [
       {
         title: 'The Game That Became Banjo-Kazooie',
         html: '<p>Banjo-Kazooie (1998) was received as one of the N64\'s landmark platformers — a game that matched and in some ways surpassed Super Mario 64\'s design achievements while carving out a distinct tonal identity. The game\'s whimsy, its witty dialogue, and its bear-and-bird dynamic were exactly the characteristics that Project Dream\'s designers had originally been trying to capture with Edison in a different format. The creative instincts that drove the original SNES design survived the platform migration and genre shift; the specific game they had originally been attached to did not.</p><p>The relationship between Project Dream and Banjo-Kazooie illustrates a principle that game development histories occasionally demonstrate: the most valuable output of a cancelled project is sometimes not the game itself but the design thinking that was refined during its development. The Rare team that worked on Project Dream between 1994 and 1997 was developing the aesthetic sensibility and the character design vocabulary that would make Banjo-Kazooie distinctive. Project Dream was the education; Banjo-Kazooie was the application.</p>',
-      },
-    ],
-  },
-  {
-    id: 'star-wars-darth-vader-n64',
-    title: 'Star Wars: Shadows of the Empire (Cancelled N64 Sequel)',
-    platform: 'Nintendo 64',
-    year: 1998,
-    developer: 'LucasArts',
-    publisher: 'LucasArts',
-    status: 'Cancelled',
-    era: '1990s',
-    description: 'Following the commercial success of Shadows of the Empire on N64, LucasArts began development on a sequel that would have continued Dash Rendar\'s story, but cancelled the project as focus shifted to The Phantom Menace tie-in game and the N64\'s window narrowed.',
-    longDescription: 'Star Wars: Shadows of the Empire (1996) was one of the Nintendo 64\'s launch titles and a significant commercial success, selling over one million copies in its first year. The game adapted the multimedia Shadows of the Empire project — a novel, comic, toy line, and soundtrack album that told an original Star Wars story set between The Empire Strikes Back and Return of the Jedi — into a mixed-genre action game featuring protagonist Dash Rendar. LucasArts had established a clear brand presence on the N64 with Shadows, and a sequel seemed a natural commercial follow-up.\n\nDevelopment work on a sequel was reportedly initiated, with early planning documents and concept work describing a continuation of Dash Rendar\'s mercenary career in the post-Return of the Jedi era. The game would have drawn on the expanded Star Wars universe fiction being developed by novelists and comic writers of the period, and would have taken advantage of the N64\'s by-then better-understood development environment to produce higher-quality results than the launch-window original.\n\nThe project was cancelled for reasons that reflect the Star Wars licensing environment of the late 1990s. The Phantom Menace\'s 1999 release had redirected LucasArts\' entire development focus toward tie-in products for the new film: Star Wars Episode I: Racer, Star Wars: The Phantom Menace (PC), and other properties demanded the studio\'s resources. The N64 had by 1998 passed its commercial peak, and the gap between N64 capability and the emerging PlayStation 2 was becoming apparent. A sequel to Shadows of the Empire would have competed for resources against prequel tie-ins with a larger guaranteed audience.\n\nNo confirmed playable prototype of the Shadows sequel has entered the public record. The project\'s existence is documented primarily through trade press accounts from the period and retrospective interviews with former LucasArts employees. Dash Rendar subsequently appeared in other Star Wars expanded universe materials but never received a dedicated sequel game.',
-    keyFacts: [
-      'Shadows of the Empire (1996) sold over one million copies on N64, establishing the franchise as a significant commercial property',
-      'Sequel development was reportedly initiated with concept work describing a continuation of Dash Rendar\'s story',
-      'Cancelled as LucasArts redirected resources toward The Phantom Menace tie-in products for the 1999 film',
-      'No confirmed playable prototype has entered the public record; the project is known from trade press and retrospective interviews',
-    ],
-    sections: [
-      {
-        title: 'The Multimedia Project and Its Game',
-        html: '<p>Shadows of the Empire was a deliberate experiment in cross-media franchise extension. Lucasfilm coordinated a novel, a Dark Horse Comics series, a Topps trading card line, an action figure line, and a John Williams-adjacent soundtrack album to be released simultaneously in 1996, all telling the same story. The N64 game was the most technically ambitious component: it needed to be available at the N64\'s North American launch in September 1996, which compressed development time significantly. The game\'s mixed quality — excellent Hoth speeder combat, variable third-person shooting sections — reflected the launch window pressure.</p><p>The commercial success of the N64 game, coming when the N64 was still establishing its software library, gave LucasArts strong incentive to continue the Dash Rendar property. The character was original rather than licensed from the films, which gave LucasArts narrative freedom that Luke Skywalker or Han Solo did not offer. A Dash Rendar sequel could have been set anywhere in the timeline with any story the writers chose, unconstrained by film canon.</p>',
-      },
-      {
-        title: 'The Phantom Menace and the Redirect',
-        html: '<p>The Star Wars prequel trilogy\'s production changed LucasArts\' entire product strategy. Every development resource pointed at the 1999 film: games that could carry "Episode I" branding were automatically marketable in a way that a sequel to a 1996 game could not match. The Phantom Menace\'s release was the most anticipated film event in a generation; the licensing window it represented was finite and LucasArts\' management made rational commercial decisions about which projects would capture the most of it.</p><p>Dash Rendar\'s sequel was a casualty of that reorientation rather than a response to any specific problem with the project itself. The N64 was also approaching end-of-life as the PlayStation 2\'s development was becoming known — a Shadows sequel that shipped in 1999 or 2000 would have been competing against the anticipation of next-generation hardware in the same way that Star Fox 2 had competed against N64 anticipation in 1995. The economics of developing for a platform in decline are consistently unfavourable. The project was not revived.</p>',
-      },
-    ],
-  },
-  {
-    id: 'clay-fighter-63-sequel',
-    title: 'ClayFighter 63⅓ Sculptor\'s Cut Follow-Up',
-    platform: 'Nintendo 64',
-    year: 1999,
-    developer: 'Interplay',
-    publisher: 'Interplay',
-    status: 'Cancelled',
-    era: '1990s',
-    description: 'After releasing ClayFighter 63⅓ and a Blockbuster-exclusive expanded version on the N64, Interplay planned a true sequel that would address the original\'s technical shortcomings with a rewritten engine, a project that collapsed with Interplay\'s financial deterioration in the late 1990s.',
-    longDescription: 'ClayFighter 63⅓ (1997) and its Blockbuster Video exclusive variant Sculptor\'s Cut (1998) were Interplay\'s attempt to continue the ClayFighter fighting game series on the N64. The original SNES ClayFighter (1993) had been a modest commercial success, capitalising on the post-Mortal Kombat fighting game boom with a comedy aesthetic and clay-animation-inspired character designs. The N64 entries were received with mixed reviews — reviewers noted slow frame rates, limited character roster, and gameplay depth below the contemporary Rare and Capcom standards — but the brand retained a cult following and Sculptor\'s Cut\'s limited distribution made it a collector item.\n\nInterplay is reported to have considered a follow-up that would address the technical criticisms of the N64 entries with a rewritten engine targeting a locked frame rate and a significantly expanded character roster. The game would have continued the comedy-horror aesthetic of the series while competing more directly with the fighting game standards set by Killer Instinct Gold and the Mortal Kombat series on the same platform.\n\nInterplay\'s financial situation deteriorated significantly in 1998 and 1999. The company had overextended its development commitments across multiple platforms and genres while revenues from released titles were below projections. The fighting game market had simultaneously contracted as the genre\'s mid-1990s peak passed and consumer interest shifted toward other genres. A ClayFighter sequel required resources that Interplay increasingly could not commit to a franchise whose commercial ceiling had always been modest.\n\nThe planned sequel was cancelled without reaching a public announcement phase. Interplay continued operating in diminished form through the early 2000s, releasing Fallout: Tactics and a handful of other titles before entering bankruptcy proceedings in 2004. The ClayFighter IP passed through various hands with no sequel developed. The franchise\'s last retail appearance was Sculptor\'s Cut in 1998.',
-    keyFacts: [
-      'ClayFighter 63⅓ (1997) received mixed reviews for slow frame rates and limited depth compared to N64 contemporaries',
-      'Sculptor\'s Cut (1998) was a Blockbuster Video exclusive that added characters and is now a rare collector\'s cartridge',
-      'A follow-up with a rewritten engine and expanded roster was reportedly considered but never announced',
-      'Cancelled as Interplay\'s finances deteriorated; the company entered bankruptcy in 2004 without reviving the franchise',
-    ],
-    sections: [
-      {
-        title: 'The ClayFighter Brand and Its Ceiling',
-        html: '<p>ClayFighter occupied an unusual position in the 1990s fighting game market: too comedic and technically limited to compete with Mortal Kombat or Street Fighter II\'s technical ambitions, but distinctive enough to maintain a loyal audience that appreciated its approach. The original SNES game\'s clay-animation aesthetic — characters whose rounded, squash-and-stretch designs explicitly referenced stop-motion claymation rather than digitised actors or hand-drawn sprites — was a genuinely original visual approach that differentiated it from every other fighting game of its era.</p><p>The N64 entries tried to translate that aesthetic to 3D hardware with results that reviewers found technically disappointing. The frame rate issues that critics identified in ClayFighter 63⅓ were characteristic of a fighting game engine that had not been optimised for competitive play — in a genre where timing precision at frame-level accuracy was increasingly expected, a slow or inconsistent frame rate was a fundamental problem. The sequel\'s planned engine rewrite was a direct response to this criticism.</p>',
-      },
-      {
-        title: 'Interplay\'s Decline',
-        html: '<p>Interplay\'s creative output in the mid-1990s was genuinely impressive: the company published Fallout (1997), Descent (1995), Star Trek games, and the MDK series alongside its in-house development of ClayFighter. The breadth of the portfolio reflected an ambition that was not matched by financial discipline. Interplay\'s infrastructure — development teams, office space, distribution relationships — was calibrated to the revenue projections of its most optimistic product scenarios rather than its median outcomes.</p><p>When several of those outcomes landed below projection simultaneously in 1998 and 1999, the company\'s cash position became critical. Development projects were cancelled not because they were bad ideas but because Interplay could not maintain the overhead required to execute them. ClayFighter\'s planned sequel was one of many casualties. The franchise\'s commercial ceiling — modest relative to the development cost of a properly competitive fighting game — made it an early candidate for cancellation when resources had to be prioritised.</p><p>Sculptor\'s Cut\'s status as a Blockbuster-exclusive cartridge in limited quantities created a collectability that the game\'s reception did not otherwise justify. Copies now trade in the $100–200 range, a value derived entirely from scarcity rather than quality. The franchise it represented ended there, with no sequel and no formal conclusion.</p>',
-      },
-    ],
-  },
-  {
-    id: 'last-soldier-atari',
-    title: 'The Last Soldier',
-    platform: 'Atari Jaguar',
-    year: 1995,
-    developer: 'Imagitec Design',
-    publisher: 'Atari Corporation',
-    status: 'Cancelled',
-    era: '1990s',
-    description: 'The Last Soldier was an ambitious 3D action-shooter developed for the Atari Jaguar by Imagitec Design — one of the console\'s more capable third-party developers — that was cancelled as Atari\'s commercial collapse made continued Jaguar development commercially non-viable.',
-    longDescription: 'The Atari Jaguar (1993) was Atari\'s final home console, marketed on the basis of its 64-bit architecture at a time when the Super Nintendo and Sega Genesis were the dominant 16-bit platforms. The Jaguar\'s technical specifications were genuinely impressive on paper — a multi-chip architecture including a custom RISC processor — but the development environment was poorly documented, the hardware was difficult to program effectively, and Atari\'s first-party software lineup was not sufficient to establish the platform. Third-party developer support was sparse.\n\nImagitec Design was among the small number of third-party developers who worked with the Jaguar hardware in its commercial period. The company had developed Jaguar ports of several titles and had established familiarity with the platform\'s unusual architecture. The Last Soldier was conceived as an original 3D shooter exploiting the Jaguar\'s hardware capabilities more fully than the ports Imagitec had previously delivered — a demonstration of what the platform could do with a purpose-built title rather than a cross-platform conversion.\n\nAtari\'s financial position deteriorated through 1995 and 1996. The Jaguar had sold approximately 250,000 units against Sony\'s PlayStation and Sega\'s Saturn, which were establishing themselves as the current-generation platforms with superior software libraries and better market positioning. Atari was unable to secure sufficient retail placement for Jaguar software or to fund the first-party development that might have differentiated the platform. In 1996 Atari merged with JTS Inc., a hard drive manufacturer, effectively ending Atari\'s presence as a gaming company.\n\nThe Last Soldier was cancelled as part of the broader collapse of the Jaguar ecosystem. No playable prototype has been publicly confirmed. The game is documented primarily through gaming press coverage from the Jaguar\'s commercial period and retrospective accounts of Atari\'s final years. Like most Jaguar-era cancellations, it represents the consequence of a platform failure rather than a development failure: the game may or may not have been good; there was never a viable commercial environment in which it could be released.',
-    keyFacts: [
-      'Developed for the Atari Jaguar by Imagitec Design, one of the console\'s few active third-party developers',
-      'Conceived as a purpose-built 3D shooter rather than a cross-platform port, intended to showcase Jaguar capabilities',
-      'Cancelled as Atari\'s financial collapse eliminated the Jaguar ecosystem; Atari merged with JTS in 1996',
-      'The Jaguar sold approximately 250,000 units lifetime against the PlayStation and Saturn\'s multi-million install bases',
-    ],
-    sections: [
-      {
-        title: 'The Jaguar\'s Development Problem',
-        html: '<p>The Atari Jaguar\'s architecture was a source of both its potential and its limitations. The 64-bit marketing referred to a 64-bit data bus rather than the processor\'s native bit width, a technical distinction that advertising obscured and developers had to navigate directly. The chip configuration — a Motorola 68000 (the same CPU used in the Sega Genesis) alongside custom chips named Tom and Jerry — required developers to program explicitly for multiple processor architectures to use the hardware effectively. Atari\'s development tools and documentation were insufficient for this task.</p><p>The practical result was that most Jaguar third-party games, including many of Imagitec\'s own releases, did not fully utilise the hardware. Games that looked impressive in screenshots often ran at frame rates that undercut their visual ambitions. The Last Soldier was specifically intended to address this by building for the Jaguar\'s strengths from the ground up rather than adapting code written for other platforms. Whether Imagitec\'s team had solved the development challenges that had constrained earlier Jaguar titles is unknowable from the cancelled state.</p>',
-      },
-      {
-        title: 'A Platform\'s End',
-        html: '<p>The Jaguar\'s commercial failure was overdetermined: inadequate first-party software, a difficult development environment that discouraged third-party investment, retail positioning that competed directly with the much better-supported PlayStation and Saturn, and a company in financial decline that could not invest in the marketing required to establish the platform. Each of these problems compounded the others. The 250,000 unit lifetime sales figure made the Jaguar\'s installed base an unviable commercial target for most publishers calculating return on investment.</p><p>The Last Soldier\'s cancellation is representative of a class of games whose fate was determined entirely by their platform\'s commercial failure rather than their own. The game might have been excellent; it might have been mediocre; the market never created conditions in which the distinction mattered. Atari\'s merger with JTS in 1996 — a transaction that valued the Atari name primarily as an asset for the hard drive manufacturer\'s stock offering — ended any possibility of platform recovery. The Jaguar games that were cancelled alongside The Last Soldier exist in the historical record primarily as evidence of what a platform ecosystem looks like when it collapses: completed and in-progress work simply stops, archived or discarded as the commercial context that gave it meaning disappears.</p>',
       },
     ],
   },
@@ -451,6 +394,9 @@ module.exports = [
   },
   {
     id: 'sonic-mars-32x',
+    sources: [
+      { title: 'Sonic X-treme', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_X-treme' },
+    ],
     title: 'Sonic Mars',
     platform: 'Sega 32X',
     year: 1995,
@@ -469,7 +415,7 @@ module.exports = [
     sections: [
       {
         title: 'A Flagship for a Dying Platform',
-        html: '<p>Sonic Mars was pitched as the game that would take Sega\'s mascot into three dimensions, and Sega of America green-lit it for the 32X — a console that would sell around 800,000 units and be abandoned by its own maker within fourteen months. Building the most important game in the company\'s catalogue for a platform in freefall was a strategic error visible from the outside at the time. Development was disrupted early when lead designer Michael Kosaka departed after friction with a colleague, handing the project to Chris Senn, and as the 32X\'s failure became undeniable the entire effort was pulled onto the Sega Saturn instead.</p>',
+        html: '<p>Sonic Mars was pitched as the game that would take Sega\'s mascot into three dimensions, and Sega of America green-lit it for the 32X — a console of which Sega would produce 800,000 units and sell about 665,000 by the end of 1994 and be abandoned by its own maker within fourteen months. Building the most important game in the company\'s catalogue for a platform in freefall was a strategic error visible from the outside at the time. Development was disrupted early when lead designer Michael Kosaka departed after friction with a colleague, handing the project to Chris Senn, and as the 32X\'s failure became undeniable the entire effort was pulled onto the Sega Saturn instead.</p>',
       },
       {
         title: 'The Seed of a Disaster',
@@ -479,6 +425,9 @@ module.exports = [
   },
   {
     id: 'zelda-mystical-seed-of-courage',
+    sources: [
+      { title: 'The Legend of Zelda: Oracle of Seasons and Oracle of Ages', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Oracle_of_Seasons_and_Oracle_of_Ages' },
+    ],
     title: 'The Legend of Zelda: Mystical Seed of Courage',
     platform: 'Game Boy Color',
     year: 2001,
@@ -507,6 +456,9 @@ module.exports = [
   },
   {
     id: 'twelve-tales-conker-64',
+    sources: [
+      { title: 'Conker’s Bad Fur Day', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Conker%27s_Bad_Fur_Day' },
+    ],
     title: 'Twelve Tales: Conker 64',
     platform: 'Nintendo 64',
     year: 1998,

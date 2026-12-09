@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'mortal-kombat-blood-controversy',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: 'Mortal Kombat\'s Blood Controversy',
     game: 'Mortal Kombat',
     originalRegion: 'USA',
@@ -39,6 +42,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-ii-name-change',
+    sources: [
+      { title: 'Final Fantasy IV', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_IV' },
+    ],
     title: 'Final Fantasy II\'s Identity Crisis',
     game: 'Final Fantasy IV',
     originalRegion: 'Japan',
@@ -75,6 +81,9 @@ module.exports = [
   },
   {
     id: 'bionic-commando-nazi-removal',
+    sources: [
+      { title: 'Bionic Commando (1988 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)' },
+    ],
     title: 'Bionic Commando\'s Invisible Nazis',
     game: 'Bionic Commando',
     originalRegion: 'Japan',
@@ -111,6 +120,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-2-doki-doki',
+    sources: [
+      { title: 'Super Mario Bros. 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._2' },
+    ],
     title: 'The Two Super Mario Bros. 2s',
     game: 'Super Mario Bros. 2 / Doki Doki Panic',
     originalRegion: 'Japan',
@@ -147,6 +159,9 @@ module.exports = [
   },
   {
     id: 'contra-nes-regional-names',
+    sources: [
+      { title: 'Contra (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Contra_(video_game)' },
+    ],
     title: 'Contra, Gryzor, and the Probotectors',
     game: 'Contra',
     originalRegion: 'Japan',
@@ -183,6 +198,9 @@ module.exports = [
   },
   {
     id: 'earthbound-localisation-overhaul',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound\'s Total Transformation',
     game: 'EarthBound (Mother 2)',
     originalRegion: 'Japan',
@@ -219,6 +237,9 @@ module.exports = [
   },
   {
     id: 'river-city-ransom-kunio-kun',
+    sources: [
+      { title: 'River City Ransom', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/River_City_Ransom' },
+    ],
     title: 'River City Ransom\'s American Reinvention',
     game: 'River City Ransom (Downtown Nekketsu Monogatari)',
     originalRegion: 'Japan',
@@ -255,6 +276,9 @@ module.exports = [
   },
   {
     id: 'castlevania-ii-mistranslations',
+    sources: [
+      { title: 'Castlevania II: Simon’s Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest' },
+    ],
     title: 'Castlevania II\'s Legendary Mistranslations',
     game: 'Castlevania II: Simon\'s Quest',
     originalRegion: 'Japan',
@@ -291,6 +315,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-regional-diffs',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II\'s Regional Variations',
     game: 'Street Fighter II',
     originalRegion: 'Japan',
@@ -325,6 +352,9 @@ module.exports = [
   },
   {
     id: 'fire-emblem-western-debut',
+    sources: [
+      { title: 'Fire Emblem: The Blazing Blade', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fire_Emblem%3A_The_Blazing_Blade' },
+    ],
     title: 'Fire Emblem\'s Western Debut Changes',
     game: 'Fire Emblem: The Blazing Blade',
     originalRegion: 'Japan',
@@ -361,6 +391,9 @@ module.exports = [
   },
   {
     id: 'punch-out-tyson-licensing',
+    sources: [
+      { title: 'Punch-Out!! (NES)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Punch-Out!!_(NES)' },
+    ],
     title: 'Mike Tyson\'s Punch-Out!! Becomes Punch-Out!!',
     game: 'Mike Tyson\'s Punch-Out!!',
     originalRegion: 'USA',
@@ -397,6 +430,9 @@ module.exports = [
   },
   {
     id: 'tecmo-bowl-real-players',
+    sources: [
+      { title: 'Tecmo Bowl', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tecmo_Bowl' },
+    ],
     title: 'Tecmo Bowl\'s Real NFL Players',
     game: 'Tecmo Bowl',
     originalRegion: 'Japan',
@@ -427,12 +463,15 @@ module.exports = [
       },
       {
         title: 'Bo Jackson\'s Speed',
-        html: '<p>Bo Jackson\'s 127-speed attribute is the game\'s most enduring legacy. Bo Jackson in 1988 was at the intersection of two peak athletic careers — a Kansas City Royals outfielder and a Los Angeles Raiders running back — and his Raiders season had established him as the most athletically spectacular player in the NFL. The Tecmo developers\' decision to rate his speed far above everyone else\'s produced a specific result: Bo Jackson in Tecmo Bowl cannot be caught by any defender if he breaks into open field. The attribute made him a weapon that changed how the game was played at the highest level.</p><p>The cultural footprint of Bo Jackson\'s Tecmo Bowl attribute persisted for decades after the game\'s commercial relevance ended. "Bo Knows" had been Nike\'s advertising campaign; "Bo Jackson in Tecmo Bowl" became gaming culture\'s formulation of the same idea. The direct attribution of a game-breaking mechanical advantage to a real person\'s name created a specific kind of sports game mythology that later franchises with annual roster updates have never been able to replicate — later games update attributes every year; Tecmo Bowl froze Bo Jackson at his peak forever.</p>',
+        html: '<p>Bo Jackson\'s near-unstoppable speed is the game\'s most enduring legacy. Bo Jackson in 1988 was at the intersection of two peak athletic careers — a Kansas City Royals outfielder and a Los Angeles Raiders running back — and his Raiders season had established him as the most athletically spectacular player in the NFL. The Tecmo developers\' decision to rate his speed far above everyone else\'s produced a specific result: Bo Jackson in Tecmo Bowl cannot be caught by any defender if he breaks into open field. The attribute made him a weapon that changed how the game was played at the highest level.</p><p>The cultural footprint of Bo Jackson\'s Tecmo Bowl attribute persisted for decades after the game\'s commercial relevance ended. "Bo Knows" had been Nike\'s advertising campaign; "Bo Jackson in Tecmo Bowl" became gaming culture\'s formulation of the same idea. The direct attribution of a game-breaking mechanical advantage to a real person\'s name created a specific kind of sports game mythology that later franchises with annual roster updates have never been able to replicate — later games update attributes every year; Tecmo Bowl froze Bo Jackson at his peak forever.</p>',
       },
     ],
   },
   {
     id: 'zero-wing-all-your-base',
+    sources: [
+      { title: 'Zero Wing', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zero_Wing' },
+    ],
     title: 'Zero Wing — "All Your Base Are Belong to Us"',
     game: 'Zero Wing',
     originalRegion: 'Japan',
@@ -441,7 +480,7 @@ module.exports = [
     year: 1991,
     era: '16-bit',
     description: 'The Mega Drive port of Toaplan\'s shoot-\'em-up Zero Wing carried a broken English translation whose opening cutscene line — "All your base are belong to us" — would, a decade later, become one of the internet\'s first great memes.',
-    longDescription: 'Zero Wing began as a Toaplan arcade shoot-\'em-up, released in Japan in 1989, but its lasting fame comes entirely from the home port. When the game was brought to the Sega Mega Drive — reaching Europe in 1991 — an opening story cutscene was added that had not been in the arcade original, and it was this cutscene\'s English translation that made history for all the wrong reasons. According to accounts from those involved, the translation was not done by a professional but by a member of the Toaplan staff responsible for export and overseas business, and the result was a string of mangled, ungrammatical English that has become the textbook example of bad game localisation.\n\nThe cutscene\'s most famous line is spoken by the villain, an entity called CATS, who announces that he has seized the player\'s bases. The original Japanese — roughly "all of your bases have been taken over by CATS" — was rendered in the Mega Drive version as the immortally broken "All your base are belong to us." The surrounding dialogue was no better, with lines like "Somebody set up us the bomb," "You have no chance to survive make your time," and "You are on the way to destruction" delivering a cascade of grammatical wreckage that would have been forgotten entirely had the game remained obscure.\n\nAnd for most of the 1990s it was forgotten. Zero Wing was a minor title, and its broken script was known only to the small number of players who had encountered it. What resurrected it was the early internet. Around the turn of the millennium, the game\'s opening text — screenshots and an animated GIF of the cutscene — began circulating on web forums, and in November 2000 a programmer named Jeffrey Ray Roberts produced a techno remix track built around the phrase, set to a video that spread widely via Newgrounds and other sites. The absurdity of the line, combined with its rhythmic quotability, made it perfect fodder for the nascent culture of internet in-jokes.\n\n"All your base are belong to us" became one of the defining early memes of the web, endlessly photoshopped into images, quoted in forums, and referenced in mainstream media, comics, and other games. It transformed a forgotten shoot-\'em-up\'s translation error into a cultural touchstone and, in doing so, became an emblem of both the perils of rushed localisation and the internet\'s power to elevate obscure gaming ephemera into shared global folklore. Few translation mistakes have ever been so thoroughly redeemed by their own infamy.',
+    longDescription: 'Zero Wing began as a Toaplan arcade shoot-\'em-up, released in Japan in 1989, but its lasting fame comes entirely from the home port. When the game was brought to the Sega Mega Drive — released in Japan in May 1991 and in Europe in May 1992 — an opening story cutscene was added that had not been in the arcade original, and it was this cutscene\'s English translation that made history for all the wrong reasons. According to accounts from those involved, the translation was not done by a professional but by a member of the Toaplan staff responsible for export and overseas business, and the result was a string of mangled, ungrammatical English that has become the textbook example of bad game localisation.\n\nThe cutscene\'s most famous line is spoken by the villain, an entity called CATS, who announces that he has seized the player\'s bases. The original Japanese — roughly "all of your bases have been taken over by CATS" — was rendered in the Mega Drive version as the immortally broken "All your base are belong to us." The surrounding dialogue was no better, with lines like "Somebody set up us the bomb," "You have no chance to survive make your time," and "You are on the way to destruction" delivering a cascade of grammatical wreckage that would have been forgotten entirely had the game remained obscure.\n\nAnd for most of the 1990s it was forgotten. Zero Wing was a minor title, and its broken script was known only to the small number of players who had encountered it. What resurrected it was the early internet. Around the turn of the millennium, the game\'s opening text — screenshots and an animated GIF of the cutscene — began circulating on web forums, and in November 2000 a programmer named Jeffrey Ray Roberts produced a techno remix track built around the phrase, set to a video that spread widely via Newgrounds and other sites. The absurdity of the line, combined with its rhythmic quotability, made it perfect fodder for the nascent culture of internet in-jokes.\n\n"All your base are belong to us" became one of the defining early memes of the web, endlessly photoshopped into images, quoted in forums, and referenced in mainstream media, comics, and other games. It transformed a forgotten shoot-\'em-up\'s translation error into a cultural touchstone and, in doing so, became an emblem of both the perils of rushed localisation and the internet\'s power to elevate obscure gaming ephemera into shared global folklore. Few translation mistakes have ever been so thoroughly redeemed by their own infamy.',
     changes: [
       'The Mega Drive port added an opening story cutscene absent from the arcade original',
       'The villain CATS\'s line was rendered as "All your base are belong to us"',
@@ -449,7 +488,7 @@ module.exports = [
       'The translation was reportedly done by a Toaplan export-business staffer, not a professional',
     ],
     keyFacts: [
-      'Zero Wing was a 1989 Toaplan arcade game; the infamous script is from the 1991 Mega Drive port',
+      'Zero Wing was a 1989 Toaplan arcade game; the infamous English script is from the European Mega Drive release of 1992',
       'The phrase comes from the villain CATS in an opening cutscene added for the home version',
       'Rediscovered around 2000, it became one of the internet\'s first major memes',
       'A November 2000 techno remix on Newgrounds spread the phrase worldwide',
@@ -467,6 +506,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-english-script',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII — The English Script',
     game: 'Final Fantasy VII',
     originalRegion: 'Japan',
@@ -501,6 +543,9 @@ module.exports = [
   },
   {
     id: 'pokemon-red-blue-western',
+    sources: [
+      { title: 'Pokémon Red and Blue', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue' },
+    ],
     title: 'Pokémon Red & Blue — Western Localisation',
     game: 'Pokémon Red and Blue',
     originalRegion: 'Japan',
@@ -535,6 +580,9 @@ module.exports = [
   },
   {
     id: 'ted-woolsey-square-translations',
+    sources: [
+      { title: 'Ted Woolsey', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ted_Woolsey' },
+    ],
     title: 'Ted Woolsey and the Art of Cutting 40%',
     game: 'Secret of Mana, Final Fantasy VI, Chrono Trigger',
     originalRegion: 'Japan',
@@ -543,11 +591,11 @@ module.exports = [
     year: 1993,
     era: '1990s',
     description: 'English needs roughly twice the characters of Japanese to say the same thing, and the cartridge did not get bigger. Woolsey\'s job was not translation — it was compression under fire.',
-    longDescription: 'Ted Woolsey translated Final Fantasy VI, Chrono Trigger, Super Mario RPG, Secret of Mana and Breath of Fire for Square during the SNES era, and his name has become a byword for a whole philosophy of localisation. The constraint that defined his work was brutally physical. English requires roughly twice as many letters as Japanese to convey the same meaning, and the ROM did not expand to accommodate that — so every script arrived over budget and had to be cut to fit. Final Fantasy VI\'s dialogue was roughly halved to fit within a 24-megabit cartridge. The crude text compression available at the time made it worse; Woolsey has described delivering initial drafts that exceeded capacity by 300 to 400 per cent before the iterative trimming began.\n\nSecret of Mana was the extreme case. Woolsey has said the localisation "nearly killed" him and that about 40 per cent of the text had to be, in his word, "nuked" for space. He was given thirty days. There was no opportunity for revision or restructuring — only for cutting. What emerged from that process is a body of work whose characteristic moves are now called "Woolseyisms": aggressively condensed lines, invented idiom, jokes and personality substituted where a literal rendering would not fit, and a willingness to rewrite rather than abbreviate. Fans have argued about them ever since, and both sides are right.',
+    longDescription: 'Ted Woolsey translated Final Fantasy VI, Chrono Trigger, Super Mario RPG, Secret of Mana and Breath of Fire for Square during the SNES era, and his name has become a byword for a whole philosophy of localisation. The constraint that defined his work was brutally physical. English requires roughly twice as many letters as Japanese to convey the same meaning, and the ROM did not expand to accommodate that — so every script arrived over budget and had to be cut to fit. Final Fantasy VI\'s dialogue had to be cut heavily to fit within a 24-megabit cartridge. The crude text compression available at the time made it worse.\n\nSecret of Mana was the extreme case. Woolsey has said the localisation "nearly killed" him and that about 40 per cent of the text had to be, in his word, "nuked" for space. He was given thirty days. There was no opportunity for revision or restructuring — only for cutting. What emerged from that process is a body of work whose characteristic moves are now called "Woolseyisms": aggressively condensed lines, invented idiom, jokes and personality substituted where a literal rendering would not fit, and a willingness to rewrite rather than abbreviate. Fans have argued about them ever since, and both sides are right.',
     changes: [
       'Final Fantasy VI\'s dialogue was cut to roughly half its original length to fit a 24-megabit cartridge',
       'About 40% of Secret of Mana\'s text was removed outright for space reasons',
-      'Initial drafts routinely exceeded the available capacity by 300–400% before trimming',
+      'English scripts routinely had to be cut heavily to fit cartridge memory',
       'Character names were shortened aggressively to fit tight on-screen limits',
       'Where literal translation would not fit, Woolsey substituted invented idiom and humour — the "Woolseyism"',
     ],
@@ -571,6 +619,9 @@ module.exports = [
   },
   {
     id: 'revelations-persona-americanization',
+    sources: [
+      { title: 'Revelations: Persona', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Revelations%3A_Persona' },
+    ],
     title: 'Revelations: Persona — Deleting Japan',
     game: 'Megami Ibunroku Persona / Revelations: Persona',
     originalRegion: 'Japan',
@@ -579,7 +630,7 @@ module.exports = [
     year: 1996,
     era: '1990s',
     description: 'Atlus USA did not localise Persona so much as relocate it — moving the story to America, renaming the cast, and changing characters\' skin tones and hair colours to look more American.',
-    longDescription: 'The 1996 North American release of Megami Ibunroku Persona, retitled Revelations: Persona, is the most notorious Americanisation in the medium\'s history. The localisation team removed or altered virtually every reference to Japan and Japanese culture. The setting was moved to the United States. The town of Mikage-cho became Lunarvale. Yen became dollars. The cast was renamed, and — the detail that has kept the game infamous — character portraits were redrawn, with skin tones and hair colours changed so that the characters would read as American. One character was altered to be African-American and renamed Mark.\n\nThe circumstances go some way toward explaining, if not excusing, the decision. Atlus USA had six full-time employees. The American version was due only three months after the Japanese release, targeting the Christmas 1996 season. And the prevailing commercial wisdom of the mid-1990s held, not without evidence, that American players would not buy a game that was visibly Japanese. What resulted is a version of the game that has been widely condemned as unfaithful, and which has since become the standard academic example of cultural imperialism in video game localisation — while also being, for many American players, the only version of Persona they had.',
+    longDescription: 'The 1996 North American release of Megami Ibunroku Persona, retitled Revelations: Persona, is the most notorious Americanisation in the medium\'s history. The localisation team removed or altered virtually every reference to Japan and Japanese culture. The setting was moved to the United States. The town of Mikage-cho became Lunarvale. Yen became dollars. The cast was renamed, and — the detail that has kept the game infamous — character portraits were redrawn, with skin tones and hair colours changed so that the characters would read as American. One character was altered to be African-American and renamed Mark.\n\nThe circumstances go some way toward explaining, if not excusing, the decision. Atlus USA was a small operation, and the American version was due only three months after the Japanese release, targeting the Christmas 1996 season. And the prevailing commercial wisdom of the mid-1990s held, not without evidence, that American players would not buy a game that was visibly Japanese. What resulted is a version of the game that has been widely condemned as unfaithful, and which has since become the standard academic example of cultural imperialism in video game localisation — while also being, for many American players, the only version of Persona they had.',
     changes: [
       'The setting was relocated from Japan to the United States',
       'The town of Mikage-cho was renamed Lunarvale',
@@ -589,7 +640,6 @@ module.exports = [
       'The Snow Queen quest — roughly a third of a playthrough — was made unreachable by disabling its trigger flag',
     ],
     keyFacts: [
-      'The localisation team at Atlus USA consisted of only six full-time employees',
       'The American version shipped just three months after the Japanese release, for Christmas 1996',
       'Nearly every reference to Japan and Japanese culture was removed or replaced',
       'The Snow Queen quest was not deleted but locked out — its data is still on the disc, reachable via cheat codes',
@@ -614,6 +664,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-tactics-translation',
+    sources: [
+      { title: 'Final Fantasy Tactics', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_Tactics' },
+    ],
     title: 'Final Fantasy Tactics: "Blame Yourself or God"',
     game: 'Final Fantasy Tactics',
     originalRegion: 'Japan',
@@ -650,6 +703,9 @@ module.exports = [
   },
   {
     id: 'dragon-warrior-old-english',
+    sources: [
+      { title: 'Dragon Quest (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)' },
+    ],
     title: 'Dragon Warrior\'s Elizabethan English',
     game: 'Dragon Quest / Dragon Warrior',
     originalRegion: 'Japan',
@@ -685,6 +741,9 @@ module.exports = [
   },
   {
     id: 'working-designs-localizations',
+    sources: [
+      { title: 'Working Designs', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Working_Designs' },
+    ],
     title: 'Working Designs and "Delays Are Temporary"',
     game: 'Lunar and other Japanese RPGs',
     originalRegion: 'Japan',
@@ -720,6 +779,9 @@ module.exports = [
   },
   {
     id: 'nintendo-content-guidelines',
+    sources: [
+      { title: 'Nintendo of America', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_of_America' },
+    ],
     title: 'Nintendo of America\'s Content Guidelines',
     game: 'Numerous NES / SNES / Game Boy titles',
     originalRegion: 'Japan',

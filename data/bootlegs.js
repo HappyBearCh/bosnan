@@ -1,6 +1,9 @@
 'use strict'; module.exports = [
   {
     id: 'somari',
+    sources: [
+      { title: 'Somari', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Somari' },
+    ],
     title: 'Somari: The Famicom Sonic Clone',
     baseGame: 'Sonic the Hedgehog',
     platform: 'Famicom',
@@ -30,6 +33,9 @@
   },
   {
     id: '52-in-1-multicart',
+    sources: [
+      { title: 'Multicart', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Multicart' },
+    ],
     title: '52-in-1: The Asian Pirate Multicart Phenomenon',
     baseGame: 'Various',
     platform: 'Famicom',
@@ -59,6 +65,9 @@
   },
   {
     id: 'tengen-tetris',
+    sources: [
+      { title: 'Tetris (Tengen)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris_(Tengen)' },
+    ],
     title: 'Tengen Tetris: The Unlicensed NES Version',
     baseGame: 'Tetris',
     platform: 'NES',
@@ -88,6 +97,9 @@
   },
   {
     id: 'action-52',
+    sources: [
+      { title: 'Action 52', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Action_52' },
+    ],
     title: 'Action 52: The $199 Unlicensed NES Disappointment',
     baseGame: 'Original',
     platform: 'NES',
@@ -117,6 +129,9 @@
   },
   {
     id: 'wisdom-tree-bible-games',
+    sources: [
+      { title: 'Wisdom Tree', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wisdom_Tree' },
+    ],
     title: 'Wisdom Tree: Unlicensed NES Bible Games',
     baseGame: 'Original',
     platform: 'NES',
@@ -146,6 +161,9 @@
   },
   {
     id: 'cheetahmen-ii',
+    sources: [
+      { title: 'Action 52', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Action_52' },
+    ],
     title: 'Cheetahmen II: The Unreleased Warehouse Find',
     baseGame: 'Original',
     platform: 'NES',
@@ -175,6 +193,9 @@
   },
   {
     id: 'polystation',
+    sources: [
+      { title: 'Polystation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Polystation' },
+    ],
     title: 'Polystation: The PlayStation Clone Console',
     baseGame: 'Original',
     platform: 'Famicom',
@@ -233,6 +254,9 @@
   },
   {
     id: 'color-dreams-unlicensed',
+    sources: [
+      { title: 'Color Dreams', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Color_Dreams' },
+    ],
     title: 'Color Dreams: Early Unlicensed NES Publishing',
     baseGame: 'Original',
     platform: 'NES',
@@ -262,6 +286,9 @@
   },
   {
     id: 'tectoy-master-system-brazil',
+    sources: [
+      { title: 'Tectoy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tectoy' },
+    ],
     title: 'TecToy: Brazil\'s Official Sega Licensee That Kept Going',
     baseGame: 'Various',
     platform: 'Sega Master System',
@@ -291,6 +318,9 @@
   },
   {
     id: 'famiclone-pirate-hardware',
+    sources: [
+      { title: 'Nintendo Entertainment System hardware clone', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone' },
+    ],
     title: 'Famiclones: The Global Pirate Hardware Ecosystem',
     baseGame: 'Various',
     platform: 'Famicom',
@@ -320,6 +350,9 @@
   },
   {
     id: 'codemasters-unlicensed-nes',
+    sources: [
+      { title: 'Codemasters', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Codemasters' },
+    ],
     title: 'Codemasters: The British Unlicensed NES Publisher',
     baseGame: 'Original',
     platform: 'NES',
@@ -349,6 +382,9 @@
   },
   {
     id: 'street-fighter-ii-rainbow-edition',
+    sources: [
+      { title: 'Street Fighter II’: Rainbow Edition', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%27%3A_Rainbow_Edition' },
+    ],
     title: 'Street Fighter II: Rainbow Edition',
     baseGame: 'Street Fighter II: Champion Edition',
     platform: 'Arcade',
@@ -378,6 +414,9 @@
   },
   {
     id: 'super-mario-world-famicom',
+    sources: [
+      { title: 'List of unofficial Mario media', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_unofficial_Mario_media' },
+    ],
     title: 'Super Mario World (Famicom)',
     baseGame: 'Super Mario World',
     platform: 'Famicom / NES',
@@ -407,6 +446,9 @@
   },
   {
     id: 'pokemon-diamond-jade',
+    sources: [
+      { title: 'Pokémon Diamond and Jade', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Diamond_and_Jade' },
+    ],
     title: 'Pokémon Diamond & Jade',
     baseGame: 'Keitai Denjū Telefang',
     platform: 'Game Boy Color',
@@ -436,6 +478,9 @@
   },
   {
     id: 'hong-kong-97',
+    sources: [
+      { title: 'Hong Kong 97 (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hong_Kong_97_(video_game)' },
+    ],
     title: 'Hong Kong 97',
     baseGame: 'Original (unlicensed)',
     platform: 'Super Famicom',
@@ -466,6 +511,9 @@
   },
   {
     id: 'pokemon-vietnamese-crystal',
+    sources: [
+      { title: 'Pokémon Gold and Silver', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver' },
+    ],
     title: 'Pokémon Vietnamese Crystal',
     baseGame: 'Pokémon Crystal',
     platform: 'Game Boy Color',
@@ -496,6 +544,9 @@
   },
   {
     id: 'squirrel-king-super-mario-world-genesis',
+    sources: [
+      { title: 'List of unofficial Mario media', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_unofficial_Mario_media' },
+    ],
     title: 'Super Mario World (Genesis)',
     baseGame: 'Squirrel King (itself a Chip \'n Dale clone)',
     platform: 'Sega Genesis / Mega Drive',
@@ -526,6 +577,9 @@
   },
   {
     id: 'kart-fighter',
+    sources: [
+      { title: 'Kart Fighter', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kart_Fighter' },
+    ],
     title: 'Kart Fighter: Street Fighter With the Mario Kart Cast',
     baseGame: 'Super Mario Kart (characters) / Street Fighter II (engine)',
     platform: 'Famicom',
@@ -555,6 +609,9 @@
   },
   {
     id: '7-grand-dad',
+    sources: [
+      { title: 'List of unofficial Mario media', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_unofficial_Mario_media' },
+    ],
     title: '7 Grand Dad: The Bootleg That Became a Meme',
     baseGame: 'The Flintstones: The Rescue of Dino & Hoppy',
     platform: 'Famicom',
@@ -584,6 +641,9 @@
   },
   {
     id: 'dian-shi-ma-li',
+    sources: [
+      { title: 'List of unofficial Mario media', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_unofficial_Mario_media' },
+    ],
     title: 'Dian Shi Ma Li: The Gambling Bootleg That Spawned a Genre',
     baseGame: 'Xiao Ma Li arcade gambling machines',
     platform: 'Famicom',
@@ -610,5 +670,73 @@
         html: '<p>The game\'s enduring fame rests on a detail its makers surely never weighed carefully: the off-model Mario with an "F" on his cap that fronts the title screen. Recycled endlessly through the Taiwanese pirate scene and eventually planted into the 7 Grand Dad hack, that sprite became, decades later, one of the internet\'s favourite bootleg mascots — "Fortran" to some, "Grand Dad" to most. It is a neat illustration of how bootleg history compounds: an unlicensed 1989 gambling game produced an unlicensed Mario, which a second bootleg reused, which a Twitch stream made famous, none of it planned and all of it traceable back to a slot machine on a Famicom.</p>'
       },
     ],
-  }
+  },
+  {
+    id: 'pac-man-knockoffs-itc-1981',
+    sources: [
+      {
+        title: 'Federal Register, July 1, 1981: Certain Coin-Operated Audiovisual Games (Viz Rally-X and Pac Man), Inv. No. 337-TA-105, institution of investigation (46 FR 34436); and Inv. No. 337-TA-87, issuance of exclusion order',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1981-07-01'
+      },
+      {
+        title: 'Federal Register, March 16, 1982: Inv. No. 337-TA-105, issuance of temporary cease and desist orders',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1982-03-16'
+      },
+      {
+        title: 'Federal Register, June 9, 1982: Inv. No. 337-TA-105, request for comment on proposed modification of temporary relief',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1982-06-09'
+      },
+      {
+        title: 'Federal Register, April 25, 1984: Inv. No. 337-TA-105 (Viz. Rally-X), issuance of general exclusion order',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1984-04-25'
+      },
+      {
+        title: 'Federal Register, October 28, 2014: Request for submissions on whether exclusion orders should be rescinded (79 FR 64214)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2014-10-28/2014-25546'
+      },
+      {
+        title: 'Federal Register, May 5, 2015: Rescission and modification of exclusion orders',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2015-05-05/2015-10420'
+      }
+    ],
+    title: 'The Pac-Man Knock-offs and the US Import Ban',
+    baseGame: 'Pac-Man',
+    platform: 'Arcade',
+    year: 1981,
+    region: 'Japan / Taiwan / United States',
+    type: 'Arcade Knock-off',
+    era: '1980s',
+    description: 'In 1981 Midway asked the US International Trade Commission to stop imports of unlicensed Pac-Man and Rally-X machines from Japan and Taiwan, and the resulting import ban was still in force more than thirty years later.',
+    longDescription: "At the height of Pac-Man fever, copies of the game were being built abroad and shipped into the United States. Midway Manufacturing of Franklin Park, Illinois, which held the US rights, filed a complaint with the US International Trade Commission on April 17, 1981, under section 337 of the Tariff Act of 1930. It accused importers of infringing its common-law trademarks PAC MAN and RALLY-X and its copyrights in the two games' audiovisual works, and asked for orders keeping the machines out of the country.\n" +
+      '\n' +
+      'The Commission opened investigation 337-TA-105 that summer, naming respondents in Japan and Taiwan including Kyugo, Ohtsu International, Nippon Semicon, Karateco and Friend Spring Industrial. In January 1982 it found reason to believe the law was being broken for Pac-Man but not for Rally-X, and that June it found no violation for Rally-X. Bally/Midway appealed, and the Rally-X case ended with a general exclusion order in 1984.',
+    keyFacts: [
+      'Midway filed its complaint with the ITC on April 17, 1981',
+      'The complaint covered both Pac-Man and Rally-X',
+      'A 1983 appeals court ruling reversed the Commission on Rally-X',
+      'An earlier 1981 exclusion order also targeted coin-op game kits',
+      'In 2015 the ITC kept both arcade-game orders after their owners showed continued use'
+    ],
+    notableFor: 'One of the first US trade actions against counterfeit video games, with an import ban that outlived the arcade era',
+    sections: [
+      {
+        title: 'The Orders',
+        html: "<p>On January 4, 1982, the Commission determined, with Commissioner Stern dissenting, that there was reason to believe section 337 was being violated with regard to Pac-Man, but not Rally-X. Its temporary cease and desist orders barred the named respondents from importing, except under bond, or selling any coin-operated game displaying a work substantially similar to Pac-Man, or importing machines displaying the name Pac-Man or anything confusingly similar. The one exception was the Hawaiian market, with written authorization from K&K Industrial.</p><p>It was not the first such case. In investigation 337-TA-87, the Commission had unanimously found a violation on June 9, 1981, and on June 25 ordered that coin-operated audio-visual games, kits and components infringing the complainant's copyrights or trademark, or bearing a false designation of origin, be excluded from entry into the United States.</p>"
+      },
+      {
+        title: 'Rally-X on Appeal',
+        html: '<p>In June 1982 a motion asked the Commission to replace its 18 temporary cease and desist orders with an order excluding from entry all games infringing Midway\'s Pac-Man copyright or trademark. On June 22, 1982, however, the Commission determined that there was no violation with regard to Rally-X.</p><p>Bally/Midway appealed to the US Court of Appeals for the Federal Circuit, which on August 2, 1983 reversed the Commission and sent the case back to decide a remedy. On November 1, 1983 the Commission found a violation involving Rally-X, and on March 21, 1984 it issued a general exclusion order barring entry of any games or components infringing the Rally-X trademark or copyright, finding that the public interest did not stand in the way.</p>'
+      },
+      {
+        title: 'Thirty Years Later',
+        html: '<p>In 2014 US Customs and Border Protection told the Commission that six old exclusion orders, all over twenty years old and based on trademark or trade dress claims, might be candidates for rescission because the marks appeared no longer to be used or the complainants had stopped filing required compliance reports. Alongside the two arcade-game orders were orders on novelty glasses, cube puzzles, strip lights and teleidoscopes.</p><p>The owners of the intellectual property behind both arcade-game orders responded, showing continued use. In May 2015 the Commission rescinded three of the other orders but kept the game orders, modifying them to require the owners to report twice a year whether they were still using the intellectual property in commerce.</p>'
+      }
+    ]
+  },
 ];

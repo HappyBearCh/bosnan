@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'id-tech-1',
+    sources: [
+      { title: 'Doom engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_engine' },
+    ],
     name: 'id Tech 1 (Doom Engine)',
     developer: 'id Software',
     year: 1993,
@@ -22,6 +25,9 @@ module.exports = [
   },
   {
     id: 'id-tech-2',
+    sources: [
+      { title: 'Quake engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Quake_engine' },
+    ],
     name: 'id Tech 2 (Quake Engine)',
     developer: 'id Software',
     year: 1996,
@@ -41,6 +47,9 @@ module.exports = [
   },
   {
     id: 'build-engine',
+    sources: [
+      { title: 'Build (game engine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Build_(game_engine)' },
+    ],
     name: 'Build Engine',
     developer: 'Ken Silverman',
     year: 1993,
@@ -60,6 +69,9 @@ module.exports = [
   },
   {
     id: 'scumm',
+    sources: [
+      { title: 'SCUMM', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/SCUMM' },
+    ],
     name: 'SCUMM',
     developer: 'LucasArts',
     year: 1987,
@@ -79,6 +91,10 @@ module.exports = [
   },
   {
     id: 'agi-sci',
+    sources: [
+      { title: 'Adventure Game Interpreter', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Adventure_Game_Interpreter' },
+      { title: 'Sierra’s Creative Interpreter', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sierra%27s_Creative_Interpreter' },
+    ],
     name: 'AGI / SCI (Sierra On-Line)',
     developer: 'Sierra On-Line',
     year: 1984,
@@ -98,6 +114,9 @@ module.exports = [
   },
   {
     id: 'unreal-engine-1',
+    sources: [
+      { title: 'Unreal Engine 1', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Unreal_Engine_1' },
+    ],
     name: 'Unreal Engine 1',
     developer: 'Epic Games',
     year: 1998,
@@ -117,6 +136,9 @@ module.exports = [
   },
   {
     id: 'quake-ii-engine',
+    sources: [
+      { title: 'id Tech 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/id_Tech_2' },
+    ],
     name: 'Quake II Engine (id Tech 3 predecessor)',
     developer: 'id Software',
     year: 1997,
@@ -136,6 +158,9 @@ module.exports = [
   },
   {
     id: 'goldsrc',
+    sources: [
+      { title: 'GoldSrc', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GoldSrc' },
+    ],
     name: 'GoldSrc',
     developer: 'Valve Software',
     year: 1998,
@@ -155,6 +180,9 @@ module.exports = [
   },
   {
     id: 'rpg-maker',
+    sources: [
+      { title: 'RPG Maker', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/RPG_Maker' },
+    ],
     name: 'RPG Maker',
     developer: 'ASCII Corporation / Enterbrain',
     year: 1992,
@@ -174,6 +202,9 @@ module.exports = [
   },
   {
     id: 'snes-mode-7',
+    sources: [
+      { title: 'Mode 7', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mode_7' },
+    ],
     name: 'SNES Mode 7 / PPU',
     developer: 'Nintendo',
     year: 1990,
@@ -193,6 +224,9 @@ module.exports = [
   },
   {
     id: 'twine',
+    sources: [
+      { title: 'Twine (software)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Twine_(software)' },
+    ],
     name: 'Twine',
     developer: 'Chris Klimas',
     year: 2009,
@@ -212,17 +246,20 @@ module.exports = [
   },
   {
     id: 'construct',
+    sources: [
+      { title: 'Construct (game engine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Construct_(game_engine)' },
+    ],
     name: 'Construct (Classic / 2)',
     developer: 'Scirra',
-    year: 2008,
+    year: 2007,
     era: '2000s–2010s',
     language: 'C++ (engine) / Event-based scripting (authoring)',
     description: 'Construct introduced an event-sheet, condition-action authoring model for 2D game development that let hobbyists build complete games without writing a line of code, becoming one of the most important accessible game creation tools of the late 2000s.',
-    longDescription: 'Construct Classic was initially developed as an open-source Windows application by Ashley Gullen and others in 2008, using a DirectX renderer and an event-based logic system in which developers described game behaviour as condition-action pairs on a spreadsheet-like event sheet rather than in traditional script. Scirra later rebuilt the engine as Construct 2 (2011), a proprietary Windows tool that exported games to HTML5, making it possible to publish 2D games to the web without a plugin. The event sheet model proved extraordinarily accessible: designers, artists, and educators without programming backgrounds could create complete, polished 2D games; a large template and plugin marketplace evolved around it. Construct 2\'s browser-first output model anticipated the importance of web game distribution at a time when Flash was beginning to decline, positioning it well for the transition to HTML5 gaming.',
+    longDescription: 'Construct Classic was initially developed as an open-source Windows application by Ashley Gullen and others and first released in October 2007, using a DirectX renderer and an event-based logic system in which developers described game behaviour as condition-action pairs on a spreadsheet-like event sheet rather than in traditional script. Scirra later rebuilt the engine as Construct 2 (2011), a proprietary Windows tool that exported games to HTML5, making it possible to publish 2D games to the web without a plugin. The event sheet model proved extraordinarily accessible: designers, artists, and educators without programming backgrounds could create complete, polished 2D games; a large template and plugin marketplace evolved around it. Construct 2\'s browser-first output model anticipated the importance of web game distribution at a time when Flash was beginning to decline, positioning it well for the transition to HTML5 gaming.',
     notableGames: ['Cosmochoria (2014)', 'There Is No Game: Jam Edition (2015)', 'Airscape: The Fall of Gravity (2015)', 'The Next Penelope (2015)', 'Mighty Goose (2021, Construct 3)'],
     keyFacts: [
       'Event-sheet condition-action model allows complete game authoring without writing code',
-      'Construct Classic (2008) was open-source; Construct 2 (2011) became commercial',
+      'Construct Classic (2007) was open-source; Construct 2 (2011) became commercial',
       'Construct 2 compiled games to HTML5 Canvas, anticipating the post-Flash web game era',
       'Widely adopted in education as an accessible introduction to game design logic',
       'Construct 3 (2017) moved the editor itself into the web browser',
@@ -231,6 +268,9 @@ module.exports = [
   },
   {
     id: 'ultima-underworld-engine',
+    sources: [
+      { title: 'Ultima Underworld: The Stygian Abyss', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultima_Underworld%3A_The_Stygian_Abyss' },
+    ],
     name: 'Ultima Underworld Engine',
     developer: 'Blue Sky Productions (Looking Glass)',
     year: 1992,
@@ -249,6 +289,9 @@ module.exports = [
   },
   {
     id: 'freescape',
+    sources: [
+      { title: 'Freescape', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Freescape' },
+    ],
     name: 'Freescape',
     developer: 'Incentive Software',
     year: 1987,
@@ -267,6 +310,9 @@ module.exports = [
   },
   {
     id: 'infinity-engine',
+    sources: [
+      { title: 'Infinity Engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Infinity_Engine' },
+    ],
     name: 'Infinity Engine',
     developer: 'BioWare',
     year: 1998,
@@ -285,6 +331,9 @@ module.exports = [
   },
   {
     id: 'id-tech-3',
+    sources: [
+      { title: 'Id Tech 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Id_Tech_3' },
+    ],
     name: 'id Tech 3 (Quake III Arena Engine)',
     developer: 'id Software',
     year: 1999,
@@ -313,6 +362,9 @@ module.exports = [
   },
   {
     id: 'renderware',
+    sources: [
+      { title: 'RenderWare', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/RenderWare' },
+    ],
     name: 'RenderWare',
     developer: 'Criterion Software',
     year: 1993,
@@ -341,6 +393,9 @@ module.exports = [
   },
   {
     id: 'source-engine',
+    sources: [
+      { title: 'Source (game engine)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Source_(game_engine)' },
+    ],
     name: 'Source',
     developer: 'Valve',
     year: 2004,
@@ -369,6 +424,9 @@ module.exports = [
   },
   {
     id: 'z-machine',
+    sources: [
+      { title: 'Z-machine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Z-machine' },
+    ],
     name: 'Z-machine',
     developer: 'Infocom (Joel Berez & Marc Blank)',
     year: 1979,
@@ -392,6 +450,9 @@ module.exports = [
   },
   {
     id: 'mugen-engine',
+    sources: [
+      { title: 'M.U.G.E.N', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/M.U.G.E.N' },
+    ],
     name: 'M.U.G.E.N',
     developer: 'Elecbyte',
     year: 1999,
@@ -414,6 +475,9 @@ module.exports = [
   },
   {
     id: 'gamemaker-engine',
+    sources: [
+      { title: 'GameMaker', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GameMaker' },
+    ],
     name: 'GameMaker',
     developer: 'Mark Overmars (later YoYo Games)',
     year: 1999,

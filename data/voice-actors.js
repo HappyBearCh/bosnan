@@ -55,6 +55,9 @@ module.exports = [
   },
   {
     id: 'david-hayter',
+    sources: [
+      { title: 'David Hayter', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/David_Hayter' },
+    ],
     name: 'David Hayter',
     born: 1969,
     nationality: 'American',
@@ -77,6 +80,9 @@ module.exports = [
   },
   {
     id: 'mark-hamill',
+    sources: [
+      { title: 'Mark Hamill', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mark_Hamill' },
+    ],
     name: 'Mark Hamill',
     born: 1951,
     nationality: 'American',
@@ -92,13 +98,16 @@ module.exports = [
     keyFacts: [
       'First voiced the Joker in Batman: The Animated Series in 1992 — over thirty years of the role',
       'Arkham City\'s dying-Joker performance is frequently cited as the finest villain work in game voice history',
-      'Also starred as Christopher Blair in the full-motion-video Wing Commander III and IV',
+      'Also played Christopher Blair in the full-motion-video Wing Commander III, Wing Commander IV and Wing Commander: Prophecy',
       'Has voiced over 200 characters across animation, film, and game productions',
     ],
     keyword: 'Joker',
   },
   {
     id: 'tara-strong',
+    sources: [
+      { title: 'Tara Strong', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tara_Strong' },
+    ],
     name: 'Tara Strong',
     born: 1973,
     nationality: 'Canadian',
@@ -121,21 +130,24 @@ module.exports = [
   },
   {
     id: 'norio-wakamoto',
+    sources: [
+      { title: 'Norio Wakamoto', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Norio_Wakamoto' },
+    ],
     name: 'Norio Wakamoto',
     born: 1945,
     nationality: 'Japanese',
     era: '1980s – 2010s',
     description: 'Norio Wakamoto\'s thunderously deep and dramatically flexible baritone made him the premier voice for gods, emperors, and villains in Japanese gaming, most iconically as M. Bison in Street Fighter and the Emperor in various titles.',
-    longDescription: 'Norio Wakamoto worked as a police officer before entering voice acting, an unusual biography that informs the authoritative bearing he brings to every performance. His voice — an extraordinary instrument spanning operatic boom and conspiratorial whisper — became the default casting for Japanese games requiring a character of overwhelming presence. His M. Bison — first in Street Fighter II: The Animated Movie (1994) and later in the games — set the standard for fighting game villainy in Japan: grandiose, self-certain, and theatrically committed to every line. He voiced Cell in Dragon Ball Z, Vicious in Cowboy Bebop, and dozens of game villains across the Sega, Super Famicom, and PlayStation eras, developing a performance style so distinctive — a rolling, deliberate cadence with sudden explosive energy — that it became both celebrated and parodied. Wakamoto has spoken publicly about approaching each villain as a figure who believes entirely in his own righteousness, a philosophy that gives even the most cartoonish antagonists a disquieting sincerity.',
+    longDescription: 'Norio Wakamoto worked as a police officer before entering voice acting, an unusual biography that informs the authoritative bearing he brings to every performance. His voice — an extraordinary instrument spanning operatic boom and conspiratorial whisper — became the default casting for Japanese games requiring a character of overwhelming presence. His M. Bison — voiced in the games from Street Fighter IV (2008) onward — set the standard for fighting game villainy in Japan: grandiose, self-certain, and theatrically committed to every line. He voiced Cell in Dragon Ball Z, Vicious in Cowboy Bebop, and dozens of game villains across the Sega, Super Famicom, and PlayStation eras, developing a performance style so distinctive — a rolling, deliberate cadence with sudden explosive energy — that it became both celebrated and parodied. Wakamoto has spoken publicly about approaching each villain as a figure who believes entirely in his own righteousness, a philosophy that gives even the most cartoonish antagonists a disquieting sincerity.',
     notableRoles: [
-      'M. Bison / Vega (Street Fighter II: The Animated Movie, 1994; later games)',
+      'M. Bison / Vega (Street Fighter IV, 2008, and later games)',
       'Chieftain (Valkyrie Profile, 1999)',
       'The Emperor Charles (Code Geass games, 2007)',
       'Igniz (The King of Fighters 2001, 2001)',
     ],
     keyFacts: [
-      'Worked as a Metropolitan Police Department officer before entering voice acting',
-      'His M. Bison, from the 1994 Street Fighter II animated film onward, helped establish him as the definitive Japanese villain voice',
+      'Trained at a police academy and served at Kuramae Police Station before entering voice acting',
+      'His M. Bison, from Street Fighter IV (2008) onward, helped establish him as the definitive Japanese villain voice',
       'His vocal style — commanding and theatrical — has been widely imitated and parodied in anime and game culture',
       'Active in the voice acting industry across five decades, from the early 1980s to the 2010s',
     ],
@@ -167,12 +179,14 @@ module.exports = [
   },
   {
     id: 'jennifer-hale',
+    sources: [
+      { title: 'Jennifer Hale', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jennifer_Hale' },
+    ],
     name: 'Jennifer Hale',
-    born: 1965,
     nationality: 'Canadian',
     era: '1990s – present',
     description: 'Jennifer Hale is widely regarded as the finest dramatic voice actress in games, most celebrated as Commander Shepard in the Mass Effect trilogy and with roots in 1990s PC gaming that span dozens of classic titles.',
-    longDescription: 'Jennifer Hale began accumulating game credits in the mid-1990s, voicing characters in Baldur\'s Gate (1998) — where she played Dynaheir, Jaheira, and others simultaneously — Metal Gear Solid (1998), and dozens of other PC and console titles before Mass Effect made her a household name in gaming. Her Commander Shepard in Mass Effect (2007) and its sequels is the performance that defines her: Shepard is required to be authoritative in command, emotionally available in personal relationships, and capable of moral reasoning under pressure, and Hale delivers each mode without the transitions feeling forced. The scale of the role — hundreds of hours of dialogue recorded across a trilogy — is itself remarkable. In older titles, Hale\'s range and commitment elevated material that might otherwise have gone unnoticed; her presence in a mid-1990s PC RPG was frequently the production\'s strongest element. She holds the Guinness World Record for the most video game voice-over credits for a female actor.',
+    longDescription: 'Jennifer Hale began accumulating game credits in the mid-1990s, voicing characters in Baldur\'s Gate (1998) — where she played Dynaheir, Jaheira, and others simultaneously — Metal Gear Solid (1998), and dozens of other PC and console titles before Mass Effect made her a household name in gaming. Her Commander Shepard in Mass Effect (2007) and its sequels is the performance that defines her: Shepard is required to be authoritative in command, emotionally available in personal relationships, and capable of moral reasoning under pressure, and Hale delivers each mode without the transitions feeling forced. The scale of the role — hundreds of hours of dialogue recorded across a trilogy — is itself remarkable. In older titles, Hale\'s range and commitment elevated material that might otherwise have gone unnoticed; her presence in a mid-1990s PC RPG was frequently the production\'s strongest element. In 2013 Guinness World Records named her the most prolific female video game voice actor, a title she held until Lani Minella overtook her in 2024.',
     notableRoles: [
       'Commander Shepard (Mass Effect, 2007)',
       'Commander Shepard (Mass Effect 2, 2010)',
@@ -180,7 +194,7 @@ module.exports = [
       'Jaheira / Dynaheir (Baldur\'s Gate, 1998)',
     ],
     keyFacts: [
-      'Holds the Guinness World Record for most video game voice credits for a female actor',
+      'Recognised by Guinness World Records in 2013 as the most prolific female video game voice actor, a title she held until 2024',
       'Voiced multiple characters simultaneously in Baldur\'s Gate (1998) in the early years of PC RPG voice acting',
       'Female Commander Shepard\'s dialogue in Mass Effect 3 exceeds 8,000 lines',
       'Her game career predates Mass Effect by over a decade with credits in Metal Gear Solid (1998) among others',
@@ -189,6 +203,9 @@ module.exports = [
   },
   {
     id: 'steve-downes',
+    sources: [
+      { title: 'Steve Downes', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Steve_Downes' },
+    ],
     name: 'Steve Downes',
     born: 1950,
     nationality: 'American',
@@ -202,7 +219,7 @@ module.exports = [
       'Master Chief (Halo Infinite, 2021)',
     ],
     keyFacts: [
-      'Was a Chicago radio DJ with no prior acting experience when cast as Master Chief',
+      'A Chicago radio DJ whose first game role was Gunnar in Septerra Core (1999), shortly before he was cast as Master Chief',
       'Has voiced Master Chief in every mainline Halo title across three development studios and twenty years',
       'Bungie deliberately chose a radio voice to convey calm authority rather than theatrical heroism',
       'His performance style — restrained, measured — became the template for taciturn video game protagonists',
@@ -211,28 +228,33 @@ module.exports = [
   },
   {
     id: 'lani-minella',
+    sources: [
+      { title: 'Lani Minella', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lani_Minella' },
+    ],
     name: 'Lani Minella',
-    born: 1965,
     nationality: 'American',
     era: '1990s – 2010s',
     description: 'Lani Minella is one of the most versatile and prolific game voice actresses of the 1990s and 2000s, known for voicing both male and female characters across hundreds of titles and for pioneering the casting of women in male roles.',
     longDescription: 'Lani Minella began her voice acting career in the early 1990s and became one of the industry\'s most sought-after session performers over the following two decades, accumulating credits across virtually every major publisher and platform. Her distinguishing skill is cross-gender range: she voices convincing male characters as readily as female ones, a versatility that made her indispensable in an era when game productions frequently needed to cover many characters on limited budgets. Her most recognised roles include Nancy Drew in the HER Interactive adventure series and Candy Kong in Donkey Kong 64, but she has appeared in dozens of other titles in roles varying from lead protagonist to single-line background characters. Minella has spoken extensively about the craft of game voice acting — particularly about the physical technique required to produce sustained male vocal performance without damaging her voice — and has been an important figure in the professional development of game voice acting as a recognised discipline separate from animation.',
     notableRoles: [
       'Candy Kong (Donkey Kong 64, 1999)',
-      'Nancy Drew (Her Interactive Nancy Drew series, 1998–2012)',
+      'Nancy Drew (Her Interactive Nancy Drew series, 1998–2015)',
       'Judge Magister Zargabaath (Final Fantasy XII, 2006)',
       'Various characters (Diablo II, 2000)',
     ],
     keyFacts: [
       'Voices convincing male characters as readily as female ones — an unusual cross-gender range',
-      'Provided voice work for over 200 game titles across a twenty-year career',
-      'Her Nancy Drew portrayal in the HER Interactive series spans over twenty installments',
+      'Recognised by Guinness World Records in 2024 as the most prolific video game voice actress, overtaking Jennifer Hale',
+      'Voiced Nancy Drew in 32 Her Interactive games, from Secrets Can Kill (1998) to Sea of Darkness (2015)',
       'Has spoken publicly about physical technique for sustained male vocal performance without vocal damage',
     ],
     keyword: 'voice acting',
   },
   {
     id: 'rob-paulsen',
+    sources: [
+      { title: 'Rob Paulsen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rob_Paulsen' },
+    ],
     name: 'Rob Paulsen',
     born: 1956,
     nationality: 'American',
@@ -255,12 +277,15 @@ module.exports = [
   },
   {
     id: 'akio-otsuka',
+    sources: [
+      { title: 'Akio Ōtsuka', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Akio_%C5%8Ctsuka' },
+    ],
     name: 'Akio Ōtsuka',
     born: 1959,
     nationality: 'Japanese',
     era: '32-bit / 128-bit',
-    description: 'The Japanese voice of Solid Snake in every mainline appearance, whose gravelled baritone became so inseparable from the character that Kojima\'s team modelled Snake\'s movements and even his smoking habit on the actor himself.',
-    longDescription: 'Akio Ōtsuka, born 24 November 1959, is a Japanese actor, voice actor, and narrator, and the son of the veteran voice actor Chikao Ōtsuka. Beginning his career in the late 1980s, he became known for a deep, resonant voice ideally suited to stoic heroes, commanding leaders, and villains — a register that would find its definitive expression in a cardboard-box-wearing infiltrator.\n\nŌtsuka has voiced Solid Snake in all of the character\'s main appearances, along with Solidus Snake in Metal Gear Solid 2: Sons of Liberty and the younger Big Boss in the series\' prequels. His name has become almost as synonymous with the Metal Gear Solid series as that of Hideo Kojima himself, and for Japanese players he simply is Snake in a way that no recasting could dislodge.\n\nWhat makes the relationship unusual is how far it ran in both directions. Much of Solid Snake — and later Naked Snake, or Big Boss — was modelled on Ōtsuka rather than merely voiced by him, from the way the character moves to his smoking habit, which was drawn from the actor\'s own. Ōtsuka has described the characters as his alter egos, noting that he spent a long time with them and that his own feedback was incorporated into the games. Few performers in the medium have had such direct authorial influence on the characters they play.\n\nHis career extends far beyond Kojima\'s series. He is the second-generation voice of Daisuke Jigen in Lupin III, the title character in Black Jack, Shunsui Kyōraku in Bleach, Batou in Ghost in the Shell, and Blackbeard in One Piece — a body of work that places him among the most recognisable voices in Japanese animation. But within gaming, his legacy rests on a single character, and on a collaboration in which the actor and the role shaped one another so completely that they became difficult to tell apart.',
+    description: 'The Japanese voice of Solid Snake in every mainline appearance, whose gravelled baritone became inseparable from the character.',
+    longDescription: 'Akio Ōtsuka, born 24 November 1959, is a Japanese actor, voice actor, and narrator, and the son of the veteran voice actor Chikao Ōtsuka. Beginning his career in the late 1980s, he became known for a deep, resonant voice ideally suited to stoic heroes, commanding leaders, and villains — a register that would find its definitive expression in a cardboard-box-wearing infiltrator.\n\nŌtsuka has voiced Solid Snake in all of the character\'s main appearances, along with Solidus Snake in Metal Gear Solid 2: Sons of Liberty and the younger Big Boss in the series\' prequels. His name has become almost as synonymous with the Metal Gear Solid series as that of Hideo Kojima himself, and for Japanese players he simply is Snake in a way that no recasting could dislodge.\n\nWhat makes the relationship unusual is how far it ran in both directions. Ōtsuka has described the characters as his alter egos, noting that he spent a long time with them and that his own feedback was incorporated into the games. Few performers in the medium have had such direct authorial influence on the characters they play.\n\nHis career extends far beyond Kojima\'s series. He is the second-generation voice of Daisuke Jigen in Lupin III, the title character in Black Jack, Shunsui Kyōraku in Bleach, Batou in Ghost in the Shell, and Blackbeard in One Piece — a body of work that places him among the most recognisable voices in Japanese animation. But within gaming, his legacy rests on a single character, and on a collaboration in which the actor and the role shaped one another so completely that they became difficult to tell apart.',
     notableRoles: [
       'Solid Snake (Metal Gear Solid series, 1998 onward) — Japanese voice',
       'Solidus Snake (Metal Gear Solid 2: Sons of Liberty, 2001)',
@@ -271,15 +296,16 @@ module.exports = [
     keyFacts: [
       'Son of veteran voice actor Chikao Ōtsuka; began his career in the late 1980s',
       'Has voiced Solid Snake in every mainline appearance of the character',
-      'Snake\'s movements and smoking habit were modelled on Ōtsuka himself',
       'Describes Solid Snake and Big Boss as his alter egos, with his feedback built into the games',
     ],
     keyword: 'Solid Snake',
   },
   {
     id: 'paul-eiding',
+    sources: [
+      { title: 'Paul Eiding', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Paul_Eiding' },
+    ],
     name: 'Paul Eiding',
-    born: 1957,
     nationality: 'American',
     era: '32-bit',
     description: 'The voice of Colonel Roy Campbell, whose weary, paternal delivery over the Metal Gear Solid codec gave the series its conscience — the exasperated commander on the other end of the line.',
@@ -301,6 +327,10 @@ module.exports = [
   },
   {
     id: 'tim-curry',
+    sources: [
+      { title: 'Tim Curry', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Curry' },
+      { title: 'Gabriel Knight: Sins of the Fathers', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gabriel_Knight%3A_Sins_of_the_Fathers' },
+    ],
     name: 'Tim Curry',
     born: 1946,
     nationality: 'British',
@@ -323,8 +353,10 @@ module.exports = [
   },
   {
     id: 'jen-taylor',
+    sources: [
+      { title: 'Jen Taylor', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jen_Taylor' },
+    ],
     name: 'Jen Taylor',
-    born: 1973,
     nationality: 'American',
     era: '1990s – 2020s',
     description: 'Jen Taylor holds the rare distinction of voicing two icons at opposite ends of gaming\'s emotional range: Princess Peach for Nintendo and Cortana, the AI companion at the heart of Halo.',
@@ -347,6 +379,9 @@ module.exports = [
   },
   {
     id: 'michael-ironside',
+    sources: [
+      { title: 'Michael Ironside', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Michael_Ironside' },
+    ],
     name: 'Michael Ironside',
     born: 1950,
     nationality: 'Canadian',
@@ -371,6 +406,9 @@ module.exports = [
   },
   {
     id: 'grey-delisle',
+    sources: [
+      { title: 'Grey DeLisle', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Grey_DeLisle' },
+    ],
     name: 'Grey DeLisle',
     born: 1973,
     nationality: 'American',

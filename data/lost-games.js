@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'starfox-2-snes',
+    sources: [
+      { title: 'Star Fox 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_2' },
+    ],
     title: 'Star Fox 2',
     developer: 'Nintendo / Argonaut Software',
     platform: 'Super Nintendo Entertainment System',
@@ -20,6 +23,9 @@ module.exports = [
   },
   {
     id: 'thrill-kill',
+    sources: [
+      { title: 'Thrill Kill', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Thrill_Kill' },
+    ],
     title: 'Thrill Kill',
     developer: 'Paradox Development / Virgin Interactive',
     platform: 'PlayStation',
@@ -37,6 +43,9 @@ module.exports = [
   },
   {
     id: 'bio-force-ape',
+    sources: [
+      { title: 'Bio Force Ape', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bio_Force_Ape' },
+    ],
     title: 'Bio Force Ape',
     developer: 'Seta Corporation',
     platform: 'Nintendo Entertainment System',
@@ -54,13 +63,16 @@ module.exports = [
   },
   {
     id: 'dinosaur-planet-n64',
+    sources: [
+      { title: 'Dinosaur Planet (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dinosaur_Planet_(video_game)' },
+    ],
     title: 'Dinosaur Planet (N64)',
     developer: 'Rare',
     platform: 'Nintendo 64 → GameCube',
     year: 2000,
     status: 'Transformed — Became Star Fox Adventures',
     description: 'Dinosaur Planet was Rare\'s ambitious N64 action-adventure featuring original characters Sabre and Krystal on a world of warring dinosaur tribes, which Shigeru Miyamoto personally requested be reframed as a Star Fox game, eventually shipping as Star Fox Adventures on GameCube in 2002.',
-    longDescription: 'Dinosaur Planet was in development at Rare from approximately 1999 and was publicly revealed at Nintendo Space World 2000 in a trailer that generated significant excitement. The game featured two playable protagonists — Sabre, a young fox warrior, and Krystal, a blue cat who carried a magical staff — and a large open world structured around collecting Spellstones and Krazoa Spirits. The gameplay was an action-adventure in the Zelda tradition: exploration, puzzle-solving, item collection, and combat across a world populated by dinosaur civilisations in conflict. Rare had developed the engine to a high standard on the N64 hardware, and the Space World footage showed a polished, visually impressive game that reviewers expected to be one of the N64\'s final significant releases.\n\nShigeru Miyamoto saw the Dinosaur Planet footage and contacted Rare with a specific observation: the protagonist Sabre looked like Fox McCloud from Star Fox. This was not coincidental — Rare\'s artists had been working within Nintendo\'s established visual vocabulary and the resemblance was genuine. Miyamoto suggested that recasting Sabre as Fox McCloud would give the game a more marketable identity than an original IP, particularly as one of the forthcoming GameCube\'s early releases. Rare agreed. The decision required substantial reworking: Fox McCloud\'s Arwing was introduced, sections of the game were redesigned to incorporate Arwing flight sequences in the Star Fox tradition, and Sabre\'s visual design was replaced by Nintendo\'s established Fox model.\n\nKrystal was retained as a character but demoted from co-protagonist to a character requiring rescue, confined for most of the game in a crystal prison. This change was controversial among fans of the original trailer, who had been anticipating a game with two playable leads. Her staff was transferred to Fox as the game\'s primary weapon. Several locations and story elements from the N64 build were reworked or removed in the transition, and the game was rebuilt on GameCube hardware, which allowed significant visual improvements over what the N64 version would have achieved. In 2021, a near-complete ROM of the original N64 Dinosaur Planet build was found and leaked online, allowing the gaming community to compare the two versions directly and confirm the extent of the changes.\n\nStar Fox Adventures shipped in September 2002 to positive but not ecstatic reviews. Critics appreciated the visual quality — it was one of the GameCube\'s best-looking early games — but the minimal use of Fox\'s Arwing and the departure from the Star Fox series\' established flight combat format disappointed fans expecting a traditional sequel. The game sold approximately 1.4 million copies and is generally considered a commercial success but a creative compromise, and the N64 prototype\'s recovery in 2021 gave fans a belated look at the original creative vision that Miyamoto\'s request had redirected.',
+    longDescription: 'Dinosaur Planet was in development at Rare from approximately 1999 and was publicly revealed at Nintendo Space World 2000 in a trailer that generated significant excitement. The game featured two playable protagonists — Sabre, a young fox warrior, and Krystal, a blue cat who carried a magical staff — and a large open world structured around collecting Spellstones and Krazoa Spirits. The gameplay was an action-adventure in the Zelda tradition: exploration, puzzle-solving, item collection, and combat across a world populated by dinosaur civilisations in conflict. Rare had developed the engine to a high standard on the N64 hardware, and the Space World footage showed a polished, visually impressive game that reviewers expected to be one of the N64\'s final significant releases.\n\nShigeru Miyamoto saw the Dinosaur Planet footage and contacted Rare with a specific observation: the protagonist Sabre looked like Fox McCloud from Star Fox. This was not coincidental — Rare\'s artists had been working within Nintendo\'s established visual vocabulary and the resemblance was genuine. Miyamoto suggested that recasting Sabre as Fox McCloud would give the game a more marketable identity than an original IP, particularly as one of the forthcoming GameCube\'s early releases. Rare agreed. The decision required substantial reworking: Fox McCloud\'s Arwing was introduced, sections of the game were redesigned to incorporate Arwing flight sequences in the Star Fox tradition, and Sabre\'s visual design was replaced by Nintendo\'s established Fox model.\n\nKrystal was retained as a character but demoted from co-protagonist to a character requiring rescue, confined for most of the game in a crystal prison. This change was controversial among fans of the original trailer, who had been anticipating a game with two playable leads. Her staff was transferred to Fox as the game\'s primary weapon. Several locations and story elements from the N64 build were reworked or removed in the transition, and the game was rebuilt on GameCube hardware, which allowed significant visual improvements over what the N64 version would have achieved. In 2021, a near-complete ROM of the original N64 Dinosaur Planet build was found and leaked online, allowing the gaming community to compare the two versions directly and confirm the extent of the changes.\n\nStar Fox Adventures shipped in September 2002 to positive but not ecstatic reviews. Critics appreciated the visual quality — it was one of the GameCube\'s best-looking early games — but the minimal use of Fox\'s Arwing and the departure from the Star Fox series\' established flight combat format disappointed fans expecting a traditional sequel. It sold over 200,000 copies in Japan and 800,000 in the US by July 2006, and is generally considered a commercial success but a creative compromise, and the N64 prototype\'s recovery in 2021 gave fans a belated look at the original creative vision that Miyamoto\'s request had redirected.',
     keyFacts: [
       'Revealed at Nintendo Space World 2000 as an original IP with two playable protagonists, Sabre and Krystal',
       'Miyamoto personally requested the rebranding after noting that Sabre resembled Fox McCloud',
@@ -71,6 +83,9 @@ module.exports = [
   },
   {
     id: 'sonic-xtreme',
+    sources: [
+      { title: 'Sonic X-treme', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_X-treme' },
+    ],
     title: 'Sonic X-treme',
     developer: 'Sega Technical Institute',
     platform: 'Sega Saturn',
@@ -88,6 +103,9 @@ module.exports = [
   },
   {
     id: 'castlevania-resurrection',
+    sources: [
+      { title: 'Castlevania: Resurrection', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Resurrection' },
+    ],
     title: 'Castlevania: Resurrection',
     developer: 'Konami',
     platform: 'Sega Dreamcast',
@@ -105,6 +123,9 @@ module.exports = [
   },
   {
     id: 'earthbound-64-mother-3-n64',
+    sources: [
+      { title: 'EarthBound 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound_64' },
+    ],
     title: 'EarthBound 64 / Mother 3 (N64)',
     developer: 'HAL Laboratory / Ape Inc. / Nintendo',
     platform: 'Nintendo 64',
@@ -122,6 +143,9 @@ module.exports = [
   },
   {
     id: 'duke-nukem-forever-1997-era',
+    sources: [
+      { title: 'Development of Duke Nukem Forever', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Development_of_Duke_Nukem_Forever' },
+    ],
     title: 'Duke Nukem Forever (1997–2001 Build)',
     developer: '3D Realms',
     platform: 'PC',
@@ -139,6 +163,9 @@ module.exports = [
   },
   {
     id: 'swordquest-airworld',
+    sources: [
+      { title: 'Swordquest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Swordquest' },
+    ],
     title: 'Swordquest: Airworld',
     developer: 'Atari',
     platform: 'Atari 2600',
@@ -220,6 +247,9 @@ module.exports = [
   },
   {
     id: 'ultima-escape-from-mt-drash',
+    sources: [
+      { title: 'Ultima: Escape from Mt. Drash', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultima%3A_Escape_from_Mt._Drash' },
+    ],
     title: 'Ultima: Escape from Mt. Drash',
     developer: 'Keith Zabalaoui / Sierra On-Line',
     platform: 'Commodore VIC-20',
@@ -237,6 +267,9 @@ module.exports = [
   },
   {
     id: 'marble-madness-ii-marble-man',
+    sources: [
+      { title: 'Marble Madness', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Marble_Madness' },
+    ],
     title: 'Marble Man: Marble Madness II',
     developer: 'Atari Games',
     platform: 'Arcade',
@@ -254,6 +287,9 @@ module.exports = [
   },
   {
     id: 'super-marios-wacky-worlds',
+    sources: [
+      { title: 'Super Mario’s Wacky Worlds', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario%27s_Wacky_Worlds' },
+    ],
     title: 'Super Mario\'s Wacky Worlds',
     developer: 'NovaLogic',
     platform: 'Philips CD-i',

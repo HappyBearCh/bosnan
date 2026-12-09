@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'nintendo-power-super-mario-bros-3',
+    sources: [
+      { title: 'Super Mario Bros. 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._3' },
+    ],
     title: 'Nintendo Power Super Mario Bros. 3 Complete Guide',
     game: 'Super Mario Bros. 3',
     publisher: 'Nintendo Power',
@@ -10,9 +13,9 @@ module.exports = [
     author: 'Staff',
     era: '1980s',
     description: "Nintendo Power's landmark coverage of Super Mario Bros. 3 — spread across a special issue and supplementary guide — was the definitive English-language resource for the game and set the template for magazine-format strategy guides for years.",
-    longDescription: "Nintendo Power's coverage of Super Mario Bros. 3 arrived ahead of the North American release in February 1990 and was, for millions of American players, the primary source of information about a game they had already seen in the film The Wizard. The guide covered all eight worlds with full maps, enemy identifications, and item locations — at a time when completing the game without assistance was genuinely difficult, the coverage functioned as a prerequisite read rather than a supplementary resource. Nintendo Power Vol. 14 and Vol. 15 together with a companion guide booklet formed a multi-part coverage package that was unprecedented for a single game. The guide's pull-out maps were designed to be removed from the magazine and placed beside the television — a physical design choice that shaped how guides were consumed and how the magazine positioned itself relative to its audience.",
+    longDescription: "Nintendo Power's coverage of Super Mario Bros. 3 arrived ahead of the North American release in February 1990 and was, for millions of American players, the primary source of information about a game they had already seen in the film The Wizard. The guide covered all eight worlds with full maps, enemy identifications, and item locations — at a time when completing the game without assistance was genuinely difficult, the coverage functioned as a prerequisite read rather than a supplementary resource. Nintendo Power ran preview, feature and strategy-guide coverage across several issues, a multi-part package that was unprecedented for a single game. The guide's pull-out maps were designed to be removed from the magazine and placed beside the television — a physical design choice that shaped how guides were consumed and how the magazine positioned itself relative to its audience.",
     keyFacts: [
-      'Coverage appeared in Nintendo Power Vol. 14 and 15 ahead of the February 1990 North American release',
+      'Nintendo Power covered the game across several issues around its February 1990 North American release',
       'Pull-out maps were designed explicitly to be removed and placed beside a television during play',
       'The game had been seen by millions of American children in The Wizard (1989) before it was released, generating enormous demand for strategy content',
       'Nintendo Power\'s Super Mario Bros. 3 coverage is frequently cited as the peak example of the magazine\'s editorial value',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'zelda-link-to-the-past-nintendo-players-guide',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'The Legend of Zelda: A Link to the Past — Nintendo Player\'s Guide',
     game: 'The Legend of Zelda: A Link to the Past',
     publisher: 'Nintendo of America',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-official-strategy-guide-brady',
+    sources: [
+      { title: 'BradyGames', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/BradyGames' },
+    ],
     title: 'Final Fantasy VII Official Strategy Guide',
     game: 'Final Fantasy VII',
     publisher: 'Brady Games',
@@ -114,6 +123,9 @@ module.exports = [
   },
   {
     id: 'pokemon-red-blue-official-guide',
+    sources: [
+      { title: 'Pokémon Red, Blue, and Yellow', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow' },
+    ],
     title: "Pokémon Red and Blue Version — Official Trainer's Guide",
     game: 'Pokémon Red / Blue',
     publisher: 'Nintendo of America',
@@ -142,6 +154,9 @@ module.exports = [
   },
   {
     id: 'super-metroid-nintendo-players-guide',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: "Super Metroid — Nintendo Player's Guide",
     game: 'Super Metroid',
     publisher: 'Nintendo of America',
@@ -170,6 +185,9 @@ module.exports = [
   },
   {
     id: 'earthbound-players-guide-scratch-sniff',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: "EarthBound Player's Guide",
     game: 'EarthBound',
     publisher: 'Nintendo of America',
@@ -198,6 +216,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-country-nintendo-players-guide',
+    sources: [
+      { title: 'Donkey Kong Country', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_Country' },
+    ],
     title: "Donkey Kong Country — Nintendo Player's Guide",
     game: 'Donkey Kong Country',
     publisher: 'Nintendo of America',
@@ -207,7 +228,7 @@ module.exports = [
     description: "Nintendo of America's Donkey Kong Country player's guide documented Rare's graphically revolutionary SNES platformer with full-colour production that attempted to capture the game's pre-rendered 3D visual style in print.",
     longDescription: "The Nintendo Player's Guide for Donkey Kong Country arrived alongside one of the SNES's most significant releases — a game that had demonstrated, through Rare's use of pre-rendered 3D graphics on a 16-bit processor, that the ageing hardware could produce visual quality competitive with the emerging 32-bit platforms. The guide's production reflected the game's visual ambition: full-colour throughout, with screenshots and asset photography staged to showcase the pre-rendered art that had made the game a technological landmark. The guide covered all five worlds and forty-plus levels comprehensively, documenting every hidden Bonus Room and KONG letter location in a game that had made secret discovery a primary design pillar. Nintendo Power had provided substantial preview coverage, but the standalone guide was the comprehensive reference resource that players seeking 100% completion required.",
     keyFacts: [
-      'Published to accompany one of the SNES\'s most significant 1994 releases — a game that Rare had developed in under a year',
+      'Published to accompany one of the SNES\'s most significant 1994 releases — a game that a team of 12 at Rare had developed over 18 months',
       'Full-colour production showcased the pre-rendered 3D graphics that had made Donkey Kong Country a visual landmark',
       'All Bonus Room locations were documented — finding them without assistance was genuinely difficult given the game\'s hidden-wall design',
       'The guide was part of a broader Nintendo marketing effort positioning the SNES as visually competitive with emerging 32-bit platforms',
@@ -226,6 +247,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-turbo-guide-gamest',
+    sources: [
+      { title: 'Gamest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gamest' },
+    ],
     title: 'Street Fighter II Turbo — Super NES Official Guide',
     game: 'Street Fighter II Turbo: Hyper Fighting',
     publisher: 'Nintendo of America',
@@ -254,6 +278,9 @@ module.exports = [
   },
   {
     id: 'ocarina-of-time-players-guide',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'The Legend of Zelda: Ocarina of Time — Official Nintendo Player\'s Guide',
     game: 'The Legend of Zelda: Ocarina of Time',
     publisher: 'Nintendo Power',
@@ -282,6 +309,9 @@ module.exports = [
   },
   {
     id: 'gamefaqs',
+    sources: [
+      { title: 'GameFAQs', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GameFAQs' },
+    ],
     title: 'GameFAQs',
     game: 'All games',
     publisher: 'Jeff Veasey (independent)',
@@ -310,6 +340,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-ultimania',
+    sources: [
+      { title: 'Ultimania', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultimania' },
+    ],
     title: 'Final Fantasy Ultimania',
     game: 'Final Fantasy series',
     publisher: 'DigiCube / Square Enix',
@@ -338,6 +371,9 @@ module.exports = [
   },
   {
     id: 'myst-prima-official-strategy-guide',
+    sources: [
+      { title: 'Prima Games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Prima_Games' },
+    ],
     title: 'Myst: Prima\'s Official Strategy Guide',
     game: 'Myst',
     publisher: 'Prima',
@@ -367,6 +403,9 @@ module.exports = [
   },
   {
     id: 'mario-mania-players-guide',
+    sources: [
+      { title: 'Super Mario World', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_World' },
+    ],
     title: 'Mario Mania Player\'s Guide',
     game: 'Super Mario World',
     publisher: 'Nintendo',
@@ -396,6 +435,9 @@ module.exports = [
   },
   {
     id: 'versus-books',
+    sources: [
+      { title: 'Strategy guide', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Strategy_guide' },
+    ],
     title: 'Versus Books',
     game: 'Various',
     publisher: 'Versus Books',

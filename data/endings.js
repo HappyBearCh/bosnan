@@ -3,6 +3,10 @@
 module.exports = [
   {
     id: 'aerith-death-final-fantasy-vii',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+      { title: 'Aerith Gainsborough', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Aerith_Gainsborough' },
+    ],
     title: 'Aerith\'s Death — Final Fantasy VII',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -31,6 +35,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-endings-psycho-mantis',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+    ],
     title: 'Psycho Mantis Breaks the Fourth Wall — Metal Gear Solid',
     game: 'Metal Gear Solid',
     platform: 'PlayStation',
@@ -58,6 +65,9 @@ module.exports = [
   },
   {
     id: 'planescape-torment-ending',
+    sources: [
+      { title: 'Planescape: Torment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Planescape%3A_Torment' },
+    ],
     title: '"What Can Change the Nature of a Man?" — Planescape: Torment',
     game: 'Planescape: Torment',
     platform: 'PC (Windows)',
@@ -86,6 +96,9 @@ module.exports = [
   },
   {
     id: 'super-metroid-escape-samus-reveal',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: 'The Timed Escape and Samus\'s Reveal — Super Metroid',
     game: 'Super Metroid',
     platform: 'SNES',
@@ -93,10 +106,10 @@ module.exports = [
     type: 'Epic',
     era: '1990s',
     spoilerWarning: true,
-    description: 'Super Metroid ends with the Mother Brain battle, in which the baby Metroid sacrifices itself to save Samus, and a three-minute timed escape through a collapsing Zebes — then reveals her fully in her Zero Suit as the planet explodes behind her escape ship, her completion time determining how much of herself she shows.',
+    description: 'Super Metroid ends with the Mother Brain battle, in which the baby Metroid sacrifices itself to save Samus, and a three-minute timed escape through a collapsing Zebes — then, for the fastest players, reveals her without her suit as the planet explodes behind her escape ship, her completion time determining how much of herself she shows.',
     longDescription: 'The final sequence of Super Metroid is a masterclass in environmental storytelling and player pressure. After defeating Mother Brain in a devastating battle assisted by the baby Metroid — which sacrifices itself to restore Samus\'s health — Zebes begins its self-destruction countdown. The escape through the crumbling planet is timed, relentless, and designed to test every ability the player has accumulated. The reveal at the end — Samus removing her helmet, waving from the ship, the extent of her appearance tied to completion time — personalised the victory and made the player\'s efficiency part of the story. It remained the template for timed escape sequences in action games for a decade.',
     keyFacts: [
-      'Finishing under three hours shows Samus in her Zero Suit; times above three hours show her in progressively more armour',
+      'Finishing under three hours shows Samus without her suit; slower times show her in progressively more armour',
       'The baby Metroid\'s sacrifice to save Samus was the first major emotional beat in the series, recontextualising the creature you fought in the original game',
       'The Etecoons and Dachora who taught Samus the wall-jump and Shinespark can be freed during the escape — a hidden act of kindness many players miss',
     ],
@@ -113,6 +126,9 @@ module.exports = [
   },
   {
     id: 'chrono-trigger-multiple-endings',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Thirteen Endings — Chrono Trigger',
     game: 'Chrono Trigger',
     platform: 'SNES',
@@ -124,14 +140,14 @@ module.exports = [
     longDescription: 'The "New Game+" system Chrono Trigger introduced allowed players to carry their stats and equipment into a new playthrough, and fighting Lavos at any point in the story — from the earliest possible moment to after completing every side quest — produced a different ending. Some endings are comedic, some bittersweet, some revelatory, and the "best" ending, earned through full completion, adds scenes depicting the fates of every party member. The development dream team of Hironobu Sakaguchi, Yuji Horii, and Akira Toriyama created a game whose final statement was that the destination changed depending on the journey — a structurally elegant expression of the time-travel themes it explored throughout.',
     keyFacts: [
       'The first major JRPG to feature New Game+, carrying stats and items into a new playthrough',
-      'Thirteen distinct endings — some comedic, some dark, one showing Lavos\'s origin before it reached Earth',
+      'Twelve distinct endings in the original (thirteen in later ports) — some comedic, some dark, one showing Lavos\'s origin before it reached Earth',
       'The "Developer\'s Ending" is unlocked if the player fights Lavos immediately at the Millennial Fair — one of gaming\'s great hidden jokes',
       'Widely credited with establishing multiple endings as a standard JRPG feature',
     ],
     sections: [
       {
         title: 'What New Game+ Changed',
-        html: '<p>New Game+ in Chrono Trigger was not a difficulty toggle or a cosmetic reward. It was a structural invitation to see the story from a different angle. Carrying maxed-out gear into a new playthrough meant that the earliest possible Lavos fight — at the Millennial Fair, less than an hour into the game — was suddenly survivable. Doing so produced an ending in which the developers themselves appear to congratulate the player, break the fourth wall, and offer a critique of the game you just rushed through.</p><p>The mechanic transformed a linear JRPG into something closer to an anthology. Each ending was a possible world branching from the same premise, and the sum of all thirteen endings communicated something the individual playthrough could not: that history is contingent, that different choices produce different futures, and that the game had built its time-travel theme into its reward structure as well as its narrative.</p>',
+        html: '<p>New Game+ in Chrono Trigger was not a difficulty toggle or a cosmetic reward. It was a structural invitation to see the story from a different angle. Carrying maxed-out gear into a new playthrough meant that the earliest possible Lavos fight — at the Millennial Fair, less than an hour into the game — was suddenly survivable. Doing so produced an ending in which the developers themselves appear to congratulate the player, break the fourth wall, and offer a critique of the game you just rushed through.</p><p>The mechanic transformed a linear JRPG into something closer to an anthology. Each ending was a possible world branching from the same premise, and the sum of all its endings communicated something the individual playthrough could not: that history is contingent, that different choices produce different futures, and that the game had built its time-travel theme into its reward structure as well as its narrative.</p>',
       },
       {
         title: 'The Best Ending',
@@ -141,6 +157,9 @@ module.exports = [
   },
   {
     id: 'links-awakening-island-disappears',
+    sources: [
+      { title: 'The Legend of Zelda: Link’s Awakening', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link%27s_Awakening' },
+    ],
     title: 'Koholint Island Disappears — The Legend of Zelda: Link\'s Awakening',
     game: 'The Legend of Zelda: Link\'s Awakening',
     platform: 'Game Boy',
@@ -169,6 +188,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vi-final-sequence',
+    sources: [
+      { title: 'Final Fantasy VI', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VI' },
+    ],
     title: 'The World of Ruin and Kefka\'s Fall — Final Fantasy VI',
     game: 'Final Fantasy VI',
     platform: 'SNES',
@@ -197,6 +219,9 @@ module.exports = [
   },
   {
     id: 'earthbound-fourth-wall-ending',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'The Game Asks for Your Help — EarthBound',
     game: 'EarthBound',
     platform: 'SNES',
@@ -225,6 +250,9 @@ module.exports = [
   },
   {
     id: 'castlevania-sotn-inverted-castle',
+    sources: [
+      { title: 'Castlevania: Symphony of the Night', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night' },
+    ],
     title: 'The Inverted Castle Reveal — Castlevania: Symphony of the Night',
     game: 'Castlevania: Symphony of the Night',
     platform: 'PlayStation',
@@ -253,6 +281,9 @@ module.exports = [
   },
   {
     id: 'baldurs-gate-twist-ending',
+    sources: [
+      { title: 'Baldur’s Gate (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Baldur%27s_Gate_(video_game)' },
+    ],
     title: 'You Are the Child of Bhaal — Baldur\'s Gate',
     game: "Baldur's Gate",
     platform: 'PC (Windows)',
@@ -281,6 +312,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-helicopter-escape',
+    sources: [
+      { title: 'Resident Evil (1996 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)' },
+    ],
     title: 'The Mansion Explodes — Resident Evil',
     game: 'Resident Evil',
     platform: 'PlayStation',
@@ -309,6 +343,9 @@ module.exports = [
   },
   {
     id: 'sonic-cd-good-bad-ending',
+    sources: [
+      { title: 'Sonic CD', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_CD' },
+    ],
     title: 'Good Future vs. Bad Future — Sonic CD',
     game: 'Sonic CD',
     platform: 'Sega CD',
@@ -316,8 +353,8 @@ module.exports = [
     type: 'Multiple Endings',
     era: '1990s',
     spoilerWarning: true,
-    description: 'Sonic CD was the first Sonic game to introduce a branching ending determined by player thoroughness: completing the game without destroying the robot generators and freeing the Little Planet Flowers results in a bleak "Bad Future" ending and a grim credit sequence; destroying all generators and collecting the Time Stones results in a "Good Future" where the world is restored and Sonic dances through a celebratory animated sequence.',
-    longDescription: 'Sonic CD built its time-travel mechanic into a moral and mechanical system: every zone existed in four temporal states (Past, Present, Bad Future, Good Future), and the player could influence which future actualised by either destroying the robot teleporter in the Past of each zone or collecting all seven Time Stones. The bad ending — shown when Sonic rescues Amy and defeats Robotnik but has not restored the planet — ends with a shot of the polluted, mechanical future and a despairing Sonic. The good ending delivers a full animated sequence scored to a different credits theme depending on region (Sonic Boom in the US, You Can Do Anything in Japan), showing a joyful Sonic and Tails departure. The contrast between the two conclusions was striking enough that the bad ending became one of gaming\'s most discussed bleak conclusions despite being relatively easy to encounter accidentally.',
+    description: 'Sonic CD tied its ending to player thoroughness more fully than any Sonic game before it: completing the game without destroying the robot generators and freeing the Little Planet Flowers results in a bleak "Bad Future" ending and a grim credit sequence; destroying all generators and collecting the Time Stones results in a "Good Future" where the world is restored and Sonic dances through a celebratory animated sequence.',
+    longDescription: 'Sonic CD built its time-travel mechanic into a moral and mechanical system: every zone existed in four temporal states (Past, Present, Bad Future, Good Future), and the player could influence which future actualised by either destroying the robot teleporter in the Past of each zone or collecting all seven Time Stones. The bad ending — shown when Sonic rescues Amy and defeats Robotnik but has not restored the planet — ends with a shot of the polluted, mechanical future and a despairing Sonic. The good ending delivers a full animated sequence scored to a different credits theme depending on region (Sonic Boom in the US, Cosmic Eternity in Japan and Europe), showing a restored Little Planet. The contrast between the two conclusions was striking enough that the bad ending became one of gaming\'s most discussed bleak conclusions despite being relatively easy to encounter accidentally.',
     keyFacts: [
       'The bad ending is triggered simply by finishing the game without completing the time-travel objectives — it is the default outcome for players who ignore the mechanic',
       'The good ending\'s animated credit sequence differs between the Japanese and American versions, with different music and tonal emphasis',
@@ -337,6 +374,9 @@ module.exports = [
   },
   {
     id: 'half-life-g-man-ending',
+    sources: [
+      { title: 'Half-Life (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Half-Life_(video_game)' },
+    ],
     title: 'Half-Life — The G-Man\'s Offer',
     game: 'Half-Life',
     platform: 'PC',
@@ -365,6 +405,9 @@ module.exports = [
   },
   {
     id: 'star-fox-64-true-ending',
+    sources: [
+      { title: 'Star Fox 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_64' },
+    ],
     title: 'Star Fox 64 — The True Ending',
     game: 'Star Fox 64',
     platform: 'Nintendo 64',
@@ -393,6 +436,9 @@ module.exports = [
   },
   {
     id: 'silent-hill-multiple-endings',
+    sources: [
+      { title: 'Silent Hill (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Silent_Hill_(video_game)' },
+    ],
     title: 'Silent Hill — Multiple Endings & the UFO Joke',
     game: 'Silent Hill',
     platform: 'PlayStation',
@@ -421,6 +467,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-2-s3-ending',
+    sources: [
+      { title: 'Metal Gear Solid 2: Sons of Liberty', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_2%3A_Sons_of_Liberty' },
+    ],
     title: 'The Colonel Was Never Real',
     game: 'Metal Gear Solid 2: Sons of Liberty',
     platform: 'PlayStation 2',
@@ -450,6 +499,9 @@ module.exports = [
   },
   {
     id: 'deus-ex-three-endings',
+    sources: [
+      { title: 'Deus Ex (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Deus_Ex_(video_game)' },
+    ],
     title: 'Three Endings, No Right Answer',
     game: 'Deus Ex',
     platform: 'PC',
@@ -479,6 +531,9 @@ module.exports = [
   },
   {
     id: 'shenmue-unresolved-cliffhanger',
+    sources: [
+      { title: 'Shenmue (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shenmue_(video_game)' },
+    ],
     title: 'The $47 Million Cliffhanger',
     game: 'Shenmue',
     platform: 'Dreamcast',
@@ -508,6 +563,9 @@ module.exports = [
   },
   {
     id: 'ghosts-n-goblins-loop-ending',
+    sources: [
+      { title: 'Ghosts ’n Goblins (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)' },
+    ],
     title: 'Ghosts \'n Goblins — "This Room Is an Illusion"',
     game: 'Ghosts \'n Goblins',
     platform: 'Arcade',
@@ -536,6 +594,9 @@ module.exports = [
   },
   {
     id: 'ocarina-of-time-ending',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'Ocarina of Time — Navi\'s Farewell',
     game: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64',
@@ -564,6 +625,9 @@ module.exports = [
   },
   {
     id: 'xenogears-disc-2-ending',
+    sources: [
+      { title: 'Xenogears', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Xenogears' },
+    ],
     title: 'Xenogears — The Narrated Second Disc',
     game: 'Xenogears',
     platform: 'PlayStation',

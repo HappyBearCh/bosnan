@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'koji-kondo',
+    sources: [
+      { title: 'Koji Kondo', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Koji_Kondo' },
+    ],
     title: 'Koji Kondo: The Composer Who Defined Gaming',
     subtitle: 'From the Super Mario Bros. theme to Zelda\'s overture, how one musician shaped what video game music could be',
     category: 'profile',
@@ -33,6 +36,9 @@ module.exports = [
   },
   {
     id: 'jrpg-goes-west',
+    sources: [
+      { title: 'Japanese role-playing game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Japanese_role-playing_game' },
+    ],
     title: 'How Japanese RPGs Conquered Western Markets',
     subtitle: 'From a free Dragon Warrior giveaway to Final Fantasy VII\'s cinematic breakthrough, the long journey of the JRPG to global acceptance',
     category: 'history',
@@ -41,7 +47,7 @@ module.exports = [
     sections: [
       {
         title: 'The Translation Problem',
-        html: `<p>The first Dragon Quest (Dragon Warrior in North America) arrived in Japan in 1986 as a massive commercial phenomenon, selling over two million copies and by Dragon Quest III in 1988 the series was popular enough that reports of students skipping school to queue for it became national news. The North American version, released in 1989 by Nintendo of America, sold poorly despite Nintendo's distribution muscle. The reasons were multiple: turn-based combat was unfamiliar to Western players accustomed to arcade-influenced action; the text-heavy format required reading engagement that was unusual for games of the era; and the game's medieval European aesthetic, filtered through a Japanese design sensibility, felt neither authentically Western nor exotically Japanese.</p>
+        html: `<p>The first Dragon Quest (Dragon Warrior in North America) arrived in Japan in 1986 as a massive commercial phenomenon, selling 1.5 million copies there (more than two million worldwide) and by Dragon Quest III in 1988 the series was popular enough that reports of students skipping school to queue for it became national news. The North American version, released in 1989 by Nintendo of America, sold poorly despite Nintendo's distribution muscle. The reasons were multiple: turn-based combat was unfamiliar to Western players accustomed to arcade-influenced action; the text-heavy format required reading engagement that was unusual for games of the era; and the game's medieval European aesthetic, filtered through a Japanese design sensibility, felt neither authentically Western nor exotically Japanese.</p>
 <p>Nintendo's solution was characteristic of its marketing instincts: rather than letting the game die quietly, Nintendo bundled Dragon Warrior with Nintendo Power magazine subscriptions in 1990, distributing approximately 500,000 copies to subscribers. This created awareness without requiring commercial success. Players who had not chosen to buy the game encountered it through their magazine subscription and many became devoted fans. The strategy acknowledged that JRPG audiences had to be cultivated rather than assumed — a lesson that would shape Western JRPG publishing for the following decade.</p>`,
       },
       {
@@ -63,6 +69,9 @@ module.exports = [
   },
   {
     id: 'capcom-golden-decade',
+    sources: [
+      { title: 'Capcom', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Capcom' },
+    ],
     title: 'Capcom\'s Golden Decade: 1987–1997',
     subtitle: 'How a mid-sized Osaka arcade company became the most technically accomplished game publisher of the 16-bit era',
     category: 'profile',
@@ -86,13 +95,16 @@ module.exports = [
       },
       {
         title: 'Resident Evil and the Transition to 3D',
-        html: `<p>Resident Evil (1996) began development as a remake of Sweet Home, a 1989 Famicom RPG set in a haunted mansion that Capcom had published. Shinji Mikami's reinvention of the concept for PlayStation kept the confined spaces and resource management of that game while adding tank controls, pre-rendered backgrounds, fixed camera angles, and an emphasis on atmosphere over action. The result was a genre-defining game that sold three million copies and generated sequels, films, novels, and merchandise for three decades. The horror genre had existed in games before Resident Evil, but Mikami's contribution was systematising it — establishing mechanics like limited inventory, save item scarcity, and environmental storytelling that subsequent horror games would follow.</p>
+        html: `<p>Resident Evil (1996) began development as a remake of Sweet Home, a 1989 Famicom RPG set in a haunted mansion that Capcom had published. Shinji Mikami's reinvention of the concept for PlayStation kept the confined spaces and resource management of that game while adding tank controls, pre-rendered backgrounds, fixed camera angles, and an emphasis on atmosphere over action. The result was a genre-defining game that sold about four million copies by the end of 1997 and generated sequels, films, novels, and merchandise for three decades. The horror genre had existed in games before Resident Evil, but Mikami's contribution was systematising it — establishing mechanics like limited inventory, save item scarcity, and environmental storytelling that subsequent horror games would follow.</p>
 <p>Capcom's decade between 1987 and 1997 produced a portfolio that few publishers in any medium have matched: Mega Man, Ghosts 'n Goblins, Final Fight, Street Fighter II, Darkwing Duck, DuckTales, Alien vs. Predator, and Resident Evil all represent either genre definitions or technical achievements that influenced the entire industry. The company's subsequent decline in the early 2000s, before revivals with Devil May Cry and later Monster Hunter and Resident Evil remakes, makes this decade appear even more concentrated in retrospect — a period when institutional talent, business positioning, and creative vision aligned in ways that rarely persist for a decade at any organisation.</p>`,
       },
     ],
   },
   {
     id: 'konami-at-its-peak',
+    sources: [
+      { title: 'Konami', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Konami' },
+    ],
     title: 'Konami at Its Peak: 1987–1995',
     subtitle: 'The golden years of Castlevania, Contra, and the Konami Code — when a Japanese arcade company became the NES\'s most beloved third-party publisher',
     category: 'profile',
@@ -123,6 +135,9 @@ module.exports = [
   },
   {
     id: 'neo-geo-story',
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
+    ],
     title: 'Neo Geo: The Arcade-Perfect Home Console',
     subtitle: 'How SNK built the most powerful home console of its era, priced it for millionaires, and created a devoted following that has never entirely disappeared',
     category: 'history',
@@ -153,6 +168,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-revolution',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'How Street Fighter II Rewrote the Rules',
     subtitle: 'Eight characters, six buttons, and a quarter-circle motion that changed the way games were designed, marketed, and played forever',
     category: 'design',
@@ -183,6 +201,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-country-cgi',
+    sources: [
+      { title: 'Donkey Kong Country', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_Country' },
+    ],
     title: 'Donkey Kong Country and the Silicon Graphics Revolution',
     subtitle: 'How Rare used Silicon Graphics workstations to make SNES games look impossible — and sold nine million copies doing it',
     category: 'technology',
@@ -197,7 +218,7 @@ module.exports = [
       {
         title: 'The Visual Shock',
         html: `<p>When Donkey Kong Country was shown at the Consumer Electronics Show in June 1994, the reaction was disbelief. Attendees who knew the SNES hardware's capabilities could not reconcile what they were seeing with what they understood to be technically possible. The game's gorillas moved with a weight and dimensionality that sprite animation had never achieved. The environments — jungle canopies, mine shafts, underwater coral reefs — had a depth and texture that made the game appear to be running on hardware two generations more advanced than it actually used. Nintendo's marketing leaned into this perception, emphasising the word "rendered" in ways that implied the game was doing something in real-time that it was not.</p>
-<p>The effect on the consumer market was immediate and dramatic. Donkey Kong Country sold 9.3 million copies, making it the second best-selling SNES game of all time and demonstrating that a technical presentation upgrade could revitalise even a dormant franchise. Donkey Kong had not been a commercially significant property since his 1981 arcade game; the DKC version of the character — more expressive, more dimensionally realised — connected with an audience that the flat pixel-art gorilla of earlier games had not reached. Rare's technique was vindicated commercially before its technical mechanism was widely understood.</p>`,
+<p>The effect on the consumer market was immediate and dramatic. Donkey Kong Country sold 9.3 million copies, making it the third best-selling SNES game of all time and demonstrating that a technical presentation upgrade could revitalise even a dormant franchise. Donkey Kong had not been a commercially significant property since his 1981 arcade game; the DKC version of the character — more expressive, more dimensionally realised — connected with an audience that the flat pixel-art gorilla of earlier games had not reached. Rare's technique was vindicated commercially before its technical mechanism was widely understood.</p>`,
       },
       {
         title: 'The Industry Response',
@@ -213,6 +234,9 @@ module.exports = [
   },
   {
     id: 'rare-nintendo-partnership',
+    sources: [
+      { title: 'Rare (company)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rare_(company)' },
+    ],
     title: 'Rare: From Bedroom Coders to Nintendo\'s Secret Weapon',
     subtitle: 'How Tim and Chris Stamper built the company behind Knight Lore, Donkey Kong Country, and GoldenEye — and what Nintendo\'s best second-party relationship looked like in practice',
     category: 'profile',
@@ -243,6 +267,9 @@ module.exports = [
   },
   {
     id: 'super-mario-64-3d',
+    sources: [
+      { title: 'Super Mario 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_64' },
+    ],
     title: 'Super Mario 64 and the Grammar of 3D Space',
     subtitle: 'How Nintendo\'s team solved problems in 1996 that the industry is still borrowing solutions from today',
     category: 'design',
@@ -273,6 +300,9 @@ module.exports = [
   },
   {
     id: 'zelda-design-language',
+    sources: [
+      { title: 'The Legend of Zelda', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda' },
+    ],
     title: 'The Legend of Zelda\'s Design Language',
     subtitle: 'How Miyamoto\'s 1986 adventure game established the vocabulary that every action-adventure game since has borrowed from',
     category: 'design',
@@ -303,6 +333,9 @@ module.exports = [
   },
   {
     id: 'pokemon-cultural-phenomenon',
+    sources: [
+      { title: 'Pokémon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon' },
+    ],
     title: 'How Pokémon Conquered the World',
     subtitle: 'From Satoshi Tajiri\'s beetle-collecting childhood to the highest-grossing media franchise in history — the improbable rise of 151 pocket monsters',
     category: 'history',
@@ -333,6 +366,9 @@ module.exports = [
   },
   {
     id: 'n64-cartridge-decision',
+    sources: [
+      { title: 'Nintendo 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64' },
+    ],
     title: 'The N64\'s Cartridge Decision and Its Consequences',
     subtitle: 'The single business decision that cost Nintendo its third-party dominance and handed Sony the games industry\'s centre of gravity',
     category: 'history',
@@ -363,6 +399,9 @@ module.exports = [
   },
   {
     id: 'tomb-raider-phenomenon',
+    sources: [
+      { title: 'Lara Croft', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lara_Croft' },
+    ],
     title: 'Lara Croft and Gaming\'s First Pop Culture Phenomenon',
     subtitle: 'How a British archaeologist with unusual proportions and two pistols became gaming\'s first multimedia icon — and the franchise that eventually destroyed itself',
     category: 'history',
@@ -393,6 +432,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-horror-design',
+    sources: [
+      { title: 'Resident Evil (1996 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)' },
+    ],
     title: 'How Resident Evil Found the Grammar of Horror',
     subtitle: 'Fixed cameras, limited inventory, ink ribbons, and the biomechanics of dread — Shinji Mikami\'s systematic approach to designing fear',
     category: 'design',
@@ -423,6 +465,9 @@ module.exports = [
   },
   {
     id: 'chrono-trigger-dream-team',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'The Dream Team: How Chrono Trigger Was Made',
     subtitle: 'Hironobu Sakaguchi, Yuji Horii, and Akira Toriyama — three titans of Japanese entertainment collaborating once, under impossible expectations, to produce one of the greatest games ever made',
     category: 'history',
@@ -453,6 +498,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-esrb',
+    sources: [
+      { title: 'Entertainment Software Rating Board', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board' },
+    ],
     title: 'Mortal Kombat and the Birth of the ESRB',
     subtitle: 'How digitised violence, congressional hearings, and the competing responses of Nintendo and Sega created the age rating system that defines games today',
     category: 'history',
@@ -483,6 +531,9 @@ module.exports = [
   },
   {
     id: 'warcraft-rts-genre',
+    sources: [
+      { title: 'Warcraft: Orcs & Humans', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Warcraft%3A_Orcs_%26_Humans' },
+    ],
     title: 'Warcraft and the Making of the Real-Time Strategy Genre',
     subtitle: 'How Blizzard Entertainment refined Dune II\'s template into a commercial phenomenon and launched the RTS as gaming\'s most competitive genre',
     category: 'history',
@@ -513,6 +564,9 @@ module.exports = [
   },
   {
     id: 'publisher-wars-1990s',
+    sources: [
+      { title: 'Acclaim Entertainment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Acclaim_Entertainment' },
+    ],
     title: 'The Great Publisher Wars: EA, Acclaim and the Business of 1990s Gaming',
     subtitle: 'How sports licensing, aggressive acquisitions, and the race for annual releases shaped the games industry\'s commercial structure',
     category: 'history',
@@ -543,6 +597,9 @@ module.exports = [
   },
   {
     id: 'game-preservation-crisis',
+    sources: [
+      { title: 'Video game preservation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_preservation' },
+    ],
     title: 'The Video Game Preservation Crisis',
     subtitle: 'Copyright law, abandonware, decaying media, and the race against time to save digital history before it disappears forever',
     category: 'culture',
@@ -573,6 +630,9 @@ module.exports = [
   },
   {
     id: 'snes-rpg-golden-age',
+    sources: [
+      { title: 'Square (video game company)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Square_(video_game_company)' },
+    ],
     title: 'The Golden Age of SNES RPGs: Square\'s Impossible Decade',
     subtitle: 'How a Tokyo software house transformed the role-playing game from a niche genre into a cultural force — and built a legacy that still defines what JRPGs aspire to',
     category: 'history',

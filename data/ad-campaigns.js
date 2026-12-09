@@ -45,6 +45,9 @@ module.exports = [
   },
   {
     id: 'playstation-double-life',
+    sources: [
+      { title: 'Double Life (advertisement)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Double_Life_(advertisement)' },
+    ],
     title: 'PlayStation "Double Life" UK Campaign',
     company: 'Sony',
     year: 1999,
@@ -71,7 +74,7 @@ module.exports = [
     product: 'Sega Genesis / Mega Drive',
     tagline: 'Welcome to the next level',
     description: 'Sega\'s 1992 repositioning campaign shifted the Genesis pitch from attacking Nintendo to asserting a generational leap, using the phrase "next level" to imply that Nintendo players were playing a previous era\'s machine.',
-    longDescription: 'Following the success of the "Genesis Does" campaign, Sega\'s North American marketing evolved in 1992 toward a broader aspirational pitch. "Welcome to the Next Level" dropped the direct competitor comparisons and framed the Genesis as the forward motion of gaming itself — a statement of escalation rather than competition — presenting Sega\'s console as belonging to a different category from Nintendo\'s rather than simply a better one.\n\nIt arrived at Sega\'s strongest moment in the US. Under Tom Kalinske, who had expanded the company\'s advertising after taking over Sega of America in mid-1990, the Genesis outsold the Super NES nearly two to one over the 1991 holiday season, and by January 1992 Sega held 65 per cent of the 16-bit console market. Sonic the Hedgehog 2, released in November 1992, sold 3.2 million copies in two weeks.\n\nThe momentum lasted. Nintendo\'s dollar share of the US 16-bit market fell from 60 per cent at the end of 1992 to 37 per cent at the end of 1993, and Sega claimed 55 per cent of all 16-bit hardware sales during 1994.',
+    longDescription: 'Following the success of the "Genesis Does" campaign, Sega\'s North American marketing evolved in 1992 toward a broader aspirational pitch. "Welcome to the Next Level" dropped the direct competitor comparisons and framed the Genesis as the forward motion of gaming itself — a statement of escalation rather than competition — presenting Sega\'s console as belonging to a different category from Nintendo\'s rather than simply a better one.\n\nIt arrived at Sega\'s strongest moment in the US. Under Tom Kalinske, who had expanded the company\'s advertising after taking over Sega of America in mid-1990, the Genesis outsold the Super NES nearly two to one over the 1991 holiday season, and by January 1992 Sega held 65 per cent of the 16-bit console market. Sonic the Hedgehog 2, released in November 1992, sold 400,000 copies in the US and 750,000 in the UK in its first week.\n\nThe momentum lasted. Nintendo\'s dollar share of the US 16-bit market fell from 60 per cent at the end of 1992 to 37 per cent at the end of 1993, and Sega claimed 55 per cent of all 16-bit hardware sales during 1994.',
     impact: 'The campaign positioned Sega as the aspirational brand for teenage consumers during the years when the Genesis held its strongest share of the US market.',
     keyFacts: [
       'Launched in 1992, the year of Sonic the Hedgehog 2',
@@ -105,6 +108,9 @@ module.exports = [
   },
   {
     id: 'nes-playing-with-power',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: '"Now You\'re Playing with Power"',
     company: 'Nintendo',
     year: 1985,
@@ -124,6 +130,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-mk-is-coming',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: '"MK Is Coming" — Mortal Kombat Home Release',
     company: 'Acclaim Entertainment',
     year: 1993,
@@ -142,6 +151,9 @@ module.exports = [
   },
   {
     id: 'tomb-raider-lara-croft',
+    sources: [
+      { title: 'Lara Croft', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lara_Croft' },
+    ],
     title: 'Lara Croft Lifestyle Marketing',
     company: 'Eidos Interactive',
     year: 1996,
@@ -160,6 +172,9 @@ module.exports = [
   },
   {
     id: 'game-boy-launch',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'Game Boy Original Launch Campaign',
     company: 'Nintendo',
     year: 1989,
@@ -179,6 +194,9 @@ module.exports = [
   },
   {
     id: 'playstation-ur-not-e',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'PlayStation "U R Not E" Launch Campaign',
     company: 'Sony Computer Entertainment America',
     year: 1995,
@@ -218,6 +236,9 @@ module.exports = [
   },
   {
     id: 'doom-shareware',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom Shareware and University Server Distribution',
     company: 'id Software',
     year: 1993,
@@ -237,6 +258,9 @@ module.exports = [
   },
   {
     id: 'get-n-or-get-out',
+    sources: [
+      { title: 'Nintendo 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64' },
+    ],
     title: 'Get N or Get Out',
     company: 'Nintendo',
     year: 1997,
@@ -255,6 +279,9 @@ module.exports = [
   },
   {
     id: 'dreamcast-its-thinking',
+    sources: [
+      { title: 'Dreamcast', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dreamcast' },
+    ],
     title: 'It\'s Thinking',
     company: 'Sega',
     year: 1999,
@@ -273,6 +300,9 @@ module.exports = [
   },
   {
     id: 'crash-bandicoot-nintendo-taunt',
+    sources: [
+      { title: 'Crash Bandicoot (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)' },
+    ],
     title: 'Crash Bandicoot Storms Nintendo',
     company: 'Sony Computer Entertainment',
     year: 1996,
@@ -291,6 +321,9 @@ module.exports = [
   },
   {
     id: 'xbox-champagne-life-is-short',
+    sources: [
+      { title: 'Champagne (advertisement)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Champagne_(advertisement)' },
+    ],
     title: 'Champagne ("Life Is Short. Play More.")',
     company: 'Microsoft',
     year: 2002,
@@ -310,6 +343,9 @@ module.exports = [
   },
   {
     id: 'ps2-live-in-your-world',
+    sources: [
+      { title: 'PlayStation 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_2' },
+    ],
     title: 'Live in Your World. Play in Ours.',
     company: 'Sony Computer Entertainment America',
     year: 2002,
@@ -329,6 +365,9 @@ module.exports = [
   },
   {
     id: 'sega-blast-processing',
+    sources: [
+      { title: 'Blast processing', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Blast_processing' },
+    ],
     title: 'Blast Processing',
     company: 'Sega of America',
     year: 1993,
@@ -348,6 +387,9 @@ module.exports = [
   },
   {
     id: 'segata-sanshiro',
+    sources: [
+      { title: 'Segata Sanshiro', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Segata_Sanshiro' },
+    ],
     title: 'Segata Sanshiro',
     company: 'Sega',
     year: 1997,
@@ -366,6 +408,9 @@ module.exports = [
   },
   {
     id: 'playstation-299',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'The Price of $299',
     company: 'Sony Computer Entertainment America',
     year: 1995,
@@ -384,6 +429,9 @@ module.exports = [
   },
   {
     id: 'nintendo-play-it-loud',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'Play It Loud!',
     company: 'Nintendo of America',
     year: 1994,

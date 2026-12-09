@@ -1,6 +1,9 @@
 'use strict'; module.exports = [
   {
     id: 'battletoads-turbo-tunnel',
+    sources: [
+      { title: 'Battletoads (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Battletoads_(video_game)' },
+    ],
     title: 'Battletoads — The Game That Broke Controllers',
     game: 'Battletoads',
     platform: 'NES',
@@ -26,6 +29,9 @@
   },
   {
     id: 'ghosts-n-goblins-nes',
+    sources: [
+      { title: 'Ghosts ’n Goblins (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)' },
+    ],
     title: 'Ghosts \'n Goblins — You Must Beat It Twice to See the Real Ending',
     game: 'Ghosts \'n Goblins',
     platform: 'NES',
@@ -52,6 +58,9 @@
   },
   {
     id: 'ninja-gaiden-nes',
+    sources: [
+      { title: 'Ninja Gaiden (NES video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)' },
+    ],
     title: 'Ninja Gaiden NES — Respawning Enemies and the Cruelty of the Last Stage',
     game: 'Ninja Gaiden',
     platform: 'NES',
@@ -79,6 +88,9 @@
   },
   {
     id: 'castlevania-nes',
+    sources: [
+      { title: 'Castlevania (1986 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)' },
+    ],
     title: 'Castlevania — When Knockback Became a Platforming Weapon Against You',
     game: 'Castlevania',
     platform: 'NES',
@@ -105,6 +117,9 @@
   },
   {
     id: 'mega-man-nes',
+    sources: [
+      { title: 'Mega Man (1987 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)' },
+    ],
     title: 'Mega Man — No Save, No Password, No Mercy',
     game: 'Mega Man',
     platform: 'NES',
@@ -132,6 +147,9 @@
   },
   {
     id: 'contra-nes',
+    sources: [
+      { title: 'Contra (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Contra_(video_game)' },
+    ],
     title: 'Contra — Three Lives, One Credit, Alien Invasion',
     game: 'Contra',
     platform: 'NES',
@@ -159,6 +177,9 @@
   },
   {
     id: 'tmnt-nes-dam',
+    sources: [
+      { title: 'Teenage Mutant Ninja Turtles (1989 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1989_video_game)' },
+    ],
     title: 'Teenage Mutant Ninja Turtles NES — The Underwater Dam Level That Broke Childhoods',
     game: 'Teenage Mutant Ninja Turtles',
     platform: 'NES',
@@ -168,7 +189,7 @@
     description: 'Konami\'s TMNT game is remembered most for the second area\'s underwater bomb-defusal level, a timed mission where electric seaweed with enormous hitboxes guarded bomb locations in a maze that damaged players for touching walls in a swimming control scheme built for imprecision.',
     longDescription: 'The Teenage Mutant Ninja Turtles NES game was sold to an audience of children whose primary reference was the cartoon series and who expected a straightforward action game featuring their favourite heroes. What Konami delivered was a demanding action-RPG hybrid with permadeath for individual turtles and a notorious second area underwater section that required defusing eight bombs within a time limit while navigating electric seaweed that killed in two or three hits and had collision detection generously extended beyond its visible sprite. The swimming controls moved Donatello and his brothers with momentum physics that did not accommodate the precision the level required. Players who killed all four turtles in this section had no option but to restart the game.',
     keyFacts: [
-      'The underwater section has a two-minute time limit to defuse eight bombs in a maze',
+      'The underwater section gives the player 2:20 on the clock to defuse eight bombs in a maze',
       'Electric seaweed hitboxes extend significantly beyond their visible sprites',
       'Turtles who fall are captured until rescued — losing all four ends the run',
       'Swimming momentum physics made precise movement through narrow seaweed gaps nearly impossible'
@@ -186,18 +207,21 @@
   },
   {
     id: 'silver-surfer-nes',
+    sources: [
+      { title: 'Silver Surfer (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Silver_Surfer_(video_game)' },
+    ],
     title: 'Silver Surfer NES — Instant Death From Any Contact Whatsoever',
     game: 'Silver Surfer',
     platform: 'NES',
     year: 1990,
     era: '1990s',
     difficultyType: 'Unfair Design',
-    description: 'Silver Surfer kills the player instantly upon contact with any surface — walls, floors, ceilings, or any enemy projectile — in a side-scrolling shooter where the levels are designed with obstacles approaching from multiple directions simultaneously.',
-    longDescription: 'Arcadia\'s Silver Surfer is a horizontally and vertically scrolling shooter in which the protagonist, a cosmically powerful Marvel superhero, dies instantly upon touching any surface, enemy, or projectile in the environment. The character\'s power level — the Silver Surfer is one of Marvel\'s most potent characters canonically — was not reflected in a difficulty model that killed him from a single pixel of wall contact. Levels featured narrow passages, scrolling obstacles, and enemies that fired from off-screen positions, creating a game that required memorisation of the entire obstacle sequence before reliable navigation was possible. The game was not learned through skill development but through rote memorisation of level layouts over dozens of deaths per screen.',
+    description: 'Silver Surfer kills the player with a single hit from any enemy or projectile, however small, in a side-scrolling shooter where the levels are designed with obstacles approaching from multiple directions simultaneously.',
+    longDescription: 'Arcadia\'s Silver Surfer is a horizontally and vertically scrolling shooter in which the protagonist, a cosmically powerful Marvel superhero, dies instantly from a single hit by any enemy or projectile. The character\'s power level — the Silver Surfer is one of Marvel\'s most potent characters canonically — was not reflected in a difficulty model that killed him with the touch of a single bullet. Levels featured narrow passages, scrolling obstacles, and enemies that fired from off-screen positions, creating a game that required memorisation of the entire obstacle sequence before reliable navigation was possible. The game was not learned through skill development but through rote memorisation of level layouts over dozens of deaths per screen.',
     keyFacts: [
-      'Any contact with any surface, enemy, or projectile kills the Silver Surfer instantly',
+      'A single hit from any enemy or projectile, however small, kills the Silver Surfer instantly',
       'Off-screen enemies fire projectiles that appear with minimal reaction window',
-      'The game features six stages with multiple sub-areas, each requiring rote memorisation',
+      'Each stage is divided into sections, and the levels can be tackled in any order, Mega Man-style',
       'The Silver Surfer can fly in any direction, making vertical and horizontal sections equally lethal'
     ],
     sections: [
@@ -213,6 +237,9 @@
   },
   {
     id: 'ecco-the-dolphin',
+    sources: [
+      { title: 'Ecco the Dolphin (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ecco_the_Dolphin_(video_game)' },
+    ],
     title: 'Ecco the Dolphin — Beautiful, Peaceful, and Quietly Devastating',
     game: 'Ecco the Dolphin',
     platform: 'Sega Genesis',
@@ -225,7 +252,7 @@
       'The first half of the game is serene exploration; the second half escalates to alien spacecraft without transition',
       'Oxygen depletion kills Ecco if players cannot locate air pockets in underwater maze levels',
       'NPC hints from marine creatures are frequently insufficient or misleading',
-      'The Vortex Queen final boss was considered effectively impossible without specific item knowledge'
+      'The Vortex Queen final boss caps a game so hard that the 3D Classics port added an invincible Super Dolphin Mode'
     ],
     sections: [
       {
@@ -240,6 +267,9 @@
   },
   {
     id: 'castlevania-ii-simons-quest',
+    sources: [
+      { title: 'Castlevania II: Simon’s Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest' },
+    ],
     title: 'Castlevania II: Simon\'s Quest — The Game Whose Clues Were Wrong',
     game: 'Castlevania II: Simon\'s Quest',
     platform: 'NES',
@@ -267,6 +297,9 @@
   },
   {
     id: 'ducktales-nes',
+    sources: [
+      { title: 'DuckTales (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/DuckTales_(video_game)' },
+    ],
     title: 'DuckTales NES — Deceptive Difficulty Behind a Cheerful Facade',
     game: 'DuckTales',
     platform: 'NES',
@@ -292,6 +325,9 @@
   },
   {
     id: 'ghouls-n-ghosts-genesis',
+    sources: [
+      { title: 'Ghouls ’n Ghosts', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts' },
+    ],
     title: 'Ghouls \'n Ghosts — The Sequel That Doubled Down on Every Hard Thing',
     game: 'Ghouls \'n Ghosts',
     platform: 'Sega Genesis',
@@ -319,6 +355,9 @@
   },
   {
     id: 'zelda-ii-adventure-of-link',
+    sources: [
+      { title: 'Zelda II: The Adventure of Link', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link' },
+    ],
     title: 'Zelda II: The Adventure of Link',
     game: 'Zelda II: The Adventure of Link',
     platform: 'NES',
@@ -346,6 +385,9 @@
   },
   {
     id: 'super-ghouls-n-ghosts-snes',
+    sources: [
+      { title: 'Super Ghouls ’n Ghosts', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts' },
+    ],
     title: 'Super Ghouls \'n Ghosts',
     game: 'Super Ghouls \'n Ghosts',
     platform: 'Super Nintendo',
@@ -373,6 +415,9 @@
   },
   {
     id: 'ikaruga',
+    sources: [
+      { title: 'Ikaruga', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ikaruga' },
+    ],
     title: 'Ikaruga',
     game: 'Ikaruga',
     platform: 'Arcade / Dreamcast / GameCube',
@@ -400,16 +445,19 @@
   },
   {
     id: 'gradius-iii-arcade',
+    sources: [
+      { title: 'Gradius III', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gradius_III' },
+    ],
     title: 'Gradius III (Arcade)',
     game: 'Gradius III',
     platform: 'Arcade',
     year: 1989,
     era: '1980s',
     difficultyType: 'Punitive Memorisation',
-    description: 'The only arcade game in history believed to have been pulled from cabinets by its own developer for being too hard.',
-    longDescription: 'Konami released Gradius III into Japanese arcades in late 1989, and it is widely held to be the hardest game the series ever produced — and, in the shoot-\'em-up community, a serious candidate for the hardest arcade shooter of any kind. It is brutal by every available axis at once: dense bullet patterns, enemy placements that must be memorised rather than reacted to, and the series\' notorious punishment loop, in which death strips the player of every upgrade and drops them back into a section calibrated for a fully-powered ship. The arcade release compounded this with an extraordinary decision — it offered no continue, and did not even provide an operator-selectable option to enable one. When you lost your last life, the game was over, whatever coins you had.\n\nStage 4 has its own reputation: the only pseudo-3D level ever to appear in a Gradius game, presenting the Vic Viper from behind and requiring the player to thread it through walls in a perspective the series had never used before and never used again. The difficulty was reportedly so severe that Konami withdrew the game from arcades unusually quickly — as far as anyone has been able to establish, the sole occasion in arcade history on which a developer pulled its own machine for being too punishing. The SNES conversion was substantially softened, given continues and difficulty settings, which is why the arcade original remains the version enthusiasts mean when they invoke the name.',
+    description: 'Konami’s 1989 shooter, widely held to be the hardest Gradius and a serious candidate for the hardest arcade shoot-’em-up ever made.',
+    longDescription: 'Konami released Gradius III into Japanese arcades in late 1989, and it is widely held to be the hardest game the series ever produced — and, in the shoot-\'em-up community, a serious candidate for the hardest arcade shooter of any kind. It is brutal by every available axis at once: dense bullet patterns, enemy placements that must be memorised rather than reacted to, and the series\' notorious punishment loop, in which death strips the player of every upgrade and drops them back into a section calibrated for a fully-powered ship. The arcade release compounded this with an extraordinary decision — it offered no continue, and did not even provide an operator-selectable option to enable one. When you lost your last life, the game was over, whatever coins you had.\n\nStage 4 has its own reputation: the only pseudo-3D level ever to appear in a Gradius game, presenting the Vic Viper from behind and requiring the player to thread it through walls in a perspective the series had never used before and never used again. The SNES conversion was substantially softened, given continues and difficulty settings, which is why the arcade original remains the version enthusiasts mean when they invoke the name.',
     keyFacts: [
-      'Believed to be the only arcade game ever pulled from cabinets by its own developer for excessive difficulty',
+      'The Japanese arcade release added a beginner mode covering only the first three stages',
       'The arcade release offered no continues, and no operator option to enable them',
       'Death strips all power-ups, returning the player to a section designed for a fully-upgraded ship',
       'Stage 4 is the only pseudo-3D level in the entire Gradius series',
@@ -428,6 +476,9 @@
   },
   {
     id: 'r-type-arcade',
+    sources: [
+      { title: 'R-Type', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/R-Type' },
+    ],
     title: 'R-Type',
     game: 'R-Type',
     platform: 'Arcade',
@@ -455,6 +506,9 @@
   },
   {
     id: 'ninja-gaiden-xbox-2004',
+    sources: [
+      { title: 'Ninja Gaiden (2004 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ninja_Gaiden_(2004_video_game)' },
+    ],
     title: 'Ninja Gaiden (2004)',
     game: 'Ninja Gaiden',
     platform: 'Xbox',

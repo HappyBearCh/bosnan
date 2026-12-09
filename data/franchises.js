@@ -285,4 +285,330 @@ module.exports = [
       { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
     ],
   },
+  {
+    "id": "doom",
+    "name": "Doom",
+    "developer": "id Software",
+    "since": 1993,
+    "description": "id Software's demon-slaying series turned the first-person shooter into a genre, once simply called the \"Doom clone\", and opened PC gaming to networked multiplayer and player-made levels.",
+    "longDescription": "Doom began in 1992, when John Carmack developed a new game engine while the rest of id Software finished Spear of Destiny. It launched in episodes in 1993, with the first free as shareware and two more sold by mail order, and the full version sold a million copies. It brought 3D graphics, networked multiplayer and support for player-created modifications through the WAD format to IBM-compatible computers, and \"Doom clone\" served for several years as the name of what is now called the first-person shooter. The player is an unnamed space marine, commonly known as Doomguy, fighting the forces of Hell in sprawling bases on Mars and its moons. The classic games could not let him jump or look up and down, and left most of the story to the manuals.\n\nDoom II followed in 1994 as a retail release, with only minor technical changes but new enemies, the Super Shotgun and more complex levels. From 1995 id concentrated on Quake, and the two remaining classic games, including Final Doom with its 64 levels, were largely made by third parties under id's supervision. John Romero was fired in 1996. By 2000 id staff were so unenthusiastic about a planned non-Doom game that John Carmack, among others, announced they would work on Doom unless the company fired them. The result was Doom 3 (2004), which sold 3.5 million copies by 2007 and was the most successful in the series to that point.\n\nAfter a fourth game was scrapped in 2013, the series was reborn as Doom (2016), with glory kills and new platforming, followed by Doom Eternal. The original Doom sold 3.5 million physical copies and 1.15 million shareware copies through 1999, and the franchise has spread to novels, comics, board games and two live-action films.",
+    "titleKeyword": "Doom",
+    "developerKeyword": "id Software",
+    "extraGameIds": [
+      "doom-64"
+    ],
+    "sources": [
+      {
+        "title": "Doom (franchise)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doom_(franchise)"
+      }
+    ]
+  },
+  {
+    "id": "the-king-of-fighters",
+    "name": "The King of Fighters",
+    "developer": "SNK",
+    "since": 1994,
+    "description": "SNK's three-on-three tournament fighter gathered stars from Fatal Fury, Art of Fighting and other series, ran yearly on Neo Geo until 2003, and found huge followings in Latin America and Asia.",
+    "longDescription": "The King of Fighters began as a River City Ransom-style side-scrolling team brawler before SNK turned it into a fighting game. Designer Masanori Kuwasashi's team kept the three-person team and, lacking enough characters, filled the roster with fighters from Fatal Fury, Art of Fighting, Ikari Warriors and Psycho Soldier. The name came from the subtitle of the first Fatal Fury. The King of Fighters '94 arrived on Neo Geo on 25 August 1994, with new hero Kyo Kusanagi alongside established stars Terry Bogard and Ryo Sakazaki, and its success led to a new game every year, each numbered for its year of release.\n\nKOF '95 let players build their own teams from any characters and began \"The Orochi Saga\", introducing Kyo's rival Iori Yagami; that arc concluded in KOF '97, whose Power Gauge could be stocked up to three times. KOF '98 dropped the story altogether for a \"Dream Match\" featuring most of the earlier cast, even those supposedly dead, and it is often recognised as the best in the series. KOF '99 began \"The NESTS Chronicles\" and introduced Strikers, a system that divided critics, and removing Kyo and Iori proved shocking enough that negative feedback brought them back as hidden characters.\n\nSNK went bankrupt in 2000, and Eolith licensed the series to keep it going because of its popularity in Korea and elsewhere. SNK later noted about 4 million KOF fans in South Korea. In Latin America, where the machines were often cheaper and more accessible than rivals', the Mexican company Evoga had a major influence on the games and often playtested them. The annual releases ended with KOF 2003, and the Neo Geo was retired in favour of Roman-numbered entries, from XI (2005) to XV (2022).",
+    "titleKeyword": "The King of Fighters",
+    "developerKeyword": "SNK",
+    "sources": [
+      {
+        "title": "The King of Fighters",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters"
+      }
+    ]
+  },
+  {
+    "id": "phantasy-star",
+    "name": "Phantasy Star",
+    "developer": "Sega",
+    "since": 1987,
+    "description": "Sega's science fantasy RPG series began on the Master System with one of gaming's first female leads, told a linked saga across the Algol system, and later moved online.",
+    "longDescription": "Phantasy Star was released for the Master System in Japan on 20 December 1987. Its science fantasy setting mixed magic and technology, which critics found unusual at the time. Its heroine Alis Landale, avenging her murdered brother Nero, is recognised alongside Metroid's Samus Aran as one of the first female leads in games. It was among the earliest cartridges with battery-backed saves, and among the first RPGs with animated monster encounters and travel between planets, and its dungeons were 3D mazes explored in first person. Despite the similar titles it was not a response to Final Fantasy: the two games came out within two days of each other.\n\nUnlike many RPG series, its first four games share one universe. All are set in or linked to the Algol system, with the fertile Palma, the desert Motavia and the icy Dezolis, and a thousand-year cycle in which a sentient evil, Dark Force, returns to threaten them. Phantasy Star II (1989) moved the series to the Genesis and was regarded as \"a game of many firsts\", with a dramatic, character-driven story on serious themes; Palma is destroyed during its events. Phantasy Star III takes place aboard the colony ship Alisa III, and Phantasy Star IV ties the series' plot elements together and reveals the Profound Darkness as the source of the evil.\n\nPhantasy Star Online (2000) broke from that story and made the series an online action RPG. Phantasy Star Universe and Phantasy Star Online 2 (2012) continued in the same direction, each in its own setting, with New Genesis following in 2021. In 1996 Next Generation ranked the series 72nd among its top games of all time, praising good, solid gameplay rather than innovation.",
+    "titleKeyword": "Phantasy Star",
+    "developerKeyword": "Sega",
+    "sources": [
+      {
+        "title": "Phantasy Star",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phantasy_Star"
+      }
+    ]
+  },
+  {
+    "id": "ninja-gaiden",
+    "name": "Ninja Gaiden",
+    "developer": "Tecmo",
+    "since": 1988,
+    "description": "Tecmo's ninja series, known for its high difficulty, grew from an arcade brawler into an NES action trilogy with cinematic cutscenes, then returned as Team Ninja's acclaimed 3D games.",
+    "longDescription": "Known in Japan as Ninja Ryukenden, the series began in 1988 with an arcade beat 'em up in which a nameless blue ninja fights a cult led by a descendant of Nostradamus. It is remembered for its continue screen, which chains the player's character to a table beneath a descending circular saw. The NES game, released in Japan on 9 December 1988, bore little connection to it. It introduced Ryu Hayabusa, cinematic cutscenes, the Windmill Shuriken and the magical Ninja Arts, and G4's X-Play called it the first console game to tell its story through such cutscenes.\n\nNinja Gaiden II: The Dark Sword of Chaos added the Spirit Clones that mimic Ryu's movements, along with the ability to scale walls without jumping constantly. Ninja Gaiden III: The Ancient Ship of Doom kept the gameplay largely unchanged but became the first in the series with limited continues, and most attacks dealt double damage. The NES trilogy was collected on the SNES in 1995. Under licence, Sega released separate games for the Game Gear (1991) and the Master System (1992, in Europe, Australia and Brazil), while a Mega Drive version was cancelled, and later leaked as a ROM image.\n\nAfter a long gap, Team Ninja under Tomonobu Itagaki spent five years making the 3D Ninja Gaiden, released for the Xbox in 2004. It scored 94% on Metacritic and sold more than 1.5 million copies, one of the ten best-selling Xbox games, and it set the series in the same universe as Dead or Alive. Ninja Gaiden II (2008), Ninja Gaiden 3 (2012) and Ninja Gaiden 4 (2025) followed. The series is known for its difficulty, particularly the NES original and the Xbox revival.",
+    "titleKeyword": "Ninja Gaiden",
+    "developerKeyword": "",
+    "sources": [
+      {
+        "title": "Ninja Gaiden",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden"
+      }
+    ]
+  },
+  {
+    "id": "gradius",
+    "name": "Gradius",
+    "developer": "Konami",
+    "since": 1985,
+    "description": "Konami's Vic Viper shooters gave the genre its selectable power meter, its \"Destroy the core!\" bosses and its moai heads, and the NES port was the first game with the Konami Code.",
+    "longDescription": "Gradius grew out of a team under Hiroyasu Machiguchi who, asked what they wanted to make, chose a shoot 'em up that would surpass Namco's Xevious. They chose a horizontal shooter so that they could reuse material from Konami's Scramble (1981), and the game was originally named Scramble 2. Development took a year, including twenty different movement patterns tried for the Options. Science fiction films shaped the story, and the anime adaptations of Lensman inspired its Laser weapon. Moai statues were added to give the game a mysterious element, in the way that Xevious used the Nazca Lines.\n\nThe 1985 game's lasting innovation was the weapon bar. Destroyed enemies leave pick-ups, each moving a cursor along a bar at the bottom of the screen, and the player chooses when to take the highlighted upgrade. With the more useful power-ups towards the right, a player can save up rather than accept whatever is offered, which allowed for deeper tactics and more freedom than the fixed power-ups common in the genre. Other elements recur through almost all of the series: the player's Vic Viper ship, and the \"Core\", a glowing blue mass hidden inside large warships, with an announcer urging \"Destroy the core!\". The NES port was the first game to use the Konami Code, which gave extra lives and power-ups when entered on the pause screen.\n\nThe Parodius series, started in 1988, parodied it with cartoon settings, dancing bosses and music drawn from public domain sources, and the Yu-Gi-Oh! Trading Card Game has adapted its starfighters and Core bosses. Gradius VI was announced for the PlayStation 3 at the 2005 Tokyo Game Show, but was eventually scrapped. Hideki Kamiya has named Gradius among the top three games that inspired him.",
+    "titleKeyword": "Gradius",
+    "developerKeyword": "Konami",
+    "sources": [
+      {
+        "title": "Gradius",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gradius"
+      }
+    ]
+  },
+  {
+    "id": "wing-commander",
+    "name": "Wing Commander",
+    "developer": "Origin Systems",
+    "since": 1990,
+    "description": "Origin's space combat series, from 1990, told the story of humanity's war with the feline Kilrathi, branched by player performance, and later starred Mark Hamill and Malcolm McDowell in live-action cutscenes.",
+    "longDescription": "Wing Commander (1990) is set in the 27th century and casts the player as a young pilot on the carrier TCS Tiger's Claw, fighting for the Terran Confederation against the Kilrathi, an empire of large feline bipeds. It was notable for a \"campaign tree\" in which the player's performance on earlier missions determined the path to the end, with newsreel cinematics reflecting success or failure. The game was first announced as Squadron, then became Wingleader, until trademark issues forced a late change of name. The developers' nickname for the blue-haired hero, \"Bluehair\", may be the origin of the name he was later given, Christopher \"Maverick\" Blair.\n\nEvery game was noted for telling its story through extensive cutscenes. Wing Commander II, which won the Origins Award for Best Fantasy or Science Fiction Computer Game of 1991, has Blair scapegoated for the loss of the Tiger's Claw and rebuilding his reputation. From Wing Commander III: Heart of the Tiger the cutscenes used live-action film, with John Rhys-Davies, Mark Hamill, Thomas F. Wilson and Malcolm McDowell among the cast. That game ends the war with the destruction of Kilrah. Wing Commander IV: The Price of Freedom turned to a conspiracy within the Confederation, and its final hearing used dialogue choices to affect the outcome. Wing Commander: Prophecy introduced a new enemy, the Nephilim, and its follow-up Secret Ops was first available as a free download in episodes.\n\nThe spin-off Privateer offered completely open-ended play as a trader, mercenary or pirate who could ignore the main story altogether. The franchise also reached a feature film, a 13-episode animated series, a collectible card game and novels. After Electronic Arts bought Origin Systems, creator Chris Roberts lost the rights, and in 2012 he began Star Citizen as a spiritual successor.",
+    "titleKeyword": "Wing Commander",
+    "developerKeyword": "Origin",
+    "sources": [
+      {
+        "title": "Wing Commander (franchise)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wing_Commander_(franchise)"
+      }
+    ]
+  },
+  {
+    "id": "golden-axe",
+    "name": "Golden Axe",
+    "developer": "Sega",
+    "since": 1989,
+    "description": "Sega's fantasy beat 'em up series sent a barbarian, an amazon and a dwarf against Death Adder in 1989, and branched into RPG-style adventures, a one-on-one fighter and a 3D revival.",
+    "longDescription": "Golden Axe reached arcades in 1989, with Makoto Uchida, also behind Altered Beast, as its primary developer. Three warriors seek revenge on the dictator Death Adder, who has taken over the land of Yuria: Gilius Thunderhead, an axe-wielding dwarf from the mines of Wolud; Ax Battler, a barbarian with a two-handed broadsword; and Tyris Flare, an amazon with a longsword. Each can cast spells that hurt every enemy on screen, with the force depending on how many bars of magic have been filled with blue potions. Mega Drive/Genesis and Master System ports were among several that followed.\n\nGolden Axe II (1991) was essentially more of the same, swapping the magic pots for spell books. Magazine editors of the time felt it had been rushed out to help the Mega Drive compete with the Super NES, and many fans were disappointed, though it remained popular. Sega's 1992 arcade sequel, The Revenge of Death Adder, added multiple paths and a mostly new cast, with Gilius riding on the giant Goah; it stayed an arcade exclusive until 2020, and the tag \"See you Next Game!\" closed its ending. Golden Axe III (1993) brought more elaborate branching paths and many gameplay changes, but on the Mega Drive it was released only in Japan.\n\nThe name also stretched well beyond the original formula. Golden Axe Warrior on the Master System resembled The Legend of Zelda, Ax Battler on the Game Gear drew on Zelda II, and Golden Axe: The Duel (1994) was a one-on-one fighter set years after the trilogy. Golden Axe: Beast Rider returned Tyris Flare in 2008, and a Sega Australia reboot was cancelled. A new game was announced at The Game Awards 2023, and an animated series arrived on Paramount+ in September 2026.",
+    "titleKeyword": "Golden Axe",
+    "developerKeyword": "Sega",
+    "sources": [
+      {
+        "title": "Golden Axe",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Axe"
+      }
+    ]
+  },
+  {
+    "id": "streets-of-rage",
+    "name": "Streets of Rage",
+    "developer": "Sega",
+    "since": 1991,
+    "description": "Sega's Genesis beat 'em up trilogy, known as Bare Knuckle in Japan, is celebrated for Yuzo Koshiro's club-inspired soundtracks, and returned after more than 25 years with Streets of Rage 4 in 2020.",
+    "longDescription": "Streets of Rage, titled Bare Knuckle in Japan, follows former police officers Axel Stone, Blaze Fielding and Adam Hunter as they take on the crime lord Mr. X, whose syndicate has corrupted the government of Wood Oak City. The first game, from 1991, appeared on Mega Drive/Genesis, Master System and Game Gear, and is the only one in the series with a Shinobi-style special attack that defeats all non-boss enemies on screen.\n\nStreets of Rage 2 improved the graphics and the selection of moves, and added Eddie \"Skate\" Hunter and Max Thunder. Its music, from Yuzo Koshiro and newcomer Motohiro Kawashima, was influenced by early-1990s club music, and the electronic dance soundtracks of the series have received much praise. Streets of Rage 3 was less well received. Despite a more complex story told through cutscenes it seemed very similar to its predecessor, the Western version was harder and altered or censored in places, and its music was criticised as radically different from the first two games.\n\nThe series then lay dormant for over 25 years, although it had been among Sega's most popular franchises in the 1990s. Attempts for the Saturn and early Dreamcast, a demo by Ancient, a Grin remake and a Backbone Entertainment pitch all came to nothing, and fans filled the gap with projects including Beats of Rage and Streets of Rage Remake, released in 2011. Streets of Rage 4, by Lizardcube, Guard Crush Games and Dotemu, finally arrived in 2020, set ten years after the third game. Sega announced a new game at The Game Awards 2023, since named Streets of Rage: Revolution, and a film is in development.",
+    "titleKeyword": "Streets of Rage",
+    "developerKeyword": "Sega",
+    "sources": [
+      {
+        "title": "Streets of Rage",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Streets_of_Rage"
+      }
+    ]
+  },
+  {
+    "id": "crash-bandicoot-series",
+    "name": "Crash Bandicoot",
+    "developer": "Naughty Dog",
+    "since": 1996,
+    "description": "Naughty Dog's 3D platform series gave the PlayStation an unofficial mascot, sold over 20 million copies by 2000, and returned after years of decline with the 2017 N. Sane Trilogy.",
+    "longDescription": "Naughty Dog's founders Andy Gavin and Jason Rubin decided to make a 3D platformer while moving from Boston to Los Angeles after Way of the Warrior, inspired by the pre-rendered look of Donkey Kong Country. Sony had no competing mascot, so they built it for the PlayStation, and production began in October 1994. The hero, first called Willy the Wombat, became a bandicoot for the species' appeal and relative obscurity. In the finished game he is a goofy, non-verbal, genetically engineered eastern barred bandicoot who has escaped from the mad scientist Doctor Neo Cortex, and he defeats enemies with a spin attack, breaks crates and collects Wumpa fruit through linear levels, some of which have him running towards the screen from a boulder or other pursuing hazard.\n\nCrash Bandicoot was released on 9 September 1996 and sold over a million units by the end of the year. Cortex Strikes Back (1997), Warped (1998) and the kart racer Crash Team Racing (1999) followed, and Naughty Dog's four games sold over 20 million units by July 2000. It also became the first non-Japanese game to sell over 500,000 units in Japan, and Crash the PlayStation's unofficial mascot. Crash Team Racing was Naughty Dog's last entry: creatively exhausted and unhappy with their lack of control over the property, the developers moved on to Jak and Daxter, with Universal retaining the rights.\n\nUnder a succession of studios the series went multiplatform and its reviews fell, with aggregate scores typically in the 60s, and it went dormant after 2010. Activision gained it through its merger with Vivendi Games. The revival came with Vicarious Visions' N. Sane Trilogy (2017), which sold over 20 million units by June 2024, followed by Crash Team Racing Nitro-Fueled (2019) and Toys for Bob's Crash Bandicoot 4: It's About Time (2020).",
+    "titleKeyword": "Crash ",
+    "developerKeyword": "Naughty Dog",
+    "sources": [
+      {
+        "title": "Crash Bandicoot",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot"
+      }
+    ]
+  },
+  {
+    "id": "monkey-island",
+    "name": "Monkey Island",
+    "developer": "LucasArts",
+    "since": 1990,
+    "description": "Ron Gilbert's comic pirate adventures follow the hapless Guybrush Threepwood, inspired by a theme park ride and a novel; the series' central secret stayed unsolved for 32 years.",
+    "longDescription": "Monkey Island was created by Ron Gilbert at Lucasfilm Games, later LucasArts, with Dave Grossman and Tim Schafer as co-writers on the first two games. Gilbert took the story and characters from Tim Powers' novel On Stranger Tides, and the ambience from Disneyland's Pirates of the Caribbean ride. He had always wished he could get off the ride and wander around, and wanted a game where the player could step off the boat and enter that storybook world. The Secret of Monkey Island (1990) opens with Guybrush Threepwood announcing \"I want to be a pirate!\", and sends him through three trials on his way to Governor Elaine Marley, and into conflict with the ghost pirate LeChuck.\n\nMonkey Island 2: LeChuck's Revenge came in 1991, after which Gilbert left LucasArts. Grossman and Schafer also eventually departed, and the rights stayed with the company, so The Curse of Monkey Island (1997) and Escape from Monkey Island were made without the original writers. Telltale Games' Tales of Monkey Island followed with Grossman as a creative director, and with Gilbert consulting in the early stages. Special Editions of the first two games updated their graphics and added voiceovers.\n\nGilbert has said the original idea was considered too big and was split into three parts, and that he always knew how the story was supposed to end. None of the first five games explicitly reveals the secret, despite an attempt in Escape. He returned with Return to Monkey Island (2022), co-written and co-designed with Grossman, which made the secret its main focus. A film based on the first game was developed around 2000 but cancelled, and the series inspired a large body of fan games.",
+    "titleKeyword": "Monkey Island",
+    "developerKeyword": "LucasArts",
+    "sources": [
+      {
+        "title": "Monkey Island",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monkey_Island"
+      }
+    ]
+  },
+  {
+    "id": "shining",
+    "name": "Shining",
+    "developer": "Sega",
+    "since": 1991,
+    "description": "Sega's Shining RPGs began with the dungeon crawler Shining in the Darkness, and Shining Force became the first tactical RPGs to have significant success in the United States.",
+    "longDescription": "The series was born when producer Hiroyuki Takahashi left Enix in April 1990 with fellow Dragon Quest developer Kan Naito to found Climax Entertainment. Under a production contract with Sega, Climax made Shining in the Darkness, released for the Mega Drive in March 1991, a first-person dungeon crawler with random, turn-based battles in the manner of Wizardry and Might and Magic. With Sega's funding, Takahashi then registered Sonic! Software Planning as a Sega subsidiary, and it became the series' main developer, responsible for Shining Force II, Shining Force CD and the Game Gear Gaiden titles.\n\nShining Force took the series in a different direction, as a turn-based tactical RPG with battles acted out by sprites, comparable to Fire Emblem. Parties of about a dozen fought large strategic battles with unique characters rather than generic units. The Shining Force games became the first tactical RPGs to have significant success in the US, and in 1996 Next Generation placed the Genesis and Sega CD entries at number 77 on its list of the top 100 games, praising story-based battles, the character class system and pacing that kept them from dragging.\n\nEach game has a standalone story, though earlier entries often share characters and references. Shugo Takahashi, Hiroyuki's brother, founded Camelot Software Planning in 1994 and supported work on Shining Wisdom, Shining the Holy Ark and Shining Force III. By 1998 Sonic had ceased operations, and the brand went unused until 2002. Sega then rebooted it through a cross-department \"Shining Committee\", formed in 2001 with a plan for a game a year, and later titles such as Shining Soul and Shining Tears favoured action RPG play.",
+    "titleKeyword": "Shining",
+    "developerKeyword": "Sega",
+    "sources": [
+      {
+        "title": "Shining (video game series)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shining_(video_game_series)"
+      }
+    ]
+  },
+  {
+    "id": "wipeout-series",
+    "name": "Wipeout",
+    "developer": "Psygnosis",
+    "since": 1995,
+    "description": "Psygnosis's anti-gravity racers paired breakneck speed with licensed electronic music and The Designers Republic's graphics, and became a defining series of the PlayStation era.",
+    "longDescription": "Wipeout began with Psygnosis designer Nick Burcombe's idea of a racing game built around anti-gravity craft like those in Powerdrome, a 1988 Atari ST game, with vehicle designs influenced by fellow employee Jim Bowers' Amiga racer Matrix Marauders. The name was settled in a pub conversation and taken from the Surfaris' instrumental \"Wipe Out\". Burcombe's other inspiration was playing Super Mario Kart while listening to the Prodigy, which gave him the idea of a racing game with the energy and attitude of 1990s electronic music culture.\n\nA beta version of the game appeared in the film Hackers, played by the protagonists in a nightclub, and Sony, impressed by the studio's 3D work, bought the Liverpool-based Psygnosis outright in September 1995. The licensed soundtrack, with artists including Leftfield, the Chemical Brothers, Orbital, the Prodigy, Underworld and Fluke alongside in-house composer CoLD SToRAGE, became the series' defining feature, and Sheffield's The Designers Republic created the art, in-game branding and packaging for the first three games, giving the series its rave aesthetic and Y2K futurism.\n\nRaces are fought with weapons and defences collected by flying over X-shaped pads, from machine guns, missiles and mines to shields, autopilots and turbo boosts, while chevron-shaped pads give a momentary burst of speed. Wipeout 2097 took seven months to develop, was promoted with a nightclub tour run with Red Bull, and is often listed among the PlayStation's best games. Wipeout 3 brought The Designers Republic back and was the first in the series to use the PlayStation's analogue sticks.\n\nEvery game except the mobile Wipeout Merge was made by the same studio, later renamed Studio Liverpool. Wipeout Pure was a PlayStation Portable launch title, Wipeout HD a download-only PlayStation 3 release, and Wipeout 2048 was developed alongside the PlayStation Vita as a testbed whose staff influenced the console's design. Sony closed Studio Liverpool on 8 August 2012, while it was working on a PlayStation 4 Wipeout, and the series was remastered as the Wipeout Omega Collection in 2017.",
+    "titleKeyword": "Wipeout",
+    "developerKeyword": "Psygnosis",
+    "sources": [
+      {
+        "title": "Wipeout (video game series)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wipeout_(video_game_series)"
+      }
+    ]
+  },
+  {
+    "id": "fatal-fury-series",
+    "name": "Fatal Fury",
+    "developer": "SNK",
+    "since": 1991,
+    "description": "SNK's Neo Geo fighting series, created by Street Fighter designer Takashi Nishiyama, followed Terry and Andy Bogard against Geese Howard and seeded The King of Fighters.",
+    "longDescription": "Fatal Fury, known in Japan as Garō Densetsu (\"Legend of the Hungry Wolf\"), began with Fatal Fury: King of Fighters (1991) on SNK's Neo Geo. It was designed by Takashi Nishiyama, who had created the original Street Fighter (1987) at Capcom. After moving to SNK he wanted a fighting game with a storyline and characters players could empathise with, something he had not achieved with Street Fighter, and since it was developed at the same time as Capcom's own sequel he called Fatal Fury \"my Street Fighter II\". Nishiyama and Hiroshi Matsumoto, credited on Street Fighter as \"Piston Takashi\" and \"Finish Hiroshi\", produced the series; Matsumoto also created Art of Fighting.\n\nTerry Bogard began as a concept for Street Fighter, a Caucasian man in a leather jacket, before that game's lead became the karateka Ryu. At SNK the idea was revived, and Terry was deliberately made not to look like a martial artist, in contrast to his brother Andy, with Joe Higashi as the comic relief. The brothers, sons of the late Jeff Bogard, fight the South Town crime lord Geese Howard, whom SNK based on the Italian mafia; Geese's counter-throws made him so popular that he topped Terry in fan demand as a playable character. Only three characters were playable in the first game, and the cast grew with each sequel.\n\nFatal Fury 2 (1992) added punch and kick buttons of different strengths and let players switch between fighting lanes at will, and introduced Mai Shiranui; Terry, Andy, Joe and Mai appeared in every entry until Garou: Mark of the Wolves (1999), which dropped the two-plane system and made Geese's son Rock Howard the protagonist. The original story arc ended with Real Bout Fatal Fury (1995).\n\nFatal Fury and Art of Fighting share a continuity, with a younger Geese in Art of Fighting 2, and both became the basis of The King of Fighters. The failure of the Neo Geo's successor and SNK's bankruptcy ended the series after Mark of the Wolves until Fatal Fury: City of the Wolves (2025) closed Rock's story 26 years later. Critics compared the original favourably with Street Fighter II for its special moves and visuals.",
+    "titleKeyword": "Fatal Fury",
+    "developerKeyword": "SNK",
+    "sources": [
+      {
+        "title": "Fatal Fury",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fatal_Fury"
+      }
+    ]
+  },
+  {
+    "id": "lunar-series",
+    "name": "Lunar",
+    "developer": "Game Arts / Studio Alex",
+    "since": 1992,
+    "description": "Game Arts and Studio Alex's Sega CD role-playing games, The Silver Star and Eternal Blue, were the platform's best sellers in Japan and have been remade repeatedly since.",
+    "longDescription": "Lunar is a role-playing series created by Game Arts and Studio Alex, set on a habitable moon called Lunar, the \"Silver Star\", which orbits an uninhabitable planet known as the Blue Star. The first two games, released for the Sega CD, are the series' foundation, and both received critical and commercial acclaim, becoming the two highest-selling games on the platform in Japan.\n\nLunar: The Silver Star was released in Japan on 26 June 1992. It follows Alex, a boy from a small town who dreams of becoming a great hero like his idol, Dragonmaster Dyne, and it used the CD-ROM format for CD-quality music, full-motion video and voice acting. Working Designs localised it, releasing it in North America in December 1993. Lunar: Eternal Blue followed in Japan on 22 December 1994. Set a thousand years after the first game, it follows the young adventurer Hiro and Lucia, a girl from the Blue Star, as they try to stop an all-powerful being from destroying the world. It had twice the text and more than four times the original animation of its predecessor; Working Designs released it in North America in September 1995, and it sold less than The Silver Star, mostly because it arrived late in the platform's life.\n\nThe games have been remade many times. Lunar: Silver Star Story Complete was released for the Sega Saturn in Japan on 25 October 1996 and ported to the PlayStation in 1998, with Working Designs' English version a year later. Lunar Legend came to the Game Boy Advance in 2002, Lunar: Silver Star Harmony to the PlayStation Portable in 2009, touch-screen versions to iOS and Android in 2012 and 2024, and the Lunar Remastered Collection to Switch, PlayStation 4, Windows and Xbox One on 18 April 2025.\n\nThere have also been three spin-offs, including Lunar: Sanposuru Gakuen for the Game Gear (1996) and Lunar: Dragon Song for the Nintendo DS (2005), which was panned with an aggregate rating of 58%. The series has sold over a million copies.",
+    "titleKeyword": "Lunar:",
+    "developerKeyword": "Game Arts",
+    "sources": [
+      {
+        "title": "Lunar (series)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_(series)"
+      }
+    ]
+  },
+  {
+    "id": "might-and-magic",
+    "name": "Might and Magic",
+    "developer": "New World Computing",
+    "since": 1986,
+    "description": "Jon Van Caneghem's first-person party RPG series hid a science-fiction story under its fantasy worlds and spun off Heroes of Might and Magic before Ubisoft bought the name in 2003.",
+    "longDescription": "Might and Magic is a series of science fantasy role-playing games developed by New World Computing, which became a subsidiary of The 3DO Company in 1996. Its producer was Jon Van Caneghem, who has said the setting came from his love of both science fiction and fantasy, citing The Twilight Zone and the Star Trek episode \"For the World Is Hollow and I Have Touched the Sky\" among its inspirations.\n\nThe series began with Might and Magic Book One: The Secret of the Inner Sanctum (1986), released on the Apple II, Mac, MS-DOS, Commodore 64, NES, MSX and PC Engine CD-ROM². Gates to Another World (1988), Isles of Terra (1991), Clouds of Xeen (1992), Darkside of Xeen (1993) and the combined World of Xeen (1994) followed, then a run of Windows games: The Mandate of Heaven (1998), For Blood and Honor (1999), Day of the Destroyer (2000) and Writ of Fate (2002). The player controls a party of characters of various classes in large, combat-heavy worlds seen in first person. Early interfaces resembled The Bard's Tale; from The Mandate of Heaven onward the world was fully 3D, and combat, turn-based at first, could later be fought in real time.\n\nMost of the play is medieval fantasy, but later sections lean on science-fiction tropes, often as a plot twist. The galaxy's planets were seeded with humans, elves, dwarves and goblins by a race of space travellers called the Ancients. The first five games follow the renegade android Sheltem, a corrupted guardian who throws worlds into suns, pursued by a second guardian, Corak, until both die on the nacelle world of Xeen. Games six to eight are set on the planet Enroth under the Ironfist dynasty during an invasion by the demon-like Kreegan, which explains why worlds once seeded with technology have descended into medieval barbarism.\n\nThe spin-off Heroes of Might and Magic became a long-running series of its own, alongside Crusaders, Warriors, Shifters and Legends of Might and Magic. The original series ended with the 3DO Company: after it filed for Chapter 11 bankruptcy, Ubisoft bought the rights in August 2003 for $1.3 million and rebooted the franchise with Heroes of Might and Magic V and Dark Messiah of Might and Magic, later adding Clash of Heroes and Might & Magic X: Legacy (2014).",
+    "titleKeyword": "Might and Magic",
+    "developerKeyword": "New World Computing",
+    "sources": [
+      {
+        "title": "Might and Magic",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Might_and_Magic"
+      }
+    ]
+  },
+  {
+    "id": "spyro-series",
+    "name": "Spyro",
+    "developer": "Insomniac Games",
+    "since": 1998,
+    "description": "Insomniac Games' PlayStation platformers about a young purple dragon, scored by Stewart Copeland, sold over 20 million copies before Activision revived them as the Reignited Trilogy.",
+    "longDescription": "Spyro is a platform game series created by Insomniac Games as a PlayStation exclusive, following the adventures of a young purple dragon. It was originally produced by Universal Interactive, later known as Vivendi Games. Insomniac made the original trilogy: Spyro the Dragon (1998), Spyro 2: Ripto's Rage! (1999) and Spyro: Year of the Dragon, released in North America on 24 October 2000, which was Insomniac's last Spyro game. The first sold over 4.8 million copies by November 2007, the seventeenth best-selling PlayStation game, Ripto's Rage! sold 3.45 million and Year of the Dragon 3.28 million.\n\nStewart Copeland composed the soundtracks for the first four games, writing music for each world and each level and often playing the levels himself so that the music suited their mood. Year of the Dragon introduced playable companions such as Sheila the Kangaroo, Sgt. Byrd the penguin, Bentley the Yeti and Agent 9 the monkey.\n\nFrom 2001 the series moved to other developers and platforms. Season of Ice for the Game Boy Advance, developed by Digital Eclipse, was the first Spyro game not made by Insomniac or released on a Sony console, and Enter the Dragonfly (PlayStation 2 and GameCube) was developed by Equinoxe Digital Entertainment and Check Six Studios. The Legend of Spyro reboot trilogy followed from 2006 to 2008, beginning with A New Beginning. Activision acquired the rights when it merged with Vivendi in 2008. By 2007 the series had sold over 20 million units worldwide.\n\nAfter a decade of dormancy, apart from appearances in the Skylanders games, Spyro returned in Spyro Reignited Trilogy, remakes of the PlayStation trilogy by Toys for Bob, announced on 5 April 2018 and released for PlayStation 4 and Xbox One on 13 November 2018, then Windows and Switch in September 2019. Copeland's music was remixed in-house, and Copeland composed a new main theme for the collection. Spyro has also appeared in Crash Bandicoot games, from Crash Nitro Kart on the Game Boy Advance to Crash Team Racing Nitro-Fueled, and in 2026 a new entry, Spyro: A Realm Beyond, was announced for spring 2027.",
+    "titleKeyword": "Spyro",
+    "developerKeyword": "Insomniac",
+    "sources": [
+      {
+        "title": "Spyro",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spyro"
+      }
+    ]
+  },
+  {
+    "id": "quake-series",
+    "name": "Quake",
+    "developer": "id Software",
+    "since": 1996,
+    "description": "id Software's successor to Doom took its fast first-person combat into full 3D and online play over the internet, then split into the Strogg war of Quake II and the multiplayer Arena games.",
+    "longDescription": "Quake is a series of first-person shooters developed by id Software, created as a successor franchise to its highly successful Doom series. It built on Doom's fast-paced play, engine and 3D graphics, and extended Doom's multiplayer by introducing online play over the internet, which made the series a figurehead of online gaming. By 2009 it had sold more than 5 million copies, and since 2010 it has been published by Bethesda Softworks.\n\nThe games share first-person shooter play but no single narrative. Quake (1996) follows a player character, later named \"Ranger\" in Quake III Arena, who travels across dimensions to stop an enemy code-named \"Quake\", in a Lovecraftian setting that mixes dark fantasy, pseudo-medieval and science-fiction elements. It was followed by two mission packs in 1997, Scourge of Armagon and Dissolution of Eternity, and much later by the new episodes Dimension of the Past (2016) and Dimension of the Machine (2021).\n\nQuake II (1997) shifted to science fiction, beginning a storyline about humanity's war with the Strogg, a cybernetic alien race. It was expanded by The Reckoning and Ground Zero (both 1998) and continued in Quake 4 (2005) and the spin-off Enemy Territory: Quake Wars (2007), set before Quake II. The Arena games, beginning with Quake III Arena (1999) and Team Arena (2000), turned to competitive multiplayer rather than single-player campaigns, while keeping continuity with the earlier games and crossing over with Doom; they continued with Quake Live (2010), an updated Quake III first launched as a free-to-play browser game, and Quake Champions (2022), which draws heavily on the original game's mythology.\n\nQuake, Quake II and Quake III Arena have all been named among the greatest video games of all time. Like Doom, the series drew controversy for its graphic violence, which peaked after the Columbine High School massacre in April 1999, when it became known that the perpetrators had been avid players of Doom and Quake. John Romero later said id had never intended to \"offend people or shock people\" with its games.",
+    "titleKeyword": "Quake",
+    "developerKeyword": "id Software",
+    "sources": [
+      {
+        "title": "Quake (series)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quake_(series)"
+      }
+    ]
+  },
+  {
+    "id": "simcity-series",
+    "name": "SimCity",
+    "developer": "Maxis",
+    "since": 1989,
+    "description": "Will Wright's open-ended city builder, which publishers thought unsellable because it could not be won or lost, became Maxis's founding hit and the root of the Sim games.",
+    "longDescription": "Will Wright began developing SimCity in 1985, inspired by the map-making feature of his game Raid on Bungeling Bay, which he found more enjoyable than playing the game itself. He developed an interest in urban planning theory, acknowledging the influence of Jay Wright Forrester's book Urban Dynamics, and was also inspired by Stanisław Lem's short story \"The Seventh Sally\", in which an engineer builds a miniature city of artificial citizens for a deposed tyrant to oppress. The first version was written for the Commodore 64 under the working title Micropolis.\n\nBecause the game could be neither won nor lost, publishers did not believe it could be marketed. Broderbund declined it, and Wright pitched it to other major publishers without success until Jeff Braun of the then-tiny Maxis agreed to publish it as one of the company's first two games. When Wright and Braun returned to Broderbund in 1988 to clear the rights, executives Gary Carlston and Don Daglow found it infectious and fun and signed Maxis to a distribution deal. SimCity was released in 1989 for the Amiga and Macintosh, then the IBM PC and Commodore 64. The 1991 Super NES version added reward buildings, a Mario statue and possible attacks by a giant Bowser.\n\nIts enduring success, set against the relative failure of other \"Sim\" titles, led to SimCity 2000 (1993), which switched to an isometric view and added underground layers for water pipes and subways, new buildings and more elaborate finances. Maxis developed the series independently until Electronic Arts bought it in 1997, after which came SimCity 3000 (1999) and SimCity 4 (14 January 2003), which let players share regional maps and cities. The first two games sold well through the 1990s, and the franchise reached 5 million sales by 1999. The Sims (2000), itself a best-selling franchise, was among its spin-offs.\n\nDuring the 2000s EA commissioned console and mobile spin-offs from other companies, including SimCity DS, a heavily modified SimCity 3000. A reboot, simply titled SimCity, was released for Windows on 5 March 2013. Its launch has been described as \"one of the most disastrous launches in history\", and may have triggered the closure of Maxis Emeryville in 2015 and the end of the franchise.",
+    "titleKeyword": "SimCity",
+    "developerKeyword": "Maxis",
+    "sources": [
+      {
+        "title": "SimCity",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SimCity"
+      }
+    ]
+  },
+  {
+    "id": "elder-scrolls",
+    "name": "The Elder Scrolls",
+    "developer": "Bethesda Softworks",
+    "since": 1994,
+    "description": "Bethesda's open-world role-playing series began as a gladiatorial tournament game, kept the name Arena after the tournaments were cut, and grew into one of the best-selling RPG series.",
+    "longDescription": "The Elder Scrolls is a series of open-world role-playing games developed by Bethesda Game Studios and published by Bethesda Softworks, set on the continent of Tamriel, where a powerful Roman-like Empire coexists with high-fantasy magic and races of elves, orcs and anthropomorphic animals. Its first game, Arena, was made by Ted Peterson and Vijay Lakshman with Julian LeFay, who in Peterson's words \"really spear-headed the initial development of the series\". They were long-time pen-and-paper role-players, and Looking Glass Studios' Ultima Underworld was their main inspiration.\n\nArena was not originally meant to be a role-playing game. The player and a team of fighters would travel the world fighting other teams in their arenas until becoming grand champion in the Imperial City, with side quests along the way. As development went on the side quests grew, cities and dungeons were added, and the tournaments were finally dropped altogether, but the packaging had already been printed, so the game was released as The Elder Scrolls: Arena. Lakshman came up with the series name. Bethesda missed its Christmas 1993 deadline and released Arena in the first quarter of 1994; with that delay and a box showing a scantily clad warrior, the initial distribution was only 20,000 units. Sales then grew month after month by word of mouth, and it became a cult hit.\n\nWork on The Elder Scrolls II: Daggerfall began after Arena's release in March 1994. It replaced Arena's experience-point system with one that rewarded role-playing activities, and offered a GURPS-influenced system for creating custom classes. After Daggerfall, Bethesda worked on three projects at once: An Elder Scrolls Legend: Battlespire, released on 30 November 1997 and the only entry with player-versus-player deathmatch before The Elder Scrolls Online; The Elder Scrolls Adventures: Redguard, released on 31 October 1998; and The Elder Scrolls III: Morrowind, released on 1 May 2002.\n\nMorrowind, Oblivion (2006) and Skyrim (2011) each won Game of the Year awards from multiple outlets, and the massively multiplayer The Elder Scrolls Online followed in 2014 from ZeniMax Online Studios. The series has sold more than 90 million copies worldwide.",
+    "titleKeyword": "Elder Scrolls",
+    "developerKeyword": "Bethesda",
+    "sources": [
+      {
+        "title": "The Elder Scrolls",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls"
+      }
+    ]
+  },
 ];

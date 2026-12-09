@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'sonic-archie',
+    sources: [
+      { title: 'Sonic the Hedgehog (Archie Comics)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(Archie_Comics)' },
+    ],
     title: 'Sonic the Hedgehog',
     franchise: 'Sonic the Hedgehog',
     publisher: 'Archie Comics',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'sonic-fleetway',
+    sources: [
+      { title: 'Sonic the Comic', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Comic' },
+    ],
     title: 'Sonic the Comic',
     franchise: 'Sonic the Hedgehog',
     publisher: 'Fleetway Publications (UK)',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'nintendo-comics-system',
+    sources: [
+      { title: 'Nintendo Comics System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Comics_System' },
+    ],
     title: 'Nintendo Comics System',
     franchise: 'Nintendo (Mario, Zelda, Captain N)',
     publisher: 'Valiant Comics',
@@ -86,6 +95,9 @@ module.exports = [
   },
   {
     id: 'pokemon-adventures',
+    sources: [
+      { title: 'Pokémon Adventures', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Adventures' },
+    ],
     title: 'Pokémon Adventures',
     franchise: 'Pokémon',
     publisher: 'Shogakukan (Japan) / Viz Media (North America)',
@@ -114,6 +126,9 @@ module.exports = [
   },
   {
     id: 'zelda-manga-himekawa',
+    sources: [
+      { title: 'Akira Himekawa', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Akira_Himekawa' },
+    ],
     title: 'The Legend of Zelda Manga Series',
     franchise: 'The Legend of Zelda',
     publisher: 'Shogakukan (Japan) / Viz Media (North America)',
@@ -142,6 +157,9 @@ module.exports = [
   },
   {
     id: 'mega-man-archie',
+    sources: [
+      { title: 'Mega Man (Archie Comics)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(Archie_Comics)' },
+    ],
     title: 'Mega Man (Archie Comics)',
     franchise: 'Mega Man',
     publisher: 'Archie Comics',
@@ -170,6 +188,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-udon',
+    sources: [
+      { title: 'Udon Entertainment', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Udon_Entertainment' },
+    ],
     title: 'Street Fighter (UDON Comics)',
     franchise: 'Street Fighter',
     publisher: 'UDON Entertainment',
@@ -198,6 +219,9 @@ module.exports = [
   },
   {
     id: 'doom-comic-1996',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom: The Comic Book',
     franchise: 'Doom',
     publisher: 'Marvel Comics',
@@ -226,6 +250,9 @@ module.exports = [
   },
   {
     id: 'captain-n-comic',
+    sources: [
+      { title: 'Captain N: The Game Master', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master' },
+    ],
     title: 'Captain N: The Game Master',
     franchise: 'Nintendo (Multi-franchise)',
     publisher: 'Valiant Comics',
@@ -254,6 +281,9 @@ module.exports = [
   },
   {
     id: 'mario-manga-sawada',
+    sources: [
+      { title: 'Super Mario-kun', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario-kun' },
+    ],
     title: 'Super Mario-kun',
     franchise: 'Super Mario',
     publisher: 'Shogakukan',
@@ -282,13 +312,14 @@ module.exports = [
   },
   {
     id: 'egm-comic-strips',
+    sources: [{ title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' }, { title: 'GameFan', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GameFan' }],
     title: 'GameFan / EGM Comic Strips',
     franchise: 'Various (Multi-publisher)',
     publisher: 'Sendai Media Group / Ziff Davis',
     startYear: 1992,
     issues: null,
     era: '1990s',
-    description: 'The gaming magazine comic strips of the early 1990s — running in Electronic Gaming Monthly, GameFan, and related publications — were a form of short-form game satire that reached millions of readers monthly and served as many players\' first encounter with games-adjacent comics.',
+    description: 'The gaming magazine comic strips of the early 1990s — running in Electronic Gaming Monthly, GameFan, and related publications — were a form of short-form game satire that served as many players\' first encounter with games-adjacent comics.',
     longDescription: 'The major gaming magazines of the early 1990s regularly published comic strips and illustrated humour features as part of their editorial content, supplementing game reviews and previews with short-form satire aimed at the same adolescent readership. Electronic Gaming Monthly, one of the best-selling magazines of the period, featured illustrated humour pages that riffed on current game releases, industry events, and the habits of game players. GameFan, launched in 1992 by the DieHard Gamers Club, had a more visually experimental aesthetic influenced by Japanese gaming and anime culture and featured comic content that reflected this sensibility.\n\nThe strips were not adaptations of specific game properties but original satirical creations using the shared vocabulary of contemporary game culture — specific games, consoles, publishers, and the social rituals of gaming. Characters were often thinly veiled archetypes of game players (the obsessive completionist, the rental-store cheat, the Nintendo versus Sega partisan) rather than game characters themselves, and the comedy emerged from recognition of gaming\'s social context rather than game narrative. The humour was self-aware in ways that the games themselves were not; gaming magazines assumed reader knowledge that allowed a comic strip to reference the Sega-Nintendo console war as a given without explanation.\n\nThe magazine comic strip occupied a cultural position that has no direct contemporary equivalent: a short-form comics format read by the game-playing population as part of their regular information consumption, produced at low cost and replaced monthly. The strips\'s ephemerality was their defining characteristic — they were current, topical, and discarded — and this has made systematic study difficult. Most magazine comic content was not collected or preserved, and the strips exist now primarily in physical back issues and the memories of readers who encountered them.',
     keyFacts: [
       'EGM was one of the best-selling games magazines of the era, giving its comic content wide distribution',
@@ -310,6 +341,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-manga-masaomi',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II: The Manga',
     franchise: 'Street Fighter',
     publisher: 'Tokuma Shoten (Japan) / Viz Media (North America)',
@@ -338,6 +372,9 @@ module.exports = [
   },
   {
     id: 'super-mario-adventures',
+    sources: [
+      { title: 'Super Mario Adventures', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Adventures' },
+    ],
     title: 'Super Mario Adventures',
     franchise: 'Super Mario',
     publisher: 'Nintendo Power',
@@ -366,6 +403,9 @@ module.exports = [
   },
   {
     id: 'zelda-link-to-the-past-ishinomori',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'The Legend of Zelda: A Link to the Past (Ishinomori)',
     franchise: 'The Legend of Zelda',
     publisher: 'Nintendo Power',
@@ -394,6 +434,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-malibu',
+    sources: [
+      { title: 'Malibu Comics', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Malibu_Comics' },
+    ],
     title: 'Mortal Kombat (Malibu Comics)',
     franchise: 'Mortal Kombat',
     publisher: 'Malibu Comics',
@@ -422,6 +465,9 @@ module.exports = [
   },
   {
     id: 'tomb-raider-top-cow',
+    sources: [
+      { title: 'Top Cow Productions', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Top_Cow_Productions' },
+    ],
     title: 'Tomb Raider',
     franchise: 'Tomb Raider',
     publisher: 'Top Cow Productions',
@@ -451,6 +497,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-wildstorm',
+    sources: [
+      { title: 'WildStorm', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/WildStorm' },
+    ],
     title: 'Resident Evil: The Official Comic Magazine',
     franchise: 'Resident Evil',
     publisher: 'WildStorm Productions',
@@ -480,6 +529,9 @@ module.exports = [
   },
   {
     id: 'rockman-megamix-ariga',
+    sources: [
+      { title: 'Mega Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man' },
+    ],
     title: 'Rockman Megamix',
     franchise: 'Mega Man',
     publisher: 'Kodansha (Comic BomBom)',

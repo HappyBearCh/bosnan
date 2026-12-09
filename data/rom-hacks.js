@@ -24,6 +24,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-special',
+    sources: [
+      { title: 'Super Mario Bros. Special', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._Special' },
+    ],
     title: 'Super Mario Bros. Special',
     baseGame: 'Super Mario Bros.',
     platform: 'PC-88 / Sharp X1',
@@ -42,6 +45,9 @@ module.exports = [
   },
   {
     id: 'metroid-rogue-dawn',
+    sources: [
+      { title: 'Metroid (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metroid_(video_game)' },
+    ],
     title: 'Metroid: Rogue Dawn',
     baseGame: 'Metroid',
     platform: 'NES',
@@ -60,6 +66,9 @@ module.exports = [
   },
   {
     id: 'zelda-parallel-worlds',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'The Legend of Zelda: Parallel Worlds',
     baseGame: 'The Legend of Zelda: A Link to the Past',
     platform: 'SNES',
@@ -67,7 +76,7 @@ module.exports = [
     creator: 'Euclid and Koh',
     type: 'Total Conversion',
     description: 'A complete overhaul of A Link to the Past with an entirely new overworld, dungeons, story, and extreme difficulty, widely considered one of the most ambitious SNES ROM hacks ever made.',
-    longDescription: 'Parallel Worlds replaced the ALttP engine\'s content wholesale: new overworld maps for both Light and Dark World equivalents, 22 completely redesigned dungeons, a new story, new music arrangements, and a difficulty calibration aimed at expert players with deep knowledge of the base game\'s systems. The project took years to develop and was a technical achievement at the limits of what the ALttP engine permitted. Its reputation spread through the ROM hacking community as a landmark of ambition and craft, though its extreme difficulty made it accessible primarily to players already expert at ALttP. A revised version, Parallel Worlds Remodel, subsequently adjusted the difficulty curve while preserving the original design.',
+    longDescription: 'Parallel Worlds replaced the ALttP engine\'s content wholesale: new overworld maps for both Light and Dark World equivalents, completely redesigned dungeons, a new story, new music arrangements, and a difficulty calibration aimed at expert players with deep knowledge of the base game\'s systems. The project took years to develop and was a technical achievement at the limits of what the ALttP engine permitted. Its reputation spread through the ROM hacking community as a landmark of ambition and craft, though its extreme difficulty made it accessible primarily to players already expert at ALttP. A revised version, Parallel Worlds Remodel, subsequently adjusted the difficulty curve while preserving the original design.',
     keyFacts: [
       'Development took multiple years; released in 2005 after extensive beta testing within the ROM hacking community',
       'Uses a completely new overworld built using ALttP\'s map editor to the edge of engine limits',
@@ -78,6 +87,9 @@ module.exports = [
   },
   {
     id: 'pokemon-vietnamese-crystal',
+    sources: [
+      { title: 'Pokémon Gold and Silver', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver' },
+    ],
     title: 'Pokémon Vietnamese Crystal',
     baseGame: 'Pokémon Crystal',
     platform: 'Game Boy Color',
@@ -96,6 +108,9 @@ module.exports = [
   },
   {
     id: 'mother-earthbound-zero-fan-translation',
+    sources: [
+      { title: 'Mother (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mother_(video_game)' },
+    ],
     title: 'EarthBound Zero (Mother) Fan Translation',
     baseGame: 'Mother',
     platform: 'NES',
@@ -114,6 +129,9 @@ module.exports = [
   },
   {
     id: 'zelda-alttp-randomiser',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'A Link to the Past Randomiser',
     baseGame: 'The Legend of Zelda: A Link to the Past',
     platform: 'SNES',
@@ -132,6 +150,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-iv-namingway-edition',
+    sources: [
+      { title: 'Final Fantasy IV', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_IV' },
+    ],
     title: 'Final Fantasy IV: Namingway Edition',
     baseGame: 'Final Fantasy IV',
     platform: 'SNES',
@@ -150,6 +171,9 @@ module.exports = [
   },
   {
     id: 'doom-community-wads',
+    sources: [
+      { title: 'Doom modding', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_modding' },
+    ],
     title: 'Doom Community WADs: Scythe, Ancient Aliens, Sigil',
     baseGame: 'Doom II: Hell on Earth',
     platform: 'PC',
@@ -168,13 +192,14 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-nes',
+    sources: [{ title: 'Hummer Team', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hummer_Team' }],
     title: 'Street Fighter II (NES Unlicensed Port)',
-    baseGame: 'Street Fighter II: Champion Edition',
+    baseGame: 'Street Fighter II: The World Warrior',
     platform: 'NES',
     year: 1993,
     creator: 'Hummer Team / Yoko Soft',
     type: 'Total Conversion',
-    description: 'An unlicensed NES port of Street Fighter II: Champion Edition produced by a Taiwanese pirate developer, technically impossible on the hardware but shipped anyway, producing a grotesquely degraded but culturally fascinating bootleg.',
+    description: 'An unlicensed NES port of Street Fighter II: The World Warrior produced by a Taiwanese pirate developer, technically impossible on the hardware but shipped anyway, producing a grotesquely degraded but culturally fascinating bootleg.',
     longDescription: 'The NES had no legitimate port of Street Fighter II — the hardware was far too limited to run the game, and Capcom never attempted one. A Taiwanese unlicensed developer known as Hummer Team or Yoko Soft produced a bootleg port anyway in 1993, compressing the graphics, audio, and gameplay into the NES cartridge format using a combination of compromises that made the result barely functional as a fighting game. Characters were redrawn in low resolution, the six-button system was crammed onto the NES\'s two-button pad, and audio was reduced to the NES APU\'s limited channels. The result was technically accomplished in the narrow sense that it ran at all on hardware that should not have been able to run it, and historically significant as evidence of the bootleg market\'s commercial appetite for a game that every platform needed to have.',
     keyFacts: [
       'Produced by Hummer Team, a Taiwanese developer responsible for numerous unlicensed NES ports',
@@ -186,6 +211,9 @@ module.exports = [
   },
   {
     id: 'rockman-4-minus-infinity',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'Rockman 4 Minus Infinity',
     baseGame: 'Mega Man 4',
     platform: 'NES',
@@ -204,6 +232,9 @@ module.exports = [
   },
   {
     id: 'super-metroid-redesign',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'Super Metroid: Redesign',
     baseGame: 'Super Metroid',
     platform: 'SNES',
@@ -222,6 +253,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-v-rpge-translation',
+    sources: [
+      { title: 'Final Fantasy V', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_V' },
+    ],
     title: 'Final Fantasy V (RPGe Translation)',
     baseGame: 'Final Fantasy V',
     platform: 'Super Famicom',
@@ -229,10 +263,10 @@ module.exports = [
     creator: 'RPGe (Myria, SoM2Freak, harmony7)',
     type: 'Fan Translation',
     description: 'The most famous fan translation ever made — the first RPG ever fully translated by fans, produced by a handful of amateurs with no professional experience, and the project that inspired an entire generation of ROM hackers.',
-    longDescription: 'Final Fantasy V was released in Japan in 1992 and became one of the most acclaimed entries in the series, but Square never brought it to the West, leaving English-speaking players with no way to experience it. Into that gap stepped RPGe, an informal group of amateurs, whose members Myria, SoM2Freak, and harmony7 undertook the enormous task of translating the entire game and rebuilding the ROM to display English text.\n\nThe technical hurdles were formidable. Translating a Super Famicom RPG meant reverse-engineering the game\'s text encoding and compression, expanding the space available for a language that needs far more characters than Japanese, and reinserting the script without breaking the game — all with hand-built tools and no documentation. The project fractured along the way: Myria began working with SoM2freak, a Japanese-English translator she had met online, after splitting off from the rest of RPGe. Then an early version of the translation mysteriously surfaced on a Geocities website with others taking credit for the work, forcing RPGe\'s hand. They released their translation as "v0.96" on 17 October 1997, with the final polished patch following in June 1998.\n\nThe result was extraordinary. The patch drew acclaim for both its technical accomplishment and its near-professional writing quality, and it was the first RPG ever completely translated by fans. Square never contacted RPGe about it, and when the company finally produced its own English version in 1999, many players considered it inferior to the fan effort — though Myria herself would later judge Square Enix\'s 2006 Final Fantasy V Advance translation superior to her own.\n\nThe project\'s true legacy lies in what it started. Countless ROM hackers and translators cite RPGe\'s Final Fantasy V as the reason they entered the hobby, among them Clyde Mandelin, who would go on to create the celebrated English fan translation of Mother 3. Myria continued hacking and reverse-engineering games and eventually took a job at a major video game company. What began as a handful of enthusiasts refusing to accept that a masterpiece was off-limits became the founding document of the entire fan translation movement.',
+    longDescription: 'Final Fantasy V was released in Japan in 1992 and became one of the most acclaimed entries in the series, but Square never brought it to the West, leaving English-speaking players with no way to experience it. Into that gap stepped RPGe, an informal group of amateurs, whose members Myria, SoM2Freak, and harmony7 undertook the enormous task of translating the entire game and rebuilding the ROM to display English text.\n\nThe technical hurdles were formidable. Translating a Super Famicom RPG meant reverse-engineering the game\'s text encoding and compression, expanding the space available for a language that needs far more characters than Japanese, and reinserting the script without breaking the game — all with hand-built tools and no documentation. The project fractured along the way: Myria began working with SoM2freak, a Japanese-English translator she had met online, after splitting off from the rest of RPGe. Then an early version of the translation mysteriously surfaced on a Geocities website with others taking credit for the work, forcing RPGe\'s hand. They released their translation as "v0.96" on 17 October 1997, with the final polished patch following in June 1998.\n\nThe result was extraordinary. The patch drew acclaim for both its technical accomplishment and its near-professional writing quality, and it made Final Fantasy V one of the first games to receive a complete fan translation. Square never contacted RPGe about it, and when the company finally produced its own English version in 1999, many players considered it inferior to the fan effort — though Myria herself would later judge Square Enix\'s 2006 Final Fantasy V Advance translation superior to her own.\n\nThe project\'s true legacy lies in what it started. Countless ROM hackers and translators cite RPGe\'s Final Fantasy V as the reason they entered the hobby, among them Clyde Mandelin, who would go on to create the celebrated English fan translation of Mother 3. Myria continued hacking and reverse-engineering games and eventually took a job at a major video game company. What began as a handful of enthusiasts refusing to accept that a masterpiece was off-limits became the founding document of the entire fan translation movement.',
     keyFacts: [
       'Released as v0.96 on 17 October 1997; final patch followed in June 1998',
-      'The first RPG ever completely translated by fans',
+      'One of the first games ever to receive a complete fan translation',
       'Rushed out after an early version appeared on Geocities with others claiming credit',
       'Inspired a generation of translators, including Clyde Mandelin of the Mother 3 translation',
     ],
@@ -240,6 +274,9 @@ module.exports = [
   },
   {
     id: 'seiken-densetsu-3-translation',
+    sources: [
+      { title: 'Trials of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Trials_of_Mana' },
+    ],
     title: 'Seiken Densetsu 3 (English Translation)',
     baseGame: 'Seiken Densetsu 3',
     platform: 'Super Famicom',
@@ -258,6 +295,9 @@ module.exports = [
   },
   {
     id: 'pokemon-brown',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'Pokémon Brown',
     baseGame: 'Pokémon Red',
     platform: 'Game Boy',
@@ -276,6 +316,9 @@ module.exports = [
   },
   {
     id: 'metroid-super-zero-mission',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'Metroid: Super Zero Mission',
     baseGame: 'Super Metroid',
     platform: 'SNES',
@@ -295,6 +338,9 @@ module.exports = [
   },
   {
     id: 'ff6-brave-new-world',
+    sources: [
+      { title: 'ROM hacking', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_hacking' },
+    ],
     title: 'Final Fantasy VI: Brave New World',
     baseGame: 'Final Fantasy VI',
     platform: 'SNES',
@@ -314,6 +360,9 @@ module.exports = [
   },
   {
     id: 'ocarina-of-time-randomizer',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'The Ocarina of Time Randomizer',
     baseGame: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64',
@@ -333,6 +382,9 @@ module.exports = [
   },
   {
     id: 'mother-3-fan-translation',
+    sources: [
+      { title: 'Mother 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mother_3' },
+    ],
     title: 'Mother 3 (Fan Translation)',
     baseGame: 'Mother 3',
     platform: 'Game Boy Advance',
@@ -352,6 +404,9 @@ module.exports = [
   },
   {
     id: 'pokemon-prism',
+    sources: [
+      { title: 'Pokémon Prism', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Prism' },
+    ],
     title: 'Pokémon Prism',
     baseGame: 'Pokémon Crystal',
     platform: 'Game Boy Color',
@@ -371,6 +426,9 @@ module.exports = [
   },
   {
     id: 'ace-attorney-investigations-2-translation',
+    sources: [
+      { title: 'Ace Attorney Investigations 2: Prosecutor’s Gambit', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ace_Attorney_Investigations_2%3A_Prosecutor%27s_Gambit' },
+    ],
     title: 'Ace Attorney Investigations 2 (Fan Translation)',
     baseGame: 'Gyakuten Kenji 2',
     platform: 'Nintendo DS',

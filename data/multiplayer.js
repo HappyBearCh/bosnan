@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'pong-1972',
+    sources: [
+      { title: 'Pong', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pong' },
+    ],
     title: 'Pong — The First Competitive Two-Player Arcade Game',
     game: 'Pong',
     platform: 'Arcade',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'gauntlet-1985',
+    sources: [
+      { title: 'Gauntlet (1985 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)' },
+    ],
     title: 'Gauntlet — Four-Player Co-op in the Arcade',
     game: 'Gauntlet',
     platform: 'Arcade',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'contra-nes-1988',
+    sources: [
+      { title: 'Contra (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Contra_(video_game)' },
+    ],
     title: 'Contra — The Defining NES Co-op Experience',
     game: 'Contra',
     platform: 'NES',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-1991',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II — Defining Competitive 1-vs-1',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade / SNES',
@@ -99,7 +111,7 @@ module.exports = [
     keyFacts: [
       'Eight distinct characters with unique move sets and matchup dynamics created genre-defining competitive depth',
       'The SNES port sold 6.3 million copies, establishing the commercial viability of fighting games on home consoles',
-      'Introduced motion-input special moves (quarter-circle, charge inputs) that became the genre\'s universal language',
+      'Refined the motion-input special moves (quarter-circle, charge inputs) of the original Street Fighter into the genre\'s universal language',
       'Capcom released a string of incremental updates — Champion Edition, Turbo, Super, Super Turbo — normalising the fighting game revision cycle',
     ],
     sections: [
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'secret-of-mana-1993',
+    sources: [
+      { title: 'Secret of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Secret_of_Mana' },
+    ],
     title: 'Secret of Mana — Three-Player Simultaneous Action RPG',
     game: 'Secret of Mana',
     platform: 'Super Nintendo Entertainment System',
@@ -122,10 +137,10 @@ module.exports = [
     era: '1990s',
     playerCount: 3,
     type: 'Simultaneous',
-    description: 'Square\'s Secret of Mana (1993) supported up to three simultaneous players through the SNES Multitap adapter, making it the first action RPG to allow a full party to be controlled by human players playing together in real time.',
+    description: 'Square\'s Secret of Mana (1993) supported up to three simultaneous players through the SNES Multitap adapter, letting a full party be controlled by human players playing together in real time.',
     longDescription: 'Secret of Mana was developed by Square under director Koichi Ishii and was originally planned as a launch title for the SNES-CD peripheral that Nintendo and Sony were developing. When that collaboration collapsed, the game was redesigned for the standard SNES cartridge with a compressed scope, but the three-player simultaneous mode survived the transition. Using the Super Multitap adapter, three players could each control one of the game\'s three party members — Randi, Primm, and Popoi — simultaneously in real time.\n\nThe three-player design required significant AI accommodation: when fewer than three humans were playing, the uncontrolled characters were managed by the game\'s AI, which players could tune through a ring menu system to make each AI companion more or less aggressive, more or less likely to use magic, and so forth. This hybrid human-AI party system was unlike anything in contemporary RPGs. The real-time combat, in which each character\'s attack power recharged on a visible gauge and swings delivered at less than full charge produced reduced damage, rewarded patience and coordination but remained accessible to players unfamiliar with action game timing.\n\nThe game\'s music, composed by Hiroki Kikuta, is among the most acclaimed SNES soundtracks. The three-player mode added a social layer to the emotional experience of the narrative — players encountered story beats and character deaths together, invested in a shared fictional world in a way that single-player RPGs could not replicate. The cooperative design of Secret of Mana influenced every subsequent action RPG with multiplayer components and demonstrated that the JRPG\'s narrative ambitions and multiplayer social dynamics were compatible.',
     keyFacts: [
-      'First action RPG to support three simultaneous human players via the SNES Super Multitap adapter',
+      'Supported three simultaneous human players via the SNES Super Multitap adapter',
       'AI companions could be individually tuned through a behaviour menu when fewer than three humans were playing',
       'Originally designed as a launch title for the planned SNES-CD peripheral before being redesigned as a cartridge game',
       'Hiroki Kikuta\'s soundtrack, including "Fear of the Heavens" and "Into the Thick of It," is considered among the finest on the SNES',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'bomberman-multitap-1993',
+    sources: [
+      { title: 'Super Bomberman', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Bomberman' },
+    ],
     title: 'Super Bomberman — Multitap Four-Player Madness',
     game: 'Super Bomberman',
     platform: 'Super Nintendo Entertainment System',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'doom-1993-multiplayer',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom — Co-op and Deathmatch Foundations',
     game: 'Doom',
     platform: 'PC (MS-DOS)',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'quake-deathmatch-1996',
+    sources: [
+      { title: 'Quake (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Quake_(video_game)' },
+    ],
     title: 'Quake — Internet Multiplayer Pioneer',
     game: 'Quake',
     platform: 'PC (Windows / MS-DOS)',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'diablo-battlenet-1996',
+    sources: [
+      { title: 'Diablo (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Diablo_(video_game)' },
+    ],
     title: 'Diablo — Battle.net and Online Co-op',
     game: 'Diablo',
     platform: 'PC (Windows)',
@@ -234,10 +261,10 @@ module.exports = [
     era: '1990s',
     playerCount: 4,
     type: 'Cooperative',
-    description: 'Blizzard\'s Diablo (1996) launched alongside Battle.net, the first free online gaming service for consumer internet players, enabling four-player cooperative dungeon crawling over the internet and establishing the action RPG as an online genre.',
+    description: 'Blizzard\'s Diablo (1996) launched alongside Battle.net, Blizzard’s free online gaming service, enabling four-player cooperative dungeon crawling over the internet and establishing the action RPG as an online genre.',
     longDescription: 'Blizzard Entertainment launched Diablo in December 1996 simultaneously with Battle.net, a free matchmaking and multiplayer service that allowed players to find opponents and companions for online sessions without requiring technical networking knowledge. Before Battle.net, internet gaming required players to manually exchange IP addresses, configure network protocols, and navigate technical barriers that excluded casual users. Battle.net replaced this with a simple lobby system: players created accounts, joined game sessions with a single click, and were automatically connected. The model was revolutionary in its accessibility and became the template for online gaming services through the following decade.\n\nDiablo\'s four-player cooperative mode placed parties in shared randomised dungeon environments, fighting through sixteen levels toward the demon lord Diablo with each character class — Warrior, Rogue, Sorcerer — contributing distinct capabilities to the group. The loot system, in which killed enemies dropped randomised equipment with variable quality statistics, created persistent motivation for repeated runs and post-completion replaying. Playing co-operatively added the social dimension of comparing and trading drops, and Diablo\'s player economy — items traded between players for virtual currency — became the template for the item economies of subsequent online RPGs.\n\nThe game also introduced the problematic dimension of online co-op in shared-loot environments: player-versus-player aggression and item stealing were endemic in open Battle.net games, and Blizzard\'s inability to prevent cheating and duplication exploits in the original game led to comprehensive redesigns of the loot and progression systems in Diablo II. These problems and their solutions shaped every subsequent online RPG\'s design philosophy around item distribution and player interaction.',
     keyFacts: [
-      'Launched alongside Battle.net, the first free consumer internet gaming matchmaking service',
+      'Was the first game to use Battle.net, Blizzard’s free online matchmaking service',
       'Four-player co-op with randomised loot drops created the online action RPG template',
       'Item trading between players established the virtual economy model that MMORPGs would expand dramatically',
       'Rampant cheating and item duplication in the original prompted Diablo II\'s complete overhaul of online systems',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'mario-kart-64-1996',
+    sources: [
+      { title: 'Mario Kart 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mario_Kart_64' },
+    ],
     title: 'Mario Kart 64 — Four-Player Split-Screen Racing',
     game: 'Mario Kart 64',
     platform: 'Nintendo 64',
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'goldeneye-007-1997',
+    sources: [
+      { title: 'GoldenEye 007 (1997 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)' },
+    ],
     title: 'GoldenEye 007 — Split-Screen Console FPS Multiplayer',
     game: 'GoldenEye 007',
     platform: 'Nintendo 64',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'kirby-super-star-1996',
+    sources: [
+      { title: 'Kirby Super Star', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kirby_Super_Star' },
+    ],
     title: 'Kirby Super Star — The Helper Co-op System',
     game: 'Kirby Super Star',
     platform: 'Super Nintendo Entertainment System',
@@ -339,6 +375,9 @@ module.exports = [
   },
   {
     id: 'super-mario-kart-1992',
+    sources: [
+      { title: 'Super Mario Kart', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Kart' },
+    ],
     title: 'Super Mario Kart',
     game: 'Super Mario Kart',
     platform: 'Super Nintendo',
@@ -367,6 +406,9 @@ module.exports = [
   },
   {
     id: 'nba-jam-1993',
+    sources: [
+      { title: 'NBA Jam (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)' },
+    ],
     title: 'NBA Jam',
     game: 'NBA Jam',
     platform: 'Arcade',
@@ -375,12 +417,12 @@ module.exports = [
     playerCount: 4,
     type: 'Competitive',
     description: 'Midway\'s NBA Jam turned basketball into over-the-top two-on-two arcade spectacle with four-player simultaneous play, digitised real NBA stars, and the immortal cry of "He\'s on fire!" — earning a billion dollars and defining social arcade multiplayer.',
-    longDescription: 'NBA Jam, developed and published by Midway for arcades in 1993, took the sober sport of basketball and reimagined it as riotous, exaggerated spectacle. Based on the earlier Midway game Arch Rivals, it stripped the sport down to fast, frantic two-on-two matches played with digitised images of real, licensed NBA players and — crucially — no referee, freeing players to shove, elbow, and perform physically impossible dunks that sent players flying metres into the air. This deliberate abandonment of realism in favour of arcade excess was the heart of its appeal.\n\nThe game supported four-player simultaneous multiplayer, seating two teams of two at a shared cabinet, and this social configuration was central to its phenomenon. Four friends could crowd around a single machine, two-on-two, trash-talking and competing in matches short and chaotic enough that a crowd was always cycling through. The combination of easy-to-grasp controls, licensed star players, and constant dramatic momentum swings made NBA Jam a magnet for group play, the kind of game that drew onlookers who would put their quarters up to challenge the winners.\n\nNBA Jam\'s personality was amplified enormously by its audio. Announcer Tim Kitzrow provided a stream of hyperbolic commentary whose lines became cultural touchstones — most famously "Boomshakalaka!" for a monster dunk and "He\'s on fire!" for the game\'s signature mechanic. If a player sank three consecutive baskets, they became "on fire": their shots trailed literal flames, their turbo meter stopped draining, goaltending was never called against them, and their accuracy soared until the opposing team scored. This risk-reward streak system gave matches wild swings of momentum and became one of the most imitated mechanics in sports gaming.\n\nThe commercial results were staggering. During its original arcade run, NBA Jam earned roughly a billion dollars in revenue — approximately three times the box-office take of the 1993 blockbuster Jurassic Park — figures that testify to how completely it dominated arcades. Its blend of licensed authenticity, cartoonish exaggeration, four-player social play, and quotable commentary made it a defining multiplayer experience of the 1990s and established a template for accessible, spectacle-driven sports games that endures to this day.',
+    longDescription: 'NBA Jam, developed and published by Midway for arcades in 1993, took the sober sport of basketball and reimagined it as riotous, exaggerated spectacle. Based on the earlier Midway game Arch Rivals, it stripped the sport down to fast, frantic two-on-two matches played with digitised images of real, licensed NBA players and — crucially — no referee, freeing players to shove, elbow, and perform physically impossible dunks that sent players flying metres into the air. This deliberate abandonment of realism in favour of arcade excess was the heart of its appeal.\n\nThe game supported four-player simultaneous multiplayer, seating two teams of two at a shared cabinet, and this social configuration was central to its phenomenon. Four friends could crowd around a single machine, two-on-two, trash-talking and competing in matches short and chaotic enough that a crowd was always cycling through. The combination of easy-to-grasp controls, licensed star players, and constant dramatic momentum swings made NBA Jam a magnet for group play, the kind of game that drew onlookers who would put their quarters up to challenge the winners.\n\nNBA Jam\'s personality was amplified enormously by its audio. Announcer Tim Kitzrow provided a stream of hyperbolic commentary whose lines became cultural touchstones — most famously "Boomshakalaka!" for a monster dunk and "He\'s on fire!" for the game\'s signature mechanic. If a player sank three consecutive baskets, they became "on fire": their shots trailed literal flames, their turbo meter stopped draining, goaltending was never called against them, and their accuracy soared until the opposing team scored. This risk-reward streak system gave matches wild swings of momentum and became one of the most imitated mechanics in sports gaming.\n\nThe commercial results were staggering. In 1993 NBA Jam’s US revenue exceeded the roughly $300 million domestic box office of that year’s blockbuster Jurassic Park, and its lifetime arcade revenue has been put at more than $2 billion — figures that testify to how completely it dominated arcades. Its blend of licensed authenticity, cartoonish exaggeration, four-player social play, and quotable commentary made it a defining multiplayer experience of the 1990s and established a template for accessible, spectacle-driven sports games that endures to this day.',
     keyFacts: [
       'Fast two-on-two basketball with four-player simultaneous play at a shared cabinet',
       'Featured digitised images of real, licensed NBA players and no referee',
       'The "on fire" mechanic rewarded three straight baskets with flaming, unstoppable shots',
-      'Earned around $1 billion in arcades — roughly three times the take of Jurassic Park',
+      'Its 1993 US revenue exceeded Jurassic Park’s $300 million domestic box office the same year',
     ],
     sections: [
       {
@@ -395,6 +437,9 @@ module.exports = [
   },
   {
     id: 'micro-machines-1991',
+    sources: [
+      { title: 'Micro Machines (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Micro_Machines_(video_game)' },
+    ],
     title: 'Micro Machines',
     game: 'Micro Machines',
     platform: 'NES',
@@ -423,6 +468,9 @@ module.exports = [
   },
   {
     id: 'counter-strike-1999',
+    sources: [
+      { title: 'Counter-Strike (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Counter-Strike_(video_game)' },
+    ],
     title: 'Counter-Strike',
     game: 'Counter-Strike',
     platform: 'PC (Half-Life mod)',
@@ -452,6 +500,9 @@ module.exports = [
   },
   {
     id: 'ultima-online-1997',
+    sources: [
+      { title: 'Ultima Online', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultima_Online' },
+    ],
     title: 'Ultima Online',
     game: 'Ultima Online',
     platform: 'PC',
@@ -481,6 +532,9 @@ module.exports = [
   },
   {
     id: 'halo-system-link-2001',
+    sources: [
+      { title: 'Halo: Combat Evolved', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved' },
+    ],
     title: 'Halo: Combat Evolved — System Link',
     game: 'Halo: Combat Evolved',
     platform: 'Xbox',
@@ -493,7 +547,7 @@ module.exports = [
     keyFacts: [
       'Launched 15 November 2001 as a launch title for the original Xbox',
       'Up to four players split-screen on one console, and up to four consoles linked via Ethernet',
-      'Supported a maximum of sixteen players — a first for a console game',
+      'Supported up to sixteen players across linked consoles',
       'Critics widely deemed the LAN requirement impractical',
       'The original Halo never received Xbox Live support; System Link was the only way to reach 16 players',
     ],
@@ -510,6 +564,9 @@ module.exports = [
   },
   {
     id: 'mario-party-n64-1998',
+    sources: [
+      { title: 'Mario Party (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mario_Party_(video_game)' },
+    ],
     title: 'Mario Party — Four-Player Board Game Chaos',
     game: 'Mario Party',
     platform: 'Nintendo 64',
@@ -539,6 +596,9 @@ module.exports = [
   },
   {
     id: 'xband-modem-1994',
+    sources: [
+      { title: 'XBAND', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/XBAND' },
+    ],
     title: 'XBAND — Console Multiplayer Over a Phone Line',
     game: 'XBAND Network',
     platform: 'Sega Genesis / SNES',
@@ -568,6 +628,9 @@ module.exports = [
   },
   {
     id: 'phantasy-star-online-2000',
+    sources: [
+      { title: 'Phantasy Star Online', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Phantasy_Star_Online' },
+    ],
     title: 'Phantasy Star Online — Four-Player Co-op and the Word Select',
     game: 'Phantasy Star Online',
     platform: 'Dreamcast',

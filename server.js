@@ -289,7 +289,38 @@ const games = dedupe(
 for (const [retired, kept] of [
   ['shinobi-gg', 'the-gg-shinobi'],
   ['abes-oddysee', 'oddworld-abes-oddysee'],
+  // Found by sharing one Wikidata item (2026-12-06).
+  ['contra-arcade', 'contra'],
+  ['another-world', 'another-world-amiga'],
+  ['turbografx-ys-i-ii', 'ys-book-i-and-ii'],
+  ['metal-slug', 'metal-slug-neo-geo'],
+  // Same title, year and platform under two slugs; dedupe used to pick the
+  // survivor by length, so an edit could flip which URL was canonical.
+  ['star-wars-1983', 'star-wars-arcade'],
+  ['outrun-arcade', 'outrun'],
+  ['shinobi', 'shinobi-arcade'],
+  ['battletoads-nes', 'battletoads'],
+  ['samurai-shodown-ng', 'samurai-shodown'],
+  ['shadow-of-the-beast', 'shadow-of-the-beast-amiga'],
+  ['alien-breed', 'alien-breed-amiga'],
+  // Slugs that named a different game than the page holds.
+  ['q10-tankbuster', 'xenon'],
+  ['lemmings-early', 'rick-dangerous'],
 ]) GAME_ALIASES.set(retired, kept);
+
+// Structured facts from Wikidata (CC0 1.0), written by scripts/sync-wikidata.js
+// from the Wikipedia article each entry already cites. Read once at boot; the
+// site never calls Wikidata at request time.
+const WIKIDATA = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'wikidata.json'), 'utf8')); }
+  catch { return { games: {}, entries: {}, siteByQid: {} }; }
+})();
+// An Internet Archive item the sync confirmed runs in the browser becomes the
+// play link for a game that has none of its own.
+for (const g of games) {
+  const w = WIKIDATA.games[g.id];
+  if (w && w.play && !g.playUrl) g.playUrl = w.play;
+}
 const GENRES = dedupe(require('./data/genres'));
 // Essays are deduped on title, not id: an essay title is its identity, and the
 // two "The Demo Scene" entries landed under different slugs.
@@ -514,6 +545,30 @@ for (const g of games) {
 }
 // Longest-match-wins scan, so "Super Mario Bros. 3" is not recorded as the
 // separate game "Super Mario Bros.".
+// The scan is on lowercased text, so it also hits ordinary phrases that happen
+// to spell a name: "the one" (The One magazine), "space race", "life force".
+// A hit only counts if the prose writes it as a name, with each capitalised
+// word of the name capitalised in the text too.
+const mentionPatterns = new Map();
+function writtenAsName(title, text) {
+  if (!mentionPatterns.has(title)) {
+    const toks = String(title).match(/[\p{L}\p{N}]+/gu) || [];
+    const src = toks.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[^\\p{L}\\p{N}]+');
+    // Which words must keep their capital: capitalised words longer than two
+    // letters ("Live A Live" -> both Lives), except a leading "The", which
+    // prose lowercases ("the Bitmap Brothers"). "The One" still needs "One".
+    const caps = toks.map((t, i) => t.length > 2 && t[0] !== t[0].toLowerCase() && !(i === 0 && toks.length > 1 && t === 'The'));
+    mentionPatterns.set(title, toks.length ? { re: new RegExp(`(?<![\\p{L}\\p{N}])${src}(?![\\p{L}\\p{N}])`, 'giu'), caps } : null);
+  }
+  const p = mentionPatterns.get(title);
+  if (!p) return true;
+  p.re.lastIndex = 0;
+  for (const m of text.matchAll(p.re)) {
+    const got = m[0].match(/[\p{L}\p{N}]+/gu) || [];
+    if (p.caps.every((c, i) => !c || (got[i] && got[i][0] !== got[i][0].toLowerCase()))) return true;
+  }
+  return false;
+}
 function mineGameMentions(text) {
   const words = clNorm(text).split(' ');
   const hits = new Set();
@@ -524,7 +579,7 @@ function mineGameMentions(text) {
       if (title) { hits.add(title); i += n - 1; break; }
     }
   }
-  return [...hits];
+  return [...hits].filter(t => writtenAsName(t, text));
 }
 // Every string an entry carries, flattened, so the miner reads the same prose a
 // visitor does: the text fields, the bullet arrays (`keyFacts`,
@@ -561,6 +616,20 @@ for (const [, data, , extraKeys] of CROSSLINK_REGISTRY) {
     if (!e || e.__gameMentions) continue;
     e.__gameMentions = mineGameMentions(entryProse(e)).slice(0, MAX_MINED_MENTIONS);
   }
+}
+// Bracketed platform or edition notes: "Kangaroo (arcade, 1982)", "Star Wars
+// (Arcade)", "Mortal Kombat (home versions, 1993)". They are not titles, and as
+// anchors they tied every "(arcade ...)" entry to every "(Arcade)" game.
+const CL_PAREN_NOTES = new Set([
+  ...games.flatMap(g => String(g.platform || '').split(/\s*\/\s*/)),
+  'arcade', 'atari', 'basic', 'famicom', 'super famicom', 'mega drive', 'pc', 'dos', 'ms dos',
+  'c64', 'zx spectrum', 'spectrum', 'amiga', 'home versions', 'home version', 'home ports',
+  'console', 'consoles', 'handheld', 'computer', 'japan', 'japan only', 'north america', 'europe',
+  'us', 'uk', 'na', 'jp', 'eu', 'remake', 'port', 'ports', 'original', 'english', 'translation',
+].map(s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()).filter(Boolean));
+function isParenNote(inner) {
+  const first = inner.split(',')[0].toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  return CL_PAREN_NOTES.has(first) || /^(?:as|for|on|with|via|uncredited|co |all |most |various|several)\b/.test(first);
 }
 const CL_ANCHOR_KEYS = ['game', 'games', 'franchise', 'series'];
 function clNorm(s) { return String(s == null ? '' : s).toLowerCase().replace(/&amp;/g, '&').replace(/[^a-z0-9]+/g, ' ').trim(); }
@@ -641,7 +710,7 @@ function gameTitleCandidates(s) {
   const paren = t.match(/\(([^)]+)\)/);
   if (paren) {
     const inner = paren[1].replace(/,?\s*(?:19|20)\d{2}.*$/, '').replace(/\s*—.*$/, '').trim();
-    if (inner && !/^(?:19|20)\d{2}$/.test(inner)) push(inner);
+    if (inner && !/^(?:19|20)\d{2}$/.test(inner) && !isParenNote(inner)) push(inner);
   }
   push(t.split(' — ')[0].split(' – ')[0]
     .replace(/\s*\((?:19|20)\d{2}[^)]*\)\s*/g, ' ')
@@ -724,7 +793,108 @@ function sourcesBlock(item, skipSchema) {
       ? `<li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener nofollow">${title}</a>${pub}</li>`
       : `<li>${title}${pub}</li>`;
   }).join('');
-  return `<div class="entry-sources"><h2>Sources &amp; further reading</h2><ul class="entry-sources-list">${items}</ul></div>${skipSchema ? '' : sourcesSchema(item, src)}`;
+  return `${entryWikidataBlock(item)}<div class="entry-sources"><h2>Sources &amp; further reading</h2><ul class="entry-sources-list">${items}</ul></div>${skipSchema ? '' : sourcesSchema(item, src)}`;
+}
+
+// ---- Wikidata ---------------------------------------------------------------
+const WD_ROLE_LABELS = [['director', 'Director'], ['designer', 'Designer'], ['producer', 'Producer'], ['composer', 'Composer'], ['writer', 'Writer']];
+const WD_LINK_LABELS = [['mobygames', 'MobyGames'], ['igdb', 'IGDB'], ['gamefaqs', 'GameFAQs'], ['vgmdb', 'VGMdb'], ['musicbrainz', 'MusicBrainz'], ['archive', 'Internet Archive']];
+const WD_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function wdDate(d) {
+  const [y, m, day] = String(d).split('-');
+  return day ? `${+day} ${WD_MONTHS[m - 1]} ${y}` : m ? `${WD_MONTHS[m - 1]} ${y}` : y;
+}
+// The archive's own page for a Wikidata item, if it has one. A person can
+// share an id with an essay, so people sections win over the rest.
+function wdHref(qid, avoid) {
+  const paths = (WIKIDATA.siteByQid[qid] || []).filter(p => p !== avoid);
+  const live = paths.filter(p => p.startsWith('games/') ? gamesById.has(p.slice(6)) : clEntryByPath('/' + p));
+  return live.length ? '/' + live[0] : null;
+}
+function wdName(x, avoid) {
+  const href = wdHref(x.qid, avoid);
+  return href ? `<a href="${href}">${escapeHtml(x.name)}</a>` : escapeHtml(x.name);
+}
+function wdLinks(w) {
+  const links = WD_LINK_LABELS.filter(([k]) => w.links && w.links[k])
+    .map(([k, label]) => `<a href="${escapeHtml(w.links[k])}" target="_blank" rel="noopener nofollow">${label}</a>`);
+  links.push(`<a href="https://www.wikidata.org/wiki/${w.qid}" target="_blank" rel="noopener">Wikidata ${w.qid}</a>`);
+  return links.join('');
+}
+const wdNote = caveat => `<p class="wd-note">From <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0), community-edited data retrieved ${escapeHtml(WIKIDATA.retrieved || '')}.${caveat ? ' Where it differs from the text above, the text follows its cited sources.' : ''}</p>`;
+
+// Reverse index: for each Wikidata item, the archive games that credit it, are
+// in its series, or were reviewed by it. Feeds the people/company/series/
+// magazine pages.
+const wdGamesByQid = new Map();
+for (const [gid, w] of Object.entries(WIKIDATA.games)) {
+  if (!gamesById.has(gid)) continue;
+  const add = (qid, role) => {
+    if (!wdGamesByQid.has(qid)) wdGamesByQid.set(qid, []);
+    wdGamesByQid.get(qid).push({ gid, role });
+  };
+  for (const [role, label] of WD_ROLE_LABELS) for (const p of (w.credits || {})[role] || []) add(p.qid, label);
+  for (const s of w.series || []) add(s.qid, 'series');
+  for (const r of w.reviews || []) add(r.by.qid, `review:${r.score}${r.platform ? ` (${r.platform})` : ''}`);
+}
+
+function gameWikidataBlock(game) {
+  const w = WIKIDATA.games[game.id];
+  if (!w) return '';
+  const self = `games/${game.id}`;
+  const parts = [];
+  // Wikidata often holds only later regional or re-release dates. A table
+  // without the release the page is about would mislead, so it shows only when
+  // it includes a date in the game's own year.
+  if (w.released && w.released.some(r => r.date.startsWith(String(game.year)))) {
+    const showRegion = w.released.some(r => r.region), showPlatform = w.released.some(r => r.platform);
+    const rows = w.released.map(r => `<tr><td>${wdDate(r.date)}</td>${showRegion ? `<td>${escapeHtml(r.region || '—')}</td>` : ''}${showPlatform ? `<td>${escapeHtml(r.platform || '—')}</td>` : ''}</tr>`).join('');
+    parts.push(`<h3>Release dates</h3><table class="wd-table"><thead><tr><th>Date</th>${showRegion ? '<th>Region</th>' : ''}${showPlatform ? '<th>Platform</th>' : ''}</tr></thead><tbody>${rows}</tbody></table>`);
+  }
+  const facts = [];
+  for (const [role, label] of WD_ROLE_LABELS) {
+    const people = (w.credits || {})[role];
+    if (people) facts.push([label + (people.length > 1 ? 's' : ''), people.map(p => wdName(p, self)).join(', ')]);
+  }
+  if (w.series) facts.push(['Series', w.series.map(s => wdName(s, self)).join(', ')]);
+  if (w.engine) facts.push(['Engine', w.engine.map(s => wdName(s, self)).join(', ')]);
+  if (w.modes) facts.push(['Modes', escapeHtml(w.modes.map(m => m.replace(/ video game$/, '')).join(', '))]);
+  if (facts.length) parts.push(`<h3>Credits &amp; details</h3><dl class="wd-facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`);
+  if (w.reviews) parts.push(`<h3>Review scores</h3><ul class="wd-list">${w.reviews.map(r => `<li>${wdName(r.by, self)} <strong>${escapeHtml(r.score)}</strong>${r.platform ? ` <span class="wd-dim">${escapeHtml(r.platform)}</span>` : ''}</li>`).join('')}</ul>`);
+  if (w.awards) parts.push(`<h3>Awards</h3><ul class="wd-list">${w.awards.map(a => `<li>${escapeHtml(a.name)}${a.year ? ` <span class="wd-dim">${escapeHtml(a.year)}</span>` : ''}</li>`).join('')}</ul>`);
+  parts.push(`<h3>Elsewhere</h3><p class="wd-links">${wdLinks(w)}</p>`);
+  return `<section class="game-detail-desc wd-block" aria-labelledby="wd-h"><h2 id="wd-h">${escapeHtml(game.title)} Data</h2>${parts.join('')}${wdNote(true)}</section>`;
+}
+
+// For non-game entries: Wikidata facts plus the archive games linked to the
+// entry through Wikidata (credits, series membership, reviews).
+function entryWikidataBlock(item) {
+  const slug = clSlugByEntry.get(item);
+  const w = slug && item.id && WIKIDATA.entries[`${slug}/${item.id}`];
+  if (!w) return '';
+  const parts = [];
+  const facts = [];
+  if (w.born) facts.push(['Born', escapeHtml(wdDate(w.born) + (w.birthplace ? `, ${w.birthplace}` : ''))]);
+  if (w.died) facts.push(['Died', escapeHtml(wdDate(w.died))]);
+  if (facts.length) parts.push(`<dl class="wd-facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`);
+  const linked = wdGamesByQid.get(w.qid) || [];
+  const gameLink = gid => { const g = gamesById.get(gid); return `<a href="/games/${g.id}">${escapeHtml(g.title)}</a> <span class="wd-dim">${g.year}</span>`; };
+  const credits = linked.filter(x => x.role !== 'series' && !x.role.startsWith('review:'));
+  if (credits.length) {
+    const byGame = new Map();
+    for (const c of credits) byGame.set(c.gid, [...(byGame.get(c.gid) || []), c.role]);
+    const rows = [...byGame].sort((a, b) => gamesById.get(a[0]).year - gamesById.get(b[0]).year)
+      .map(([gid, roles]) => `<li>${gameLink(gid)} <span class="wd-role">${escapeHtml(roles.join(', '))}</span></li>`);
+    parts.push(`<h3>Credited in the archive</h3><ul class="wd-list">${rows.join('')}</ul>`);
+  }
+  // Series members the franchise page's own keyword match missed.
+  const shown = slug === 'franchises' ? new Set((franchiseGamesIndex.get(item.id) || []).map(g => g.id)) : new Set();
+  const series = linked.filter(x => x.role === 'series' && !shown.has(x.gid));
+  if (series.length) parts.push(`<h3>${slug === 'franchises' ? 'Also in this series' : 'Series games in the archive'}</h3><ul class="wd-list">${series.map(x => `<li>${gameLink(x.gid)}</li>`).join('')}</ul>`);
+  const reviews = linked.filter(x => x.role.startsWith('review:'));
+  if (reviews.length) parts.push(`<h3>Its scores for archive games</h3><ul class="wd-list">${reviews.sort((a, b) => gamesById.get(a.gid).year - gamesById.get(b.gid).year).map(x => `<li>${gameLink(x.gid)} <strong>${escapeHtml(x.role.slice(7))}</strong></li>`).join('')}</ul>`);
+  parts.push(`<p class="wd-links">${wdLinks(w)}</p>`);
+  return `<section class="entry-sources wd-block"><h2>Linked data</h2>${parts.join('')}${wdNote(false)}</section>`;
 }
 
 // The citation array on its own, for callers building their own Article node.
@@ -1225,11 +1395,19 @@ for (const genre of GENRES) {
   genreGamesIndex.set(genre.id, games.filter(g => genreSet.has(g.genre)));
 }
 
+// A company entry names the strings that identify it in a game's developer or
+// publisher field: `keywords` when one substring is not enough (LucasArts was
+// Lucasfilm Games; Gremlin Graphics must not catch the unrelated US arcade maker
+// Gremlin Industries), otherwise its single `keyword`.
+function companyMatches(company, field) {
+  const v = String(field || '').toLowerCase();
+  return (company.keywords || [company.keyword]).some(k => k && v.includes(String(k).toLowerCase()));
+}
+
 const developerGamesIndex = new Map();
 for (const dev of DEVELOPERS) {
   developerGamesIndex.set(dev.id, games.filter(g =>
-    g.developer.toLowerCase().includes(dev.keyword.toLowerCase()) ||
-    g.publisher.toLowerCase().includes(dev.keyword.toLowerCase())
+    companyMatches(dev, g.developer) || companyMatches(dev, g.publisher)
   ));
 }
 
@@ -1258,10 +1436,11 @@ const franchiseGamesIndex = new Map();
 for (const f of FRANCHISES) {
   const tk = f.titleKeyword.toLowerCase();
   const dk = (f.developerKeyword || '').toLowerCase();
+  const extraIds = new Set(f.extraGameIds || []);
   const matched = games.filter(g => {
     const titleMatch = g.title.toLowerCase().includes(tk);
     const devMatch = !dk || g.developer.toLowerCase().includes(dk) || g.publisher.toLowerCase().includes(dk);
-    return titleMatch && devMatch;
+    return (titleMatch && devMatch) || extraIds.has(g.id);
   }).sort((a, b) => a.year - b.year);
   franchiseGamesIndex.set(f.id, matched);
 }
@@ -1269,8 +1448,7 @@ for (const f of FRANCHISES) {
 const publisherGamesIndex = new Map();
 for (const p of PUBLISHERS) {
   publisherGamesIndex.set(p.id, games.filter(g =>
-    (g.publisher || '').toLowerCase().includes(p.keyword.toLowerCase()) ||
-    g.developer.toLowerCase().includes(p.keyword.toLowerCase())
+    companyMatches(p, g.publisher) || companyMatches(p, g.developer)
   ));
 }
 
@@ -2302,6 +2480,9 @@ function enrichEntrySchema(body, cleanPath) {
   const entry = slug === 'games' ? gamesById.get(id) : clEntryByPath(cleanPath);
   const wiki = ((entry && entry.sources) || [])
     .map(s => s && s.url).filter(u => typeof u === 'string' && /^https:\/\/en\.wikipedia\.org\/wiki\//.test(u));
+  // Plus the matching Wikidata item and database records (see sync-wikidata.js).
+  const wd = entry && (slug === 'games' ? WIKIDATA.games[id] : WIKIDATA.entries[`${slug}/${id}`]);
+  if (wd) wiki.push(`https://www.wikidata.org/wiki/${wd.qid}`, ...['mobygames', 'igdb'].map(k => wd.links && wd.links[k]).filter(Boolean));
   // Google requires an image on Article rich results; 1,030 template-built
   // Article nodes had none. Use the page's own og:image, which the middleware
   // has already resolved to the best available picture for this entry.
@@ -2507,11 +2688,11 @@ function genreHub(game) {
   return g ? `/genres/${g.id}` : null;
 }
 function developerHub(game) {
-  const d = DEVELOPERS.find(d => game.developer.toLowerCase().includes(d.keyword.toLowerCase()));
+  const d = DEVELOPERS.find(d => companyMatches(d, game.developer));
   return d ? `/developers/${d.id}` : null;
 }
 function publisherHub(game) {
-  const p = PUBLISHERS.find(p => (game.publisher || '').toLowerCase().includes(p.keyword.toLowerCase()));
+  const p = PUBLISHERS.find(p => companyMatches(p, game.publisher));
   return p ? `/publishers/${p.id}` : null;
 }
 function metaValue(text, href) {
@@ -3397,6 +3578,10 @@ const RETIRED_ENTRIES = new Set([
   'strategy-guides/sonic-the-hedgehog-first-guide-sega',
   'strategy-guides/chrono-trigger-japanese-guide-square',
   'strategy-guides/mortal-kombat-arcade-move-cards',
+  'cancelled/last-soldier-atari',
+  'cancelled/star-wars-darth-vader-n64',
+  'cancelled/clay-fighter-63-sequel',
+  'cover-stories/egm-doom-pc-breakthrough',
 ]);
 
 // The same cancelled game written up twice — once under Lost Games, once under
@@ -4214,7 +4399,7 @@ function gameDetailPage(game, base) {
   const devPage = devHref ? DEVELOPERS.find(d => `/developers/${d.id}` === devHref) : null;
   const pubPage = pubHref ? PUBLISHERS.find(p => `/publishers/${p.id}` === pubHref) : null;
   // Nintendo, Sega and other first parties have their page under Developers.
-  const pubAsDev = pubPage ? null : DEVELOPERS.find(d => (game.publisher || '').toLowerCase().includes(d.keyword.toLowerCase()));
+  const pubAsDev = pubPage ? null : DEVELOPERS.find(d => companyMatches(d, game.publisher));
   const pubUrl = pubPage ? `${base}/publishers/${pubPage.id}` : pubAsDev ? `${base}/developers/${pubAsDev.id}` : undefined;
   const schemaJson = JSON.stringify({
     '@context': 'https://schema.org',
@@ -4314,6 +4499,7 @@ ${nav('games')}
           ${game.trivia.map(t => `<li>${escapeHtml(t)}</li>`).join('\n          ')}
         </ul>
       </div>` : ''}
+      ${gameWikidataBlock(game)}
       <div class="game-play-actions">
         ${game.playUrl ? `<a href="${escapeHtml(game.playUrl)}" target="_blank" rel="noopener" class="btn btn-play">&#9654; Play Online</a>` : ''}
         ${game.downloadUrl ? `<a href="${escapeHtml(game.downloadUrl)}" target="_blank" rel="noopener" class="btn btn-download">&#11015; Download</a>` : ''}
@@ -4758,6 +4944,7 @@ ${nav('essays')}
 
     <article class="essay-body">
       ${articleSections}
+      ${sourcesBlock(essay)}
     </article>
   </div>
 </div>
@@ -6277,7 +6464,7 @@ function glossaryPage() {
   const alphaLinks = letters.map(l => `<a href="#letter-${l}" style="display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-sm);font-size:var(--fs-sm);font-weight:600;color:var(--accent);text-decoration:none">${l}</a>`).join('');
   const alphaEntries = letters.map(l => {
     const terms = GLOSSARY.filter(g => g.term[0].toUpperCase() === l).sort((a, b) => a.term.localeCompare(b.term));
-    const entries = terms.map(t => `<div style="margin-bottom:1.5rem" id="term-${escapeHtml(t.id)}"><div style="display:flex;align-items:baseline;gap:0.8rem;margin-bottom:0.4rem"><h3 style="margin:0;font-size:1.05em">${escapeHtml(t.term)}</h3><span style="font-size:var(--fs-xs);background:var(--surface-3);padding:0.15rem 0.5rem;border-radius:3px;color:var(--text-muted)">${escapeHtml(t.category)}</span></div><p style="color:var(--text-secondary);line-height:1.7;margin:0 0 0.4rem">${escapeHtml(t.definition)}</p>${(t.examples || []).length ? `<div style="font-size:0.85em;color:var(--text-muted)">e.g. ${t.examples.map(e => escapeHtml(e)).join(', ')}</div>` : ''}</div>`).join('');
+    const entries = terms.map(t => `<div style="margin-bottom:1.5rem" id="term-${escapeHtml(t.id)}"><div style="display:flex;align-items:baseline;gap:0.8rem;margin-bottom:0.4rem"><h3 style="margin:0;font-size:1.05em">${escapeHtml(t.term)}</h3><span style="font-size:var(--fs-xs);background:var(--surface-3);padding:0.15rem 0.5rem;border-radius:3px;color:var(--text-muted)">${escapeHtml(t.category)}</span></div><p style="color:var(--text-secondary);line-height:1.7;margin:0 0 0.4rem">${escapeHtml(t.definition)}</p>${(t.examples || []).length ? `<div style="font-size:0.85em;color:var(--text-muted)">e.g. ${t.examples.map(e => escapeHtml(e)).join(', ')}</div>` : ''}${(t.sources || []).filter(s => s && s.url).length ? `<div style="font-size:var(--fs-xs);color:var(--text-muted);margin-top:0.3rem">Source: ${t.sources.filter(s => s && s.url).map(s => `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener nofollow">${escapeHtml(s.title || s.url)}</a>${s.publisher ? ` (${escapeHtml(s.publisher)})` : ''}`).join(', ')}</div>` : ''}</div>`).join('');
     return `<div id="letter-${l}" style="margin-bottom:2rem"><h2 style="font-size:2em;color:var(--accent);margin-bottom:1rem">${l}</h2>${entries}</div>`;
   }).join('');
   // A glossary is not a CollectionPage of links, it is a set of definitions,

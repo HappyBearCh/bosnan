@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'nes-units',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: 'Nintendo Entertainment System',
     type: 'Console',
     units: '61.9 million',
@@ -24,6 +27,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-sales',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: 'Super Mario Bros.',
     type: 'Game',
     units: '40.24 million',
@@ -45,6 +51,9 @@ module.exports = [
   },
   {
     id: 'game-boy-units',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'Game Boy / Game Boy Color',
     type: 'Console',
     units: '118.69 million combined',
@@ -66,6 +75,9 @@ module.exports = [
   },
   {
     id: 'tetris-sales',
+    sources: [
+      { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
+    ],
     title: 'Tetris (All Versions)',
     type: 'Franchise',
     units: '500 million+ (including free-to-play and mobile)',
@@ -87,12 +99,15 @@ module.exports = [
   },
   {
     id: 'playstation-units',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'PlayStation (PS1)',
     type: 'Console',
     units: '102.49 million',
     period: '1994–2006',
     description: 'The original PlayStation sold 102.49 million units — the first console to exceed 100 million sales and the platform that definitively shifted the centre of the games industry from Nintendo and Sega to Sony.',
-    longDescription: 'Sony\'s PlayStation launched in Japan in December 1994 and North America in September 1995, entering a market dominated by the SNES and with the Sega Saturn as its primary competition. The PlayStation\'s CD-ROM format allowed publishers to produce games with full motion video, CD audio, and longer-form content at a fraction of cartridge production costs, attracting third-party publishers away from Nintendo\'s hardware with speed that stunned the industry. Square\'s decision to develop Final Fantasy VII for PlayStation rather than Nintendo 64 — announced in early 1996 — was a pivotal moment; the game sold 13 million copies and became the most visible demonstration of CD-ROM gaming\'s possibilities. The PlayStation produced over 7,900 licensed games across its commercial life.',
+    longDescription: 'Sony\'s PlayStation launched in Japan in December 1994 and North America in September 1995, entering a market dominated by the SNES and with the Sega Saturn as its primary competition. The PlayStation\'s CD-ROM format allowed publishers to produce games with full motion video, CD audio, and longer-form content at a fraction of cartridge production costs, attracting third-party publishers away from Nintendo\'s hardware with speed that stunned the industry. Square\'s decision to develop Final Fantasy VII for PlayStation rather than Nintendo 64 — announced in early 1996 — was a pivotal moment; the game sold 9.8 million copies on PlayStation by 2005 and became the most visible demonstration of CD-ROM gaming\'s possibilities. The PlayStation produced over 7,900 licensed games across its commercial life.',
     context: [
       'First console to exceed 100 million units sold',
       'SNES sold 49.1 million units in comparison; PlayStation outsold it by 2-to-1',
@@ -108,6 +123,9 @@ module.exports = [
   },
   {
     id: 'genesis-units',
+    sources: [
+      { title: 'Sega Genesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+    ],
     title: 'Sega Genesis / Mega Drive',
     type: 'Console',
     units: '30.75 million',
@@ -129,6 +147,9 @@ module.exports = [
   },
   {
     id: 'snes-units',
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
+    ],
     title: 'Super Nintendo Entertainment System',
     type: 'Console',
     units: '49.10 million',
@@ -150,27 +171,33 @@ module.exports = [
   },
   {
     id: 'sonic-franchise-sales',
+    sources: [
+      { title: 'Sonic the Hedgehog', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog' },
+    ],
     title: 'Sonic the Hedgehog Franchise',
     type: 'Franchise',
-    units: '150 million+ (through 2011)',
+    units: '140 million+ (by 2016)',
     period: '1991–present',
-    description: 'The Sonic the Hedgehog franchise reached 150 million units sold by 2011 — a figure that established it as the best-selling franchise of the Genesis era and one of the most commercially durable game properties in history.',
-    longDescription: 'Sonic the Hedgehog launched in June 1991 as the Genesis system seller, designed specifically to give Sega a mascot character capable of challenging Mario. The original trilogy — Sonic 1, Sonic 2, and Sonic 3 & Knuckles — sold a combined total of over 25 million copies on the Genesis alone, with the bundled original Sonic the Hedgehog the best-selling Genesis title and Sonic 2 selling around 6 million. The franchise survived the transition from Sega hardware to multiplatform publishing after the Dreamcast\'s discontinuation in 2001, continuing to sell across PlayStation, Xbox, and Nintendo platforms. The 150 million figure reported by Sega in 2011 includes mainline games, spin-offs, compilation releases, and mobile titles. The franchise has continued to grow: Sonic Mania (2017) and Sonic Frontiers (2022) extended sales to an estimated 200 million by the mid-2020s.',
+    description: 'The Sonic the Hedgehog franchise had sold 89 million copies by March 2011 and more than 140 million by 2016, making it one of the best-selling game franchises and the most commercially durable property of the Genesis era.',
+    longDescription: 'Sonic the Hedgehog launched in June 1991 as the Genesis system seller, designed specifically to give Sega a mascot character capable of challenging Mario. The bundled original sold 15 million copies, making it the best-selling Genesis title, and Sonic 2 sold around 6 million. The franchise survived the transition from Sega hardware to multiplatform publishing after the Dreamcast\'s discontinuation in 2001, continuing to sell across PlayStation, Xbox, and Nintendo platforms. Sega\'s annual report put cumulative sales at 89 million by March 2011, and the total passed 140 million by 2016, a figure that spans mainline games, spin-offs and compilations; the Mario & Sonic series alone had sold over 19 million by 2011.',
     context: [
       'Sonic the Hedgehog 2 sold approximately 6 million copies; the original, boosted by bundling, was the best-selling Genesis game',
       'After 2001 the series moved onto Nintendo platforms, reaching its former rival\'s audience',
-      'By 2011 the franchise\'s 150M figure compared to Mario franchise total of over 400M',
+      'In 1993 Sonic tied with Mario as the year\'s highest-earning entertainment character, at $500 million each',
       'The Sonic movie (2020) grossed $319 million worldwide, demonstrating the franchise\'s enduring mainstream recognition',
     ],
     keyFacts: [
       'Sonic the Hedgehog (1991) bundled with Genesis in North America and Europe',
       'Franchise continued on third-party platforms after Sega\'s exit from hardware in 2001',
-      'Sega announced 150 million units sold in June 2011',
+      'Sega reported 89 million copies sold by March 2011, and over 140 million by 2016',
       'Sonic Mania (2017) is regarded as the franchise\'s strongest critical reception since the Genesis era',
     ],
   },
   {
     id: 'pokemon-franchise-sales',
+    sources: [
+      { title: 'Pokémon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon' },
+    ],
     title: 'Pokémon Franchise',
     type: 'Franchise',
     units: '440 million+ games sold (through 2022)',
@@ -192,12 +219,15 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-sales',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II (All Versions)',
     type: 'Game',
     units: '15 million+ (all home versions combined)',
     period: '1991–1994',
     description: 'Street Fighter II and its revisions — Champion Edition, Hyper Fighting, Super, and Turbo — sold over 15 million home copies combined across SNES, Genesis, and PC, making it the best-selling individual fighting game of the 16-bit era and the game that established the genre as a mainstream console category.',
-    longDescription: 'Street Fighter II launched in arcades in 1991 and generated an estimated $2.3 billion in arcade revenue before the home versions arrived. The SNES port in 1992 sold 6.3 million copies and was a primary reason consumers purchased the Super Nintendo, demonstrating for the first time that an arcade-quality fighting game experience was achievable on a home console. The Genesis port followed with a different control method and colour palette. Capcom released multiple revisions — Champion Edition, Hyper Fighting, Super Street Fighter II, and Super Street Fighter II Turbo — each generating additional sales and establishing the revision model for fighting game releases that continues to the present day. The collective sales of all versions and revisions represent the commercial foundation on which the entire fighting game industry was built.',
+    longDescription: 'Street Fighter II launched in arcades in 1991 and sold more than 200,000 arcade cabinets; across all versions the game is estimated to have grossed about $10 billion, mostly in arcades. The SNES port in 1992 sold 6.3 million copies and was a primary reason consumers purchased the Super Nintendo, demonstrating for the first time that an arcade-quality fighting game experience was achievable on a home console. The Genesis port followed with a different control method and colour palette. Capcom released multiple revisions — Champion Edition, Hyper Fighting, Super Street Fighter II, and Super Street Fighter II Turbo — each generating additional sales and establishing the revision model for fighting game releases that continues to the present day. The collective sales of all versions and revisions represent the commercial foundation on which the entire fighting game industry was built.',
     context: [
       'SNES port (1992) alone sold 6.3 million copies — at the time the fastest-selling SNES title',
       'The SNES Street Fighter II became the best-selling third-party game on the platform',
@@ -205,7 +235,7 @@ module.exports = [
       'Street Fighter II established that a single game could justify a console purchase — a model repeated by every subsequent platform\'s killer app',
     ],
     keyFacts: [
-      'Arcade original launched February 1991 in Japan; generated estimated $2.3 billion in arcade revenue',
+      'Arcade original launched February 1991 in Japan; all versions together are estimated to have grossed about $10 billion, mostly in arcades',
       'SNES port (June 1992) sold 6.3 million copies',
       'Four major revisions released 1992–1994, each generating additional home sales',
       'The fighting game as a console genre category was established almost entirely by Street Fighter II\'s commercial performance',
@@ -213,11 +243,14 @@ module.exports = [
   },
   {
     id: 'crash-of-83',
+    sources: [
+      { title: 'Video game crash of 1983', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_crash_of_1983' },
+    ],
     title: 'The North American Video Game Crash of 1983',
     type: 'Era',
     units: 'Market dropped from $3.2 billion to approximately $100 million',
     period: '1983–1985',
-    description: 'The North American video game market collapsed from $3.2 billion in 1983 to approximately $100 million by 1985 — a 97% contraction driven by software oversaturation, consumer distrust, and the collapse of Atari\'s platform dominance.',
+    description: 'The North American video game market collapsed from $3.2 billion in 1982 to approximately $100 million by 1985 — a 97% contraction driven by software oversaturation, consumer distrust, and the collapse of Atari\'s platform dominance.',
     longDescription: 'The crash was not a single event but a cascade of failures. Atari\'s aggressive licensing strategy had allowed hundreds of low-quality games to flood the 2600 library; consumers who had paid $35–$50 for titles that failed to meet expectations — the Atari 2600 port of Pac-Man (12 million units manufactured, around 7 million sold) and the ET: The Extra-Terrestrial adaptation (4 million units, mostly unsold) are the most cited examples — stopped trusting the platform. Retail chains including Sears, Kmart, and Toys"R"Us heavily discounted game inventory to move stock, which further eroded perceived value. The market contraction left retailers with warehouses of unsold inventory and a deep reluctance to carry game hardware that persisted until Nintendo convinced them the NES was different. The crash was largely contained to North America — the Japanese market, dominated by Nintendo\'s Famicom, was largely unaffected.',
     context: [
       'Atari\'s ET cartridge: approximately 4 million units manufactured, the majority unsold — unsold Atari stock, E.T. included, was buried in a New Mexico landfill, as a 2014 excavation confirmed',
@@ -226,7 +259,7 @@ module.exports = [
       'Nintendo had to rebrand the NES as a "home entertainment system" in US retail to avoid the game hardware stigma',
     ],
     keyFacts: [
-      'North American market revenue: $3.2 billion (1983) to approximately $100 million (1985)',
+      'North American market revenue: $3.2 billion (1982) to approximately $100 million (1985)',
       'Atari\'s ET and Pac-Man ports are the most cited contributing titles, though the crash had systemic causes',
       'Major retailers stopped stocking game hardware following the collapse',
       'Nintendo\'s 1985 NES launch specifically designed to overcome retailer reluctance born from the crash',
@@ -234,6 +267,9 @@ module.exports = [
   },
   {
     id: 'arcade-peak-1982',
+    sources: [
+      { title: 'Golden age of arcade video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games' },
+    ],
     title: 'Arcade Industry Peak Revenue (1982)',
     type: 'Era',
     units: '$8 billion in US arcade revenue',
@@ -255,6 +291,9 @@ module.exports = [
   },
   {
     id: 'playstation-2-units',
+    sources: [
+      { title: 'PlayStation 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_2' },
+    ],
     title: 'PlayStation 2 — Units Sold',
     type: 'Hardware',
     units: '~160 million',
@@ -276,14 +315,17 @@ module.exports = [
   },
   {
     id: 'atari-2600-units',
+    sources: [
+      { title: 'Atari 2600', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_2600' },
+    ],
     title: 'Atari 2600 — Units Sold',
     type: 'Hardware',
     units: '~30 million',
     period: '1977 – 1992',
-    description: 'The console that established the cartridge-based home gaming industry sold roughly 30 million units across a fifteen-year life, growing from 250,000 in its first year to market domination — before the 1983 crash gutted the business it had built.',
-    longDescription: 'The Atari 2600, released in 1977, sold an estimated 30 million units before production finally ceased in 1992 — a fifteen-year lifespan remarkable for a machine of its era. More important than the raw total is the shape of the curve, which traces the birth, explosion, and collapse of the first great era of home video gaming.\n\nThe beginning was modest. By the end of 1977, its launch year, roughly 250,000 units had been sold — a respectable but unremarkable performance for a novel and expensive device whose purpose consumers were still working out. What transformed its fortunes was software, and specifically the 1980 home conversion of Space Invaders, the industry\'s first killer app, which quadrupled console sales and demonstrated that people would buy hardware to play a particular game. By 1980 the installed base had reached 8 million, and by 1982 some 10 million consoles had been sold in the United States alone.\n\nThen came the crash. The 1983 collapse of the North American video game market — driven by a flood of low-quality software, retailer overstock, and consumer confidence evaporating — devastated Atari and the industry it had built. The 2600 did not die; it continued to sell, reaching over 20 million units worldwide by 1986 and eventually about 30 million by the end of production. But the trajectory had been broken, and the market the console had created would be rebuilt not by Atari but by Nintendo.\n\nThe 2600\'s significance vastly exceeds its unit count, which the NES, Game Boy, and PlayStation would all eventually dwarf. It established the fundamental business model of the home console industry — a relatively cheap machine sold to be fed with interchangeable cartridge software — and it created the first mass audience for video games in the home. Its numbers tell the story of an industry inventing itself, overheating, and collapsing, all within a single hardware generation.',
+    description: 'The console that established the cartridge-based home gaming industry sold roughly 30 million units across a fifteen-year life, growing from 350,000–400,000 in its first year to market domination — before the 1983 crash gutted the business it had built.',
+    longDescription: 'The Atari 2600, released in 1977, sold an estimated 30 million units before production finally ceased in 1992 — a fifteen-year lifespan remarkable for a machine of its era. More important than the raw total is the shape of the curve, which traces the birth, explosion, and collapse of the first great era of home video gaming.\n\nThe beginning was modest. By the end of 1977, its launch year, roughly 350,000 to 400,000 units had been sold — a respectable but unremarkable performance for a novel and expensive device whose purpose consumers were still working out. What transformed its fortunes was software, and specifically the 1980 home conversion of Space Invaders, the industry\'s first killer app, which quadrupled console sales and demonstrated that people would buy hardware to play a particular game. By 1980 the installed base had reached 8 million, and by 1982 some 10 million consoles had been sold in the United States alone.\n\nThen came the crash. The 1983 collapse of the North American video game market — driven by a flood of low-quality software, retailer overstock, and consumer confidence evaporating — devastated Atari and the industry it had built. The 2600 did not die; it continued to sell, reaching over 20 million units worldwide by 1986 and eventually about 30 million by the end of production. But the trajectory had been broken, and the market the console had created would be rebuilt not by Atari but by Nintendo.\n\nThe 2600\'s significance vastly exceeds its unit count, which the NES, Game Boy, and PlayStation would all eventually dwarf. It established the fundamental business model of the home console industry — a relatively cheap machine sold to be fed with interchangeable cartridge software — and it created the first mass audience for video games in the home. Its numbers tell the story of an industry inventing itself, overheating, and collapsing, all within a single hardware generation.',
     context: [
-      'Only ~250,000 units sold in its 1977 launch year',
+      'Only about 350,000–400,000 units sold in its 1977 launch year',
       'The 1980 Space Invaders port quadrupled sales — the industry\'s first killer app',
       '8 million units by 1980; 10 million sold in the US alone by 1982',
       'The 1983 crash broke its trajectory, but it kept selling to over 20 million by 1986',
@@ -297,6 +339,9 @@ module.exports = [
   },
   {
     id: 'myst-sales',
+    sources: [
+      { title: 'Myst', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Myst' },
+    ],
     title: 'Myst — Sales',
     type: 'Software',
     units: '~6 million',
@@ -318,6 +363,9 @@ module.exports = [
   },
   {
     id: 'nintendo-64-units',
+    sources: [
+      { title: 'Nintendo 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64' },
+    ],
     title: 'Nintendo 64',
     type: 'Console',
     units: '32.93 million',
@@ -341,16 +389,19 @@ module.exports = [
   },
   {
     id: 'gta-san-andreas-sales',
+    sources: [
+      { title: 'Grand Theft Auto: San Andreas', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas' },
+    ],
     title: 'Grand Theft Auto: San Andreas',
     type: 'Game',
     units: '17.33 million (PlayStation 2)',
     period: '2004 onward',
     description: 'The best-selling game on the best-selling console ever made — 17.33 million copies on the PlayStation 2 alone, comfortably ahead of everything else on the platform.',
-    longDescription: 'Grand Theft Auto: San Andreas, developed by Rockstar North and released in North America on 26 October 2004, is the best-selling PlayStation 2 game of all time, with 17.33 million units sold on that platform. The gap to second place is substantial: Gran Turismo 3: A-Spec sold 14.89 million, Grand Theft Auto: Vice City 14.2 million, Gran Turismo 4 11.75 million, and Metal Gear Solid 2: Sons of Liberty 11.24 million.\n\nWhat those figures conceal is that two of the top three are Grand Theft Auto games. Rockstar\'s series was not merely successful on the PlayStation 2; it was a substantial part of why people bought a PlayStation 2 at all, and its exclusivity window on Sony\'s hardware was one of the most valuable commercial arrangements of the generation.\n\nSan Andreas is also, technically, an extraordinary thing to have shipped in 2004. It runs an open world spanning three cities and the countryside between them, on hardware with 32MB of RAM, using the RenderWare middleware that made the PS2 tractable — and it added character progression, gang territory, and a degree of simulation that the series had not previously attempted.',
+    longDescription: 'Grand Theft Auto: San Andreas, developed by Rockstar North and released in North America on 26 October 2004, is the best-selling PlayStation 2 game of all time, with 17.33 million units sold on that platform. The gap to second place is substantial: Gran Turismo 3: A-Spec sold 14.89 million, Grand Theft Auto: Vice City 14.2 million, Gran Turismo 4 11.76 million, and Grand Theft Auto III 11.6 million.\n\nWhat those figures conceal is that two of the top three are Grand Theft Auto games. Rockstar\'s series was not merely successful on the PlayStation 2; it was a substantial part of why people bought a PlayStation 2 at all, and its exclusivity window on Sony\'s hardware was one of the most valuable commercial arrangements of the generation.\n\nSan Andreas is also, technically, an extraordinary thing to have shipped in 2004. It runs an open world spanning three cities and the countryside between them, on hardware with 32MB of RAM, using the RenderWare middleware that made the PS2 tractable — and it added character progression, gang territory, and a degree of simulation that the series had not previously attempted.',
     context: [
       'The second-best-selling PS2 game is Gran Turismo 3 at 14.89 million',
       'Grand Theft Auto: Vice City is third at 14.2 million — two of the top three are GTA games',
-      'Gran Turismo 4 sold 11.75 million; Metal Gear Solid 2 sold 11.24 million',
+      'Gran Turismo 4 sold 11.76 million; Grand Theft Auto III sold 11.6 million',
       'The PlayStation 2 is the best-selling console ever made, giving these figures an enormous denominator',
       'The GTA series was a major driver of PS2 hardware sales in its own right',
     ],
@@ -364,6 +415,9 @@ module.exports = [
   },
   {
     id: 'the-sims-sales',
+    sources: [
+      { title: 'The Sims (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Sims_(video_game)' },
+    ],
     title: 'The Sims',
     type: 'Game',
     units: '6.3 million+ shipped by 2002; series exceeded 100 million',
@@ -387,6 +441,9 @@ module.exports = [
   },
   {
     id: 'nintendo-ds-units',
+    sources: [
+      { title: 'Nintendo DS', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_DS' },
+    ],
     title: 'Nintendo DS',
     type: 'Hardware',
     units: '154.02 million',
@@ -410,6 +467,9 @@ module.exports = [
   },
   {
     id: 'wii-sports-sales',
+    sources: [
+      { title: 'Wii Sports', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wii_Sports' },
+    ],
     title: 'Wii Sports',
     type: 'Game',
     units: '82.9 million',
@@ -433,14 +493,17 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-sales',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII',
     type: 'Game',
-    units: '13 million+ across its original release',
+    units: '9.8 million on PlayStation by 2005; over 11 million with PC by 2015',
     period: '1997 onward',
     description: 'Sony spent a marketing budget on a Japanese role-playing game that nobody in the West believed had an audience, and established both the genre and the PlayStation in a single release.',
-    longDescription: 'Final Fantasy VII was released in January 1997 in Japan and later that year in North America and Europe, and went on to sell over 13 million copies in its original form — a figure since extended considerably by re-releases across three decades of platforms.\n\nThe commercial context is what makes the number significant. Japanese role-playing games had, to that point, been a minority interest in the West: text-heavy, turn-based, slow to start, and widely regarded by Western publishers as unexportable. Square\'s own earlier entries had reached North America inconsistently, which is why the series\' Western numbering did not match the Japanese numbering at all. Sony Computer Entertainment America backed the game with a marketing campaign of a size the genre had never received, treating it not as a niche import but as a system-selling event.\n\nIt worked in both directions. Final Fantasy VII sold the PlayStation to people who bought the console specifically to play it, and it established that a Japanese RPG could be a mainstream Western product — after which the genre arrived in the West in volume for the remainder of the generation. The decision that made it possible was Square\'s move from Nintendo to Sony: the game\'s pre-rendered backgrounds and full-motion video required optical media, and the Nintendo 64\'s cartridges could not hold them.',
+    longDescription: 'Final Fantasy VII was released in January 1997 in Japan and later that year in North America and Europe, and had sold 9.8 million copies on PlayStation by the end of 2005 and over 10 million by May 2010; with the original PC version, sales passed 11 million by August 2015, before re-releases across three decades of platforms extended the figure further.\n\nThe commercial context is what makes the number significant. Japanese role-playing games had, to that point, been a minority interest in the West: text-heavy, turn-based, slow to start, and widely regarded by Western publishers as unexportable. Square\'s own earlier entries had reached North America inconsistently, which is why the series\' Western numbering did not match the Japanese numbering at all. Sony Computer Entertainment America backed the game with a marketing campaign of a size the genre had never received, treating it not as a niche import but as a system-selling event.\n\nIt worked in both directions. Final Fantasy VII sold the PlayStation to people who bought the console specifically to play it, and it established that a Japanese RPG could be a mainstream Western product — after which the genre arrived in the West in volume for the remainder of the generation. The decision that made it possible was Square\'s move from Nintendo to Sony: the game\'s pre-rendered backgrounds and full-motion video required optical media, and the Nintendo 64\'s cartridges could not hold them.',
     context: [
-      'Sold over 13 million copies in its original release; far more across later re-releases',
+      'Sold 9.8 million on PlayStation by the end of 2005 and over 11 million with the PC version by 2015; far more across later re-releases',
       'Japanese RPGs were considered commercially unexportable before it',
       'Sony backed it with a marketing campaign unprecedented for the genre',
       'Drove PlayStation hardware sales directly, with buyers purchasing the console for the game',

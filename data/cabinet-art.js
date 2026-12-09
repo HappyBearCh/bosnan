@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'pac-man-upright',
+    sources: [
+      { title: 'Pac-Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man' },
+    ],
     title: "Pac-Man's Iconic Yellow Upright Cabinet",
     game: 'Pac-Man',
     manufacturer: 'Namco',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'space-invaders-upright',
+    sources: [
+      { title: 'Space Invaders', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Invaders' },
+    ],
     title: "Space Invaders' Stark Black Upright Cabinet",
     game: 'Space Invaders',
     manufacturer: 'Taito',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-upright',
+    sources: [
+      { title: 'Donkey Kong (1981 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)' },
+    ],
     title: "Donkey Kong's Narrative Upright Cabinet",
     game: 'Donkey Kong',
     manufacturer: 'Nintendo',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-upright',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: "Street Fighter II's Fighter Portrait Cabinet",
     game: 'Street Fighter II: The World Warrior',
     manufacturer: 'Capcom',
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-upright',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: "Mortal Kombat's Digitised Fighter Cabinet",
     game: 'Mortal Kombat',
     manufacturer: 'Midway',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'galaga-upright',
+    sources: [
+      { title: 'Galaga', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Galaga' },
+    ],
     title: "Galaga's Space Swarm Upright Cabinet",
     game: 'Galaga',
     manufacturer: 'Namco',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'dragons-lair-upright',
+    sources: [
+      { title: 'Dragon’s Lair', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dragon%27s_Lair' },
+    ],
     title: "Dragon's Lair's Animated Film Cabinet",
     game: "Dragon's Lair",
     manufacturer: 'Cinematronics',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'neo-geo-mvs',
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
+    ],
     title: "Neo Geo MVS Multi-Game Cabinet",
     game: 'Neo Geo MVS',
     manufacturer: 'SNK',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'tempest-upright',
+    sources: [
+      { title: 'Tempest (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tempest_(video_game)' },
+    ],
     title: "Tempest's Vector Art Upright Cabinet",
     game: 'Tempest',
     manufacturer: 'Bally Midway',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'defender-upright',
+    sources: [
+      { title: 'Defender (1981 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Defender_(1981_video_game)' },
+    ],
     title: "Defender's Science-Fiction Panorama Cabinet",
     game: 'Defender',
     manufacturer: 'Williams',
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'robotron-2084-upright',
+    sources: [
+      { title: 'Robotron: 2084', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Robotron%3A_2084' },
+    ],
     title: "Robotron: 2084's Dystopian Chaos Cabinet",
     game: 'Robotron: 2084',
     manufacturer: 'Williams',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'tron-upright',
+    sources: [
+      { title: 'Tron (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tron_(video_game)' },
+    ],
     title: "Tron's Neon Geometric Upright Cabinet",
     game: 'Tron',
     manufacturer: 'Atari',
@@ -338,6 +374,9 @@ module.exports = [
   },
   {
     id: 'asteroids-upright',
+    sources: [
+      { title: 'Asteroids (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Asteroids_(video_game)' },
+    ],
     title: 'Asteroids (Upright)',
     game: 'Asteroids',
     manufacturer: 'Atari',
@@ -366,6 +405,9 @@ module.exports = [
   },
   {
     id: 'star-wars-cockpit',
+    sources: [
+      { title: 'Star Wars (1983 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)' },
+    ],
     title: 'Star Wars (Deluxe Cockpit)',
     game: 'Star Wars',
     manufacturer: 'Atari',
@@ -394,6 +436,9 @@ module.exports = [
   },
   {
     id: 'after-burner-deluxe',
+    sources: [
+      { title: 'After Burner', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/After_Burner' },
+    ],
     title: 'After Burner (Deluxe Motion Cabinet)',
     game: 'After Burner',
     manufacturer: 'Sega',
@@ -422,6 +467,9 @@ module.exports = [
   },
   {
     id: 'out-run-deluxe-cabinet',
+    sources: [
+      { title: 'Out Run', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Out_Run' },
+    ],
     title: 'Out Run Deluxe (Hydraulic Sit-Down)',
     game: 'Out Run',
     manufacturer: 'Sega',
@@ -451,6 +499,9 @@ module.exports = [
   },
   {
     id: 'sinistar-cabinet',
+    sources: [
+      { title: 'Sinistar', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sinistar' },
+    ],
     title: 'Sinistar',
     game: 'Sinistar',
     manufacturer: 'Williams Electronics',
@@ -458,9 +509,9 @@ module.exports = [
     artist: 'Williams Electronics (in-house)',
     era: '1980s',
     description: 'A vast horned silver-and-red skull glaring off the side of the machine, and a cabinet that speaks: "BEWARE, I LIVE!" The first Williams game with digitised speech, and the first arcade game with stereo sound.',
-    longDescription: 'Sinistar was produced by Williams in 1982 (its on-screen copyright reads 1982, though it reached arcades in 1983) and shipped in two forms: a standard upright, and a cockpit-style cabinet that carried the first stereo sound ever fitted to an arcade game. The art on both is dominated by a single image — the Sinistar itself, an enormous face of red and silver plating, horned and skull-like, with an expression of active malevolence. It is one of the few pieces of cabinet art in which the illustration is not an idealised interpretation of the game\'s antagonist but a near-literal rendering of what is about to chase you across the screen.\n\nThe cabinet\'s real weapon, though, is its voice. Sinistar was the first Williams game to use digitised speech, supplied by John Doremus, and the machine does not wait for you to insert a coin before using it. It taunts. "Beware, I live!" "Beware, coward!" "Run! Run! Run!" "I hunger!" "I am Sinistar!" These lines carry across a noisy arcade floor, which means the machine is advertising itself by threatening people who are playing something else — a piece of attract-mode design so aggressive that it has become the single thing most people remember about the game.',
+    longDescription: 'Sinistar was produced by Williams in 1982 (its on-screen copyright reads 1982, though it reached arcades in 1983) and shipped in two forms: a standard upright, and a cockpit-style cabinet with stereo sound. The art on both is dominated by a single image — the Sinistar itself, an enormous face of red and silver plating, horned and skull-like, with an expression of active malevolence. It is one of the few pieces of cabinet art in which the illustration is not an idealised interpretation of the game\'s antagonist but a near-literal rendering of what is about to chase you across the screen.\n\nThe cabinet\'s real weapon, though, is its voice. Sinistar was the first Williams game to use digitised speech, supplied by John Doremus, and the machine does not wait for you to insert a coin before using it. It taunts. "Beware, I live!" "Beware, coward!" "Run! Run! Run!" "I hunger!" "I am Sinistar!" These lines carry across a noisy arcade floor, which means the machine is advertising itself by threatening people who are playing something else — a piece of attract-mode design so aggressive that it has become the single thing most people remember about the game.',
     keyFacts: [
-      'The cockpit cabinet carried the first stereo sound ever fitted to an arcade machine',
+      'The cockpit cabinet added stereo sound',
       'The first Williams game to use digitised speech, voiced by John Doremus',
       'Its taunts — "Beware, I live!", "I hunger!", "Run, coward!" — carry across the arcade floor as attract mode',
       'The side art depicts the Sinistar almost literally: a horned red-and-silver skull-faced machine',
@@ -480,6 +531,9 @@ module.exports = [
   },
   {
     id: 'gauntlet-four-player-cabinet',
+    sources: [
+      { title: 'Gauntlet (1985 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)' },
+    ],
     title: 'Gauntlet (Four-Player Cabinet)',
     game: 'Gauntlet',
     manufacturer: 'Atari Games',
@@ -509,6 +563,9 @@ module.exports = [
   },
   {
     id: 'sega-hang-on-ride-on',
+    sources: [
+      { title: 'Hang-On', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hang-On' },
+    ],
     title: 'Hang-On — The Ride-On Motorbike Cabinet',
     game: 'Hang-On',
     manufacturer: 'Sega',
@@ -537,6 +594,9 @@ module.exports = [
   },
   {
     id: 'spy-hunter-cabinet',
+    sources: [
+      { title: 'Spy Hunter', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Spy_Hunter' },
+    ],
     title: 'Spy Hunter — Wheel, Shifter, and the Peter Gunn Theme',
     game: 'Spy Hunter',
     manufacturer: 'Bally Midway',
@@ -565,6 +625,9 @@ module.exports = [
   },
   {
     id: 'daytona-usa-deluxe',
+    sources: [
+      { title: 'Daytona USA (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Daytona_USA_(video_game)' },
+    ],
     title: 'Daytona USA — Eight Cabinets, One Race',
     game: 'Daytona USA',
     manufacturer: 'Sega',

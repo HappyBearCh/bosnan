@@ -1,6 +1,9 @@
 'use strict'; module.exports = [
   {
     id: 'legend-of-zelda-nes-manual',
+    sources: [
+      { title: 'The Legend of Zelda (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)' },
+    ],
     title: 'The Legend of Zelda Manual — Building a World in 38 Pages',
     game: 'The Legend of Zelda',
     platform: 'NES',
@@ -30,6 +33,9 @@
   },
   {
     id: 'earthbound-manual',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound — The Manual That Was Also a Strategy Guide, a Scratch-and-Sniff Book, and a Joke',
     game: 'EarthBound',
     platform: 'SNES',
@@ -59,6 +65,9 @@
   },
   {
     id: 'mega-man-2-manual',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Mega Man 2 Manual — Robot Master Profiles and the Fiction of Serial Numbers',
     game: 'Mega Man 2',
     platform: 'NES',
@@ -88,6 +97,9 @@
   },
   {
     id: 'metroid-nes-manual',
+    sources: [
+      { title: 'Metroid (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metroid_(video_game)' },
+    ],
     title: 'Metroid NES Manual — The Pronoun That Kept the Secret',
     game: 'Metroid',
     platform: 'NES',
@@ -117,6 +129,9 @@
   },
   {
     id: 'metal-gear-solid-manual',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+    ],
     title: 'Metal Gear Solid — When the Box Was Part of the Puzzle',
     game: 'Metal Gear Solid',
     platform: 'PlayStation',
@@ -146,6 +161,9 @@
   },
   {
     id: 'street-fighter-ii-manual',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Street Fighter II Manual — Eight Fighters, Eight Origin Stories',
     game: 'Street Fighter II: The World Warrior',
     platform: 'SNES',
@@ -175,6 +193,9 @@
   },
   {
     id: 'dragon-warrior-manual',
+    sources: [
+      { title: 'Dragon Quest (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)' },
+    ],
     title: 'Dragon Warrior Manual — A Fantasy World Documented Like a Reference Text',
     game: 'Dragon Warrior',
     platform: 'NES',
@@ -204,6 +225,9 @@
   },
   {
     id: 'super-mario-bros-manual',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: 'Super Mario Bros. Manual — The Mushroom Kingdom\'s First Lore Document',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -233,6 +257,9 @@
   },
   {
     id: 'sonic-the-hedgehog-manual',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'Sonic the Hedgehog Manual — Attitude on Paper',
     game: 'Sonic the Hedgehog',
     platform: 'Sega Genesis',
@@ -262,6 +289,9 @@
   },
   {
     id: 'simcity-snes-manual',
+    sources: [
+      { title: 'SimCity (1989 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/SimCity_(1989_video_game)' },
+    ],
     title: 'SimCity SNES Manual — Dr. Wright and the Fiction of Official Guidance',
     game: 'SimCity',
     platform: 'SNES',
@@ -291,6 +321,9 @@
   },
   {
     id: 'final-fantasy-iv-manual',
+    sources: [
+      { title: 'Final Fantasy IV', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_IV' },
+    ],
     title: 'Final Fantasy II SNES Manual — A Cast of Characters the Game Had No Time to Explain',
     game: 'Final Fantasy IV',
     platform: 'SNES',
@@ -320,6 +353,9 @@
   },
   {
     id: 'contra-nes-manual',
+    sources: [
+      { title: 'Contra (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Contra_(video_game)' },
+    ],
     title: 'Contra NES Manual — Action Movie Mythology for a Two-Player Game',
     game: 'Contra',
     platform: 'NES',
@@ -349,6 +385,9 @@
   },
   {
     id: 'chrono-trigger-manual',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Chrono Trigger Instruction Manual',
     game: 'Chrono Trigger',
     platform: 'Super Nintendo',
@@ -378,6 +417,9 @@
   },
   {
     id: 'pokemon-red-blue-manual',
+    sources: [
+      { title: 'Pokémon Red, Blue, and Yellow', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow' },
+    ],
     title: 'Pokémon Red & Blue Instruction Manual',
     game: 'Pokémon Red and Blue',
     platform: 'Game Boy',
@@ -407,6 +449,9 @@
   },
   {
     id: 'secret-of-mana-manual',
+    sources: [
+      { title: 'Secret of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Secret_of_Mana' },
+    ],
     title: 'Secret of Mana Instruction Manual',
     game: 'Secret of Mana',
     platform: 'Super Nintendo',
@@ -436,6 +481,9 @@
   },
   {
     id: 'wasteland-paragraph-book',
+    sources: [
+      { title: 'Wasteland (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wasteland_(video_game)' },
+    ],
     title: 'Wasteland — The Paragraph Book',
     game: 'Wasteland',
     platform: 'Apple II / C64 / MS-DOS',
@@ -466,6 +514,9 @@
   },
   {
     id: 'civilization-manual',
+    sources: [
+      { title: 'Civilization (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Civilization_(video_game)' },
+    ],
     title: 'Sid Meier\'s Civilization — The Manual and the Civilopedia',
     game: 'Sid Meier\'s Civilization',
     platform: 'MS-DOS',
@@ -496,6 +547,9 @@
   },
   {
     id: 'falcon-4-manual',
+    sources: [
+      { title: 'Falcon 4.0', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Falcon_4.0' },
+    ],
     title: 'Falcon 4.0 — The Manual as Flight School',
     game: 'Falcon 4.0',
     platform: 'MS-DOS / Windows',

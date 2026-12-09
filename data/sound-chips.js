@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'mos-sid-6581',
+    sources: [
+      { title: 'MOS Technology 6581', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/MOS_Technology_6581' },
+    ],
     name: 'MOS SID 6581',
     manufacturer: 'MOS Technology',
     year: 1982,
@@ -23,6 +26,9 @@ module.exports = [
   },
   {
     id: 'yamaha-ym2612',
+    sources: [
+      { title: 'Yamaha YM2612', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_YM2612' },
+    ],
     name: 'Yamaha YM2612',
     manufacturer: 'Yamaha',
     year: 1988,
@@ -43,6 +49,9 @@ module.exports = [
   },
   {
     id: 'sony-spc700',
+    sources: [
+      { title: 'Sony SPC700', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sony_SPC700' },
+    ],
     name: 'Sony SPC700',
     manufacturer: 'Sony',
     year: 1990,
@@ -63,6 +72,9 @@ module.exports = [
   },
   {
     id: 'nintendo-rp2a03',
+    sources: [
+      { title: 'Ricoh 2A03', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ricoh_2A03' },
+    ],
     name: 'Nintendo RP2A03',
     manufacturer: 'Ricoh',
     year: 1983,
@@ -83,6 +95,10 @@ module.exports = [
   },
   {
     id: 'yamaha-opl2-opl3',
+    sources: [
+      { title: 'Yamaha YM3812', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_YM3812' },
+      { title: 'Yamaha OPL3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_OPL3' },
+    ],
     name: 'Yamaha OPL2 / OPL3',
     manufacturer: 'Yamaha',
     year: 1985,
@@ -103,6 +119,9 @@ module.exports = [
   },
   {
     id: 'ay-3-8910',
+    sources: [
+      { title: 'General Instrument AY-3-8910', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/General_Instrument_AY-3-8910' },
+    ],
     name: 'AY-3-8910',
     manufacturer: 'General Instrument (later Yamaha as YM2149)',
     year: 1978,
@@ -123,6 +142,9 @@ module.exports = [
   },
   {
     id: 'ti-sn76489',
+    sources: [
+      { title: 'Texas Instruments SN76489', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Texas_Instruments_SN76489' },
+    ],
     name: 'Texas Instruments SN76489',
     manufacturer: 'Texas Instruments',
     year: 1979,
@@ -143,6 +165,9 @@ module.exports = [
   },
   {
     id: 'ricoh-rf5c164',
+    sources: [
+      { title: 'Sega CD', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_CD' },
+    ],
     name: 'Ricoh RF5C164',
     manufacturer: 'Ricoh',
     year: 1991,
@@ -163,6 +188,9 @@ module.exports = [
   },
   {
     id: 'huc6280',
+    sources: [
+      { title: 'Hudson Soft HuC6280', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hudson_Soft_HuC6280' },
+    ],
     name: 'HuC6280',
     manufacturer: 'Hudson Soft',
     year: 1987,
@@ -183,6 +211,9 @@ module.exports = [
   },
   {
     id: 'yamaha-ym2151',
+    sources: [
+      { title: 'Yamaha YM2151', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_YM2151' },
+    ],
     name: 'Yamaha YM2151',
     manufacturer: 'Yamaha',
     year: 1984,
@@ -203,6 +234,9 @@ module.exports = [
   },
   {
     id: 'amiga-paula',
+    sources: [
+      { title: 'Original Chip Set', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Original_Chip_Set' },
+    ],
     name: 'Paula (Amiga)',
     manufacturer: 'Commodore / Amiga Corporation',
     year: 1985,
@@ -223,6 +257,9 @@ module.exports = [
   },
   {
     id: 'atari-pokey',
+    sources: [
+      { title: 'POKEY', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/POKEY' },
+    ],
     name: 'POKEY',
     manufacturer: 'Atari',
     year: 1979,
@@ -231,18 +268,21 @@ module.exports = [
     era: '1970s–1980s',
     description: 'POKEY was Atari\'s combined audio and I/O chip for the 8-bit home computers, providing four independent voices capable of both pure tone and polynomial counter noise in a chip that also handled keyboard scanning, serial communication, and potentiometer reading.',
     longDescription: 'POKEY (POtentiometer and KEYboard) was designed by Doug Neubauer at Atari and first appeared in the Atari 400 and 800 home computers in 1979, and in Atari arcade boards such as Missile Command (1980) and Centipede. The chip provided four independent channels, each generating audio from a counter that could be clocked at different rates and combined with a polynomial counter for various noise textures. By selecting different clock divisors and poly counter lengths, composers could produce pure tones, white noise, buzzy tones, and unusual timbres not achievable on the AY-3-8910 or SN76489. A key technique was channel pairing — combining two 8-bit counters into a single 16-bit counter, which lowered the minimum frequency and enabled bass tones the Atari\'s competitors could not produce. POKEY also handled keyboard scanning, joystick port reading, serial I/O, and the random number generator in the same package — an unusually versatile chip.',
-    notableTracks: ['Chris Crawford — Eastern Front (1941) (1981)', 'David Whittaker — various Atari 8-bit ports', 'Various — Rescue on Fractalus! (1984)', 'Various — Ballblazer (1984)', 'Various — M.U.L.E. (1983)'],
+    notableTracks: ['Chris Crawford — Eastern Front (1941) (1981)', 'David Whittaker — various Atari 8-bit ports', 'Various — Rescue on Fractalus! (1985)', 'Various — Ballblazer (1985)', 'Various — M.U.L.E. (1983)'],
     keyFacts: [
       'POKEY = POtentiometer and KEYboard — also handles I/O and serial communication',
       'Four channels using polynomial counters for tone and noise, with diverse selectable textures',
       'Channel pairing (16-bit mode) enables bass frequencies lower than competitor chips could produce',
       'Used in Atari 400/800 home computers and in arcade boards such as Missile Command and Centipede',
-      'Doug Neubauer, POKEY\'s designer, also created Star Raiders (1979) — one of the chip\'s showpiece games',
+      'Doug Neubauer, POKEY\'s designer, also created Star Raiders (1980) — one of the chip\'s showpiece games',
     ],
     keyword: 'POKEY Atari 8-bit audio',
   },
   {
     id: 'game-boy-dmg-apu',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     name: 'Game Boy APU (DMG)',
     manufacturer: 'Nintendo / Sharp',
     year: 1989,
@@ -262,6 +302,9 @@ module.exports = [
   },
   {
     id: 'konami-scc',
+    sources: [
+      { title: 'Konami SCC', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Konami_SCC' },
+    ],
     name: 'Konami SCC (051649)',
     manufacturer: 'Konami',
     year: 1987,
@@ -281,6 +324,9 @@ module.exports = [
   },
   {
     id: 'konami-vrc6',
+    sources: [
+      { title: 'Konami VRC6', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Konami_VRC6' },
+    ],
     name: 'Konami VRC6 (053329)',
     manufacturer: 'Konami',
     year: 1988,
@@ -300,6 +346,9 @@ module.exports = [
   },
   {
     id: 'oki-msm6295',
+    sources: [
+      { title: 'Adaptive differential pulse-code modulation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation' },
+    ],
     name: 'OKI MSM6295',
     manufacturer: 'Oki Semiconductor',
     year: 1987,
@@ -331,6 +380,9 @@ module.exports = [
   },
   {
     id: 'yamaha-ym2203',
+    sources: [
+      { title: 'Yamaha YM2203', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_YM2203' },
+    ],
     name: 'Yamaha YM2203 (OPN)',
     manufacturer: 'Yamaha',
     year: 1984,
@@ -361,6 +413,9 @@ module.exports = [
   },
   {
     id: 'qsound-dsp',
+    sources: [
+      { title: 'QSound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/QSound' },
+    ],
     name: 'QSound (Capcom CPS-2)',
     manufacturer: 'QSound Labs',
     year: 1993,

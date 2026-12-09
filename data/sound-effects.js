@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'mario-jump',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: 'Mario\'s Jump',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'pac-man-death',
+    sources: [
+      { title: 'Pac-Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man' },
+    ],
     title: 'Pac-Man Death Jingle',
     game: 'Pac-Man',
     platform: 'Arcade',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'sonic-ring',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'Sonic\'s Ring Collect',
     game: 'Sonic the Hedgehog',
     platform: 'Sega Genesis / Mega Drive',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'zelda-item-discovery',
+    sources: [
+      { title: 'The Legend of Zelda (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)' },
+    ],
     title: 'The Legend of Zelda Item Discovery Jingle',
     game: 'The Legend of Zelda',
     platform: 'NES / Famicom Disk System',
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-hadouken',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Hadouken Voice Call',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade (CPS-1)',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-alert',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+    ],
     title: 'The Alert Sound ("!")',
     game: 'Metal Gear Solid',
     platform: 'PlayStation',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'blue-shell-mario-kart',
+    sources: [
+      { title: 'Mario Kart 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mario_Kart_64' },
+    ],
     title: 'Blue Shell Warning Sound',
     game: 'Mario Kart 64',
     platform: 'Nintendo 64',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'quake-shotgun',
+    sources: [
+      { title: 'Quake (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Quake_(video_game)' },
+    ],
     title: 'Quake Shotgun Boom',
     game: 'Quake',
     platform: 'PC (MS-DOS)',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'doom-shotgun',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom Shotgun Sound',
     game: 'Doom',
     platform: 'PC (MS-DOS)',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'earthbound-smaash',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound SMAAAASH!! Sound',
     game: 'EarthBound',
     platform: 'SNES',
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'tetris-line-clear',
+    sources: [
+      { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
+    ],
     title: 'Tetris Line Clear',
     game: 'Tetris',
     platform: 'Game Boy',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'super-mario-1-up',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: '1-Up Mushroom Sound',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -339,6 +375,9 @@ module.exports = [
   },
   {
     id: 'space-invaders-march',
+    sources: [
+      { title: 'Space Invaders', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Invaders' },
+    ],
     title: 'Space Invaders — The Marching Sound',
     game: 'Space Invaders',
     platform: 'Arcade',
@@ -367,6 +406,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-2-ko',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Street Fighter II — "K.O." & the Announcer',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade',
@@ -395,6 +437,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-finish-him',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: 'Mortal Kombat — "Finish Him!" & "Fatality"',
     game: 'Mortal Kombat',
     platform: 'Arcade',
@@ -423,6 +468,9 @@ module.exports = [
   },
   {
     id: 'pacman-waka',
+    sources: [
+      { title: 'Pac-Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man' },
+    ],
     title: 'Pac-Man\'s "Waka Waka"',
     game: 'Pac-Man',
     platform: 'Arcade',
@@ -452,6 +500,9 @@ module.exports = [
   },
   {
     id: 'sega-chant',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'The "Se-ga" Chant',
     game: 'Sonic the Hedgehog',
     platform: 'Sega Genesis',
@@ -481,6 +532,9 @@ module.exports = [
   },
   {
     id: 'playstation-startup',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'The PlayStation Startup Sound',
     game: 'PlayStation system software',
     platform: 'PlayStation',

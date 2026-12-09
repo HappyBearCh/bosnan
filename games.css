@@ -1831,3 +1831,80 @@ body > .crumbs {
 .game-detail-img.is-titlecard { aspect-ratio: 1200 / 630; height: auto; background: var(--bg); }
 .gotd-img.is-titlecard { width: 300px; min-height: 0; height: auto; align-self: center; object-fit: contain; background: var(--bg); }
 @media (max-width: 768px) { .gotd-img.is-titlecard { width: 100%; } }
+
+/* ================== WIKIDATA BLOCKS ================== */
+/* Release dates, credits, scores and database links from data/wikidata.json,
+   on game pages (.game-detail-desc.wd-block) and entry pages (.entry-sources.wd-block). */
+.wd-block h3 {
+    font-size: var(--fs-xs);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--text-muted);
+    margin: var(--sp-5) 0 var(--sp-2);
+}
+.wd-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+}
+.wd-table th {
+    text-align: left;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    padding: var(--sp-2) var(--sp-3);
+}
+.wd-table td {
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--surface-2);
+}
+.wd-facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: var(--sp-2) var(--sp-4);
+    margin: 0;
+    font-size: var(--fs-sm);
+}
+.wd-facts dt { color: var(--text-muted); }
+.wd-facts dd { margin: 0; color: var(--text-secondary); }
+.wd-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    columns: 2 260px;
+    column-gap: var(--sp-8);
+}
+.wd-list li {
+    padding: var(--sp-1) 0;
+    break-inside: avoid;
+}
+.wd-list strong { color: var(--text); font-variant-numeric: tabular-nums; }
+.wd-dim, .wd-role { color: var(--text-faint); font-size: var(--fs-xs); }
+.wd-block a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent-border);
+}
+.wd-block a:hover { color: var(--accent); border-bottom-color: var(--accent-strong); }
+.wd-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    margin: 0;
+}
+.wd-links a {
+    font-size: var(--fs-xs);
+    padding: var(--sp-1) var(--sp-3);
+    border: 1px solid var(--border);
+    border-radius: var(--r-pill);
+}
+.wd-links a:hover { border-color: var(--accent-border); }
+.wd-note {
+    margin-top: var(--sp-4);
+    font-size: var(--fs-xs);
+    color: var(--text-faint);
+}

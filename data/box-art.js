@@ -66,6 +66,9 @@ module.exports = [
   },
   {
     id: 'mike-tysons-punch-out-nes',
+    sources: [
+      { title: 'Punch-Out!! (NES)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Punch-Out!!_(NES)' },
+    ],
     title: "Mike Tyson's Punch-Out!!",
     platform: 'NES',
     year: 1987,
@@ -84,13 +87,16 @@ module.exports = [
   },
   {
     id: 'final-fantasy-nes-us',
+    sources: [
+      { title: 'Final Fantasy (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)' },
+    ],
     title: 'Final Fantasy',
     platform: 'NES',
     year: 1990,
     artist: 'Yoshitaka Amano (Japan) / Unknown (US)',
     region: 'US',
     era: '1980s–1990s',
-    description: 'The US NES Final Fantasy box features a bold painted warrior figure that diverges from Yoshitaka Amano\'s delicate Japanese artwork, reflecting Square of America\'s decision to reposition the game for Western action-game expectations.',
+    description: 'The US NES Final Fantasy box features a bold painted warrior figure that diverges from Yoshitaka Amano\'s delicate Japanese artwork, reflecting a decision to reposition the game for Western action-game expectations.',
     longDescription: 'Yoshitaka Amano\'s Japanese Final Fantasy cover art is a watercolour-influenced illustration of a warrior in flowing detail — elegant, slightly ethereal, and immediately recognisable as Amano\'s signature style. The US NES localisation, published by Nintendo of America in 1990, replaced this with a bolder painted cover depicting a gold-armoured warrior in a more conventionally aggressive action pose, designed to compete on a newsstand against other Western NES titles. The decision reflected a calculated judgment that Amano\'s painterly style would read as too soft or unfamiliar to American consumers accustomed to the muscular aesthetics of licensed movie tie-ins and action-hero games. The US cover is not without merit — it communicates fantasy combat clearly — but it established a pattern of Western Final Fantasy localisation art that diverged from Amano\'s originals, a practice that continued through the SNES era.',
     keyFacts: [
       'Japanese original used Yoshitaka Amano\'s distinctive watercolour-influenced illustration style',
@@ -102,6 +108,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-snes',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Street Fighter II: The World Warrior',
     platform: 'SNES',
     year: 1992,
@@ -120,6 +129,9 @@ module.exports = [
   },
   {
     id: 'sonic-the-hedgehog-genesis',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'Sonic the Hedgehog',
     platform: 'Genesis',
     year: 1991,
@@ -159,6 +171,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-nes',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+    ],
     title: 'Super Mario Bros.',
     platform: 'NES',
     year: 1985,
@@ -177,6 +192,9 @@ module.exports = [
   },
   {
     id: 'ducktales-nes',
+    sources: [
+      { title: 'DuckTales (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/DuckTales_(video_game)' },
+    ],
     title: 'DuckTales',
     platform: 'NES',
     year: 1989,
@@ -216,6 +234,9 @@ module.exports = [
   },
   {
     id: 'earthbound-snes',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound',
     platform: 'SNES',
     year: 1995,
@@ -235,6 +256,9 @@ module.exports = [
   },
   {
     id: 'mega-man-2-nes-us',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Mega Man 2',
     platform: 'NES',
     year: 1989,
@@ -253,6 +277,9 @@ module.exports = [
   },
   {
     id: 'phalanx-snes-us',
+    sources: [
+      { title: 'Phalanx (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Phalanx_(video_game)' },
+    ],
     title: 'Phalanx',
     platform: 'SNES',
     year: 1992,
@@ -271,6 +298,9 @@ module.exports = [
   },
   {
     id: 'legend-of-zelda-nes-us',
+    sources: [
+      { title: 'The Legend of Zelda (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)' },
+    ],
     title: 'The Legend of Zelda',
     platform: 'NES',
     year: 1987,
@@ -289,6 +319,10 @@ module.exports = [
   },
   {
     id: 'doom-pc-1993',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+      { title: 'Don Punchatz', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Don_Punchatz' },
+    ],
     title: 'Doom',
     platform: 'MS-DOS / PC',
     year: 1993,
@@ -308,6 +342,9 @@ module.exports = [
   },
   {
     id: 'chrono-trigger-snes',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Chrono Trigger',
     platform: 'SNES',
     year: 1995,
@@ -326,6 +363,9 @@ module.exports = [
   },
   {
     id: 'super-metroid-snes',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: 'Super Metroid',
     platform: 'SNES',
     year: 1994,
@@ -344,6 +384,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-nes-terminator-box',
+    sources: [
+      { title: 'Metal Gear (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_(video_game)' },
+    ],
     title: 'Metal Gear (NES) — The Terminator on the Box',
     platform: 'NES / MSX2',
     year: 1987,
@@ -362,6 +405,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-3-nes-us',
+    sources: [
+      { title: 'Super Mario Bros. 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._3' },
+    ],
     title: 'Super Mario Bros. 3 (NES) — Raccoon Mario in Flight',
     platform: 'NES',
     year: 1990,
@@ -380,6 +426,9 @@ module.exports = [
   },
   {
     id: 'kirby-angry-western-box',
+    sources: [
+      { title: 'Kirby (character)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kirby_(character)' },
+    ],
     title: 'Kirby — The "Angry" Western Box Art',
     platform: 'NES / SNES / Game Boy',
     year: 1992,

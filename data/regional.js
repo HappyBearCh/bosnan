@@ -3,6 +3,10 @@
 module.exports = [
   {
     id: 'super-mario-bros-2-localisations',
+    sources: [
+      { title: 'Super Mario Bros. 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._2' },
+      { title: 'Super Mario Bros.: The Lost Levels', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels' },
+    ],
     title: 'The Two Super Mario Bros. 2s',
     subtitle: 'How Nintendo of America decided a sequel was too hard and shipped a different game instead',
     game: 'Super Mario Bros. 2',
@@ -27,6 +31,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-snes-vs-genesis',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: 'The Blood Code',
     subtitle: 'How Mortal Kombat\'s console ports became a test of platform culture — and handed the Genesis a marketing victory',
     game: 'Mortal Kombat',
@@ -51,6 +58,9 @@ module.exports = [
   },
   {
     id: 'castlevania-iii-chip-music',
+    sources: [
+      { title: 'Castlevania III: Dracula’s Curse', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula%27s_Curse' },
+    ],
     title: 'The Chip That Japan Kept',
     subtitle: 'Why Castlevania III sounded completely different in Japan and North America',
     game: 'Castlevania III',
@@ -75,6 +85,9 @@ module.exports = [
   },
   {
     id: 'final-fight-snes-censorship',
+    sources: [
+      { title: 'Final Fight (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fight_(video_game)' },
+    ],
     title: 'Final Fight\'s Long Journey to the Living Room',
     subtitle: 'How Capcom\'s brawler was cut, altered, and censored across every platform it touched',
     game: 'Final Fight',
@@ -99,6 +112,9 @@ module.exports = [
   },
   {
     id: 'earthbound-mother-localisation',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'The Long Wait for EarthBound',
     subtitle: 'How Nintendo\'s most unusual RPG series spent years locked in Japan while its fanbase grew in translation',
     game: 'Mother / EarthBound',
@@ -123,6 +139,9 @@ module.exports = [
   },
   {
     id: 'bionic-commando-nazi-censorship',
+    sources: [
+      { title: 'Bionic Commando (1988 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)' },
+    ],
     title: 'Bionic Commando and the Invisible Enemy',
     subtitle: 'How Nintendo of America erased swastikas, the word "kill," and the name Hitler from a game about a soldier fighting Nazis',
     game: 'Bionic Commando',
@@ -143,6 +162,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-port-history',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II Across Every Platform',
     subtitle: 'Six years of ports, updates, and compromises — how the defining fighting game of its era was translated to hardware that could not contain it',
     game: 'Street Fighter II',
@@ -171,6 +193,10 @@ module.exports = [
   },
   {
     id: 'sonic-genesis-vs-master-system',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+      { title: 'Sonic the Hedgehog (8-bit video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)' },
+    ],
     title: 'Sonic the Hedgehog: Two Completely Different Games',
     subtitle: 'How the same character and brand name launched on two Sega platforms in 1991 as entirely unrelated games',
     game: 'Sonic the Hedgehog',
@@ -195,6 +221,9 @@ module.exports = [
   },
   {
     id: 'fire-emblem-western-exclusion',
+    sources: [
+      { title: 'Fire Emblem', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fire_Emblem' },
+    ],
     title: 'Fire Emblem\'s Fourteen-Year Absence',
     subtitle: 'How Nintendo\'s flagship strategy RPG series was considered too Japanese for export until a dying protagonist changed the calculation',
     game: 'Fire Emblem',
@@ -205,7 +234,7 @@ module.exports = [
     sections: [
       {
         title: 'The Localisation Decision',
-        html: '<p>Fire Emblem: Shadow Dragon and the Blade of Light (1990) was a tactical RPG with permadeath — units who died in battle were gone permanently — developed by Intelligent Systems and published by Nintendo. It sold 400,000 copies in Japan and generated four sequels through the 1990s, with a fifth in 2002. Nintendo of America did not localise any of them. The stated reason, repeated in contemporary interviews, was that Nintendo of America\'s market research indicated that tactical RPGs were a niche genre in North America and that the permadeath mechanic would frustrate players conditioned by JRPGs where death was reversible.</p><p>The calculation was difficult to dispute with available data: Western tactical RPG sales were modest through the 1990s. What Nintendo\'s market research could not measure was the potential demand among players who would have purchased the games had they been available — demand that existed in the absence of products to purchase and therefore generated no sales signal.</p>',
+        html: '<p>Fire Emblem: Shadow Dragon and the Blade of Light (1990) was a tactical RPG with permadeath — units who died in battle were gone permanently — developed by Intelligent Systems and published by Nintendo. It had sold 329,087 copies in Japan by 2002 and generated four sequels through the 1990s, with a fifth in 2002. Nintendo of America did not localise any of them. The stated reason, repeated in contemporary interviews, was that Nintendo of America\'s market research indicated that tactical RPGs were a niche genre in North America and that the permadeath mechanic would frustrate players conditioned by JRPGs where death was reversible.</p><p>The calculation was difficult to dispute with available data: Western tactical RPG sales were modest through the 1990s. What Nintendo\'s market research could not measure was the potential demand among players who would have purchased the games had they been available — demand that existed in the absence of products to purchase and therefore generated no sales signal.</p>',
       },
       {
         title: 'Smash Bros. and the Discovery of Demand',
@@ -215,6 +244,9 @@ module.exports = [
   },
   {
     id: 'contra-naming-differences',
+    sources: [
+      { title: 'Contra (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Contra_(video_game)' },
+    ],
     title: 'Contra and the Geography of Names',
     subtitle: 'How the same run-and-gun game acquired different titles, different characters, and different connotations across three regional releases',
     game: 'Contra',
@@ -235,6 +267,9 @@ module.exports = [
   },
   {
     id: 'pokemon-red-green-vs-red-blue',
+    sources: [
+      { title: 'Pokémon Red, Blue, and Yellow', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow' },
+    ],
     title: 'Pokémon Red & Green vs Red & Blue',
     subtitle: 'Why the West never got Pokémon Green — and why that was a mercy',
     game: 'Pokémon Red and Blue',
@@ -259,6 +294,9 @@ module.exports = [
   },
   {
     id: 'link-to-the-past-religious-censorship',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'A Link to the Past — Localisation & Religious Censorship',
     subtitle: 'How "Triforce of the Gods" became "A Link to the Past," and the priest became a wise man',
     game: 'The Legend of Zelda: A Link to the Past',
@@ -283,6 +321,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-biohazard-regional',
+    sources: [
+      { title: 'Resident Evil (1996 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)' },
+    ],
     title: 'Resident Evil vs Biohazard',
     subtitle: 'The West got a shorter, black-and-white intro, no auto-aim, and a deliberately harder game',
     game: 'Resident Evil',
@@ -307,6 +348,9 @@ module.exports = [
   },
   {
     id: 'dragon-quest-dragon-warrior',
+    sources: [
+      { title: 'Dragon Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dragon_Quest' },
+    ],
     title: 'Dragon Quest vs Dragon Warrior',
     subtitle: 'Japan\'s biggest RPG flopped so badly in America that Nintendo gave it away free — and accidentally built Nintendo Power',
     game: 'Dragon Quest / Dragon Warrior',
@@ -331,6 +375,9 @@ module.exports = [
   },
   {
     id: 'secret-of-mana-woolsey-translation',
+    sources: [
+      { title: 'Secret of Mana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Secret_of_Mana' },
+    ],
     title: 'Secret of Mana — The Cut Game',
     subtitle: 'Built for a CD add-on that never shipped, gutted to fit a cartridge, then translated in thirty days with 40% of the text "nuked"',
     game: 'Secret of Mana',
@@ -355,6 +402,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-numbering',
+    sources: [
+      { title: 'Final Fantasy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy' },
+    ],
     title: 'The Final Fantasy Numbering Mess',
     subtitle: 'How skipped Japanese releases left America with a Final Fantasy II that was really IV, and a III that was really VI',
     game: 'Final Fantasy series',
@@ -379,6 +429,9 @@ module.exports = [
   },
   {
     id: 'mega-man-box-art',
+    sources: [
+      { title: 'Mega Man (1987 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)' },
+    ],
     title: 'Mega Man\'s 24-Hour Box Art',
     subtitle: 'Why the American cover of a beloved Japanese platformer depicts a middle-aged man in an ill-fitting jumpsuit holding a pistol',
     game: 'Mega Man',
@@ -403,6 +456,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-nes-port',
+    sources: [
+      { title: 'Metal Gear (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_(video_game)' },
+    ],
     title: 'The Metal Gear Most of the West Played Was Not Kojima\'s',
     subtitle: 'A three-month NES port with no Metal Gear in it introduced America to the series and outsold the original',
     game: 'Metal Gear',
@@ -427,6 +483,9 @@ module.exports = [
   },
   {
     id: 'panel-de-pon-tetris-attack',
+    sources: [
+      { title: 'Panel de Pon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Panel_de_Pon' },
+    ],
     title: 'The Puzzle Game the West Knew as Tetris Attack Has Nothing To Do With Tetris',
     subtitle: 'Nintendo replaced an entire original cast with Yoshi\'s Island characters and borrowed the name of an unrelated game — and the version that actually existed stayed unreleased in the West for twenty-five years',
     game: 'Panel de Pon / Tetris Attack',
@@ -451,6 +510,9 @@ module.exports = [
   },
   {
     id: 'streets-of-rage-3-bare-knuckle-iii',
+    sources: [
+      { title: 'Streets of Rage 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Streets_of_Rage_3' },
+    ],
     title: 'Streets of Rage 3 Is a Harder, Blanker Game Than Bare Knuckle III',
     subtitle: 'Sega of America raised the difficulty, rewrote the plot, recoloured a lead and deleted a boss — turning the series\' most ambitious entry into its most poorly received',
     game: 'Bare Knuckle III / Streets of Rage 3',
@@ -475,6 +537,9 @@ module.exports = [
   },
   {
     id: 'kirby-box-art-eyebrows',
+    sources: [
+      { title: 'Kirby (character)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kirby_(character)' },
+    ],
     title: 'Kirby Has Been Angry in America and Cheerful in Japan for Thirty Years',
     subtitle: 'It started with a monochrome handheld that could not show he was pink, and hardened into a deliberate, permanent split in how one character is sold in two territories',
     game: 'Kirby\'s Dream Land and the Kirby series',

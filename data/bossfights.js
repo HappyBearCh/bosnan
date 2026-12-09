@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'mike-tyson-punch-out',
+    sources: [
+      { title: 'Punch-Out!! (NES)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Punch-Out!!_(NES)' },
+    ],
     title: 'Mike Tyson — The Unconquerable Final Boss',
     game: 'Mike Tyson\'s Punch-Out!!',
     platform: 'NES',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'mother-brain-super-metroid',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: 'Mother Brain — The Final Reckoning on Zebes',
     game: 'Super Metroid',
     platform: 'SNES',
@@ -59,6 +65,10 @@ module.exports = [
   },
   {
     id: 'psycho-mantis-metal-gear-solid',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+      { title: 'Psycho Mantis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Psycho_Mantis' },
+    ],
     title: 'Psycho Mantis — The Boss Who Reads Your Memory Card',
     game: 'Metal Gear Solid',
     platform: 'PlayStation',
@@ -87,6 +97,10 @@ module.exports = [
   },
   {
     id: 'bowser-super-mario-bros',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+      { title: 'Bowser (character)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bowser_(character)' },
+    ],
     title: 'Bowser — The King of the Koopas',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -115,6 +129,9 @@ module.exports = [
   },
   {
     id: 'ganon-link-to-the-past',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'Ganon — The Demon King Revealed',
     game: 'The Legend of Zelda: A Link to the Past',
     platform: 'SNES',
@@ -143,6 +160,9 @@ module.exports = [
   },
   {
     id: 'dr-wily-mega-man-2',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Dr. Wily\'s Flying Saucer — The Final Confrontation',
     game: 'Mega Man 2',
     platform: 'NES',
@@ -171,6 +191,9 @@ module.exports = [
   },
   {
     id: 'lavos-chrono-trigger',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Lavos — The Parasite at the End of Time',
     game: 'Chrono Trigger',
     platform: 'SNES',
@@ -198,6 +221,10 @@ module.exports = [
   },
   {
     id: 'kefka-final-fantasy-vi',
+    sources: [
+      { title: 'Final Fantasy VI', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VI' },
+      { title: 'Kefka Palazzo', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kefka_Palazzo' },
+    ],
     title: 'Kefka Palazzo — The God Who Won',
     game: 'Final Fantasy VI',
     platform: 'SNES',
@@ -208,7 +235,7 @@ module.exports = [
     description: 'Kefka in Final Fantasy VI is the only JRPG villain of the 16-bit era who actually succeeds — he destroys civilisation at the midpoint of the game, rules as a god for a year, and must be defeated not to prevent catastrophe but to end a catastrophe already achieved, making the final fight a statement about nihilism rather than prevention.',
     longDescription: 'Kefka Palazzo begins Final Fantasy VI as comic relief: a cackling, unstable general whose clown aesthetic conceals genuine sadism and an escalating body count. By the game\'s midpoint he has poisoned a kingdom, upset the balance of the Warring Triad statues, and used their power to reshape the world — the second half of the game takes place in the ruins of civilisation he created. The final battle is fought against Kefka in his ascended god form, a grotesque angelic tower of forms, backed by "Dancing Mad" — a seventeen-minute four-movement composition by Nobuo Uematsu that mirrors the fight\'s escalation. Kefka\'s nihilism, his genuine philosophical conviction that destruction is the only honest response to existence, makes him JRPG\'s first ideologically coherent villain.',
     keyFacts: [
-      'Kefka is the only major JRPG villain of the 16-bit era who successfully achieves his goal — he destroys the world and rules it for a year before the final confrontation',
+      'Kefka is one of the rare 16-bit JRPG villains who achieves his goal mid-game — he destroys the world and rules it for a year before the final confrontation',
       '"Dancing Mad," the final boss theme, runs seventeen minutes and is structured in four movements reflecting Kefka\'s theological ascent',
       'The final boss sequence requires managing three separate parties simultaneously across a gauntlet of lesser bosses before reaching Kefka',
     ],
@@ -225,6 +252,10 @@ module.exports = [
   },
   {
     id: 'sephiroth-final-fantasy-vii',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+      { title: 'Sephiroth (Final Fantasy)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sephiroth_(Final_Fantasy)' },
+    ],
     title: 'Safer Sephiroth — The One-Winged Angel',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -253,6 +284,9 @@ module.exports = [
   },
   {
     id: 'death-castlevania',
+    sources: [
+      { title: 'Castlevania (1986 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)' },
+    ],
     title: 'Death — The Grim Reaper of Castlevania',
     game: 'Castlevania',
     platform: 'NES',
@@ -281,6 +315,10 @@ module.exports = [
   },
   {
     id: 'm-bison-street-fighter-ii',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+      { title: 'M. Bison', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/M._Bison' },
+    ],
     title: 'M. Bison — The Final Dictator',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade',
@@ -309,6 +347,9 @@ module.exports = [
   },
   {
     id: 'ganondorf-ocarina-of-time',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'Ganondorf — Showdown at the Top of the Tower',
     game: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64',
@@ -337,6 +378,9 @@ module.exports = [
   },
   {
     id: 'dracula-castlevania',
+    sources: [
+      { title: 'Dracula (Castlevania)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dracula_(Castlevania)' },
+    ],
     title: 'Dracula',
     game: 'Castlevania',
     platform: 'NES',
@@ -365,6 +409,9 @@ module.exports = [
   },
   {
     id: 'ridley-metroid',
+    sources: [
+      { title: 'Ridley (Metroid)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ridley_(Metroid)' },
+    ],
     title: 'Ridley',
     game: 'Metroid series',
     platform: 'NES / SNES / GameCube',
@@ -393,6 +440,9 @@ module.exports = [
   },
   {
     id: 'andross-star-fox-64',
+    sources: [
+      { title: 'Star Fox 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_64' },
+    ],
     title: 'Andross',
     game: 'Star Fox 64',
     platform: 'Nintendo 64',
@@ -421,6 +471,9 @@ module.exports = [
   },
   {
     id: 'the-end-metal-gear-solid-3',
+    sources: [
+      { title: 'Metal Gear Solid 3: Snake Eater', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater' },
+    ],
     title: 'The End: The Boss You Can Outlive',
     game: 'Metal Gear Solid 3: Snake Eater',
     platform: 'PlayStation 2',
@@ -449,6 +502,9 @@ module.exports = [
   },
   {
     id: 'yellow-devil-mega-man',
+    sources: [
+      { title: 'Mega Man (1987 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)' },
+    ],
     title: 'The Yellow Devil and the Pause Button',
     game: 'Mega Man',
     platform: 'NES',
@@ -477,6 +533,9 @@ module.exports = [
   },
   {
     id: 'emerald-ruby-weapon-ff7',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Emerald and Ruby Weapon: The Optional Wall',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -505,6 +564,9 @@ module.exports = [
   },
   {
     id: 'culex-super-mario-rpg',
+    sources: [
+      { title: 'Super Mario RPG', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_RPG' },
+    ],
     title: 'Culex — The Final Fantasy Boss Hiding in a Mario Game',
     game: 'Super Mario RPG: Legend of the Seven Stars',
     platform: 'Super Nintendo',
@@ -533,6 +595,10 @@ module.exports = [
   },
   {
     id: 'nemesis-resident-evil-3',
+    sources: [
+      { title: 'Resident Evil 3: Nemesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis' },
+      { title: 'Nemesis (Resident Evil)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nemesis_(Resident_Evil)' },
+    ],
     title: 'Nemesis — The Monster That Follows You Through Doors',
     game: 'Resident Evil 3: Nemesis',
     platform: 'PlayStation',
@@ -561,6 +627,9 @@ module.exports = [
   },
   {
     id: 'shao-kahn-mortal-kombat-ii',
+    sources: [
+      { title: 'Mortal Kombat II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_II' },
+    ],
     title: 'Shao Kahn — The Final Boss Who Taunts You While He Wins',
     game: 'Mortal Kombat II',
     platform: 'Arcade',

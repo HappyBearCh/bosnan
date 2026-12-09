@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'super-mario-super-show',
+    sources: [
+      { title: 'The Super Mario Bros. Super Show!', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Super_Show!' },
+    ],
     title: 'The Super Mario Bros. Super Show!',
     franchise: 'Super Mario Bros.',
     type: 'Cartoon',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'nintendo-cereal-system',
+    sources: [
+      { title: 'Nintendo Cereal System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Cereal_System' },
+    ],
     title: 'Nintendo Cereal System',
     franchise: 'Super Mario Bros. / Zelda',
     type: 'Cereal',
@@ -59,6 +65,10 @@ module.exports = [
   },
   {
     id: 'sonic-saturday-cartoon',
+    sources: [
+      { title: 'Adventures of Sonic the Hedgehog', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Adventures_of_Sonic_the_Hedgehog' },
+      { title: 'Sonic the Hedgehog (TV series)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(TV_series)' },
+    ],
     title: 'Adventures of Sonic the Hedgehog and Sonic SatAM',
     franchise: 'Sonic the Hedgehog',
     type: 'Cartoon',
@@ -87,6 +97,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-animated-film',
+    sources: [
+      { title: 'Street Fighter II: The Animated Movie', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_Animated_Movie' },
+    ],
     title: 'Street Fighter II: The Animated Movie',
     franchise: 'Street Fighter',
     type: 'Film',
@@ -115,6 +128,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat-film-1995',
+    sources: [
+      { title: 'Mortal Kombat (1995 film)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1995_film)' },
+    ],
     title: 'Mortal Kombat (1995 Film)',
     franchise: 'Mortal Kombat',
     type: 'Film',
@@ -143,6 +159,9 @@ module.exports = [
   },
   {
     id: 'super-mario-bros-film-1993',
+    sources: [
+      { title: 'Super Mario Bros. (film)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._(film)' },
+    ],
     title: 'Super Mario Bros. (1993 Film)',
     franchise: 'Super Mario Bros.',
     type: 'Film',
@@ -171,6 +190,9 @@ module.exports = [
   },
   {
     id: 'pokemon-trading-card-game',
+    sources: [
+      { title: 'Pokémon Trading Card Game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game' },
+    ],
     title: 'Pokémon Trading Card Game',
     franchise: 'Pokémon',
     type: 'Card Game',
@@ -199,6 +221,9 @@ module.exports = [
   },
   {
     id: 'captain-n-gamemaster',
+    sources: [
+      { title: 'Captain N: The Game Master', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master' },
+    ],
     title: 'Captain N: The Game Master',
     franchise: 'Nintendo (Multiple)',
     type: 'Cartoon',
@@ -227,6 +252,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-saturday-supercade',
+    sources: [
+      { title: 'Saturday Supercade', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Saturday_Supercade' },
+    ],
     title: 'Donkey Kong on Saturday Supercade',
     franchise: 'Donkey Kong',
     type: 'Cartoon',
@@ -255,6 +283,9 @@ module.exports = [
   },
   {
     id: 'game-boy-pop-culture',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: "The Game Boy in Pop Culture",
     franchise: 'Game Boy',
     type: 'Clothing',
@@ -283,6 +314,9 @@ module.exports = [
   },
   {
     id: 'zelda-cdi-games',
+    sources: [
+      { title: 'Zelda CD-i games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zelda_CD-i_games' },
+    ],
     title: "The Zelda CD-i Games",
     franchise: 'The Legend of Zelda',
     type: 'Video Game',
@@ -311,6 +345,9 @@ module.exports = [
   },
   {
     id: 'pokemon-anime-1997',
+    sources: [
+      { title: 'Pokémon (TV series)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_(TV_series)' },
+    ],
     title: 'Pokémon (Anime)',
     franchise: 'Pokémon',
     type: 'Anime',
@@ -321,7 +358,7 @@ module.exports = [
     longDescription: 'The Pokémon anime premiered in Japan on 1 April 1997, adapting the hit Game Boy games into a television series following the young trainer Ash Ketchum and his electric-mouse partner Pikachu as they travelled to catch and battle Pokémon. It became an instant sensation: by December of that year, a striking 55 percent of kindergarten, elementary, and middle-school-aged children in the Kawasaki school district near Tokyo were tuning in on Tuesday evenings. The anime rapidly became one of the most important pillars of the Pokémon media empire, driving interest in the games, trading cards, and merchandise and helping transform a video game into a worldwide cultural juggernaut.\n\nThe series\' early success was interrupted by one of the most notorious incidents in television history. On 16 December 1997, at 6:30 p.m., the episode "Dennō Senshi Porygon" ("Electric Soldier Porygon") aired its sole broadcast, watched by roughly 4.6 million households and topping its time slot. About twenty minutes in, a scene in which Pikachu stops missiles with a Thunderbolt attack produced an explosion depicted with rapidly flashing red and blue lights. The intense strobing triggered photosensitive epileptic seizures in viewers across Japan, and more than 600 people, mostly children, were taken to hospital in an event that became known in Japan as "Pokémon Shock."\n\nThe fallout was immediate and lasting. The anime went on a nearly four-month hiatus, and the following week\'s scheduled episode was pulled. When production resumed, the studio OLM dropped the strobing effects from Pikachu\'s electric attacks, and the incident prompted the introduction of important safety standards and guidelines for flashing imagery in television broadcasting — reforms whose influence extended well beyond Pokémon. The Porygon episode itself was never rebroadcast and never aired outside Japan, and in a curious twist, Porygon — despite being an innocent bystander in the episode, with Pikachu\'s attack causing the flashes — was quietly sidelined and never again given a prominent role in the series.\n\nDespite this dramatic early crisis, the Pokémon anime went on to achieve massive and enduring global success, becoming one of the longest-running and most widely distributed animated series in the world. Ash and Pikachu became the human faces of the franchise for a generation, and the show functioned as a powerful engine of merchandising and brand-building that helped make Pokémon one of the highest-grossing media franchises ever created. Its combination of phenomenal reach and a genuinely consequential real-world incident makes the anime one of the most significant pieces of video game–derived media in history.',
     keyFacts: [
       'Premiered in Japan on 1 April 1997, following Ash Ketchum and Pikachu',
-      'A phenomenon: 55% of some Tokyo-area schoolchildren were watching by December 1997',
+      'An immediate ratings hit in Japan, airing weekly on TV Tokyo',
       'The "Porygon" episode (16 Dec 1997) induced seizures in 600+ viewers, mostly children',
       'The incident spurred TV broadcast safety standards for flashing imagery worldwide',
     ],
@@ -339,6 +376,9 @@ module.exports = [
   },
   {
     id: 'pac-man-fever-craze',
+    sources: [
+      { title: 'Pac-Man Fever (song)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man_Fever_(song)' },
+    ],
     title: 'Pac-Man Fever & the Merchandise Craze',
     franchise: 'Pac-Man',
     type: 'Music / Merchandise',
@@ -367,6 +407,9 @@ module.exports = [
   },
   {
     id: 'legend-of-zelda-cartoon-1989',
+    sources: [
+      { title: 'The Legend of Zelda (TV series)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(TV_series)' },
+    ],
     title: 'The Legend of Zelda (Animated Series)',
     franchise: 'The Legend of Zelda',
     type: 'Cartoon',
@@ -395,19 +438,23 @@ module.exports = [
   },
   {
     id: 'tamagotchi',
+    sources: [
+      { title: 'Tamagotchi', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tamagotchi' },
+      { title: 'A Brief History of the Tamagotchi', publisher: 'Mental Floss', url: 'https://www.mentalfloss.com/fun/toys/tamagotchi-history' },
+    ],
     title: 'Tamagotchi',
     franchise: 'Tamagotchi',
     type: 'Virtual Pet Toy',
     year: 1996,
     manufacturer: 'Bandai',
     era: '1990s',
-    description: 'An egg on a keychain with three buttons and a creature that would die if you ignored it. Bandai\'s first American shipment — 1.5 million units — sold out in thirty-six hours.',
-    longDescription: 'Tamagotchi was conceived by Akihiro Yokoi of the toy-design firm WiZ and turned into a product by Aki Maita of Bandai\'s marketing department. It launched in Japan on 23 November 1996 and reached the United States on 1 May 1997, and it is one of the purest ideas in the history of consumer electronics: a monochrome LCD creature, in an egg-shaped shell, that hatches, demands food, requires its mess cleaned up, gets sick, and — if neglected — dies. There is no score, no win condition, and no way to pause. It runs on a real clock, and it will need you at three in the morning.\n\nThe demand was extraordinary. Bandai\'s first American shipment of 1.5 million units vanished within thirty-six hours. Ten million units sold globally within under a year, and roughly 40 million in the first eighteen months. Schools banned them, because children could not be persuaded to let their pet die during lessons. Yokoi and Maita were awarded the 1997 Ig Nobel Prize for economics — dubbed the father and mother of Tamagotchi — for a toy that, as the citation implied, extracted enormous quantities of human attention in exchange for nothing at all. Cumulative sales have since passed 98 million units.',
+    description: 'An egg on a keychain with three buttons and a creature that would die if you ignored it. In the US, FAO Schwarz sold 30,000 in its first three days on sale.',
+    longDescription: 'Tamagotchi was conceived by Akihiro Yokoi of the toy-design firm WiZ and turned into a product by Aki Maita of Bandai\'s marketing department. It launched in Japan on 23 November 1996 and reached the United States on 1 May 1997, and it is one of the purest ideas in the history of consumer electronics: a monochrome LCD creature, in an egg-shaped shell, that hatches, demands food, requires its mess cleaned up, gets sick, and — if neglected — dies. There is no score, no win condition, and no way to pause. It runs on a real clock, and it will need you at three in the morning.\n\nThe demand was extraordinary. In the US, FAO Schwarz sold 30,000 in its stores in the first three days alone. Bandai had sold 10 million units by July 1997 and nearly 40 million by spring 1998. Schools banned them, because children could not be persuaded to let their pet die during lessons. Yokoi and Maita were awarded the 1997 Ig Nobel Prize for economics — dubbed the father and mother of Tamagotchi — for a toy that, as the citation implied, extracted enormous quantities of human attention in exchange for nothing at all. About 12 million of the original\'s roughly 40 million sales were in the US and Canada.',
     keyFacts: [
       'Conceived by Akihiro Yokoi of WiZ and developed into a product by Aki Maita of Bandai',
       'Launched in Japan on 23 November 1996 and in the United States on 1 May 1997',
-      'The first American shipment of 1.5 million units sold out within thirty-six hours',
-      'Around 40 million units sold in the first eighteen months; over 98 million to date',
+      'FAO Schwarz sold 30,000 in its stores in the first three days of US sales',
+      'Nearly 40 million units sold by spring 1998, about 18 months after launch',
       'Yokoi and Maita received the 1997 Ig Nobel Prize for economics',
     ],
     notableFor: 'Proving that people will care intensely about a few dozen pixels that need them',
@@ -424,6 +471,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-spirits-within',
+    sources: [
+      { title: 'Final Fantasy: The Spirits Within', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy%3A_The_Spirits_Within' },
+    ],
     title: 'Final Fantasy: The Spirits Within',
     franchise: 'Final Fantasy',
     type: 'Feature Film',
@@ -453,6 +503,9 @@ module.exports = [
   },
   {
     id: 'lara-croft-tomb-raider-film',
+    sources: [
+      { title: 'Lara Croft: Tomb Raider', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lara_Croft%3A_Tomb_Raider' },
+    ],
     title: 'Lara Croft: Tomb Raider',
     franchise: 'Tomb Raider',
     type: 'Feature Film',
@@ -482,6 +535,9 @@ module.exports = [
   },
   {
     id: 'tiger-electronics-lcd-games',
+    sources: [
+      { title: 'Tiger Electronics', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tiger_Electronics' },
+    ],
     title: 'Tiger Electronics LCD Handhelds',
     franchise: 'Various (licensed)',
     type: 'Handheld Toy',
@@ -510,6 +566,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii-hasbro-figures',
+    sources: [
+      { title: 'G.I. Joe: A Real American Hero', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/G.I._Joe%3A_A_Real_American_Hero' },
+    ],
     title: 'Street Fighter II G.I. Joe Action Figures',
     franchise: 'Street Fighter',
     type: 'Action Figures',
@@ -538,6 +597,9 @@ module.exports = [
   },
   {
     id: 'pokemon-burger-king-recall',
+    sources: [
+      { title: 'Pokémon: The First Movie', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_The_First_Movie' },
+    ],
     title: 'The Burger King Pokémon Ball Recall',
     franchise: 'Pokémon',
     type: 'Fast-Food Promotion',

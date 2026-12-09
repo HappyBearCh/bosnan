@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'most-influential-games',
+    sources: [
+      { title: 'History of video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/History_of_video_games' },
+    ],
     title: '50 Most Influential Games',
     subtitle: 'Top 10 from the definitive list',
     category: 'History',
@@ -22,6 +25,9 @@ module.exports = [
   },
   {
     id: 'best-soundtracks',
+    sources: [
+      { title: 'Video game music', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_music' },
+    ],
     title: 'The 10 Best Soundtracks',
     subtitle: 'Music that outlived its hardware',
     category: 'Culture',
@@ -41,6 +47,9 @@ module.exports = [
   },
   {
     id: 'nes-defining-games',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: '10 Games That Defined the NES',
     subtitle: 'The cartridges that made a console legendary',
     category: 'Top Games',
@@ -60,6 +69,9 @@ module.exports = [
   },
   {
     id: 'snes-defining-games',
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
+    ],
     title: '10 Games That Defined the SNES',
     subtitle: 'The 16-bit era\'s essential library',
     category: 'Top Games',
@@ -79,6 +91,9 @@ module.exports = [
   },
   {
     id: 'hardest-retro-games',
+    sources: [
+      { title: 'Game difficulty', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_difficulty' },
+    ],
     title: '10 Hardest Retro Games',
     subtitle: 'Titles that defeated most players who attempted them',
     category: 'Design',
@@ -98,6 +113,9 @@ module.exports = [
   },
   {
     id: 'greatest-designers',
+    sources: [
+      { title: 'Video game designer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_designer' },
+    ],
     title: 'The 10 Greatest Game Designers',
     subtitle: 'The creators who shaped the medium',
     category: 'History',
@@ -117,12 +135,15 @@ module.exports = [
   },
   {
     id: 'graphical-milestones',
+    sources: [
+      { title: 'Video game graphics', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_graphics' },
+    ],
     title: '10 Games That Changed Graphics',
     subtitle: 'Visual leaps that redefined what games could show',
     category: 'Technology',
     description: 'Games that advanced the visual frontier — not merely through hardware improvement, but through specific technical innovations or artistic choices that permanently expanded what game graphics could accomplish.',
     items: [
-      { rank: 1, title: 'Super Mario 64 (1996, N64)', note: 'The first fully 3D platformer with a free-camera system demonstrated that three-dimensional game spaces could be navigated intuitively, establishing graphical and spatial conventions still in use today.' },
+      { rank: 1, title: 'Super Mario 64 (1996, N64)', note: 'Not the first 3D platformer — Jumping Flash! beat it by a year — but its analogue control and free camera demonstrated that three-dimensional game spaces could be navigated intuitively, establishing graphical and spatial conventions still in use today.' },
       { rank: 2, title: 'Donkey Kong Country (1994, SNES)', note: 'Rare\'s pre-rendered Silicon Graphics workstation models, converted to SNES sprites, produced visuals many players could hardly believe ran on 16-bit hardware.' },
       { rank: 3, title: 'Virtua Fighter (1993, Arcade)', note: 'The first polygon-based 3D fighting game demonstrated that real-time 3D characters could animate with sufficient detail for competitive gameplay, announcing the end of the sprite era.' },
       { rank: 4, title: 'Quake (1996, PC)', note: 'id Software\'s fully 3D engine — no sprite-based enemies, full environment geometry — shipped with a software renderer, and its GLQuake update helped drive the consumer 3D graphics card market.' },
@@ -136,6 +157,9 @@ module.exports = [
   },
   {
     id: 'forgotten-masterpieces',
+    sources: [
+      { title: 'Cult following', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cult_following' },
+    ],
     title: '10 Forgotten Masterpieces',
     subtitle: 'Essential games that time passed by',
     category: 'Culture',
@@ -155,6 +179,9 @@ module.exports = [
   },
   {
     id: 'best-arcade-games',
+    sources: [
+      { title: 'Golden age of arcade video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games' },
+    ],
     title: 'The 10 Best Arcade Games',
     subtitle: 'The coin-op classics that defined an era',
     category: 'Top Games',
@@ -174,6 +201,9 @@ module.exports = [
   },
   {
     id: 'genre-defining-games',
+    sources: [
+      { title: 'Video game genre', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_genre' },
+    ],
     title: '10 Games That Defined the Genre',
     subtitle: 'The titles that gave genres their rules',
     category: 'Design',
@@ -193,6 +223,9 @@ module.exports = [
   },
   {
     id: 'essential-game-boy-games',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'Essential Game Boy Games',
     subtitle: 'Top 10 from the definitive list',
     category: 'Platform',
@@ -212,6 +245,9 @@ module.exports = [
   },
   {
     id: 'greatest-pc-games-1990s',
+    sources: [
+      { title: 'PC game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PC_game' },
+    ],
     title: 'Greatest PC Games of the 1990s',
     subtitle: 'Top 10 from the definitive list',
     category: 'Platform',
@@ -231,6 +267,9 @@ module.exports = [
   },
   {
     id: 'best-fighting-games',
+    sources: [
+      { title: 'Fighting game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fighting_game' },
+    ],
     title: 'Best Retro Fighting Games',
     subtitle: 'Top 10 from the definitive list',
     category: 'Genre',
@@ -250,6 +289,9 @@ module.exports = [
   },
   {
     id: 'genesis-defining-games',
+    sources: [
+      { title: 'Sega Genesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+    ],
     title: 'Genesis / Mega Drive Defining Games',
     subtitle: 'Top 10 from the definitive list',
     category: 'Platform',
@@ -269,6 +311,9 @@ module.exports = [
   },
   {
     id: 'essential-playstation-games',
+    sources: [
+      { title: 'PlayStation (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_(console)' },
+    ],
     title: 'Essential PlayStation Games',
     subtitle: 'Top 10 from the definitive list',
     category: 'Platform',
@@ -288,6 +333,9 @@ module.exports = [
   },
   {
     id: 'essential-nintendo-64-games',
+    sources: [
+      { title: 'List of best-selling Nintendo 64 video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_64_video_games' },
+    ],
     title: 'Essential Nintendo 64 Games',
     subtitle: 'Ten games from the console that had to invent 3D',
     category: 'Platform',
@@ -307,6 +355,9 @@ module.exports = [
   },
   {
     id: 'essential-sega-saturn-games',
+    sources: [
+      { title: 'Sega Saturn', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Saturn' },
+    ],
     title: 'Essential Sega Saturn Games',
     subtitle: 'Ten reasons the Saturn\'s commercial failure was not a quality problem',
     category: 'Platform',
@@ -326,6 +377,9 @@ module.exports = [
   },
   {
     id: 'greatest-shoot-em-ups',
+    sources: [
+      { title: 'Shoot ’em up', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shoot_%27em_up' },
+    ],
     title: 'Greatest Shoot-\'em-Ups',
     subtitle: 'Ten games from the genre that refused to compromise',
     category: 'Genre',

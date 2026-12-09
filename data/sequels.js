@@ -2,6 +2,9 @@
 module.exports = [
   {
     id: 'super-mario-bros-3',
+    sources: [
+      { title: 'Super Mario Bros. 3', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros._3' },
+    ],
     title: 'Super Mario Bros. 3',
     series: 'Super Mario Bros.',
     original: 'Super Mario Bros.',
@@ -37,6 +40,9 @@ module.exports = [
   },
   {
     id: 'zelda-link-to-the-past',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'The Legend of Zelda: A Link to the Past',
     series: 'The Legend of Zelda',
     original: 'Zelda II: The Adventure of Link',
@@ -72,6 +78,9 @@ module.exports = [
   },
   {
     id: 'castlevania-symphony-of-the-night',
+    sources: [
+      { title: 'Castlevania: Symphony of the Night', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night' },
+    ],
     title: 'Castlevania: Symphony of the Night',
     series: 'Castlevania',
     original: 'Castlevania: Rondo of Blood',
@@ -107,6 +116,9 @@ module.exports = [
   },
   {
     id: 'super-metroid',
+    sources: [
+      { title: 'Super Metroid', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Metroid' },
+    ],
     title: 'Super Metroid',
     series: 'Metroid',
     original: 'Metroid II: Return of Samus',
@@ -142,6 +154,9 @@ module.exports = [
   },
   {
     id: 'mega-man-2',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Mega Man 2',
     series: 'Mega Man',
     original: 'Mega Man',
@@ -173,6 +188,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-ii',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II',
     series: 'Street Fighter',
     original: 'Street Fighter',
@@ -204,6 +222,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-iv',
+    sources: [
+      { title: 'Final Fantasy IV', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_IV' },
+    ],
     title: 'Final Fantasy IV',
     series: 'Final Fantasy',
     original: 'Final Fantasy III',
@@ -235,6 +256,9 @@ module.exports = [
   },
   {
     id: 'sonic-the-hedgehog-2',
+    sources: [
+      { title: 'Sonic the Hedgehog 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2' },
+    ],
     title: 'Sonic the Hedgehog 2',
     series: 'Sonic the Hedgehog',
     original: 'Sonic the Hedgehog',
@@ -254,7 +278,7 @@ module.exports = [
     keyFacts: [
       'Sonic 2 sold over 6 million copies — significantly more than the original\'s launch numbers',
       'The game was developed largely in the US by a team at Sega of America\'s STI division',
-      'Knuckles the Echidna was developed during Sonic 2\'s production but held for Sonic 3',
+      'Introduced Tails as Sonic’s playable sidekick, with a two-player mode built around him',
       'The Spin Dash was added late in development in response to player feedback from the original',
     ],
     sections: [
@@ -266,6 +290,9 @@ module.exports = [
   },
   {
     id: 'doom-ii',
+    sources: [
+      { title: 'Doom II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_II' },
+    ],
     title: 'Doom II: Hell on Earth',
     series: 'Doom',
     original: 'Doom',
@@ -297,6 +324,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-country-2',
+    sources: [
+      { title: 'Donkey Kong Country 2: Diddy’s Kong Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_Country_2%3A_Diddy%27s_Kong_Quest' },
+    ],
     title: 'Donkey Kong Country 2: Diddy\'s Kong Quest',
     series: 'Donkey Kong Country',
     original: 'Donkey Kong Country',
@@ -314,7 +344,7 @@ module.exports = [
       'Kremkoin collectible system with a bonus world requiring all collectibles',
     ],
     keyFacts: [
-      'DKC2 sold 5.15 million copies, making it one of the best-selling SNES games',
+      'DKC2 sold 4.37 million copies in the US and Japan alone, making it one of the best-selling SNES games',
       'David Wise\'s soundtrack is frequently cited as among the greatest in platformer history',
       'Rare completed the game in approximately one year of development',
       'Funky\'s Flights lets players fly between worlds they have already visited',
@@ -328,6 +358,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-2',
+    sources: [
+      { title: 'Resident Evil 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_2' },
+    ],
     title: 'Resident Evil 2',
     series: 'Resident Evil',
     original: 'Resident Evil',
@@ -345,7 +378,7 @@ module.exports = [
       'Expanded enemy roster including Lickers and the G-Monster evolutionary chain',
     ],
     keyFacts: [
-      'RE2 sold 4.96 million copies on PlayStation, becoming the second best-selling game in the series',
+      'RE2 sold 4.96 million copies on PlayStation, making it one of the best-selling games in the series',
       'Hideki Kamiya directed RE2; his original vision (Resident Evil 1.5) was scrapped and rebuilt from scratch',
       'The dual scenario structure means the game has four distinct playthroughs to see all content',
       'Capcom remade the game in 2019 using an over-the-shoulder third-person perspective to enormous critical acclaim',
@@ -359,6 +392,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII',
     series: 'Final Fantasy',
     original: 'Final Fantasy VI',
@@ -376,7 +412,7 @@ module.exports = [
       'Sony\'s marketing campaign targeting a non-JRPG Western audience',
     ],
     keyFacts: [
-      'Final Fantasy VII sold 9.8 million copies worldwide — more than the previous six games combined in the West',
+      'Final Fantasy VII sold 9.8 million copies worldwide — more than any previous Final Fantasy',
       'Its showing at E3 1996 was a PlayStation marketing centrepiece',
       'Aerith\'s death generated more discussion about JRPG storytelling than any previous moment in the genre',
       'Cloud Strife became the recognisable face of the Final Fantasy series and RPGs generally in Western popular culture',
@@ -390,6 +426,9 @@ module.exports = [
   },
   {
     id: 'majoras-mask',
+    sources: [
+      { title: 'The Legend of Zelda: Majora’s Mask', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask' },
+    ],
     title: 'The Legend of Zelda: Majora\'s Mask',
     series: 'The Legend of Zelda',
     original: 'The Legend of Zelda: Ocarina of Time',
@@ -425,6 +464,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-2',
+    sources: [
+      { title: 'Metal Gear Solid 2: Sons of Liberty', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_2%3A_Sons_of_Liberty' },
+    ],
     title: 'Metal Gear Solid 2: Sons of Liberty',
     series: 'Metal Gear',
     original: 'Metal Gear Solid',
@@ -460,6 +502,9 @@ module.exports = [
   },
   {
     id: 'grand-theft-auto-iii',
+    sources: [
+      { title: 'Grand Theft Auto III', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto_III' },
+    ],
     title: 'Grand Theft Auto III',
     series: 'Grand Theft Auto',
     original: 'Grand Theft Auto 2',
@@ -495,6 +540,9 @@ module.exports = [
   },
   {
     id: 'diablo-ii',
+    sources: [
+      { title: 'Diablo II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Diablo_II' },
+    ],
     title: 'Diablo II',
     series: 'Diablo',
     original: 'Diablo',
@@ -530,6 +578,9 @@ module.exports = [
   },
   {
     id: 'baldurs-gate-ii',
+    sources: [
+      { title: 'Baldur’s Gate II: Shadows of Amn', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Baldur%27s_Gate_II%3A_Shadows_of_Amn' },
+    ],
     title: 'Baldur\'s Gate II: Shadows of Amn',
     series: 'Baldur\'s Gate',
     original: 'Baldur\'s Gate',
@@ -565,6 +616,9 @@ module.exports = [
   },
   {
     id: 'silent-hill-2-sequel',
+    sources: [
+      { title: 'Silent Hill 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Silent_Hill_2' },
+    ],
     title: 'Silent Hill 2',
     series: 'Silent Hill',
     original: 'Silent Hill',

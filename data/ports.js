@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'street-fighter-ii',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II',
     originalPlatform: 'Arcade',
     year: 1991,
@@ -45,6 +48,9 @@ module.exports = [
   },
   {
     id: 'mortal-kombat',
+    sources: [
+      { title: 'Mortal Kombat (1992 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)' },
+    ],
     title: 'Mortal Kombat',
     originalPlatform: 'Arcade',
     year: 1992,
@@ -87,6 +93,9 @@ module.exports = [
   },
   {
     id: 'doom',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom',
     originalPlatform: 'PC (DOS)',
     year: 1993,
@@ -129,6 +138,9 @@ module.exports = [
   },
   {
     id: 'sonic-the-hedgehog-8bit',
+    sources: [
+      { title: 'Sonic the Hedgehog (8-bit video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)' },
+    ],
     title: 'Sonic the Hedgehog (8-bit ports)',
     originalPlatform: 'Sega Genesis',
     year: 1991,
@@ -165,6 +177,9 @@ module.exports = [
   },
   {
     id: 'final-fight',
+    sources: [
+      { title: 'Final Fight (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fight_(video_game)' },
+    ],
     title: 'Final Fight',
     originalPlatform: 'Arcade',
     year: 1989,
@@ -207,6 +222,9 @@ module.exports = [
   },
   {
     id: 'teenage-mutant-ninja-turtles-arcade',
+    sources: [
+      { title: 'Teenage Mutant Ninja Turtles (arcade game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game)' },
+    ],
     title: 'Teenage Mutant Ninja Turtles (Arcade)',
     originalPlatform: 'Arcade',
     year: 1989,
@@ -243,6 +261,9 @@ module.exports = [
   },
   {
     id: 'nba-jam',
+    sources: [
+      { title: 'NBA Jam (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)' },
+    ],
     title: 'NBA Jam',
     originalPlatform: 'Arcade',
     year: 1993,
@@ -285,6 +306,9 @@ module.exports = [
   },
   {
     id: 'out-run',
+    sources: [
+      { title: 'Out Run', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Out_Run' },
+    ],
     title: 'Out Run',
     originalPlatform: 'Arcade',
     year: 1986,
@@ -333,6 +357,9 @@ module.exports = [
   },
   {
     id: 'pac-man-atari-2600',
+    sources: [
+      { title: 'Pac-Man (Atari 2600 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man_(Atari_2600_video_game)' },
+    ],
     title: 'Pac-Man',
     originalPlatform: 'Arcade',
     year: 1980,
@@ -375,6 +402,9 @@ module.exports = [
   },
   {
     id: 'tetris-licensing',
+    sources: [
+      { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
+    ],
     title: 'Tetris',
     originalPlatform: 'PC (Soviet Union)',
     year: 1984,
@@ -423,6 +453,9 @@ module.exports = [
   },
   {
     id: 'castlevania-sotn-saturn',
+    sources: [
+      { title: 'Castlevania: Symphony of the Night', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night' },
+    ],
     title: 'Castlevania: Symphony of the Night',
     originalPlatform: 'PlayStation',
     year: 1997,
@@ -459,6 +492,9 @@ module.exports = [
   },
   {
     id: 'goldeneye-007',
+    sources: [
+      { title: 'GoldenEye 007 (1997 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)' },
+    ],
     title: 'GoldenEye 007',
     originalPlatform: 'Nintendo 64',
     year: 1997,
@@ -495,6 +531,9 @@ module.exports = [
   },
   {
     id: 'space-invaders-2600',
+    sources: [
+      { title: 'Space Invaders (Atari 2600 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Invaders_(Atari_2600_video_game)' },
+    ],
     title: 'Space Invaders',
     originalPlatform: 'Arcade',
     year: 1978,
@@ -516,6 +555,9 @@ module.exports = [
   },
   {
     id: 'prince-of-persia',
+    sources: [
+      { title: 'Prince of Persia (1989 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)' },
+    ],
     title: 'Prince of Persia',
     originalPlatform: 'Apple II',
     year: 1989,
@@ -538,6 +580,9 @@ module.exports = [
   },
   {
     id: 'lemmings',
+    sources: [
+      { title: 'Lemmings (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lemmings_(video_game)' },
+    ],
     title: 'Lemmings',
     originalPlatform: 'Amiga',
     year: 1991,
@@ -560,6 +605,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-2',
+    sources: [
+      { title: 'Resident Evil 2 (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_2_(1998_video_game)' },
+    ],
     title: 'Resident Evil 2',
     originalPlatform: 'PlayStation',
     year: 1998,
@@ -584,6 +632,9 @@ module.exports = [
   },
   {
     id: 'wolfenstein-3d',
+    sources: [
+      { title: 'Wolfenstein 3D', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wolfenstein_3D' },
+    ],
     title: 'Wolfenstein 3D',
     originalPlatform: 'MS-DOS',
     year: 1992,
@@ -608,6 +659,9 @@ module.exports = [
   },
   {
     id: 'another-world',
+    sources: [
+      { title: 'Another World (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Another_World_(video_game)' },
+    ],
     title: 'Another World (Out of This World)',
     originalPlatform: 'Amiga / Atari ST',
     year: 1991,
@@ -632,6 +686,9 @@ module.exports = [
   },
   {
     id: 'double-dragon',
+    sources: [
+      { title: 'Double Dragon (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Double_Dragon_(video_game)' },
+    ],
     title: 'Double Dragon',
     originalPlatform: 'Arcade',
     year: 1987,
@@ -676,6 +733,9 @@ module.exports = [
   },
   {
     id: 'space-harrier',
+    sources: [
+      { title: 'Space Harrier', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Harrier' },
+    ],
     title: 'Space Harrier',
     originalPlatform: 'Arcade',
     year: 1985,
@@ -719,6 +779,9 @@ module.exports = [
   },
   {
     id: 'strider',
+    sources: [
+      { title: 'Strider (arcade game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Strider_(arcade_game)' },
+    ],
     title: 'Strider',
     originalPlatform: 'Arcade',
     year: 1989,

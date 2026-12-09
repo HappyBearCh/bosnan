@@ -5,6 +5,7 @@ module.exports = [
     id: 'congressional-hearings-1993',
     sources: [
       { title: '1993–1994 United States Senate hearings on video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1993_United_States_Senate_hearings_on_video_games' },
+      { title: 'S. 1823 (103rd Congress): Video Game Rating Act of 1994, as introduced', publisher: 'GovInfo (U.S. Government Publishing Office)', url: 'https://www.govinfo.gov/app/details/BILLS-103s1823is' },
     ],
     title: '1993 Congressional Hearings on Video Game Violence',
     year: 1993,
@@ -184,7 +185,7 @@ module.exports = [
     era: '1980s',
     games: ["Custer's Revenge"],
     description: "Mystique's 1982 Atari 2600 game depicting a naked General Custer raping a Native American woman tied to a post provoked immediate protests and remains one of the most condemned games ever commercially released.",
-    longDescription: "Custer's Revenge was published by Mystique in 1982 as one of three adult-oriented Atari 2600 titles, alongside Beat 'Em & Eat 'Em and Bachelor Party. The game's explicit content — the player navigates a nude General Custer across a desert to assault a bound Native American woman — drew organised protests from both women's groups and Native American organisations, including the Women Against Pornography and the American Indian Community House in New York. Mystique argued that the negative publicity boosted sales, estimating over 80,000 units sold despite the controversy. The game was widely condemned by critics and advocacy groups, and its legacy in gaming history is almost entirely defined by its offensiveness rather than any play quality.",
+    longDescription: "Custer's Revenge was published by Mystique in 1982 as one of three adult-oriented Atari 2600 titles, alongside Beat 'Em & Eat 'Em and Bachelor Party. The game's explicit content — the player navigates a nude General Custer across a desert to assault a bound Native American woman — drew organised protests from both women's groups and Native American organisations, including the Women Against Pornography and the American Indian Community House in New York. The makers were widely thought to be courting publicity, and estimates of the copies sold range from GameSource's 75,000 to the 200,000 reported by Stuart Kesten. The game was widely condemned by critics and advocacy groups, and its legacy in gaming history is almost entirely defined by its offensiveness rather than any play quality.",
     outcome: "The game was never banned but was widely condemned; retailers largely declined to stock it; it became a permanent reference point in discussions of the outer boundaries of acceptable game content.",
     sections: [
       {
@@ -202,7 +203,7 @@ module.exports = [
     ],
     keyFacts: [
       'Published by Mystique in 1982 for the Atari 2600 as an adults-only title',
-      'Estimated 80,000 units sold despite widespread condemnation, sold primarily via mail order',
+      'Sales estimates range from 75,000 to 200,000 copies despite widespread condemnation',
       'Protests were organised by Women Against Pornography and the American Indian Community House in New York',
       'Atari sued the publisher arguing the adult content damaged the Atari brand',
       'No content rating system existed in 1982; the game was sold without age restriction or content warning',
@@ -285,13 +286,13 @@ module.exports = [
     year: 1983,
     era: '1980s',
     games: ['E.T. the Extra-Terrestrial', 'Pac-Man (Atari 2600)'],
-    description: 'The North American video game market collapsed in 1983, with industry revenues falling from $3.2 billion in 1983 to $100 million by 1985, threatening to permanently end the home console business.',
+    description: 'The North American video game market collapsed in 1983, with industry revenues falling from $3.2 billion in 1982 to $100 million by 1985, threatening to permanently end the home console business.',
     longDescription: 'The crash of 1983 was the result of multiple converging pressures: a market flooded with low-quality third-party Atari 2600 games, consumer loss of confidence in being able to distinguish good software from bad, aggressive over-manufacturing by publishers gambling on blockbuster sales, and the growing competition from home computers offering more versatile alternatives at comparable price points. Atari\'s disastrous port of Pac-Man — manufactured in twelve million copies for an installed base of ten million consoles, and widely regarded as inferior to the arcade original — and the rushed E.T. tie-in exemplified the boom-era excess that preceded the collapse. The market did not recover until Nintendo\'s carefully managed launch of the NES in North America in 1985, which included strict licensing controls designed to prevent the quality collapse that had destroyed Atari.',
     outcome: 'The crash effectively ended Atari as a dominant force in the games market; Nintendo\'s subsequent NES launch was designed specifically to avoid the conditions that caused the crash, including strict quality licensing controls and deliberate limitation of third-party titles per year.',
     sections: [
       {
         title: 'Causes of the Crash',
-        html: "<p>The Atari 2600's open licensing model meant that any company with manufacturing capability could produce and sell 2600 cartridges without Atari's approval. Following the enormous success of Space Invaders (1980) and Pac-Man (1982), hundreds of third-party publishers entered the market. By 1983 hundreds of game titles were competing for shelf space, many of them of poor quality. Retailers, unable to distinguish profitable titles from failures in advance, ordered optimistically and then returned unsold stock in quantities that overwhelmed publishers' ability to absorb returns. The resulting cash flow crisis drove several major publishers into bankruptcy or exit from the games business.</p><p>The consumer side of the collapse was driven by a loss of trust. After purchasing several games that proved disappointing, consumers became unwilling to buy unfamiliar titles without assurance of quality. The Atari 2600's Pac-Man port was a particularly damaging data point: a game that millions of consumers purchased specifically because of their positive association with the arcade version, only to find it significantly inferior. The experience of paying full price for a disappointing port of a beloved game trained consumers to be sceptical in ways that reduced overall purchasing across the board.</p>",
+        html: "<p>The Atari 2600's open licensing model meant that any company with manufacturing capability could produce and sell 2600 cartridges without Atari's approval. Following the enormous success of the 2600 versions of Space Invaders (1980) and Pac-Man (1982), hundreds of third-party publishers entered the market. By 1983 hundreds of game titles were competing for shelf space, many of them of poor quality. Retailers, unable to distinguish profitable titles from failures in advance, ordered optimistically and then returned unsold stock in quantities that overwhelmed publishers' ability to absorb returns. The resulting cash flow crisis drove several major publishers into bankruptcy or exit from the games business.</p><p>The consumer side of the collapse was driven by a loss of trust. After purchasing several games that proved disappointing, consumers became unwilling to buy unfamiliar titles without assurance of quality. The Atari 2600's Pac-Man port was a particularly damaging data point: a game that millions of consumers purchased specifically because of their positive association with the arcade version, only to find it significantly inferior. The experience of paying full price for a disappointing port of a beloved game trained consumers to be sceptical in ways that reduced overall purchasing across the board.</p>",
       },
       {
         title: "Atari's Structural Problems",
@@ -303,7 +304,7 @@ module.exports = [
       },
     ],
     keyFacts: [
-      'Industry revenue fell from $3.2 billion in 1983 to approximately $100 million by 1985',
+      'Industry revenue fell from $3.2 billion in 1982 to approximately $100 million by 1985',
       'Atari manufactured 12 million Pac-Man cartridges for an installed 2600 base of approximately 10 million consoles',
       'Hundreds of titles competed for 2600 shelf space by 1983, many of low quality',
       "Nintendo's NES limited third-party publishers to five titles per year as a quality control measure",
@@ -320,12 +321,12 @@ module.exports = [
     era: '2010s',
     games: ['Hearthstone'],
     description: 'Blizzard Entertainment banned professional Hearthstone player Blitzchung and rescinded his prize money after he expressed support for the Hong Kong pro-democracy protests during a live broadcast, triggering a massive backlash over corporate censorship.',
-    longDescription: 'In October 2019, Hearthstone Grandmasters player Ng Wai "Blitzchung" Chung wore a gas mask during a post-match interview broadcast and shouted a slogan associated with the Hong Kong pro-democracy movement. Blizzard Entertainment immediately banned him for one year and forfeited his tournament winnings of approximately $10,000, citing a rule against actions that "bring you or Blizzard into public disrepute." The decision was widely interpreted as an act of self-censorship designed to protect Blizzard\'s business interests in China, where parent company Activision Blizzard had significant revenue exposure. The backlash was severe: #BoycottBlizzard trended worldwide, US congressional representatives from both parties criticised the decision, and a group of Blizzard employees staged a walkout. Blizzard subsequently reduced the ban to six months and restored Blitzchung\'s prize money.',
+    longDescription: 'In October 2019, Hearthstone Grandmasters player Ng Wai "Blitzchung" Chung wore a gas mask during a post-match interview broadcast and shouted a slogan associated with the Hong Kong pro-democracy movement. The next day Blizzard Entertainment banned him from Grandmasters tournaments for one year and forfeited his tournament winnings, approximately $4,000 by that point, citing a rule against actions that "bring you or Blizzard into public disrepute." The decision was widely interpreted as an act of self-censorship designed to protect Blizzard\'s business interests in China, where parent company Activision Blizzard had significant revenue exposure. The backlash was severe: #BoycottBlizzard trended worldwide, US congressional representatives from both parties criticised the decision, and a group of Blizzard employees staged a walkout. Blizzard subsequently reduced the ban to six months and restored Blitzchung\'s prize money.',
     outcome: "Blizzard partially reversed its decisions under public pressure, reducing Blitzchung's ban from one year to six months and restoring his prize winnings; the incident permanently damaged Blizzard's reputation among Western audiences and intensified scrutiny of American gaming companies' relationships with Chinese business interests.",
     sections: [
       {
         title: 'The Incident',
-        html: "<p>The Hearthstone Grandmasters tournament broadcast in which Blitzchung made his statement was being streamed live to audiences in multiple regions. The two broadcasters interviewing Blitzchung — who were aware of his intention — pulled their hoods over their heads during the statement, apparently attempting to distance themselves from it. Both broadcasters were also suspended by Blizzard. The speed of Blizzard's response — the ban and prize forfeiture were announced two days after the broadcast — suggested either a pre-existing policy applied immediately or an executive decision made under unusual urgency, and the swiftness itself became part of the story.</p><p>Blizzard's statement cited a rule in its Hearthstone tournament terms of service prohibiting players from engaging in actions that 'damage Blizzard's image,' but the rule had not been enforced in previous cases involving player speech. Critics noted that the enforcement appeared selective and that the specific subject matter — Hong Kong — was the most plausible explanation for the speed and severity of the response. Blizzard's commercial relationship with NetEase, its Chinese distribution partner for games including World of Warcraft, Overwatch, and Hearthstone, represented several hundred million dollars in annual revenue.</p>",
+        html: "<p>The Hearthstone Grandmasters tournament broadcast in which Blitzchung made his statement was being streamed live to audiences in multiple regions. The two broadcasters interviewing Blitzchung — who were aware of his intention — pulled their hoods over their heads during the statement, apparently attempting to distance themselves from it. Both broadcasters were also suspended by Blizzard. The speed of Blizzard's response — the ban and prize forfeiture were announced the day after the broadcast — suggested either a pre-existing policy applied immediately or an executive decision made under unusual urgency, and the swiftness itself became part of the story.</p><p>Blizzard's statement cited a rule in its Hearthstone tournament terms of service prohibiting players from engaging in actions that 'damage Blizzard's image,' but the rule had not been enforced in previous cases involving player speech. Critics noted that the enforcement appeared selective and that the specific subject matter — Hong Kong — was the most plausible explanation for the speed and severity of the response. Blizzard's commercial relationship with NetEase, its Chinese distribution partner for games including World of Warcraft, Overwatch, and Hearthstone, represented several hundred million dollars in annual revenue.</p>",
       },
       {
         title: 'The Backlash',
@@ -337,7 +338,7 @@ module.exports = [
       },
     ],
     keyFacts: [
-      'Blizzard suspended Blitzchung for one year and forfeited his ~$10,000 prize two days after his statement',
+      'Blizzard suspended Blitzchung for one year and forfeited his prize money, about $4,000, the day after his statement',
       'The two broadcasters present during the interview were also suspended',
       'US congressional representatives from both parties wrote to Blizzard criticising the decision',
       'A group of Blizzard employees staged a walkout at the Irvine campus in protest',
@@ -426,7 +427,7 @@ module.exports = [
     games: ['Death Race'],
     description: 'Exidy’s 1976 arcade game, in which players ran over shrieking "gremlins" that turned into tombstones, triggered the first organised public outcry over video game violence — a full 17 years before Mortal Kombat.',
     longDescription: 'Death Race put the player behind the wheel of a white car on a black screen, tasked with mowing down little white stick figures the developers called "gremlins." Each victim let out a high-pitched shriek and left behind a cross-topped tombstone that became an obstacle. Loosely inspired by the cult film Death Race 2000, the game’s cabinet art — a skeletal Grim Reaper at the wheel — sharpened its menace. The National Safety Council condemned it, behavioural scientist Dr. Gerald Driessen called it "gross" and warned it fed a national "war and killing" mentality, and CBS’s 60 Minutes ran a segment on the psychological impact of video games. It was the first video game to inspire genuine protest in the United States, including organised campaigns, and it established the template every future games-violence panic would follow.',
-    outcome: 'The controversy backfired commercially — the publicity drove up demand and prompted another production run — but protests kept total output to roughly 500 units. More importantly, it set the enduring cultural pattern: a new medium accused of corrupting the young, media amplification, and sales boosted rather than dampened by the outrage. It is remembered as the birth of the video-game "violence debate" that would recur with Mortal Kombat, Doom, and Grand Theft Auto.',
+    outcome: 'The controversy backfired commercially — the publicity drove up demand for Exidy’s games — but protests kept total output to about 1,000 units. More importantly, it set the enduring cultural pattern: a new medium accused of corrupting the young, media amplification, and sales boosted rather than dampened by the outrage. It is remembered as the birth of the video-game "violence debate" that would recur with Mortal Kombat, Doom, and Grand Theft Auto.',
     sections: [
       {
         title: 'The Blueprint for Every Panic That Followed',
@@ -437,7 +438,7 @@ module.exports = [
       'Released by Exidy in 1976; players scored by running over screaming "gremlins"',
       'Covered by CBS’s 60 Minutes and condemned by the National Safety Council',
       'Sparked the first organised protests against a video game in the US',
-      'Notoriety boosted demand, but protests held production to roughly 500 units',
+      'Notoriety boosted demand, but protests held production to about 1,000 units',
     ],
   },
   {
@@ -450,20 +451,20 @@ module.exports = [
     year: 1997,
     era: '1990s',
     games: ['Carmageddon'],
-    description: 'Stainless Software’s vehicular-combat game, which rewarded players for running over pedestrians, became the first video game refused classification by the BBFC — a fight the developers ultimately won on appeal.',
-    longDescription: 'Carmageddon let players win races by any means, most memorably by mowing down pedestrians for time bonuses and stylish "creative kills." Publisher SCi courted attention by submitting the game to the British Board of Film Classification for an 18 rating even though it contained no film footage; the gambit backfired spectacularly when the BBFC refused to certify it unless all blood and gore was removed. The British tabloids seized on it, campaigning to have the game banned outright. Under pressure, the developers replaced the human bystanders with green-blooded zombies (and, in Germany, robots), since running over non-humans was deemed acceptable. But a "blood patch" quickly appeared online restoring the original humans — later revealed to have been leaked by the developers themselves.',
-    outcome: 'After roughly ten months of appeal, the BBFC reversed itself and certified the original, uncensored version with an 18 rating. Carmageddon thus became both the first game the BBFC refused to classify and a landmark victory for the principle that games deserved the same free-expression latitude as film. The saga — and the enormous free publicity it generated — turned a niche racer into a cult hit and a reference point in every later UK debate over game censorship.',
+    description: 'Stainless Software’s vehicular-combat game, which rewarded players for running over pedestrians, was refused classification by the BBFC in 1997 — a fight its makers ultimately won on appeal.',
+    longDescription: 'Carmageddon let players win races by any means, most memorably by mowing down pedestrians for time bonuses and stylish "creative kills." In the run-up to its release the British Board of Film Classification refused to certify it unless all blood and gore was removed, and under pressure publisher SCi gave way; its offices were raided and its chief executive was threatened with jail. The censored version, released on 20 June 1997, replaced the human bystanders with green-blooded zombies (and, in some countries, robots), since running over non-humans was deemed more acceptable. But a "blood patch" soon appeared restoring the original humans — written, it later emerged, by Stainless co-founder Patrick Buckland, with SCi in on the plan.',
+    outcome: 'After a ten-month legal battle the BBFC\'s decision was overturned and the original, uncensored version was certified for release as its makers intended — a landmark victory for the principle that games deserved the same free-expression latitude as film. The saga, and the enormous free publicity it generated, turned a niche racer into a cult hit and a reference point in every later UK debate over game censorship.',
     sections: [
       {
         title: 'How to Get Banned and Win Anyway',
-        html: '<p>The Carmageddon affair is a case study in how censorship can amplify the very content it targets. SCi’s decision to seek a BBFC rating for a game that legally did not need one invited scrutiny, and the tabloid firestorm that followed gave the game a notoriety no marketing budget could match. The zombie "censored" version and the developer-leaked blood patch became part of the game’s legend, letting players feel they were reclaiming something forbidden.</p><p>The eventual reversal on appeal mattered beyond one game. It affirmed that interactive entertainment in the UK would be judged by comparable standards to other media, and it strengthened the case for a dedicated games-rating framework rather than ad hoc bans. Carmageddon is remembered less for its gameplay than for being the moment the British ratings system and the games industry tested each other’s limits — and the industry won.</p>',
+        html: '<p>The Carmageddon affair is a case study in how censorship can amplify the very content it targets. The refusal, the raid on SCi and the press coverage that followed gave the game a notoriety no marketing budget could match. The zombie "censored" version and the developer-leaked blood patch became part of the game’s legend, letting players feel they were reclaiming something forbidden.</p><p>The eventual reversal on appeal mattered beyond one game. It affirmed that interactive entertainment in the UK would be judged by comparable standards to other media, and it strengthened the case for a dedicated games-rating framework rather than ad hoc bans. Carmageddon is remembered less for its gameplay than for being the moment the British ratings system and the games industry tested each other’s limits — and the industry won.</p>',
       },
     ],
     keyFacts: [
-      'The first video game refused classification by the BBFC (1997)',
+      'Refused classification by the BBFC in 1997 unless all blood and gore was removed',
       'Human victims were replaced with green-blooded zombies to satisfy censors',
-      'A "blood patch" restoring the humans was secretly leaked by the developers',
-      'The original version was certified 18 after a ~10-month appeal',
+      'A "blood patch" restoring the humans was written by a Stainless developer, with SCi in on it',
+      'The BBFC decision was overturned after a ten-month legal battle',
     ],
   },
   {
@@ -501,20 +502,20 @@ module.exports = [
     year: 1997,
     era: '32-bit',
     games: ['Postal'],
-    description: 'Running With Scissors built a game about a man committing mass murder in an American town, named it after the phrase for workplace shootings, and became a lightning rod for every argument about violence in games — banned in fourteen countries.',
-    longDescription: 'Postal, released in 1997 by the small Arizona studio Running With Scissors, is an isometric shooter in which the player controls an anonymous gunman — informally the "Postal Dude" — as he commits mass murder across the town of Paradise, Arizona. The franchise took its name directly from "going postal," the American idiom derived from a series of workplace shootings committed by United States Postal Service employees in the 1980s and 1990s. The game did not stumble into controversy; it was engineered for it.\n\nThe reaction was immediate and international. The perception of Postal as a mass shooter simulator made it a target for governments and media across the world, and it was banned outright in fourteen countries, including Australia and New Zealand, while being effectively blacklisted by major American retailers. Senator Joe Lieberman — who had co-chaired the 1993 congressional hearings that produced the ESRB — made his assessment memorably concise: "The three worst things about American society are Marilyn Manson, Calvin Klein Underwear ads and the Postal video game."\n\nWhat makes Postal awkward as a case study is that the ordinary defences do not fit it comfortably. Doom was violent but abstract, its targets demons in a hell dimension. Mortal Kombat\'s gore was cartoonish and its combatants were fighters who had agreed to fight. Postal put the player in the position of a man murdering civilians in an ordinary American town, and it did so deliberately, with an aesthetic of nihilistic provocation that its developers have never disavowed. Running With Scissors have leaned into the notoriety for decades, treating each ban as a marketing achievement.\n\nThe game\'s legacy is genuinely ambivalent. It stands as the strongest available test case for anyone who believes video game content should have limits, because it takes the medium\'s most defensible principles — that games are fiction, that players distinguish fantasy from reality, that art may explore ugly subjects — and applies them to material chosen for maximum offence. That the arguments still largely hold, and that no credible evidence has ever linked the game to real violence, is precisely why the case is worth remembering. Postal games remain banned in New Zealand to this day.',
-    outcome: 'Banned in fourteen countries and blacklisted by major American retailers; the series remains banned in New Zealand, and the studio has embraced the notoriety as its brand ever since.',
+    description: 'Running With Scissors built a game about a man committing mass murder in an American town, named it after the phrase for workplace shootings, and became a lightning rod for every argument about violence in games — banned from several retailers and countries.',
+    longDescription: 'Postal, released in 1997 by the small Arizona studio Running With Scissors, is an isometric shooter in which the player controls an anonymous gunman — informally the "Postal Dude" — as he commits mass murder across the town of Paradise, Arizona. The franchise took its name directly from "going postal," the American idiom derived from a series of workplace shootings committed by United States Postal Service employees in the 1980s and 1990s. The game did not stumble into controversy; it was engineered for it.\n\nThe reaction was immediate and international. The game was banned from several retailers and countries, and its European and Japanese editions were censored: the European release removed the ability to execute enemies and the elementary school sequence, and the Japanese one removed all blood. The United States Postal Service had already sued Running With Scissors for trademark infringement before release, a case that was finally dismissed in 2003.\n\nWhat makes Postal awkward as a case study is that the ordinary defences do not fit it comfortably. Doom was violent but abstract, its targets demons in a hell dimension. Mortal Kombat\'s gore was cartoonish and its combatants were fighters who had agreed to fight. Postal put the player in the position of a man murdering civilians in an ordinary American town, and it did so deliberately, with an aesthetic of nihilistic provocation that its developers have never disavowed. Running With Scissors have leaned into the notoriety for decades, treating each ban as a marketing achievement.\n\nThe game\'s legacy is genuinely ambivalent. It stands as the strongest available test case for anyone who believes video game content should have limits, because it takes the medium\'s most defensible principles — that games are fiction, that players distinguish fantasy from reality, that art may explore ugly subjects — and applies them to material chosen for maximum offence. That the arguments still largely hold, and that no credible evidence has ever linked the game to real violence, is precisely why the case is worth remembering. Its sequel, Postal 2, was banned outright in New Zealand in 2004.',
+    outcome: 'Banned from several retailers and countries and censored in Europe and Japan; the US Postal Service\'s trademark suit was dismissed in 2003, and the studio has embraced the notoriety as its brand ever since.',
     keyFacts: [
       'Named after "going postal," the idiom derived from real US Postal Service workplace shootings',
-      'Banned in fourteen countries, including Australia and New Zealand',
-      'Senator Joe Lieberman named it one of "the three worst things about American society"',
+      'Banned from several retailers and countries, and censored in its European and Japanese releases',
+      'The US Postal Service sued for trademark infringement before release; the case was dismissed in 2003',
       'Running With Scissors has embraced the controversy rather than defending the game on artistic grounds',
       'No credible evidence has ever linked the game to real-world violence',
     ],
     sections: [
       {
         title: 'Engineered for Outrage',
-        html: '<p>Postal was not a game that accidentally offended. It cast the player as a gunman murdering civilians in an ordinary American town, took its title from the vocabulary of real workplace massacres, and pursued an aesthetic of nihilistic provocation with complete deliberateness. Running With Scissors understood exactly what they were making and exactly how it would be received, and the international bans that followed — fourteen countries, plus retail blacklisting in the United States — functioned less as a setback than as confirmation of the brand.</p>',
+        html: '<p>Postal was not a game that accidentally offended. It cast the player as a gunman murdering civilians in an ordinary American town, took its title from the vocabulary of real workplace massacres, and pursued an aesthetic of nihilistic provocation with complete deliberateness. Running With Scissors understood exactly what they were making and exactly how it would be received, and the bans that followed, by several countries and retailers, functioned less as a setback than as confirmation of the brand.</p>',
       },
       {
         title: 'The Hardest Case to Defend',
@@ -522,7 +523,7 @@ module.exports = [
       },
       {
         title: 'What the Case Actually Proved',
-        html: '<p>Thirty years on, the arguments have largely survived the test. No credible evidence has ever connected Postal to real-world violence, and the moral panic it provoked followed the identical arc as those around Death Race, Mortal Kombat, and Doom before it: alarm, legislative attention, calls for prohibition, and eventual quiet irrelevance. The series remains banned in New Zealand, and Running With Scissors remains in business. The lesson the case teaches is uncomfortable for both sides: that a genuinely tasteless game can be defended on principle, and that defending it on principle does not oblige anyone to pretend it is good.</p>',
+        html: '<p>Thirty years on, the arguments have largely survived the test. No credible evidence has ever connected Postal to real-world violence, and the moral panic it provoked followed the identical arc as those around Death Race, Mortal Kombat, and Doom before it: alarm, legislative attention, calls for prohibition, and eventual quiet irrelevance. Its sequel was banned outright in New Zealand, and Running With Scissors remains in business. The lesson the case teaches is uncomfortable for both sides: that a genuinely tasteless game can be defended on principle, and that defending it on principle does not oblige anyone to pretend it is good.</p>',
       },
     ],
   },
@@ -699,5 +700,307 @@ module.exports = [
       'Banned for all audiences in Australia; CompUSA and other US chains refused to stock it',
       'Still became Sierra\'s best-selling game to date — ~$12M and ~300,000 copies in its opening weekend',
     ],
+  },
+  {
+    id: 'home-video-game-tv-burn-in-1977',
+    sources: [
+      {
+        title: 'The Effects of Home Video Games on Television Receivers (NBSIR 77-1393), National Bureau of Standards, October 1977',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/GOVPUB-C13-ba7a557ba29d0cdc936575c646bec5fe'
+      }
+    ],
+    title: 'The 1977 FTC Investigation into Video Games Burning TV Screens',
+    year: 1977,
+    era: '1970s',
+    games: [],
+    description: 'When dealers complained that early home video games left permanent patterns on television screens, the Federal Trade Commission subpoenaed manufacturers and had the National Bureau of Standards test the games.',
+    longDescription: 'The first wave of home video games plugged into the family television, and by 1977 some of them were leaving their mark on it. The Federal Trade Commission subpoenaed data from makers of TV sets, picture tubes and games, and asked the National Bureau of Standards to find out whether the games really burned permanent patterns into screens. Its October 1977 report, by Kenneth W. Yee and Owen B. Laug, found that they could: nine commercial games were tested, and a game left running on a bright black-and-white set could leave an objectionable outline of its playfield in about 100 hours.',
+    outcome: 'The report found that most complaints came from dealers who left games running on display sets, that brightness and the strength of the game signal were the main factors, and that several manufacturers were already reducing the signal level or shifting the picture to slow the damage.',
+    sections: [
+      {
+        title: 'The Complaint',
+        html: "<p>According to the report, the FTC's subpoenaed data showed that most complaints came from dealers who had displayed games on store televisions for long periods. The stationary outline of the game was burned into the screen, most visible when the set was off and often still visible during ordinary broadcasts; many dealers judged the damaged sets unsellable.</p><p>Television makers had set up task forces of their own. Their tests suggested discoloration could begin after about 20 hours of continuous use, that monochrome tubes discolored about twice as much as color tubes, and that the browning sometimes faded on its own with light exposure and normal viewing. One major manufacturer had inspected more than 300,000 returned picture tubes without finding a single burned pattern, evidence that home users were not yet playing long enough to see the problem.</p>"
+      },
+      {
+        title: 'The Laboratory Tests',
+        html: '<p>The Bureau acquired nine different manufactured games and ran them on color and monochrome receivers at normal and at the highest usable brightness settings. It compared high against normal brightness, continuous play against play interspersed with broadcast programs, and full-strength against reduced-strength game signals.</p><p>High brightness shortened the time to a visible pattern, and on monochrome sets some games reached an objectionable level in about 100 hours. Breaking play up with normal viewing made little difference: pattern development was roughly proportional to total game hours however they were accumulated. A card-game cartridge whose white score digits sat on a black background left a pattern after about 430 hours of continuous play that the authors judged highly objectionable, even though its manufacturer had told the FTC its tests found no burns of any kind.</p>'
+      },
+      {
+        title: 'Design Fixes',
+        html: '<p>Several manufacturers had already reduced the maximum modulation level of the game signal, trading brightness and contrast for longer screen life. One tested game used a technique of continuously varying the luminance and color of its picture whenever it was left on but not being played, an early form of what would later be called a screen saver.</p><p>The authors stressed that the study was short and limited, using one game and one receiver per test and visual rather than instrument measurements, and was meant only to establish whether a problem existed.</p>'
+      }
+    ],
+    keyFacts: [
+      "Report NBSIR 77-1393 was prepared for the FTC's Bureau of Consumer Protection in October 1977",
+      'Nine commercial home video games were tested',
+      'Some games burned a visible pattern into monochrome sets in about 100 hours',
+      'Monochrome tubes discolored about twice as much as color tubes',
+      'One game shifted its colors and brightness when left idle to protect the screen'
+    ]
+  },
+  {
+    id: 'video-game-rating-act-1994',
+    sources: [
+      {
+        title: 'S. 1823 (103rd Congress): Video Game Rating Act of 1994, as introduced',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/BILLS-103s1823is'
+      },
+      {
+        title: 'Violence in Video Games: Hearing before the House Subcommittee on Telecommunications and Finance, June 30, 1994 (Serial No. 103-124)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/GOVPUB-Y4_C73_8-bf9d43f603117dca95e6a100808a1fb8'
+      }
+    ],
+    title: 'The Video Game Rating Act of 1994',
+    year: 1994,
+    era: '1990s',
+    games: [
+      'Mortal Kombat',
+      'Night Trap',
+      'Joe Montana Football'
+    ],
+    description: 'A 1994 bill would have created a federal Interactive Entertainment Rating Commission empowered to regulate game content labels if the industry failed to rate its own games within a year.',
+    longDescription: 'On February 3, 1994, Senator Joseph Lieberman, with Herb Kohl and Byron Dorgan, introduced S. 1823, the Video Game Rating Act of 1994; a House bill of the same name, H.R. 3785, was introduced the same day. It would have set up a five-member Interactive Entertainment Rating Commission, appointed by the President, to work with the industry on a voluntary rating system for a year and then judge whether it adequately warned purchasers about violent or sexually explicit content. If it did not, the Commission could issue regulations requiring manufacturers and sellers to label their games. It followed the Senate hearings on video games that Lieberman and Kohl had held in December 1993, and that June a House subcommittee heard how the industry was responding.',
+    outcome: "The bill never became law. The industry's new Interactive Digital Software Association created its own independent rating body under Arthur Pober, the system now known as the ESRB, which made the federal commission unnecessary.",
+    sections: [
+      {
+        title: 'What the Bill Proposed',
+        html: "<p>The bill's stated purpose was to give parents information about video games used in homes or public places such as arcades and family entertainment centers. Its Commission, of no more than three members from any one party, was to be funded by a user fee on the industry and would dissolve by December 31, 1996, or 90 days after certifying that voluntary standards adequately warned purchasers.</p><p>It also granted the industry a limited antitrust exemption, so that competing companies could meet and agree on common rating guidelines without breaking competition law, as long as their agreement did not amount to a boycott.</p>"
+      },
+      {
+        title: 'The House Hearing',
+        html: "<p>On June 30, 1994, Representative Edward Markey's Subcommittee on Telecommunications and Finance held a hearing on violence in video games, ratings and blocking technology. Markey told the room that Nintendo imports alone made up nearly 10 percent of the US trade deficit with Japan in 1993, and that four in ten US households had a Sega or Nintendo system.</p><p>Representative Tom Lantos, a sponsor of the House bill, called it two-stage legislation: an independent rating commission, ideally funded by the industry, with further steps if that failed. He said the major companies seemed cooperative but that legislation was needed to catch the rest. Representative Lynn Schenk added that graphic games such as Night Trap and Mortal Kombat were the exception rather than the rule, but that Congress had to make sure they did not become the rule.</p>"
+      },
+      {
+        title: 'Industry Responses',
+        html: `<p>Stan Thomas, president of the Sega Channel, a cable venture of Sega, TCI and Time Warner, demonstrated its "Password for Parents" system. Every game on the channel's menu carried Sega's own rating (GA for general audiences, MA-13 or MA-17), and a parent could use a PIN to restrict the household to chosen levels. He showed Barney and Joe Montana Football as GA examples; all 50 games picked for the channel's test were rated GA or MA-13.</p><p>Douglas Lowenstein, president of the Interactive Digital Software Association, formed that April by companies including Nintendo, Sega, Sony, Electronic Arts, Acclaim, Capcom and Konami, said it had created an independent third-party entity to rate software before it shipped, led by Dr. Arthur Pober, formerly of the Children's Advertising Review Unit. He acknowledged that the Software Publishers Association favored a different model, with publishers rating their own products subject to review.</p>`
+      }
+    ],
+    keyFacts: [
+      'S. 1823 was introduced on February 3, 1994 by Senators Lieberman, Kohl and Dorgan',
+      'The proposed commission would have had five presidentially appointed members',
+      'It would have gained regulatory power one year after enactment if industry ratings fell short',
+      'The Sega Channel rated every game GA, MA-13 or MA-17 behind a parental PIN',
+      "The IDSA's independent rating board was led by Arthur Pober"
+    ]
+  },
+  {
+    id: 'brown-v-entertainment-merchants-2011',
+    sources: [
+      {
+        title: 'Brown v. Entertainment Merchants Assn., 564 U.S. 786 (2011)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/USREPORTS-564/USREPORTS-564-786'
+      }
+    ],
+    title: 'Brown v. Entertainment Merchants Association (2011)',
+    year: 2011,
+    era: '2010s',
+    games: [
+      'Mortal Kombat'
+    ],
+    description: "The US Supreme Court struck down California's ban on selling violent video games to minors, holding that video games are speech protected by the First Amendment.",
+    longDescription: `California Assembly Bill 1179 (2005) banned the sale or rental of "violent video games" to minors and required their packaging to carry an "18" label, with civil fines of up to $1,000. The video game and software industries challenged it before it took effect, and the lower courts blocked it. In June 2011 the Supreme Court affirmed. Justice Antonin Scalia's majority opinion held that video games, like books, plays and movies, communicate ideas and qualify for First Amendment protection, and that the law could not survive strict scrutiny.`,
+    outcome: "The decision ended two decades of attempts by US states to restrict the sale of violent games to minors, and left age ratings to the industry's voluntary ESRB system, which the Court cited approvingly.",
+    sections: [
+      {
+        title: 'The Law',
+        html: '<p>The Act covered games in which the player could kill, maim, dismember or sexually assault an image of a human being, when depicted in a way a reasonable person would find appealing to a deviant or morbid interest of minors. It did not stop parents and other relatives from buying such games for children, or children from playing them.</p>'
+      },
+      {
+        title: 'The Majority Opinion',
+        html: `<p>Scalia wrote that "the basic principles of freedom of speech... do not vary" with a new medium. Rejecting the idea that violence was a new kind of unprotected speech, he observed that the books children read contain no shortage of gore: in Grimm's Fairy Tales, Snow White's wicked queen dances in red-hot slippers until she dies, and Hansel and Gretel kill their captor by baking her in an oven.</p><p>Reading Dante might be more cultured than playing Mortal Kombat, he wrote, but the differences were cultural, not constitutional. California had not shown a direct causal link between violent games and harm to minors, and the industry's voluntary rating system already did much of what the law claimed to do. The opinion cited a 2009 FTC finding that the game industry outpaced the movie and music industries in restricting marketing of mature-rated products to children.</p>`
+      },
+      {
+        title: 'Concurrences and Dissents',
+        html: '<p>Justice Samuel Alito, joined by Chief Justice Roberts, agreed that the law was invalid but only because it was too vague, warning the Court to proceed cautiously with new technology. Justices Clarence Thomas and Stephen Breyer dissented: Thomas argued that the First Amendment as originally understood did not protect speech to minors bypassing their parents, and Breyer would have upheld the law as comparable to the New York statute on sexual material upheld in Ginsberg v. New York.</p>'
+      }
+    ],
+    keyFacts: [
+      "California's 2005 law carried civil fines of up to $1,000 per violation",
+      'Justice Scalia wrote the majority opinion',
+      'The ruling held that video games qualify for First Amendment protection',
+      'Justices Thomas and Breyer dissented',
+      'The opinion described the ESRB ratings from EC to AO'
+    ]
+  },
+  {
+    id: 'dmca-game-preservation-exemptions',
+    sources: [
+      {
+        title: 'Copyright Office: Exemption to Prohibition on Circumvention, 68 FR 62011 (October 31, 2003)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2003-10-31/03-27537'
+      },
+      {
+        title: 'Exemption to Prohibition on Circumvention, 71 FR 68472 (November 27, 2006)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2006-11-27/E6-20029'
+      },
+      {
+        title: 'Exemption to Prohibition on Circumvention, 80 FR 65944 (October 28, 2015)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2015-10-28/2015-27212'
+      },
+      {
+        title: 'Exemption to Prohibition on Circumvention, 89 FR 85437 (October 28, 2024)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-2024-10-28/2024-24563'
+      }
+    ],
+    title: 'The DMCA and Old Games: The Fight to Preserve Video Games',
+    year: 2003,
+    era: '2000s',
+    games: [],
+    description: 'Since 2003 the Librarian of Congress has granted temporary exemptions letting archives break the copy protection on obsolete and abandoned video games, a hard-won and still-limited legal basis for game preservation in the US.',
+    longDescription: "Section 1201 of the Digital Millennium Copyright Act makes it unlawful to circumvent technology that controls access to a copyrighted work, which covers the copy protection and authentication built into games. Every three years the Librarian of Congress, on the Register of Copyrights' recommendation, may grant temporary exemptions. Video games first gained one in 2003, after a request from the Internet Archive, and later rulings extended it to games whose online servers have been shut down.",
+    outcome: 'The 2024 ruling renewed the game preservation exemption without opposition but refused to let libraries offer preserved games to researchers outside their buildings, citing the risk of harm to the market for legacy video games.',
+    sections: [
+      {
+        title: '2003: Obsolete Formats',
+        html: '<p>The second triennial ruling, effective October 28, 2003, created a new class for "computer programs and video games distributed in formats that have become obsolete and which require the original media or hardware as a condition of access." It answered a request from the Internet Archive, the non-profit library, which argued that digital works had to be archived before they became inaccessible and their media degraded. A format counted as obsolete if the machine needed to use it was no longer manufactured or reasonably available.</p><p>When the exemption came up for renewal in 2006, copyright owners raised one concern: many old games and programs were being reintroduced to the market in new ways. The 2006 ruling kept the exemption but limited it to preservation and archival copying by libraries and archives.</p>'
+      },
+      {
+        title: '2015: Abandoned Servers',
+        html: '<p>In 2015 the Electronic Frontier Foundation and Kendra Albert sought an exemption for games that stop working when their publishers switch off the servers they depend on. The ruling explained that some games must reach an authentication server before they can be played at all, even in single-player mode, while others lose online multiplayer when a matchmaking server goes offline.</p><p>The Entertainment Software Association opposed it, arguing that most games stay playable in single-player and that buyers were warned servers might close. The Librarian adopted a narrower exemption: owners of complete games could modify them to restore local play once authentication servers were shut down, and eligible libraries, archives and museums could do the same to preserve them.</p>'
+      },
+      {
+        title: '2024: The Limits of Access',
+        html: '<p>By the ninth ruling in 2024, the Software Preservation Network and the Library Copyright Alliance had asked to renew the exemption covering both individual play and institutional preservation of games whose server support had ended, as well as discontinued games that never needed servers. No one opposed renewal; petitioners said collection librarians still needed it to preserve copy-protected games.</p><p>Preservationists also asked to let institutions provide preserved games to researchers off-site. Opponents argued this would harm the existing market for older games, and the Register agreed, concluding that proponents had not shown off-premises access would be noninfringing and noting the market risk "given the market for legacy video games."</p>'
+      }
+    ],
+    keyFacts: [
+      'Exemptions under DMCA Section 1201 are reviewed every three years',
+      'Video games first gained an exemption in 2003, requested by the Internet Archive',
+      'A format is obsolete when the hardware needed to use it is no longer manufactured or available',
+      'The 2015 ruling covered games broken by shut-down authentication servers',
+      'The 2024 ruling refused off-site access to preserved games'
+    ]
+  },
+  {
+    id: 'ftc-marketing-violent-games-2000',
+    sources: [
+      {
+        title: 'Marketing Violent Entertainment to Children: A One-Year Follow-up Review (FTC Report to Congress, December 2001)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/GOVPUB-FT-PURL-LPS18775'
+      },
+      {
+        title: 'Violent and Explicit Video Games: Informing Parents and Protecting Children, House hearing, June 14, 2006 (Serial No. 109-105)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/CHRG-109hhrg29893'
+      }
+    ],
+    title: "The FTC's Reports on Marketing Violent Games to Children",
+    year: 2000,
+    era: '2000s',
+    games: [],
+    description: 'Starting in 2000, the Federal Trade Commission found that game publishers were marketing M-rated games to children, and used undercover teenage shoppers to test whether stores would sell them.',
+    longDescription: `In September 2000 the FTC issued a report, requested by the President and Congress, on how the movie, music and electronic game industries marketed violent entertainment. It found that all three had engaged in widespread marketing of violent products to children, inconsistent with their own parental advisories and undermining parents' attempts to make informed choices. The Senate Commerce Committee asked for follow-up studies, and the FTC's December 2001 report found that game publishers had made "commendable progress" while retailers had changed little.`,
+    outcome: 'Store enforcement improved steadily. Unaccompanied 13- to 16-year-olds could buy M-rated games in 85 percent of attempts in 2000 and 78 percent in 2001, and, according to FTC figures cited at a 2006 House hearing, 69 percent in 2003 and 42 percent by 2006.',
+    sections: [
+      {
+        title: 'Advertising to Teens',
+        html: '<p>For its 2001 follow-up, the FTC reviewed marketing documents for 14 violent M-rated games. All of them planned at least some advertising in media popular with teens, although only two expressly targeted an under-17 audience, and ads continued to appear in youth-oriented magazines and popular teen websites.</p><p>The game industry had adopted new standards limiting ads for M-rated games where children made up 35 percent of a television or radio audience, or 45 percent for print and the Internet, and the FTC found little advertising on popular teen TV programs. It also credited the industry with substantial progress in showing accurate, prominent ratings in its ads.</p>'
+      },
+      {
+        title: 'The Mystery Shoppers',
+        html: "<p>To test enforcement at the counter, the FTC sent unaccompanied 13- to 16-year-olds to try to buy R-rated movie tickets, explicit-content music and M-rated games. In 2001, 48 percent of theaters and 90 percent of music retailers sold to them, little changed from the first survey, while game retailers showed modest improvement, with 78 percent letting them buy M-rated games, down from 85 percent.</p><p>At a June 2006 House hearing, Representative Jan Schakowsky cited FTC mystery-shopping results showing that 42 percent of these children could still buy M-rated games, down from 69 percent in 2003, and criticised retailers' websites, where buying Grand Theft Auto required only ticking a box certifying the buyer was over 17.</p>"
+      }
+    ],
+    keyFacts: [
+      'The first FTC report, in September 2000, was requested by the President and Congress',
+      'The FTC reviewed marketing plans for 14 violent M-rated games in 2001',
+      'Industry rules barred M-rated game ads where children were 35% of a TV or radio audience',
+      'In 2000, 85% of underage mystery shoppers could buy M-rated games',
+      'By 2006 the figure had fallen to 42%'
+    ]
+  },
+  {
+    id: 'congressional-hearings-2006',
+    sources: [
+      {
+        title: "What's in a Game? Regulation of Violent Video Games and the First Amendment, Senate hearing, March 29, 2006 (S. Hrg. 109-479)",
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/CHRG-109shrg28337'
+      },
+      {
+        title: 'Violent and Explicit Video Games: Informing Parents and Protecting Children, House hearing, June 14, 2006 (Serial No. 109-105)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/CHRG-109hhrg29893'
+      }
+    ],
+    title: 'The 2006 Congressional Hearings on Violent Video Games',
+    year: 2006,
+    era: '2000s',
+    games: [
+      'Grand Theft Auto: San Andreas',
+      'The Elder Scrolls IV: Oblivion'
+    ],
+    description: "After the Hot Coffee scandal, the Senate and House each held hearings in 2006 on whether violent games should be regulated, hearing from a victim's brother, the ESRB, Wal-Mart and First Amendment lawyers.",
+    longDescription: `Twelve years after the hearings that produced the ESRB, Congress returned to video games. On March 29, 2006, Senator Sam Brownback chaired a Senate Judiciary subcommittee hearing titled "What's in a Game?" on violent games and the First Amendment. On June 14, Representative Cliff Stearns chaired a House Energy and Commerce subcommittee hearing on informing parents and protecting children. Both came after the ESRB re-rated Grand Theft Auto: San Andreas over hidden content in 2005.`,
+    outcome: 'Neither hearing produced federal legislation. Senator Russ Feingold had warned that courts consistently struck down state game laws, a pattern the Supreme Court confirmed in Brown v. Entertainment Merchants Association in 2011.',
+    sections: [
+      {
+        title: 'The Senate Hearing',
+        html: `<p>Reverend Steve Strickland testified first. His brother Arnold, a police officer in Fayette, Alabama, was murdered by a teenager on June 7, 2003, and Brownback described the killer, Devin Moore, as an avid player of Grand Theft Auto who said after his arrest, "Life is like a video game. Everybody's got to die sometime."</p><p>Researchers disagreed. Elizabeth Carll of the American Psychological Association had been actively involved in its resolution calling for less violence in games, while Dmitri Williams of the University of Illinois told senators that a causal link between games and aggression was "not well established yet." Minnesota legislator Jeff Johnson, father of two boys limited to about three hours of games a week, described his state's bill restricting minors' access to the most violent and sexually explicit games.</p><p>Paul Smith, who had represented the industry in court, testified that in every case to consider the issue courts had struck down restrictions on minors' access to violent games. ESRB president Patricia Vance said virtually every game sold in the US carried an ESRB rating and nearly all major retailers stocked only rated games.</p>`
+      },
+      {
+        title: 'The House Hearing',
+        html: "<p>Stearns opened by noting that games rated for players 17 and under made up over 80 percent of titles the ESRB rated, but that the top-selling game of 2004 was Grand Theft Auto: San Andreas, rated M, which sold 5.1 million copies and pushed the E-rated Madden NFL out of first place.</p><p>Wal-Mart's Gary Severson described how quickly the chain reacted to rating changes. When The Elder Scrolls IV: Oblivion was re-rated from Teen to Mature, Wal-Mart pulled it from the floor in every store, re-stickered it and changed its register prompts; when the ESRB reported the hidden content in Grand Theft Auto, it stopped sales within minutes and returned the stock to the supplier. Witnesses also included the FTC's Lydia Parnes, the ESA's Douglas Lowenstein and Vance.</p>"
+      }
+    ],
+    keyFacts: [
+      'The Senate hearing was held on March 29, 2006, chaired by Sam Brownback',
+      'The House hearing was held on June 14, 2006, chaired by Cliff Stearns',
+      'Grand Theft Auto: San Andreas sold 5.1 million copies in 2004',
+      'Oblivion was re-rated from Teen to Mature in 2006',
+      'Douglas Lowenstein testified at both the 1994 and 2006 House hearings'
+    ]
+  },
+  {
+    id: 'alpex-patent-litigation',
+    sources: [
+      {
+        title: 'In re Television Display Control Apparatus Patent Litigation, MDL No. 678, Judicial Panel on Multidistrict Litigation: docket and order denying transfer (1985–86)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/USCOURTS-jpml-1_85-F-00678'
+      },
+      {
+        title: 'Nintendo Co. v. Patten (In re Alpex Computer Corp.), Nos. 94-1384, 94-1417, US Court of Appeals for the Tenth Circuit, December 4, 1995',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/USCOURTS-ca10-94-01417'
+      }
+    ],
+    title: 'The Alpex Patent Suits Against Nintendo and the Console Makers',
+    year: 1994,
+    era: '1990s',
+    games: [],
+    description: 'A bankrupt company whose only remaining asset was a 1970s video game patent sued Parker Brothers, Coleco, Activision, Commodore and Nintendo, and in 1994 a jury ordered Nintendo to pay $208 million.',
+    longDescription: 'Alpex Computer Corporation was a publicly held company that invested in and developed patents for computer technologies, among them US Patent No. 4,026,555. In 1983, before it had defended the patent in court, Alpex filed for Chapter 11 bankruptcy. Under a reorganization plan confirmed in 1988, a liquidating trustee took over its assets to distribute to creditors and shareholders, and those assets consisted of little more than the chance of winning patent suits against the video game industry.',
+    outcome: "In December 1995 the Tenth Circuit ruled that Nintendo had no standing to reopen Alpex's bankruptcy plan to cap what shareholders could recover. These court records end before the appeal of the $208 million verdict itself was decided.",
+    sections: [
+      {
+        title: 'Suing the Industry',
+        html: "<p>By late 1985 Alpex had four patent suits pending in four federal districts: against Parker Brothers in Massachusetts, Coleco in the Northern District of New York, Activision in Northern California and Commodore Business Machines in eastern Pennsylvania. In December 1985 it asked the Judicial Panel on Multidistrict Litigation to combine them in Pennsylvania. Every defendant opposed the move, and in early 1986 the panel refused, accepting the defendants' promise to cooperate to avoid duplicate discovery.</p><p>When the bankruptcy plan was confirmed, the estate's only assets were potential recoveries from its suits against Coleco, Parker Brothers and Nintendo, none of which had agreed to settle.</p>"
+      },
+      {
+        title: 'Sega Settles, Nintendo Fights',
+        html: "<p>In 1993 Sega bought a worldwide, nonexclusive license from the Alpex estate to settle a similar infringement claim. Nintendo then asked the bankruptcy court to order the trustee to drop its suit, offering $3.9 million, which together with Sega's money it argued would fully satisfy shareholders, whose claims the plan's disclosure statement put at about $2.2 million. The bankruptcy court refused on November 4, 1993.</p><p>On June 2, 1994, a New York jury found the '555 patent valid and willfully infringed by Nintendo and awarded Alpex $208.27 million in damages, to which the court added $40 million in prejudgment interest.</p>"
+      },
+      {
+        title: 'The Tenth Circuit',
+        html: "<p>Nintendo pressed its bankruptcy argument on appeal, complaining that the lower courts' rulings gave Alpex shareholders an unlimited right to pursue it for another ten years. In an opinion by Judge Moore filed on December 4, 1995, the Tenth Circuit held that Nintendo, which had been neither a party to the confirmation of the plan nor dealt with in the plan, lacked standing to reopen the plan, because its interest in another lawsuit could not make it a party in interest. The appeal was dismissed.</p>"
+      }
+    ],
+    keyFacts: [
+      'The patent at issue was US Patent No. 4,026,555',
+      'Alpex filed for Chapter 11 bankruptcy in 1983',
+      'Alpex sued Parker Brothers, Coleco, Activision and Commodore in four districts',
+      'Sega took a license from the Alpex estate in 1993',
+      'A 1994 jury awarded Alpex $208.27 million against Nintendo'
+    ]
   },
 ];

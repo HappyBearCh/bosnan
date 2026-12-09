@@ -9,13 +9,16 @@ module.exports = [
     year: 1982,
     usedIn: 'Commodore 64',
     description: 'The SID chip gave the Commodore 64 the most sophisticated sound hardware of any home computer of its era — three independent synthesis voices with programmable filters that composers have been exploiting for four decades.',
-    longDescription: 'The MOS 6581 Sound Interface Device was designed by Bob Yannes at MOS Technology and first appeared in the Commodore 64 in 1982. Its three independent oscillators, each capable of four waveforms (triangle, sawtooth, pulse, and noise), combined with a shared multi-mode filter and ring modulation between channels, created a synthesis architecture more powerful than dedicated synthesisers of the same era. The chip operated at audio quality that competing home computers — the ZX Spectrum\'s single-channel beeper, the Atari 8-bit\'s POKEY chip — could not approach. Composers who mastered the SID\'s capabilities — Rob Hubbard, Martin Galway, Tim Follin — produced music that functioned as electronic music compositions rather than mere game accompaniment.\n\nThe SID chip\'s distinctive sound — warm, slightly unstable due to analogue filter imprecision — has become valued in contemporary music production. Hardware SID chips are sought by electronic musicians; software emulators like reSID attempt to reproduce the chip\'s analogue imperfections. The High Voltage SID Collection (HVSC) archives over 50,000 SID music files in their original machine code format, preserving the C64 musical heritage in playable form. The chip was revised as the 8580 in 1987, which addressed some electrical issues but changed the filter response in ways that SID enthusiasts have debated ever since.',
+    longDescription: 'The MOS 6581 Sound Interface Device was designed by Bob Yannes at MOS Technology and first appeared in the Commodore 64 in 1982. Its three independent oscillators, each capable of four waveforms (triangle, sawtooth, pulse, and noise), combined with a shared multi-mode filter and ring modulation between channels, created a synthesis architecture more powerful than dedicated synthesisers of the same era. The chip operated at audio quality that competing home computers — the ZX Spectrum\'s single-channel beeper, the Atari 8-bit\'s POKEY chip — could not approach. Composers who mastered the SID\'s capabilities — Rob Hubbard, Martin Galway, Tim Follin — produced music that functioned as electronic music compositions rather than mere game accompaniment.\n\nThe SID chip\'s distinctive sound — warm, slightly unstable due to analogue filter imprecision — has become valued in contemporary music production. Hardware SID chips are sought by electronic musicians; software emulators like reSID attempt to reproduce the chip\'s analogue imperfections. The High Voltage SID Collection (HVSC) archives over 50,000 SID music files in their original machine code format, preserving the C64 musical heritage in playable form. The chip was revised as the 8580, which took over from the 6581 around 1986 and was produced until around 1992; it addressed some electrical issues but changed the filter response in ways that SID enthusiasts have debated ever since.',
     specs: [
       { label: 'Voices', value: '3' },
       { label: 'Waveforms', value: 'Triangle, Sawtooth, Pulse, Noise' },
       { label: 'Filter', value: 'Multi-mode (low/band/high-pass)' },
       { label: 'Clock', value: '985 kHz (PAL) / 1.023 MHz (NTSC)' },
       { label: 'Output', value: 'Analogue synthesis — no fixed sample rate' },
+    ],
+    sources: [
+      { title: 'MOS Technology 6581', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/MOS_Technology_6581' },
     ],
   },
   {
@@ -34,6 +37,10 @@ module.exports = [
       { label: 'DPCM sample rate', value: '4,181 – 33,143 Hz' },
       { label: 'Integration', value: 'Combined with 6502 CPU on single Ricoh die' },
     ],
+    sources: [
+      { title: 'Ricoh 2A03', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ricoh_2A03' },
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
   },
   {
     id: 'snes-spc700',
@@ -50,6 +57,9 @@ module.exports = [
       { label: 'Audio RAM', value: '64 KB dedicated' },
       { label: 'Effects', value: 'Hardware echo with programmable parameters' },
       { label: 'Processor', value: 'Separate SPC700 CPU (Sony, 1.024 MHz)' },
+    ],
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
     ],
   },
   {
@@ -68,6 +78,9 @@ module.exports = [
       { label: 'FM algorithm', value: '8 selectable operator connection patterns' },
       { label: 'Output', value: '~53 kHz DAC' },
     ],
+    sources: [
+      { title: 'Yamaha YM2612', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_YM2612' },
+    ],
   },
   {
     id: 'mos-6502',
@@ -77,13 +90,16 @@ module.exports = [
     year: 1975,
     usedIn: 'Apple II, Atari 2600 (6507), NES (6502 in Ricoh 2A03), Commodore 64, BBC Micro',
     description: 'The most important microprocessor in gaming history. The 6502\'s $25 retail price in 1975 made personal computing economically accessible and powered nearly every significant gaming platform of the late 1970s and early 1980s.',
-    longDescription: 'The MOS 6502 was designed by Chuck Peddle and a small team who had left Motorola, producing a processor with a simplified architecture that allowed manufacturing at a fraction of the cost of contemporary chips from Intel and Motorola. At its 1975 launch price of $25 (compared to $179 for the Motorola 6800 it was designed to compete with), the 6502 made microprocessor-based computing economically viable for consumer products rather than just industrial and commercial applications. Steve Wozniak chose the 6502 for the Apple II specifically because of its price; Atari used the 6507 variant (a cost-reduced version with fewer address pins) in the 2600; Commodore used it in the VIC-20 and C64; the BBC Micro\'s 6502 made it the computer of choice for British schools.\n\nThe 6502\'s architecture was clean and efficient for the era: 56 instructions, three general-purpose registers, zero-page memory addressing that provided fast access to 256 bytes of memory treated as additional registers, and a stack-based subroutine mechanism. Game programmers of the 1980s developed encyclopaedic knowledge of its quirks — the indirect-JMP page-boundary bug, page-crossing cycle penalties, the addressing modes that provided speed advantages — and produced code of extraordinary efficiency within the chip\'s constraints. The 6502\'s influence on computing was structural: it made the personal computer industry possible by making microprocessors affordable, and the platforms it powered defined gaming for a decade.',
+    longDescription: 'The MOS 6502 was designed by Chuck Peddle and a small team who had left Motorola, producing a processor with a simplified architecture that allowed manufacturing at a fraction of the cost of contemporary chips from Intel and Motorola. At its 1975 launch price of $25 (Motorola only cut the price of its 6800 from $175 to $69 in October 1975), the 6502 made microprocessor-based computing economically viable for consumer products rather than just industrial and commercial applications. Steve Wozniak chose the 6502 for the Apple II specifically because of its price; Atari used the 6507 variant (a cost-reduced version with fewer address pins) in the 2600; Commodore used it in the VIC-20 and C64; the BBC Micro\'s 6502 made it the computer of choice for British schools.\n\nThe 6502\'s architecture was clean and efficient for the era: 56 instructions, three general-purpose registers, zero-page memory addressing that provided fast access to 256 bytes of memory treated as additional registers, and a stack-based subroutine mechanism. Game programmers of the 1980s developed encyclopaedic knowledge of its quirks — the indirect-JMP page-boundary bug, page-crossing cycle penalties, the addressing modes that provided speed advantages — and produced code of extraordinary efficiency within the chip\'s constraints. The 6502\'s influence on computing was structural: it made the personal computer industry possible by making microprocessors affordable, and the platforms it powered defined gaming for a decade.',
     specs: [
       { label: 'Data width', value: '8-bit' },
       { label: 'Address bus', value: '16-bit (64KB addressable)' },
       { label: 'Transistors', value: '3,510' },
       { label: 'Clock speed', value: '1-3 MHz typical' },
       { label: 'Launch price', value: '$25 (1975)' },
+    ],
+    sources: [
+      { title: 'MOS Technology 6502', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/MOS_Technology_6502' },
     ],
   },
   {
@@ -102,6 +118,9 @@ module.exports = [
       { label: 'Transistors', value: '68,000' },
       { label: 'Clock speed', value: '7.67 MHz (Genesis) / 7.16 MHz (Amiga, NTSC)' },
     ],
+    sources: [
+      { title: 'Motorola 68000', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Motorola_68000' },
+    ],
   },
   {
     id: 'zilog-z80',
@@ -118,6 +137,9 @@ module.exports = [
       { label: 'Registers', value: '18 (including alternate set)' },
       { label: 'Clock speed', value: '3.58 MHz (Master System; Genesis sound CPU)' },
       { label: 'Transistors', value: '8,500' },
+    ],
+    sources: [
+      { title: 'Zilog Z80', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zilog_Z80' },
     ],
   },
   {
@@ -136,6 +158,10 @@ module.exports = [
       { label: 'Used in', value: 'Star Fox, Stunt Race FX, Doom (SNES), Yoshi\'s Island' },
       { label: 'Developer', value: 'Argonaut Software / Nintendo' },
     ],
+    sources: [
+      { title: 'Super FX', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_FX' },
+      { title: 'List of Super NES enhancement chips', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips' },
+    ],
   },
   {
     id: 'playstation-gpu',
@@ -145,13 +171,15 @@ module.exports = [
     year: 1994,
     usedIn: 'Sony PlayStation (PS1)',
     description: 'The PlayStation\'s dual-chip graphics system — the GTE for 3D geometry processing and the GPU for rendering — defined the fifth console generation\'s visual capabilities and established texture-mapped polygon rendering as the new gaming standard.',
-    longDescription: 'The original PlayStation\'s graphics architecture was designed in two stages: the Geometry Transformation Engine (GTE) performed the matrix math to transform 3D coordinates into 2D screen positions, and the Graphics Processing Unit (GPU) then drew the resulting polygons with texture mapping. The GTE could process approximately 360,000 flat-shaded polygons per second, or fewer with texture mapping and lighting effects applied — sufficient for the polygon counts used in mid-1990s game development but demanding enough that developers spent years learning to work within its limits efficiently.\n\nThe PlayStation GPU\'s texture mapping was its most commercially significant feature, enabling games to apply photographic surface detail to polygons in ways that the plain-coloured or Gouraud-shaded polygons of competing hardware could not match. Final Fantasy VII\'s detailed character models on pre-rendered backgrounds, Tomb Raider\'s environmental texturing, and Gran Turismo\'s car surfaces all depended on this capability. The GPU could fill approximately 33 million texture-mapped pixels per second — enough to sustain 30 frames per second at 320×240 resolution in complex scenes, though developers frequently struggled to maintain this target when polygon counts exceeded the GTE\'s throughput.\n\nThe PlayStation GPU\'s most notorious technical characteristics were its lack of sub-pixel precision and of perspective-correct texturing: integer vertex coordinates made polygons jitter, and affine texture mapping made textures swim across surfaces as the camera moved. This artefact was visible in nearly every PlayStation game and has become the visual signature of the era in retrospectives. The PlayStation 2 corrected this with floating-point precision; the original hardware\'s artefacts were a consequence of cost-optimised integer arithmetic rather than a fundamental limitation of 3D graphics.',
+    longDescription: 'The original PlayStation\'s graphics architecture was designed in two stages: the Geometry Transformation Engine (GTE) performed the matrix math to transform 3D coordinates into 2D screen positions, and the Graphics Processing Unit (GPU) then drew the resulting polygons with texture mapping. The GTE could process approximately 360,000 flat-shaded polygons per second, or fewer with texture mapping and lighting effects applied — sufficient for the polygon counts used in mid-1990s game development but demanding enough that developers spent years learning to work within its limits efficiently.\n\nThe PlayStation GPU\'s texture mapping was its most commercially significant feature, enabling games to apply photographic surface detail to polygons in ways that the plain-coloured or Gouraud-shaded polygons of competing hardware could not match. Final Fantasy VII\'s detailed character models on pre-rendered backgrounds, Tomb Raider\'s environmental texturing, and Gran Turismo\'s car surfaces all depended on this capability. The GTE\'s rated throughput fell to about 180,000 polygons per second with texture mapping and about 90,000 with texture mapping, lighting and Gouraud shading, and the GPU, designed by Toshiba, worked from 1 MB of VRAM shared between framebuffer and textures with a 2 KB texture cache.\n\nThe PlayStation GPU\'s most notorious technical characteristics were its lack of sub-pixel precision and of perspective-correct texturing: integer vertex coordinates made polygons jitter, and affine texture mapping made textures swim across surfaces as the camera moved. This artefact was visible in nearly every PlayStation game and has become the visual signature of the era in retrospectives. The PlayStation 2 corrected this with floating-point precision; the original hardware\'s artefacts were a consequence of cost-optimised integer arithmetic rather than a fundamental limitation of 3D graphics.',
     specs: [
-      { label: 'GTE polygon throughput', value: '~360,000 flat-shaded / ~180,000 textured per second' },
-      { label: 'GPU pixel fill rate', value: '~33 million texture-mapped pixels per second' },
-      { label: 'VRAM', value: '1 MB (framebuffer + textures shared)' },
+      { label: 'GTE polygon throughput', value: '360,000 flat-shaded / 180,000 textured / 90,000 textured, lit and Gouraud-shaded per second' },
+      { label: 'VRAM', value: '1 MB (framebuffer + textures shared), 2 KB texture cache' },
       { label: 'Texture limitation', value: 'No Z-buffer or perspective correction; integer vertices (cause "wobble")' },
       { label: 'Max resolution', value: '640×480 (interlaced); typical 320×240 progressive' },
+    ],
+    sources: [
+      { title: 'PlayStation technical specifications', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PlayStation_technical_specifications' },
     ],
   },
   {
@@ -162,13 +190,16 @@ module.exports = [
     year: 1990,
     usedIn: 'Neo Geo MVS (arcade), Neo Geo AES (home), Neo Geo CD',
     description: 'The Neo Geo\'s sprite controller was the most powerful 2D hardware of the early 1990s — supporting 380 simultaneous sprites at any size, enabling the character detail and animation frame counts that made SNK\'s fighting games the gold standard for years.',
-    longDescription: 'SNK designed the Neo Geo MVS arcade hardware in 1990 with no cost constraints beyond technical feasibility, targeting the arcade market where hardware prices were amortised across thousands of plays. The result was a sprite system with capabilities that home hardware would not approach for nearly a decade: 380 simultaneous sprites with variable sizes up to 16×512 pixels, a generous limit of 96 sprites on any one scanline, and 4096 simultaneous colours from a palette of 65,536.\n\nThe LSPC2 (Line Sprite Controller) handled the timing and positioning of all 380 sprites across each scanline, reading from the game\'s sprite RAM to determine each sprite\'s horizontal position, size, priority, and tile data. The system used a separate palette RAM updated each frame rather than mid-frame palette changes, simplifying the video output at the cost of reduced colour-cycling effects. The 4096 simultaneous colours — from the 65,536 available — were distributed across 256 palettes of 16 colours each, allowing characters to use one palette while backgrounds and effects used others.\n\nThe Neo Geo\'s 2D capabilities were so far ahead of its era that the hardware remained competitive in fighting game development through the late 1990s — games like Last Blade (1997) and Garou: Mark of the Wolves (1999) used the system\'s sprite capabilities for animation frame counts and detail that no contemporary home hardware could produce. The hardware\'s longevity in commercial arcade use — the MVS was actively deployed from 1990 through the early 2000s — is testament to the margin SNK had built into its specifications.',
+    longDescription: 'SNK designed the Neo Geo MVS arcade hardware in 1990 with no cost constraints beyond technical feasibility, targeting the arcade market where hardware prices were amortised across thousands of plays. The result was a sprite system with capabilities that home hardware would not approach for nearly a decade: 380 simultaneous sprites with variable sizes up to 16×512 pixels, a generous limit of 96 sprites on any one scanline, and up to 3,840 simultaneous colours from a palette of 65,536.\n\nThe LSPC2 (Line Sprite Controller) handled the timing and positioning of all 380 sprites across each scanline, reading from the game\'s sprite RAM to determine each sprite\'s horizontal position, size, priority, and tile data. The system used a separate palette RAM updated each frame rather than mid-frame palette changes, simplifying the video output at the cost of reduced colour-cycling effects. Those colours came from up to 256 palettes of 15 colours plus transparency, allowing characters to use one palette while backgrounds and effects used others.\n\nThe Neo Geo\'s 2D capabilities were so far ahead of its era that the hardware remained competitive in fighting game development through the late 1990s — games like Last Blade (1997) and Garou: Mark of the Wolves (1999) used the system\'s sprite capabilities for animation frame counts and detail that no contemporary home hardware could produce. The hardware\'s longevity in commercial arcade use — the MVS was actively deployed from 1990 through the early 2000s — is testament to the margin SNK had built into its specifications.',
     specs: [
       { label: 'Simultaneous sprites', value: '380 (96 per scanline)' },
-      { label: 'Sprite size', value: 'Up to 16 pixels wide × 512 pixels tall' },
-      { label: 'Simultaneous colours', value: '4,096 (from 65,536 palette)' },
-      { label: 'Palette structure', value: '256 palettes × 16 colours each' },
+      { label: 'Sprite size', value: '16 pixels wide, up to 32 tiles (512 pixels) tall' },
+      { label: 'Simultaneous colours', value: '3,840 (from 65,536 palette)' },
+      { label: 'Palette structure', value: '256 palettes × 15 colours + transparency' },
       { label: 'Tile data', value: 'Read from game cartridge ROM directly' },
+    ],
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
     ],
   },
   {
@@ -187,6 +218,9 @@ module.exports = [
       { label: 'Simultaneous colours', value: '16.7 million (24-bit palette)' },
       { label: 'CPUs', value: '2× Hitachi SH-2 at 28.6 MHz (parallel operation)' },
     ],
+    sources: [
+      { title: 'Sega Saturn', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Saturn' },
+    ],
   },
   {
     id: 'yamaha-opl-fm',
@@ -204,6 +238,9 @@ module.exports = [
       { label: 'Sample rate', value: '49,716 Hz (OPL2/OPL3 output DAC)' },
       { label: 'Used in', value: 'AdLib, Sound Blaster, Sound Blaster Pro, SB16' },
     ],
+    sources: [
+      { title: 'Yamaha OPL', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Yamaha_OPL' },
+    ],
   },
   {
     id: 'n64-reality-coprocessor',
@@ -213,14 +250,15 @@ module.exports = [
     year: 1996,
     usedIn: 'Nintendo 64',
     description: 'The custom SGI-designed chip that handled all of the Nintendo 64\'s graphics and audio, splitting the work between a programmable signal processor and a display processor to deliver console 3D that rivalled the workstations of its day.',
-    longDescription: 'The Reality Coprocessor was the heart of the Nintendo 64\'s technical identity — a 64-bit coprocessor designed by Silicon Graphics, the company then famous for the high-end workstations used to render Hollywood\'s computer graphics. Running at 62.5 MHz, the RCP took on both the graphics and audio duties of the console, and its power was a large part of why the N64 could produce fluid, texture-mapped, perspective-correct 3D worlds at a time when most home hardware struggled with polygons.\n\nInternally the RCP was divided into two cooperating units linked by a 128-bit internal data bus providing 1.0 GB/s of bandwidth. The Reality Signal Processor (RSP) was a MIPS R4000-based vector processor that handled geometry transformation, lighting, and — unusually — audio mixing. The Reality Display Processor (RDP) rasterised the transformed geometry into the final image, applying the N64\'s hallmark features: perspective-correct texture mapping, trilinear mip-mapped filtering, anti-aliasing, and Z-buffering. Together they gave N64 games their distinctive smooth, slightly blurry look, a direct result of the aggressive texture filtering that set the console apart from the sharper, dithered images of the PlayStation.\n\nThe RSP\'s most forward-thinking feature was that it was microcode-programmable. Rather than fixing its function in silicon, SGI allowed each game to load its own microcode, altering how the processor handled geometry, precision, and workload. In principle this let developers tune the hardware to their needs — squeezing out more polygons, different lighting models, or specialised audio — but in practice Nintendo kept the microcode tightly controlled and documentation sparse, so only a handful of studios (notably Factor 5 with its Indiana Jones and Star Wars titles) ever fully exploited it. This gap between theoretical and realised power became a recurring theme in the N64\'s story.\n\nManufactured by NEC on a 350 nm CMOS process, the RCP packed 2.6 million transistors into an 81 mm² die and performed over half a billion arithmetic operations per second. It represented an extraordinary transfer of workstation-class graphics technology into a consumer game console, and its architecture — a programmable geometry engine feeding a fixed-function rasteriser — anticipated the shape of the programmable GPUs that would come to dominate graphics hardware in the decades that followed.',
+    longDescription: 'The Reality Coprocessor was the heart of the Nintendo 64\'s technical identity — a 64-bit coprocessor designed by Silicon Graphics, the company then famous for the high-end workstations used to render Hollywood\'s computer graphics. Running at 62.5 MHz, the RCP took on both the graphics and audio duties of the console, and its power was a large part of why the N64 could produce fluid, texture-mapped, perspective-correct 3D worlds at a time when most home hardware struggled with polygons.\n\nInternally the RCP was divided into two cooperating units: a signal processor responsible for sound and graphics processing, and a display processor that managed pixel drawing. The Reality Signal Processor (RSP) was a MIPS R4000-based vector processor that handled geometry transformation, lighting, and — unusually — audio mixing. The Reality Display Processor (RDP) rasterised the transformed geometry into the final image, applying the N64\'s hallmark features: perspective-correct texture mapping, trilinear mip-mapped filtering, anti-aliasing, and Z-buffering. Together they gave N64 games their distinctive smooth, slightly blurry look, a direct result of the aggressive texture filtering that set the console apart from the sharper, dithered images of the PlayStation.\n\nThe RSP\'s most forward-thinking feature was that it was microcode-programmable. Rather than fixing its function in silicon, SGI allowed each game to load its own microcode, altering how the processor handled geometry, precision, and workload. In principle this let developers tune the hardware to their needs — squeezing out more polygons, different lighting models, or specialised audio — but in practice Nintendo kept the microcode tightly controlled and documentation sparse, so only a handful of studios (notably Factor 5 with its Indiana Jones and Star Wars titles) ever fully exploited it. This gap between theoretical and realised power became a recurring theme in the N64\'s story.\n\nThe N64 was the first home console to feature trilinear filtering, and games running custom microcode achieved much higher polygon counts and more advanced lighting and animation than the competition. The chip represented an extraordinary transfer of workstation-class graphics technology into a consumer game console, and its architecture — a programmable geometry engine feeding a fixed-function rasteriser — anticipated the shape of the programmable GPUs that would come to dominate graphics hardware in the decades that followed.',
     specs: [
       { label: 'Clock speed', value: '62.5 MHz' },
       { label: 'Components', value: 'Reality Signal Processor (RSP) + Reality Display Processor (RDP)' },
       { label: 'RSP', value: 'MIPS R4000-based vector processor, microcode-programmable' },
-      { label: 'Internal bus', value: '128-bit, 1.0 GB/s bandwidth' },
       { label: 'Features', value: 'Perspective-correct texturing, trilinear filtering, anti-aliasing, Z-buffer' },
-      { label: 'Fabrication', value: 'NEC 350 nm CMOS, 2.6 million transistors, 81 mm²' },
+    ],
+    sources: [
+      { title: 'Nintendo 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64' },
     ],
   },
   {
@@ -238,6 +276,9 @@ module.exports = [
       { label: 'Registers', value: '8080-style register set (no Z80 alternate/index registers)' },
       { label: 'Address space', value: 'Single unified 16-bit memory map (no separate I/O space)' },
       { label: 'Notable instruction', value: 'LDH — fast one-byte access to the $FF00 hardware register page' },
+    ],
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
     ],
   },
   {
@@ -257,6 +298,9 @@ module.exports = [
       { label: 'Backgrounds', value: 'Hardware scrolling across a larger virtual playfield' },
       { label: 'Regions', value: 'RP2C02 (NTSC) / RP2C07 (PAL)' },
     ],
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
   },
   {
     id: 'atari-tia',
@@ -273,6 +317,9 @@ module.exports = [
       { label: 'Playfield', value: '20 bits, mirrored or repeated across the screen' },
       { label: 'Audio', value: '2 channels, 4-bit volume' },
       { label: 'CPU coupling', value: 'Registers rewritten during horizontal blank ("racing the beam")' },
+    ],
+    sources: [
+      { title: 'Television Interface Adaptor', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Television_Interface_Adaptor' },
     ],
   },
   {
@@ -291,6 +338,9 @@ module.exports = [
       { label: 'Copper', value: 'Beam-synchronised coprocessor with its own instruction stream' },
       { label: 'Audio', value: '4 channels, 65 volume levels, up to ~29 kHz' },
     ],
+    sources: [
+      { title: 'Original Chip Set', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Original_Chip_Set' },
+    ],
   },
   {
     id: 'ps2-emotion-engine',
@@ -307,6 +357,9 @@ module.exports = [
       { label: 'Pipelines', value: '6 total across CPU and both vector units' },
       { label: 'Programming', value: 'Manual DMA, hand-written vector microcode, assembly for hot paths' },
       { label: 'Paired with', value: 'Graphics Synthesizer (GS)' },
+    ],
+    sources: [
+      { title: 'Emotion Engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Emotion_Engine' },
     ],
   },
   {
@@ -325,6 +378,9 @@ module.exports = [
       { label: 'Showcase title', value: 'Akumajō Densetsu / Castlevania III (1989)' },
       { label: 'NES limitation', value: 'Expansion audio unusable on North American NES hardware' },
     ],
+    sources: [
+      { title: 'Memory management controller (Nintendo)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Memory_management_controller_(Nintendo)' },
+    ],
   },
   {
     id: 'nintendo-dsp-1',
@@ -342,6 +398,9 @@ module.exports = [
       { label: 'Famous use', value: 'Super Mario Kart (1992)' },
       { label: 'Adoption', value: 'Most-used SNES enhancement chip — 15+ games' },
     ],
+    sources: [
+      { title: 'List of Super NES enhancement chips', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips' },
+    ],
   },
   {
     id: 'atari-pokey',
@@ -358,6 +417,9 @@ module.exports = [
       { label: 'Also handles', value: 'Paddle pots, keyboard scan, pseudorandom numbers' },
       { label: 'Home use', value: 'Atari 400/800, Atari 5200' },
       { label: 'Arcade use', value: 'Centipede, Missile Command, Gauntlet, and more' },
+    ],
+    sources: [
+      { title: 'POKEY', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/POKEY' },
     ],
   },
   {

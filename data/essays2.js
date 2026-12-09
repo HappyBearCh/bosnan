@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'nolan-bushnell',
+    sources: [
+      { title: 'Nolan Bushnell', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nolan_Bushnell' },
+    ],
     title: 'Nolan Bushnell and the Making of Atari',
     subtitle: 'How a carnival barker\'s instincts and an engineer\'s restraint built the company that invented the games industry — and why it collapsed',
     category: 'history',
@@ -38,6 +41,9 @@ module.exports = [
   },
   {
     id: 'nes-saved-industry',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: 'How Nintendo Saved the Industry',
     subtitle: 'The deliberate strategy behind the NES launch — and why none of it was accidental',
     category: 'history',
@@ -69,6 +75,9 @@ module.exports = [
   },
   {
     id: 'plato-network',
+    sources: [
+      { title: 'PLATO (computer system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PLATO_(computer_system)' },
+    ],
     title: 'The PLATO Network',
     subtitle: 'The forgotten system where multiplayer gaming, online communities, and the RPG were invented — fifteen years before anyone had heard of the internet',
     category: 'history',
@@ -100,6 +109,9 @@ module.exports = [
   },
   {
     id: 'alexey-pajitnov',
+    sources: [
+      { title: 'Alexey Pajitnov', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Alexey_Pajitnov' },
+    ],
     title: 'Alexey Pajitnov and the Tetris Saga',
     subtitle: 'A game designed in four days, a legal battle spanning three continents, and the man who received nothing for a decade',
     category: 'profile',
@@ -133,6 +145,9 @@ module.exports = [
   },
   {
     id: 'richard-garriott',
+    sources: [
+      { title: 'Richard Garriott', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Richard_Garriott' },
+    ],
     title: 'Richard Garriott and the Ethics of Game Worlds',
     subtitle: 'How Lord British went from selling games in plastic bags to building a moral philosophy into an RPG — and what it cost him',
     category: 'profile',
@@ -164,6 +179,9 @@ module.exports = [
   },
   {
     id: 'sid-meier',
+    sources: [
+      { title: 'Sid Meier', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sid_Meier' },
+    ],
     title: 'Sid Meier and the Interesting Decision',
     subtitle: 'What "a series of interesting decisions" actually means — and how one designer\'s philosophy shaped strategy gaming for forty years',
     category: 'profile',
@@ -194,6 +212,9 @@ module.exports = [
   },
   {
     id: 'hideo-kojima',
+    sources: [
+      { title: 'Hideo Kojima', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hideo_Kojima' },
+    ],
     title: 'Hideo Kojima and the Cinematic Game',
     subtitle: 'How one designer forced games to take narrative seriously — and the costs of doing it the way he did',
     category: 'profile',
@@ -225,6 +246,9 @@ module.exports = [
   },
   {
     id: 'commodore-64-hardware',
+    sources: [
+      { title: 'Commodore 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Commodore_64' },
+    ],
     title: 'The Commodore 64\'s Secret Weapons',
     subtitle: 'What the SID chip, the VIC-II, and three custom chips meant for the most successful home computer ever sold',
     category: 'technology',
@@ -255,6 +279,9 @@ module.exports = [
   },
   {
     id: 'game-controller-history',
+    sources: [
+      { title: 'Game controller', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_controller' },
+    ],
     title: 'The History of the Game Controller',
     subtitle: 'From rotary dials and steering wheels to thumbsticks and haptic feedback — how the interface between player and game evolved',
     category: 'technology',
@@ -291,6 +318,9 @@ module.exports = [
   },
   {
     id: 'cartridge-vs-disk',
+    sources: [
+      { title: 'ROM cartridge', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ROM_cartridge' },
+    ],
     title: 'Cartridge Versus Disk',
     subtitle: 'The storage format wars of the 1980s — and what they meant for game design',
     category: 'technology',
@@ -321,6 +351,9 @@ module.exports = [
   },
   {
     id: 'video-game-magazine',
+    sources: [
+      { title: 'Video game journalism', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_journalism' },
+    ],
     title: 'The Video Game Magazine',
     subtitle: 'How print journalism shaped gaming taste, created gaming culture, and then became obsolete almost overnight',
     category: 'culture',
@@ -352,6 +385,9 @@ module.exports = [
   },
   {
     id: 'piracy-cassette-culture',
+    sources: [
+      { title: 'Video game piracy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_piracy' },
+    ],
     title: 'Piracy and the Cassette Culture',
     subtitle: 'How copying games was so easy, so normal, and so commercially consequential that it shaped the entire 8-bit era',
     category: 'culture',
@@ -382,6 +418,9 @@ module.exports = [
   },
   {
     id: 'japanese-vs-american-arcade',
+    sources: [
+      { title: 'Arcade video game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Arcade_video_game' },
+    ],
     title: 'Two Arcade Cultures',
     subtitle: 'Why Japanese and American arcades produced different games, different social spaces, and different industries',
     category: 'culture',
@@ -413,6 +452,9 @@ module.exports = [
   },
   {
     id: 'boss-fight-history',
+    sources: [
+      { title: 'Boss (video games)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Boss_(video_games)' },
+    ],
     title: 'The Boss Fight',
     subtitle: 'Who invented the final encounter, why it works, and why most boss fights are bad',
     category: 'design',
@@ -445,14 +487,17 @@ module.exports = [
   },
   {
     id: 'secrets-easter-eggs',
+    sources: [
+      { title: 'Easter egg (media)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Easter_egg_(media)' },
+    ],
     title: 'Easter Eggs and the Hidden Game',
     subtitle: 'How a disgruntled Atari programmer created a tradition that persists fifty years later',
     category: 'design',
-    summary: 'Warren Robinett hid his name in Adventure (1979) because Atari refused to give programmers credit. What he started became one of gaming\'s most distinctive creative traditions.',
+    summary: 'Warren Robinett hid his name in Adventure (1980) because Atari refused to give programmers credit. What he started became one of gaming\'s most distinctive creative traditions.',
     readTime: '10 min read',
     sections: [
       {
-        title: 'The first Easter egg',
+        title: 'The Easter egg that named the practice',
         html: `<p>Warren Robinett programmed Adventure for the Atari 2600 in 1979 — a graphical adaptation of Colossal Cave Adventure that fit into 4 kilobytes of ROM. Atari had a policy of not crediting game programmers. The reasoning, from management's perspective, was straightforward: if players knew who had made the games, competitors could hire them away by offering recognition that Atari wouldn't. Robinett disagreed with this reasoning and decided to do something about it.</p>
 <p>He hid a room in the game. To reach it, players had to find an invisible single-pixel dot in one specific room and bring it to a particular corridor where at least two other objects had been gathered, then walk through the wall. The combination triggered an invisible "passage" to the hidden room, which contained the message "Created by Warren Robinett" flickering in multicolour text. Robinett submitted the game's final code and left Atari before anyone reviewed it carefully enough to find the room. By the time players discovered it and reported it to Atari, Adventure had been manufactured and shipped. The hidden credit was in the wild and could not be recalled.</p>`
       },
@@ -465,7 +510,7 @@ module.exports = [
       {
         title: 'The evolution of secrets',
         html: `<p>The Easter egg tradition broadened from programmer signatures to a general concept of hidden content — things in games that most players would never find, that existed as rewards for the particularly attentive, the particularly persistent, or the particularly lucky. Warps in Super Mario Bros. that let players skip worlds. Warp zones accessible through specific wall passages that looked identical to the surrounding terrain. The 1-up mushroom reachable by precise positioning on a specific platform. The negative world accessible through a specific bug sequence.</p>
-<p>Konami's code — Up Up Down Down Left Right Left Right B A — was a cheat code created by developer Kazuhisa Hashimoto for internal testing of Gradius, then accidentally left in the released game. In Gradius it granted a full set of power-ups; in Contra it would later grant 30 lives. Players discovered it. It spread through playground communication, gaming magazines, and eventually the internet. It became the most recognisable cheat code in gaming history and appeared as a reference in films, TV shows, and advertising campaigns for decades. A programming oversight became a cultural artifact.</p>`
+<p>Konami's code — Up Up Down Down Left Right Left Right B A — was a cheat code created by developer Kazuhisa Hashimoto for internal testing of Gradius, then left in the released game when it was noticed too late to remove safely. In Gradius it granted a full set of power-ups; in Contra it would later grant 30 lives. Players discovered it. It spread through playground communication, gaming magazines, and eventually the internet. It became the most recognisable cheat code in gaming history and appeared as a reference in films, TV shows, and advertising campaigns for decades. A programming oversight became a cultural artifact.</p>`
       },
       {
         title: 'The secret as design intention',
@@ -477,6 +522,9 @@ module.exports = [
   },
   {
     id: 'platformer-history',
+    sources: [
+      { title: 'Platformer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Platformer' },
+    ],
     title: 'The Platformer',
     subtitle: 'From Space Panic to Super Mario Bros. — how the jump became gaming\'s most expressive verb',
     category: 'design',
@@ -512,6 +560,9 @@ module.exports = [
   },
   {
     id: 'tetris-rights-saga',
+    sources: [
+      { title: 'Tetris', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tetris' },
+    ],
     title: 'Who Owned Tetris?',
     subtitle: 'A Soviet state agency, several companies that each thought they had the rights, and an Atari cartridge that had to be pulled from shelves',
     category: 'history',
@@ -542,6 +593,10 @@ module.exports = [
   },
   {
     id: 'julian-gollop-xcom',
+    sources: [
+      { title: 'Julian Gollop', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Julian_Gollop' },
+      { title: 'UFO: Enemy Unknown', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/UFO%3A_Enemy_Unknown' },
+    ],
     title: 'Julian Gollop and the Making of X-COM',
     subtitle: 'A British studio pitched a sequel to a 1988 tactics game and delivered the template every turn-based strategy since has borrowed from',
     category: 'profile',
@@ -572,6 +627,9 @@ module.exports = [
   },
   {
     id: 'masaya-nakamura-namco',
+    sources: [
+      { title: 'Masaya Nakamura (businessman)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Masaya_Nakamura_(businessman)' },
+    ],
     title: 'Masaya Nakamura: From Rocking Horses to Pac-Man',
     subtitle: 'A shipbuilding graduate started with two coin-operated horses on a department store roof and ended up owning Atari Japan',
     category: 'profile',

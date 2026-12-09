@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'bill-kunkel',
+    sources: [
+      { title: 'Bill Kunkel (journalist)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bill_Kunkel_(journalist)' },
+    ],
     name: 'Bill Kunkel',
     born: 1950,
     nationality: 'American',
@@ -25,6 +28,9 @@ module.exports = [
   },
   {
     id: 'arnie-katz',
+    sources: [
+      { title: 'Arnie Katz', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Arnie_Katz' },
+    ],
     name: 'Arnie Katz',
     born: 1947,
     nationality: 'American',
@@ -49,6 +55,9 @@ module.exports = [
   },
   {
     id: 'steve-harris',
+    sources: [
+      { title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' },
+    ],
     name: 'Steve Harris',
     born: 1966,
     nationality: 'American',
@@ -56,7 +65,7 @@ module.exports = [
     role: 'Editor-in-Chief / Founder',
     outlet: 'Electronic Gaming Monthly (EGM)',
     description: 'Steve Harris founded Electronic Gaming Monthly in 1989 and built it into the most influential American gaming magazine of the 1990s, defining the multi-reviewer format and the ten-point review scale.',
-    longDescription: 'Steve Harris launched EGM from his Chicago apartment in April 1989 after working in games retail and becoming frustrated with the lack of substantive consumer games coverage. His key editorial innovations were structural: EGM used four reviewers per game rather than one, printing all four scores and mini-reviews to reflect the disagreement that genuinely existed among players, and it adopted a ten-point scale (presented as four scores out of 10) that would become the most imitated review format in games journalism. EGM also distinguished itself by breaking news aggressively — it ran the first American coverage of the Super Famicom (later SNES) and was first with screenshots of many Japanese games before their Western releases. Under Harris\'s leadership, EGM grew into a glossy magazine with over 700,000 monthly readers by the mid-1990s.',
+    longDescription: 'Steve Harris launched EGM from his Chicago apartment in April 1989 after working in games retail and becoming frustrated with the lack of substantive consumer games coverage. His key editorial innovations were structural: EGM used four reviewers per game rather than one, printing all four scores and mini-reviews to reflect the disagreement that genuinely existed among players, and it adopted a ten-point scale (presented as four scores out of 10) that would become the most imitated review format in games journalism. EGM also distinguished itself by breaking news aggressively — it ran the first American coverage of the Super Famicom (later SNES) and was first with screenshots of many Japanese games before their Western releases. Under Harris\'s leadership, EGM grew into one of the best-selling American games magazines of the mid-1990s.',
     notableWork: [
       'Founded Electronic Gaming Monthly in April 1989, growing it to the dominant American gaming magazine of the 1990s',
       'Introduced the four-reviewer format and ten-point scoring system that became the industry standard',
@@ -72,6 +81,9 @@ module.exports = [
   },
   {
     id: 'ed-semrad',
+    sources: [
+      { title: 'Electronic Gaming Monthly', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly' },
+    ],
     name: 'Ed Semrad',
     born: null,
     nationality: 'American',
@@ -83,7 +95,7 @@ module.exports = [
     notableWork: [
       'Founding EGM reviewer whose four-score contributions appeared in the first issue and throughout the magazine\'s 1990s prime',
       'Reviewed the Street Fighter II SNES port and identified conversion differences that made his coverage the definitive consumer guide',
-      'Contributed editorial leadership during EGM\'s expansion from 50,000 to over 500,000 monthly circulation through the early 1990s',
+      'Contributed editorial leadership during EGM\'s rapid circulation growth through the early 1990s',
       'Coverage of the Mortal Kombat home port differences (SNES vs. Genesis) influenced parental guidance discussions that preceded the ESRB\'s formation',
     ],
     keyFacts: [
@@ -96,8 +108,10 @@ module.exports = [
   },
   {
     id: 'dave-halverson',
+    sources: [
+      { title: 'Dave Halverson', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dave_Halverson' },
+    ],
     name: 'Dave Halverson',
-    born: 1962,
     nationality: 'American',
     era: '1992–2019',
     role: 'Editor-in-Chief / Founder',
@@ -119,6 +133,9 @@ module.exports = [
   },
   {
     id: 'jeff-gerstmann',
+    sources: [
+      { title: 'Jeff Gerstmann', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jeff_Gerstmann' },
+    ],
     name: 'Jeff Gerstmann',
     born: 1975,
     nationality: 'American',
@@ -135,7 +152,7 @@ module.exports = [
     ],
     keyFacts: [
       '"Gerstmann-gate" became a standard reference point in arguments about editorial independence and advertising',
-      'Giant Bomb was acquired by CBS Interactive in 2012 but retained editorial autonomy — a structure Gerstmann negotiated explicitly',
+      'CBS Interactive acquired Giant Bomb in 2012, which also ended the non-disparagement agreement between Gerstmann and CNET',
       'Ryan Davis, Gerstmann\'s Giant Bomb co-founder, died unexpectedly in 2013; his absence fundamentally changed the site\'s character',
       'Gerstmann left Giant Bomb in 2022 and has continued independent games commentary, reflecting the broader shift toward creator-owned media',
     ],
@@ -143,6 +160,9 @@ module.exports = [
   },
   {
     id: 'kieron-gillen',
+    sources: [
+      { title: 'Kieron Gillen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kieron_Gillen' },
+    ],
     name: 'Kieron Gillen',
     born: 1975,
     nationality: 'British',
@@ -167,6 +187,9 @@ module.exports = [
   },
   {
     id: 'john-ricciardi',
+    sources: [
+      { title: '8-4', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/8-4' },
+    ],
     name: 'John Ricciardi',
     born: null,
     nationality: 'American',
@@ -189,29 +212,33 @@ module.exports = [
   },
   {
     id: 'jenn-frank',
+    sources: [{ title: 'Jenn Frank', publisher: 'Giant Bomb', url: 'https://www.giantbomb.com/jenn-frank/3040-103642/' }, { title: 'My Attempt To Write About "Gamergate"', publisher: 'WNYC', url: 'https://www.wnyc.org/story/my-attempt-write-about-gamergate/' }],
     name: 'Jenn Frank',
     born: null,
     nationality: 'American',
     era: '2005–2014',
     role: 'Critic / Writer',
-    outlet: 'Offworld / The Guardian',
-    description: 'Jenn Frank was among the most distinctive personal-essay voices in games criticism of the 2000s, writing about games\' emotional and social dimensions for Offworld and The Guardian at a time when those perspectives were marginal in mainstream coverage.',
-    longDescription: 'Jenn Frank wrote personal criticism about video games that drew on autobiography, cultural theory, and literary essay traditions at a time when the dominant mode of games writing was still structured around score-and-summary consumer guidance. Her work for Brandon Boyer\'s Offworld blog at Boing Boing and subsequently for The Guardian\'s games section explored how games functioned as emotional and social spaces — addressing topics including grief, identity, and the experience of playing as a woman in online environments that the mainstream press was not discussing. Her criticism was widely cited as an example of what the New Games Journalism approach could produce at its best. She stepped back from public games writing following the Gamergate harassment campaign of 2014, which targeted her personally, and her absence has been frequently noted as a concrete measure of that campaign\'s harm to games culture.',
+    outlet: 'Electronic Gaming Monthly / The Guardian',
+    description: 'Jenn Frank was among the most distinctive personal-essay voices in games criticism of the 2000s and early 2010s, writing about games’ emotional and social dimensions for outlets from Electronic Gaming Monthly to The Guardian at a time when those perspectives were marginal in mainstream coverage.',
+    longDescription: 'Jenn Frank wrote personal criticism about video games that drew on autobiography, cultural theory, and literary essay traditions at a time when the dominant mode of games writing was still structured around score-and-summary consumer guidance. After a degree in fiction writing from Northwestern University, she joined Ziff Davis in 2005 to write reviews for Electronic Gaming Monthly, and went on to write for Wired, Kill Screen, Unwinnable, Vice’s Motherboard and The Guardian. Her essays explored how games functioned as emotional and social spaces — addressing topics including grief, identity, and the experience of playing as a woman in online environments that the mainstream press was not discussing. In September 2014 The Guardian published her column on how women in games were being attacked; the harassment that followed led her to announce she was leaving games writing, and her absence has been frequently noted as a concrete measure of the Gamergate campaign’s harm to games culture.',
     notableWork: [
-      'Offworld / Boing Boing essays (2008–2010) — personal game criticism addressing emotional experience, social space, and identity',
-      'The Guardian games coverage (2012–2014) introducing NGJ-influenced personal criticism to a broadsheet audience',
-      'Essays on grief, memory, and games that circulated widely in academic and cultural criticism communities beyond the games press',
+      'Reviews for Electronic Gaming Monthly at Ziff Davis, from 2005',
+      'Essays for Kill Screen, Unwinnable, Wired and Motherboard — personal game criticism addressing emotional experience, social space, and identity',
+      'The Guardian, September 2014 — her column on the harassment of women who work in video games',
     ],
     keyFacts: [
-      'Frank\'s writing appeared in the Guardian at a time when British broadsheets were just beginning to treat games as a serious cultural beat',
-      'She was among the critics targeted by the Gamergate harassment campaign beginning in August 2014; she announced her retirement from games writing in response',
-      'Her work is cited in academic studies of games criticism and gender in gaming culture as representative of a particular critical moment',
-      'Offworld, where she contributed regularly, was an influential games blog at Boing Boing that operated as an editorial experiment in curated independent coverage',
+      'Studied fiction writing at Northwestern University before joining Ziff Davis in 2005',
+      'Wrote for Electronic Gaming Monthly, Wired, Kill Screen, Unwinnable, Motherboard and The Guardian',
+      'Her September 2014 Guardian column on the harassment of women in games drew a wave of abuse',
+      'She announced her retirement from games writing in response to the Gamergate harassment campaign',
     ],
-    keyword: 'Offworld',
+    keyword: 'Unwinnable',
   },
   {
     id: 'geoff-keighley',
+    sources: [
+      { title: 'Geoff Keighley', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Geoff_Keighley' },
+    ],
     name: 'Geoff Keighley',
     born: 1978,
     nationality: 'Canadian',
@@ -227,7 +254,7 @@ module.exports = [
       '"Gamescom Opening Night Live" — a separate showcase event Keighley produces annually at the European games trade show',
     ],
     keyFacts: [
-      'Keighley published his first professional games writing at age 14, making him among the youngest people to establish a career in games media',
+      'As a teenager he wrote the nomination announcements for Cybermania ’94, the first video game awards show broadcast on television',
       'The "Doritos Pope" controversy (2012) crystalised debates about whether Keighley\'s industry relationships compromised his editorial independence',
       'The Game Awards 2023 drew over 118 million live streams — more than any previous games industry broadcast event',
       'Keighley negotiated exclusive world premiere announcements from every major publisher, making The Game Awards a genuine industry event rather than just a ceremony',
@@ -236,8 +263,10 @@ module.exports = [
   },
   {
     id: 'leonard-herman',
+    sources: [
+      { title: 'Leonard Herman', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Leonard_Herman' },
+    ],
     name: 'Leonard Herman',
-    born: 1965,
     nationality: 'American',
     era: '1994–present',
     role: 'Historian / Author',
@@ -260,6 +289,9 @@ module.exports = [
   },
   {
     id: 'steven-kent',
+    sources: [
+      { title: 'Steven L. Kent', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Steven_L._Kent' },
+    ],
     name: 'Steven L. Kent',
     born: 1960,
     nationality: 'American',
@@ -283,6 +315,9 @@ module.exports = [
   },
   {
     id: 'julian-rignall',
+    sources: [
+      { title: 'Julian Rignall', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Julian_Rignall' },
+    ],
     name: 'Julian "Jaz" Rignall',
     born: 1965,
     nationality: 'British',
@@ -307,6 +342,9 @@ module.exports = [
   },
   {
     id: 'stuart-campbell',
+    sources: [
+      { title: 'Stuart Campbell (games journalist)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Stuart_Campbell_(games_journalist)' },
+    ],
     name: 'Stuart Campbell',
     born: 1967,
     nationality: 'Scottish',
@@ -325,12 +363,15 @@ module.exports = [
       'Kieron Gillen called him "the world\'s sharpest critic of arcade games"',
       'Wired described him as "the UK\'s foremost authority on computer and video games"',
       'Embodied Amiga Power\'s principle that 50% genuinely meant average',
-      'Rock, Paper, Shotgun in 2007 called him the most controversial journalist the UK ever produced',
+      'Rock Paper Shotgun co-founder John Walker called him a "constant conscience and inspiration"',
     ],
     keyword: 'Amiga Power',
   },
   {
     id: 'tim-rogers',
+    sources: [
+      { title: 'Tim Rogers (journalist)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Rogers_(journalist)' },
+    ],
     name: 'Tim Rogers',
     born: 1979,
     nationality: 'American',
@@ -355,8 +396,10 @@ module.exports = [
   },
   {
     id: 'chris-kohler',
+    sources: [
+      { title: 'Chris Kohler', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chris_Kohler' },
+    ],
     name: 'Chris Kohler',
-    born: 1980,
     nationality: 'American',
     era: '2000s',
     role: 'Journalist, Author & Game Historian',
@@ -380,6 +423,9 @@ module.exports = [
   },
   {
     id: 'frank-cifaldi',
+    sources: [
+      { title: 'Frank Cifaldi', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Frank_Cifaldi' },
+    ],
     name: 'Frank Cifaldi',
     born: 1982,
     nationality: 'American',
@@ -405,23 +451,24 @@ module.exports = [
   },
   {
     id: 'keith-stuart',
+    sources: [{ title: 'Keith Stuart', publisher: 'The Guardian', url: 'https://www.theguardian.com/profile/keithstuart' }],
     name: 'Keith Stuart',
     nationality: 'British',
     era: '1990s',
     role: 'Journalist, Editor & Novelist',
     outlet: 'Edge, The Guardian',
-    description: 'Started at Edge in 1995, became The Guardian\'s first ever games editor, and then wrote a bestselling novel about a boy who communicates through Minecraft.',
-    longDescription: 'Keith Stuart began writing about games at Edge in 1995, during the magazine\'s most influential period, and went on to write for Official PlayStation Magazine UK as well as for publications with no connection to games at all — FHM, Esquire, FourFourTwo, and the art magazine Frieze. In the late 2000s he became The Guardian\'s first ever games editor, a genuinely significant appointment: it marked the point at which a serious British newspaper decided that games required not occasional coverage but a dedicated editorial position, on the same footing as film or music.\n\nHis work has consistently pushed at the boundary between games writing and general cultural writing, and his books make the argument most directly. He has written two histories of Sega, and his debut novel, A Boy Made of Blocks — about a father reconnecting with his autistic son through Minecraft — became a major bestseller and a Richard & Judy Book Club pick. Subsequent novels including The Frequency of Us and Days of Wonder have been selected for BBC Two\'s Between the Covers and Radio 4\'s Book at Bedtime. He remains one of the few critics to have moved from games journalism into mainstream literary fiction while continuing to do both.',
+    description: 'Started at Edge in the mid-1990s, became The Guardian\'s first ever games editor, and then wrote a bestselling novel about a boy who communicates through Minecraft.',
+    longDescription: 'Keith Stuart began writing about games at Edge in the mid-1990s, during the magazine\'s most influential period, and went on to write for Official PlayStation Magazine UK as well as for publications with no connection to games at all — FHM, Esquire, FourFourTwo, and the art magazine Frieze. He later became The Guardian\'s first ever games editor, a genuinely significant appointment: it marked the point at which a serious British newspaper decided that games required not occasional coverage but a dedicated editorial position, on the same footing as film or music.\n\nHis work has consistently pushed at the boundary between games writing and general cultural writing, and his books make the argument most directly. He has written two histories of Sega, and his debut novel, A Boy Made of Blocks — about a father reconnecting with his autistic son through Minecraft — became a major bestseller and a Richard & Judy Book Club pick. Subsequent novels including The Frequency of Us and Days of Wonder have been selected for BBC Two\'s Between the Covers and Radio 4\'s Book at Bedtime. He remains one of the few critics to have moved from games journalism into mainstream literary fiction while continuing to do both.',
     notableWork: [
       'The Guardian\'s games desk — he was the paper\'s first ever games editor',
       'A Boy Made of Blocks — his bestselling debut novel, a Richard & Judy Book Club pick',
       'Two books on the history of Sega',
       'The Frequency of Us and Days of Wonder — later novels selected by BBC Two and Radio 4',
-      'Edge, where he began writing about games in 1995',
+      'Edge, where he began writing about games in the mid-1990s',
     ],
     keyFacts: [
-      'Began writing about games at Edge in 1995',
-      'Became The Guardian\'s first ever games editor in the late 2000s',
+      'Began writing about games at Edge in the mid-1990s',
+      'Became The Guardian\'s first ever games editor',
       'Has written for FHM, Esquire, FourFourTwo and Frieze as well as games publications',
       'Author of two books on the history of Sega',
       'His novel A Boy Made of Blocks, about a father and his autistic son connecting through Minecraft, was a bestseller',

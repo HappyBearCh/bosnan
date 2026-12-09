@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'nes-d-pad',
+    sources: [
+      { title: 'D-pad', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/D-pad' },
+    ],
     title: 'The NES D-Pad — Inventing the Modern Controller',
     platform: 'Nintendo Entertainment System / Famicom',
     manufacturer: 'Nintendo',
@@ -30,6 +33,9 @@ module.exports = [
   },
   {
     id: 'atari-cx40-joystick',
+    sources: [
+      { title: 'Atari CX40 joystick', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_CX40_joystick' },
+    ],
     title: 'The Atari CX40 Joystick — The Stick That Defined a Generation',
     platform: 'Atari 2600',
     manufacturer: 'Atari',
@@ -57,6 +63,9 @@ module.exports = [
   },
   {
     id: 'snes-controller',
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
+    ],
     title: 'The SNES Controller — Adding the Shoulder Button',
     platform: 'Super Nintendo Entertainment System',
     manufacturer: 'Nintendo',
@@ -84,6 +93,9 @@ module.exports = [
   },
   {
     id: 'genesis-six-button',
+    sources: [
+      { title: 'Sega Genesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+    ],
     title: 'The Sega Genesis Six-Button Pad — Fighting Games on a Console',
     platform: 'Sega Genesis / Mega Drive',
     manufacturer: 'Sega',
@@ -111,6 +123,9 @@ module.exports = [
   },
   {
     id: 'playstation-dualshock',
+    sources: [
+      { title: 'DualShock', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/DualShock' },
+    ],
     title: 'The PlayStation DualShock — Analog Sticks and Rumble in One',
     platform: 'PlayStation',
     manufacturer: 'Sony',
@@ -138,6 +153,9 @@ module.exports = [
   },
   {
     id: 'n64-controller',
+    sources: [
+      { title: 'Nintendo 64 controller', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64_controller' },
+    ],
     title: 'The N64 Controller — The Analog Stick Arrives',
     platform: 'Nintendo 64',
     manufacturer: 'Nintendo',
@@ -146,7 +164,7 @@ module.exports = [
     description: 'The Nintendo 64 controller introduced the analogue thumbstick to mainstream console gaming in 1996, enabling the precision of movement that 3D games required — at the cost of an unusual three-pronged layout that divided players.',
     longDescription: 'The N64 controller\'s defining feature was its central analogue stick, mounted on the middle prong of the controller\'s three-pronged form. The stick used an optical encoder mechanism that provided full 360-degree input with gradations of tilt — essential for Super Mario 64\'s variable walking and running speeds, which the d-pad\'s binary input could not replicate. The right-hand prong carried the C-buttons (four directional inputs used primarily for camera adjustment) and the A and B face buttons, while the Z trigger sat on the back of the central prong. The three-pronged layout was the controller\'s most controversial design decision: it was intended to allow either a two-hand grip on the left and right prongs (for games using only the d-pad) or a two-hand grip on the centre and right prongs (for games using the analogue stick). In practice, almost all N64 games used the analogue stick, making the d-pad largely redundant and the three-pronged design feel unnecessarily complex. Despite this criticism, the N64 controller\'s analogue stick demonstrated conclusively that 3D games required analogue input to function properly.',
     keyFacts: [
-      'The first console controller with a central analogue thumbstick as a primary input',
+      'Among the first console controllers built around a central thumbstick as a primary input',
       'The Z trigger on the back of the central prong made a trigger-style button standard on a console controller',
       'Three-pronged layout intended to support both d-pad and analogue-stick games',
       'The analogue stick mechanism wore out over time, a known hardware reliability issue',
@@ -165,6 +183,9 @@ module.exports = [
   },
   {
     id: 'power-glove',
+    sources: [
+      { title: 'Power Glove', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Power_Glove' },
+    ],
     title: 'The Power Glove — When Novelty Outran Usability',
     platform: 'Nintendo Entertainment System',
     manufacturer: 'Mattel (designed by Abrams/Gentile Entertainment)',
@@ -176,7 +197,7 @@ module.exports = [
       'Used ultrasonic triangulation for positional tracking and flex sensors for finger input',
       'Developed with technology from VPL Research, pioneer of virtual reality research',
       'Only two games — Bad Street Brawler and Super Glove Ball — were designed specifically for it',
-      'Sold approximately one million units despite poor reviews, driven largely by its appearance in the film The Wizard (1989)',
+      'Heavily promoted, including a famous appearance in the film The Wizard (1989), but its two dedicated games sold poorly',
     ],
     notableFor: 'Demonstrating the gap between gesture-control concepts and the technology required to make them work — a tension that would not be resolved until the Wii (2006) and later devices.',
     sections: [
@@ -186,12 +207,15 @@ module.exports = [
       },
       {
         title: 'Pop Culture and a Complicated Legacy',
-        html: '<p>The Power Glove sold approximately a million units, a commercial performance that its reviews did not predict and that can be largely attributed to the film The Wizard (1989). The Universal Pictures film, essentially a feature-length advertisement for Nintendo products, prominently featured the Power Glove in a scene where the rival player Lucas showed it off with an air of effortless mastery — "I love the Power Glove. It\'s so bad." — that made it an object of desire for the film\'s target audience of children and teenagers. It was one of the earliest examples of product placement in a film directly driving a product\'s commercial outcome.</p><p>The Power Glove\'s cultural afterlife has been more durable than its commercial one. It appears in retrospectives of failed gaming peripherals as a canonical example of marketing ambition exceeding technical delivery, and it has been repurposed by hackers and electronics hobbyists who strip out the gesture-detection hardware for use in custom interfaces, robot control systems, and MIDI controllers — applications for which its imprecision is less critical than its ability to detect coarse hand movements. The gap it represented between gesture-control aspiration and practical implementation was not bridged until the Nintendo Wii in 2006, which used accelerometers and infrared positional tracking to achieve the real-time gesture response the Power Glove could not.</p>',
+        html: '<p>The Power Glove owed much of its fame to the film The Wizard (1989), where it appeared prominently. The Universal Pictures film, essentially a feature-length advertisement for Nintendo products, prominently featured the Power Glove in a scene where the rival player Lucas showed it off with an air of effortless mastery — "I love the Power Glove. It\'s so bad." — that made it an object of desire for the film\'s target audience of children and teenagers. It was one of the earliest examples of product placement in a film directly driving a product\'s commercial outcome.</p><p>The Power Glove\'s cultural afterlife has been more durable than its commercial one. It appears in retrospectives of failed gaming peripherals as a canonical example of marketing ambition exceeding technical delivery, and it has been repurposed by hackers and electronics hobbyists who strip out the gesture-detection hardware for use in custom interfaces, robot control systems, and MIDI controllers — applications for which its imprecision is less critical than its ability to detect coarse hand movements. The gap it represented between gesture-control aspiration and practical implementation was not bridged until the Nintendo Wii in 2006, which used accelerometers and infrared positional tracking to achieve the real-time gesture response the Power Glove could not.</p>',
       },
     ],
   },
   {
     id: 'zapper-light-gun',
+    sources: [
+      { title: 'NES Zapper', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/NES_Zapper' },
+    ],
     title: 'The NES Zapper — Bringing the Arcade Light Gun Home',
     platform: 'Nintendo Entertainment System',
     manufacturer: 'Nintendo',
@@ -219,6 +243,9 @@ module.exports = [
   },
   {
     id: 'sega-saturn-pad',
+    sources: [
+      { title: 'Sega Saturn', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Saturn' },
+    ],
     title: 'The Sega Saturn Controller — The Fighting Game Ideal',
     platform: 'Sega Saturn',
     manufacturer: 'Sega',
@@ -246,6 +273,9 @@ module.exports = [
   },
   {
     id: 'intellivision-disc-controller',
+    sources: [
+      { title: 'Intellivision', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Intellivision' },
+    ],
     title: 'The Intellivision Disc Controller — The Analogue Experiment Before Analogue',
     platform: 'Intellivision',
     manufacturer: 'Mattel Electronics',
@@ -273,6 +303,9 @@ module.exports = [
   },
   {
     id: 'game-boy-controls',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'The Game Boy Controls — Minimum Viable Handheld Input',
     platform: 'Game Boy',
     manufacturer: 'Nintendo',
@@ -300,6 +333,9 @@ module.exports = [
   },
   {
     id: 'super-scope',
+    sources: [
+      { title: 'Super Scope', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Scope' },
+    ],
     title: 'The Super Scope — Shoulder-Mounted Light Bazooka',
     platform: 'Super Nintendo Entertainment System',
     manufacturer: 'Nintendo',
@@ -327,6 +363,9 @@ module.exports = [
   },
   {
     id: 'dreamcast-controller',
+    sources: [
+      { title: 'Dreamcast controller', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dreamcast_controller' },
+    ],
     title: 'Dreamcast Controller',
     platform: 'Sega Dreamcast',
     manufacturer: 'Sega',
@@ -354,17 +393,20 @@ module.exports = [
   },
   {
     id: 'colecovision-controller',
+    sources: [
+      { title: 'ColecoVision', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/ColecoVision' },
+    ],
     title: 'ColecoVision Controller',
     platform: 'ColecoVision',
     manufacturer: 'Coleco',
     year: 1982,
     era: 'Pre-NES',
     description: 'Coleco\'s controller combined a short joystick with a full 12-key numeric keypad and swappable game-specific overlays — an ambitious, complicated input device that mirrored the Intellivision\'s approach and reflected the pre-standardisation experimentation of the early 1980s.',
-    longDescription: 'The ColecoVision controller, launched with the console in 1982, was one of the most elaborate input devices of its era, and its design reveals just how unsettled the very idea of a game controller still was before the NES imposed a lasting template. Rather than a simple joystick, Coleco offered a rectangular handheld unit closely modelled on Mattel\'s Intellivision controller: the upper portion carried a set of side buttons and a short, roughly 1.5-inch joystick, while the entire lower half was dominated by a full 12-button numeric keypad — the digits 0 through 9 plus asterisk and pound keys.\n\nThe keypad was the controller\'s defining and most divisive feature. It existed to work with game-specific overlays — thin plastic cards that slid into a slot on the right side of the controller and lay over the keypad, printing labels that mapped the numbered keys to a particular game\'s functions. A flight game might map keys to weapons and views; an adventure might map them to actions or menu choices. In principle this gave each game a rich, reconfigurable set of inputs far beyond what a joystick and a button or two could offer; in practice it meant players constantly glanced down at their hands, hunting for the right key mid-game, and swapping overlays whenever they changed cartridges.\n\nColeco built its early success on the strength of its hardware and, crucially, its games — the ColecoVision\'s pack-in port of Donkey Kong was a major selling point, and the system amassed around 145 official cartridges during its 1982–1985 run. The controller served that library adequately, but its ergonomics were a product of their time: the stubby joystick was less comfortable than dedicated arcade-style sticks, and the keypad-centric layout felt more like a calculator than a game pad. Like the Intellivision controller it emulated, it is remembered as much for its awkwardness as for its ambition.\n\nThe ColecoVision controller stands as a snapshot of a formative moment in console history, when manufacturers were still guessing at what players wanted in their hands. Its assumption — that more complex games demanded more buttons, and that a numeric keypad plus overlays was the way to provide them — would be decisively rejected a few years later by the NES\'s simple, elegant d-pad-and-two-buttons design. But the impulse behind it, the desire to give games a deeper and more flexible control vocabulary, would resurface repeatedly in later hardware, making the ColecoVision pad an instructive ancestor even in its overreach.',
+    longDescription: 'The ColecoVision controller, launched with the console in 1982, was one of the most elaborate input devices of its era, and its design reveals just how unsettled the very idea of a game controller still was before the NES imposed a lasting template. Rather than a simple joystick, Coleco offered a rectangular handheld unit closely modelled on Mattel\'s Intellivision controller: the upper portion carried a set of side buttons and a short, roughly 1.5-inch joystick, while the entire lower half was dominated by a full 12-button numeric keypad — the digits 0 through 9 plus asterisk and pound keys.\n\nThe keypad was the controller\'s defining and most divisive feature. It existed to work with game-specific overlays — thin plastic cards that slid into a slot on the right side of the controller and lay over the keypad, printing labels that mapped the numbered keys to a particular game\'s functions. A flight game might map keys to weapons and views; an adventure might map them to actions or menu choices. In principle this gave each game a rich, reconfigurable set of inputs far beyond what a joystick and a button or two could offer; in practice it meant players constantly glanced down at their hands, hunting for the right key mid-game, and swapping overlays whenever they changed cartridges.\n\nColeco built its early success on the strength of its hardware and, crucially, its games — the ColecoVision\'s pack-in port of Donkey Kong was a major selling point, and the system amassed around 136 published games during its 1982–1985 run. The controller served that library adequately, but its ergonomics were a product of their time: the stubby joystick was less comfortable than dedicated arcade-style sticks, and the keypad-centric layout felt more like a calculator than a game pad. Like the Intellivision controller it emulated, it is remembered as much for its awkwardness as for its ambition.\n\nThe ColecoVision controller stands as a snapshot of a formative moment in console history, when manufacturers were still guessing at what players wanted in their hands. Its assumption — that more complex games demanded more buttons, and that a numeric keypad plus overlays was the way to provide them — would be decisively rejected a few years later by the NES\'s simple, elegant d-pad-and-two-buttons design. But the impulse behind it, the desire to give games a deeper and more flexible control vocabulary, would resurface repeatedly in later hardware, making the ColecoVision pad an instructive ancestor even in its overreach.',
     keyFacts: [
       'Modelled closely on the Intellivision controller, with a short joystick and full numeric keypad',
       'A 12-button keypad accepted slide-in plastic overlays that relabelled the keys per game',
-      'Supported a library of around 145 official cartridges, led by its acclaimed Donkey Kong port',
+      'Supported a library of around 136 published games, led by its acclaimed Donkey Kong port',
       'Emblematic of pre-NES experimentation, its complexity later rejected by the simple NES pad',
     ],
     notableFor: 'Embodying the early-1980s belief that richer games needed keypad-and-overlay complexity, an approach the NES would soon supersede with radical simplicity.',
@@ -381,6 +423,9 @@ module.exports = [
   },
   {
     id: 'atari-jaguar-controller',
+    sources: [
+      { title: 'Atari Jaguar', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_Jaguar' },
+    ],
     title: 'Atari Jaguar Controller',
     platform: 'Atari Jaguar',
     manufacturer: 'Atari',
@@ -408,6 +453,9 @@ module.exports = [
   },
   {
     id: 'xbox-duke-controller',
+    sources: [
+      { title: 'Xbox controller', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Xbox_controller' },
+    ],
     title: 'The Xbox "Duke" Controller',
     platform: 'Xbox',
     manufacturer: 'Microsoft',
@@ -436,6 +484,9 @@ module.exports = [
   },
   {
     id: 'gamecube-controller',
+    sources: [
+      { title: 'GameCube controller', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GameCube_controller' },
+    ],
     title: 'The GameCube Controller',
     platform: 'Nintendo GameCube',
     manufacturer: 'Nintendo',
@@ -464,6 +515,9 @@ module.exports = [
   },
   {
     id: 'atari-paddle-controller',
+    sources: [
+      { title: 'Paddle (game controller)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Paddle_(game_controller)' },
+    ],
     title: 'The Atari Paddle Controller',
     platform: 'Atari 2600',
     manufacturer: 'Atari',
@@ -492,6 +546,9 @@ module.exports = [
   },
   {
     id: 'nes-advantage',
+    sources: [
+      { title: 'NES Advantage', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/NES_Advantage' },
+    ],
     title: 'The NES Advantage — The Arcade Stick for the Living Room',
     platform: 'Nintendo Entertainment System',
     manufacturer: 'Nintendo (manufactured by Asciiware)',
@@ -519,6 +576,9 @@ module.exports = [
   },
   {
     id: 'sega-activator',
+    sources: [
+      { title: 'Sega Activator', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Activator' },
+    ],
     title: 'The Sega Activator — The Full-Body Controller That Didn\'t Work',
     platform: 'Sega Genesis / Mega Drive',
     manufacturer: 'Sega (developed by Interactive Light)',
@@ -546,6 +606,9 @@ module.exports = [
   },
   {
     id: 'neo-geo-aes-joystick',
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
+    ],
     title: 'The Neo Geo AES Joystick — The Arcade Board You Held',
     platform: 'SNK Neo Geo AES',
     manufacturer: 'SNK',

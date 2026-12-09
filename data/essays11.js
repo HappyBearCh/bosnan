@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'making-of-doom',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'The Making of Doom',
     subtitle: 'How id Software built the first-person shooter that defined a genre — and nearly destroyed the company building it',
     category: 'History',
@@ -29,6 +32,9 @@ module.exports = [
   },
   {
     id: 'saturn-difficult-architecture',
+    sources: [
+      { title: 'Sega Saturn', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Saturn' },
+    ],
     title: "Saturn's Difficult Architecture",
     subtitle: "Why Sega's fifth-generation console was a masterpiece of engineering that almost no one outside Japan could program",
     category: 'Technology',
@@ -51,6 +57,9 @@ module.exports = [
   },
   {
     id: 'shareware-revolution',
+    sources: [
+      { title: 'Shareware', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shareware' },
+    ],
     title: 'The Shareware Revolution',
     subtitle: 'How Apogee, id Software, and Epic turned free software into a business model that briefly made PC gaming its own industry',
     category: 'History',
@@ -63,7 +72,7 @@ module.exports = [
       },
       {
         title: 'Wolfenstein 3D and the Proof of Scale',
-        html: '<p>Wolfenstein 3D, released in May 1992 through Apogee, changed the scale of what shareware could achieve. The game\'s first episode was available for free download; its remaining five episodes were sold by Apogee for $50 by mail order and telephone. Within months of release, Apogee was receiving thousands of orders per week. The game sold over 100,000 copies in its first year, generating revenue that would have required substantial retail distribution to achieve through conventional channels. For a six-person team in a rented office in Mesquite, Texas, the numbers were transformative.</p><p>The Wolfenstein model also demonstrated the viral properties of the free-episode approach. Every player who downloaded the shareware episode became a potential distribution point: the game could be legally copied and shared without restriction, and every copy created another potential customer for the paid episodes. The bulletin board network of 1992 functioned as a peer-to-peer distribution system that no commercial entity could have built or sustained, and it was maintained entirely by players who enjoyed the game. The marketing cost to Apogee for Wolfenstein 3D\'s initial distribution was approximately zero.</p><p>The controversy that followed Wolfenstein 3D — German bans, parental concern about violence, the beginning of the political scrutiny that would eventually produce the ESRB — demonstrated an unexpected benefit of the distribution model. Retail distribution could be pressured: a manufacturer could be persuaded not to stock a controversial title, a chain could be lobbied to pull it. Shareware distribution had no comparable pressure point. The file was on thousands of bulletin boards simultaneously; removing it from any one had no measurable effect. The decentralisation that made the model economically efficient also made it culturally resilient in a way that would matter increasingly as the political scrutiny of game content intensified.</p>',
+        html: '<p>Wolfenstein 3D, released in May 1992 through Apogee, changed the scale of what shareware could achieve. The game\'s first episode was available for free download; its remaining five episodes were sold by Apogee for $50 by mail order and telephone. Within months of release, Apogee was receiving thousands of orders per week. By the end of 1995 it had sold over 250,000 copies, revenue that would have required substantial retail distribution to achieve through conventional channels. For a six-person team in a rented office in Mesquite, Texas, the numbers were transformative.</p><p>The Wolfenstein model also demonstrated the viral properties of the free-episode approach. Every player who downloaded the shareware episode became a potential distribution point: the game could be legally copied and shared without restriction, and every copy created another potential customer for the paid episodes. The bulletin board network of 1992 functioned as a peer-to-peer distribution system that no commercial entity could have built or sustained, and it was maintained entirely by players who enjoyed the game. The marketing cost to Apogee for Wolfenstein 3D\'s initial distribution was approximately zero.</p><p>The controversy that followed Wolfenstein 3D — German bans, parental concern about violence, the beginning of the political scrutiny that would eventually produce the ESRB — demonstrated an unexpected benefit of the distribution model. Retail distribution could be pressured: a manufacturer could be persuaded not to stock a controversial title, a chain could be lobbied to pull it. Shareware distribution had no comparable pressure point. The file was on thousands of bulletin boards simultaneously; removing it from any one had no measurable effect. The decentralisation that made the model economically efficient also made it culturally resilient in a way that would matter increasingly as the political scrutiny of game content intensified.</p>',
       },
       {
         title: 'Doom, Epic, and the End of the Model',
@@ -73,6 +82,9 @@ module.exports = [
   },
   {
     id: 'sprite-vs-polygon',
+    sources: [
+      { title: 'Sprite (computer graphics)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sprite_(computer_graphics)' },
+    ],
     title: 'Sprite vs. Polygon: The Aesthetic Argument',
     subtitle: 'Why the 2D pixel art of the 16-bit era aged better than the early 3D that replaced it, and what the transition cost',
     category: 'Design',
@@ -95,6 +107,9 @@ module.exports = [
   },
   {
     id: 'jamma-standard-arcades',
+    sources: [
+      { title: 'Japan Amusement Machine and Marketing Association', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Japan_Amusement_Machine_and_Marketing_Association' },
+    ],
     title: 'The JAMMA Standard and How It Unified Arcades',
     subtitle: 'How a 56-pin edge connector, standardised in 1985, transformed the economics of arcade operation and made the golden age of the cabinet possible',
     category: 'Technology',
@@ -117,6 +132,9 @@ module.exports = [
   },
   {
     id: 'nintendo-vs-sega-europe',
+    sources: [
+      { title: 'Console war', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Console_war' },
+    ],
     title: 'Nintendo vs. Sega in Europe: A Different Battle',
     subtitle: 'How Sega dominated European living rooms in the late 1980s and early 1990s — and why that victory ultimately could not last',
     category: 'History',
@@ -139,6 +157,9 @@ module.exports = [
   },
   {
     id: 'lockout-chip-10nes',
+    sources: [
+      { title: 'CIC (Nintendo)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/CIC_(Nintendo)' },
+    ],
     title: 'The Lockout Chip',
     subtitle: 'How a small silicon key let Nintendo control an entire industry — and how Atari broke the law trying to copy it',
     category: 'Business',
@@ -165,6 +186,9 @@ module.exports = [
   },
   {
     id: 'region-locking',
+    sources: [
+      { title: 'Regional lockout', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Regional_lockout' },
+    ],
     title: 'Region Locking',
     subtitle: 'Why a game bought in Tokyo would not run in Ohio — and why the reasons stopped making sense long before the practice ended',
     category: 'Business',
@@ -191,6 +215,9 @@ module.exports = [
   },
   {
     id: 'msx-japan-computer',
+    sources: [
+      { title: 'MSX', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/MSX' },
+    ],
     title: 'The MSX',
     subtitle: 'Microsoft\'s forgotten computer standard, the VHS of home computing that never was — and the machine where Metal Gear was born',
     category: 'Hardware',
@@ -217,6 +244,9 @@ module.exports = [
   },
   {
     id: 'famicom-disk-system',
+    sources: [
+      { title: 'Family Computer Disk System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Family_Computer_Disk_System' },
+    ],
     title: 'The Famicom Disk System',
     subtitle: 'Nintendo\'s rewritable-disk add-on gave Japan The Legend of Zelda and Metroid — then collapsed under piracy, greed, and its own rubber drive belt',
     category: 'Hardware',
@@ -243,6 +273,9 @@ module.exports = [
   },
   {
     id: 'emulation-on-trial',
+    sources: [
+      { title: 'Sony Computer Entertainment, Inc. v. Connectix Corp.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sony_Computer_Entertainment%2C_Inc._v._Connectix_Corp.' },
+    ],
     title: 'Emulation on Trial',
     subtitle: 'Sony lost the case that made emulators legal — then destroyed the company it had lost to anyway',
     category: 'Business',
@@ -269,6 +302,9 @@ module.exports = [
   },
   {
     id: 'bit-wars-blast-processing',
+    sources: [
+      { title: 'Blast processing', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Blast_processing' },
+    ],
     title: 'The Bit Wars',
     subtitle: 'How a number that meant almost nothing became the most powerful word in game marketing',
     category: 'Business',
@@ -295,6 +331,9 @@ module.exports = [
   },
   {
     id: 'copy-protection-era',
+    sources: [
+      { title: 'Copy protection', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Copy_protection' },
+    ],
     title: 'Code Wheels and Prisms',
     subtitle: 'How the games industry spent a decade defending itself with cardboard, and what it lost when it stopped',
     category: 'Technology',
@@ -321,6 +360,9 @@ module.exports = [
   },
   {
     id: 'kill-screen-integer-overflow',
+    sources: [
+      { title: 'Kill screen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kill_screen' },
+    ],
     title: 'The Kill Screen',
     subtitle: 'What happens when a game reaches a number its own hardware cannot count to',
     category: 'Technology',
@@ -337,7 +379,7 @@ module.exports = [
       },
       {
         title: 'Donkey Kong, Level 22',
-        html: '<p>Donkey Kong reaches the same wall by a different road. The game calculates the bonus timer for a stage by adding four to the level number, multiplying by ten, and storing the result. At level 22, that calculation wants to produce 260 — and 260 does not fit in an unsigned eight-bit variable, which tops out at 255. The value wraps around, and the game awards the player a timer of four seconds.</p><p>Four seconds is not enough to do anything. Mario dies, repeatedly, as the timer expires almost immediately on each attempt, and the run ends. It is a purer failure than Pac-Man\'s — no visual corruption, no garbled tiles, just a number that quietly became wrong and a game that is now over whether or not it says so.</p><p>The level 22 kill screen became the defining boundary of competitive Donkey Kong. Because no one can pass it, the only remaining contest is who can accumulate the highest score before arriving there, which turns a game with no ending into a game with a fixed and universally shared finish line — one imposed not by a designer but by the width of a variable.</p>',
+        html: '<p>Donkey Kong reaches the same wall by a different road. The game calculates the bonus timer for a stage by adding four to the level number, multiplying by ten, and storing the result. At level 22, that calculation wants to produce 260 — and 260 does not fit in an unsigned eight-bit variable, which tops out at 255. The value wraps around to 4, and the stage starts with a bonus timer of just 400 — a few seconds.</p><p>A few seconds is not enough to do anything. Mario dies, repeatedly, as the timer expires almost immediately on each attempt, and the run ends. It is a purer failure than Pac-Man\'s — no visual corruption, no garbled tiles, just a number that quietly became wrong and a game that is now over whether or not it says so.</p><p>The level 22 kill screen became the defining boundary of competitive Donkey Kong. Because it cannot be passed in normal play, the only remaining contest is who can accumulate the highest score before arriving there, which turns a game with no ending into a game with a fixed and universally shared finish line — one imposed not by a designer but by the width of a variable.</p>',
       },
       {
         title: 'The Machine Showing Through',
@@ -347,6 +389,9 @@ module.exports = [
   },
   {
     id: 'pal-problem',
+    sources: [
+      { title: 'PAL region', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PAL_region' },
+    ],
     title: 'The PAL Problem',
     subtitle: 'How an accident of electrical engineering made a generation of European games slower, quieter and smaller',
     category: 'Hardware',
@@ -373,6 +418,9 @@ module.exports = [
   },
   {
     id: 'parallax-scrolling',
+    sources: [
+      { title: 'Parallax scrolling', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Parallax_scrolling' },
+    ],
     title: 'Parallax Scrolling',
     subtitle: 'How 2D games faked depth by borrowing a trick from 1930s animation, and why the Mega Drive built it into silicon',
     category: 'Technology',
@@ -399,6 +447,9 @@ module.exports = [
   },
   {
     id: 'galoob-game-genie-lawsuit',
+    sources: [
+      { title: 'Lewis Galoob Toys, Inc. v. Nintendo of America, Inc.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lewis_Galoob_Toys%2C_Inc._v._Nintendo_of_America%2C_Inc.' },
+    ],
     title: 'Galoob, Nintendo, and the Right to Alter Your Game',
     subtitle: 'The 1992 ruling that a cheat device does not infringe copyright, and what it established about who controls how you play',
     category: 'Business',
@@ -425,6 +476,9 @@ module.exports = [
   },
   {
     id: 'sprite-flicker-slowdown',
+    sources: [
+      { title: 'Sprite (computer graphics)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sprite_(computer_graphics)' },
+    ],
     title: 'Flicker and Slowdown',
     subtitle: 'The NES could show 64 sprites but only 8 per scanline — and the two most familiar failure modes of the era have entirely different causes',
     category: 'Technology',

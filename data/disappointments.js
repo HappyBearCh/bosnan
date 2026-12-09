@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'zelda-ii-adventure-of-link',
+    sources: [
+      { title: 'Zelda II: The Adventure of Link', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link' },
+    ],
     title: 'Zelda II: The Adventure of Link — When the Map Became a Corridor',
     series: 'The Legend of Zelda',
     predecessor: 'The Legend of Zelda (1986)',
@@ -36,6 +39,9 @@ module.exports = [
   },
   {
     id: 'mega-man-6',
+    sources: [
+      { title: 'Mega Man 6', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_6' },
+    ],
     title: 'Mega Man 6 — End of an Era\'s Declining Returns',
     series: 'Mega Man',
     predecessor: 'Mega Man 5 (1992)',
@@ -52,7 +58,7 @@ module.exports = [
       'Offered no mechanical innovations that the series had not already explored by Mega Man 4',
     ],
     keyFacts: [
-      'Released in Japan and North America in 1993; no European NES release',
+      'Released in Japan in November 1993 and in North America, published by Nintendo, in March 1994',
       'Final NES Mega Man game released during the NES\'s commercial lifespan',
       'Robot Masters were themed around a fictional World Robot Championship tournament',
       'The Mega Man X series launched the same year on SNES, beginning a parallel franchise evolution',
@@ -70,6 +76,9 @@ module.exports = [
   },
   {
     id: 'sonic-3d-blast',
+    sources: [
+      { title: 'Sonic 3D Blast', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_3D_Blast' },
+    ],
     title: 'Sonic 3D Blast — The Hedgehog Stops Running',
     series: 'Sonic the Hedgehog',
     predecessor: 'Sonic & Knuckles (1994)',
@@ -104,6 +113,9 @@ module.exports = [
   },
   {
     id: 'castlevania-64',
+    sources: [
+      { title: 'Castlevania (1999 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_(1999_video_game)' },
+    ],
     title: 'Castlevania 64 — The Gothic Series\' Troubled 3D Transition',
     series: 'Castlevania',
     predecessor: 'Castlevania: Symphony of the Night (1997)',
@@ -138,6 +150,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-mystic-quest',
+    sources: [
+      { title: 'Final Fantasy Mystic Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_Mystic_Quest' },
+    ],
     title: 'Final Fantasy: Mystic Quest — The Simplified Western Spin-Off',
     series: 'Final Fantasy',
     predecessor: 'Final Fantasy IV (1991)',
@@ -171,6 +186,9 @@ module.exports = [
   },
   {
     id: 'donkey-kong-64',
+    sources: [
+      { title: 'Donkey Kong 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_64' },
+    ],
     title: 'Donkey Kong 64 — The Collectathon That Collected Too Much',
     series: 'Donkey Kong',
     predecessor: 'Donkey Kong Country (1994)',
@@ -204,6 +222,9 @@ module.exports = [
   },
   {
     id: 'bubsy-3d',
+    sources: [
+      { title: 'Bubsy 3D', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bubsy_3D' },
+    ],
     title: 'Bubsy 3D — A Notorious Case Study in Getting Everything Wrong',
     series: 'Bubsy',
     predecessor: 'Bubsy in Claws Encounters of the Furred Kind (1993)',
@@ -238,6 +259,9 @@ module.exports = [
   },
   {
     id: 'earthworm-jim-3d',
+    sources: [
+      { title: 'Earthworm Jim 3D', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Earthworm_Jim_3D' },
+    ],
     title: 'Earthworm Jim 3D — Creativity Without Control',
     series: 'Earthworm Jim',
     predecessor: 'Earthworm Jim 2 (1995)',
@@ -255,7 +279,7 @@ module.exports = [
     ],
     keyFacts: [
       'Developed by VIS Entertainment, not Shiny Entertainment who made the 16-bit originals',
-      'The last Earthworm Jim game until the 2010 HD remake of the original',
+      'One of the last two original Earthworm Jim games, alongside Game Boy Color’s Menace 2 the Galaxy; the series then lay dormant until the 2010 HD remake',
       'Series creator Douglas TenNapel had no involvement in development',
       'Released on N64 and PC — no PlayStation version',
     ],
@@ -272,6 +296,9 @@ module.exports = [
   },
   {
     id: 'duke-nukem-forever',
+    sources: [
+      { title: 'Duke Nukem Forever', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Duke_Nukem_Forever' },
+    ],
     title: 'Duke Nukem Forever — Fifteen Years for This',
     series: 'Duke Nukem',
     predecessor: 'Duke Nukem 3D (1996)',
@@ -306,6 +333,9 @@ module.exports = [
   },
   {
     id: 'atari-5200',
+    sources: [
+      { title: 'Atari 5200', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_5200' },
+    ],
     title: 'The Atari 5200 — A Successor That Forgot What Made Its Predecessor Work',
     series: 'Atari home consoles',
     predecessor: 'Atari 2600 (1977)',
@@ -340,6 +370,9 @@ module.exports = [
   },
   {
     id: 'street-fighter-movie-game',
+    sources: [
+      { title: 'Street Fighter: The Movie (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter%3A_The_Movie_(video_game)' },
+    ],
     title: 'Street Fighter: The Movie (Game) — The Film Tie-In That Forgot the Fighting',
     series: 'Street Fighter',
     predecessor: 'Super Street Fighter II Turbo (1994)',
@@ -374,6 +407,9 @@ module.exports = [
   },
   {
     id: 'star-fox-adventures',
+    sources: [
+      { title: 'Star Fox Adventures', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_Adventures' },
+    ],
     title: 'Star Fox Adventures — An Arwing That Never Flew',
     series: 'Star Fox',
     predecessor: 'Star Fox 64 (1997)',
@@ -408,6 +444,9 @@ module.exports = [
   },
   {
     id: 'daikatana',
+    sources: [
+      { title: 'Daikatana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Daikatana' },
+    ],
     title: 'Daikatana',
     series: 'Ion Storm',
     predecessor: 'Doom / Quake (id Software)',
@@ -442,6 +481,9 @@ module.exports = [
   },
   {
     id: 'tomb-raider-angel-of-darkness',
+    sources: [
+      { title: 'Tomb Raider: The Angel of Darkness', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tomb_Raider%3A_The_Angel_of_Darkness' },
+    ],
     title: 'Tomb Raider: The Angel of Darkness',
     series: 'Tomb Raider',
     predecessor: 'Tomb Raider Chronicles (2000)',
@@ -476,6 +518,9 @@ module.exports = [
   },
   {
     id: 'et-atari-2600',
+    sources: [
+      { title: 'E.T. the Extra-Terrestrial (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)' },
+    ],
     title: 'E.T. the Extra-Terrestrial',
     series: 'Atari 2600 licensed games',
     predecessor: 'Raiders of the Lost Ark (1982)',
@@ -510,6 +555,9 @@ module.exports = [
   },
   {
     id: 'fable-2004',
+    sources: [
+      { title: 'Fable (2004 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fable_(2004_video_game)' },
+    ],
     title: 'Fable',
     series: 'Fable',
     predecessor: 'Black & White (spiritually)',
@@ -545,6 +593,9 @@ module.exports = [
   },
   {
     id: 'deus-ex-invisible-war',
+    sources: [
+      { title: 'Deus Ex: Invisible War', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Deus_Ex%3A_Invisible_War' },
+    ],
     title: 'Deus Ex: Invisible War',
     series: 'Deus Ex',
     predecessor: 'Deus Ex (2000)',
@@ -580,6 +631,9 @@ module.exports = [
   },
   {
     id: 'enter-the-matrix',
+    sources: [
+      { title: 'Enter the Matrix', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Enter_the_Matrix' },
+    ],
     title: 'Enter the Matrix',
     series: 'The Matrix',
     predecessor: 'N/A — a film tie-in',

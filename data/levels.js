@@ -3,6 +3,10 @@
 module.exports = [
   {
     id: 'smb-world-1-1',
+    sources: [
+      { title: 'Super Mario Bros.', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_Bros.' },
+      { title: 'World 1-1', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/World_1-1' },
+    ],
     title: '1-1: The Perfect Tutorial Level',
     game: 'Super Mario Bros.',
     platform: 'NES',
@@ -37,6 +41,9 @@ module.exports = [
   },
   {
     id: 'sonic-chemical-plant-zone',
+    sources: [
+      { title: 'Sonic the Hedgehog 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2' },
+    ],
     title: 'Chemical Plant Zone: Speed and Platforming in Perfect Balance',
     game: 'Sonic the Hedgehog 2',
     platform: 'Sega Genesis',
@@ -71,6 +78,9 @@ module.exports = [
   },
   {
     id: 'doom-e1m1',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Hangar: The Blueprint for FPS Level Design',
     game: 'Doom',
     platform: 'PC (MS-DOS)',
@@ -105,6 +115,9 @@ module.exports = [
   },
   {
     id: 'metroid-brinstar',
+    sources: [
+      { title: 'Metroid (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metroid_(video_game)' },
+    ],
     title: 'Brinstar: Atmosphere as Game Design',
     game: 'Metroid',
     platform: 'NES',
@@ -123,7 +136,7 @@ module.exports = [
     keyFacts: [
       'Brinstar\'s music, composed by Hirokazu "Hip" Tanaka, is considered one of the NES era\'s finest atmospheric scores',
       'The zone connects to every other major area of Zebes, functioning as the game\'s central hub',
-      'Samus finds the Morph Ball, Bombs and Long Beam in Brinstar',
+      'Samus finds the Morph Ball, Long Beam and Varia Suit in Brinstar',
       'Super Metroid (1994) revisits Brinstar as one of its major areas'
     ],
     sections: [
@@ -139,6 +152,9 @@ module.exports = [
   },
   {
     id: 'castlevania-clock-tower',
+    sources: [
+      { title: 'Castlevania III: Dracula’s Curse', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula%27s_Curse' },
+    ],
     title: 'Clock Tower: Precision Under Pressure',
     game: 'Castlevania III: Dracula\'s Curse',
     platform: 'NES',
@@ -173,6 +189,9 @@ module.exports = [
   },
   {
     id: 'zelda-lttp-hyrule-castle',
+    sources: [
+      { title: 'The Legend of Zelda: A Link to the Past', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past' },
+    ],
     title: 'Hyrule Castle: The Opening That Sets Every Expectation',
     game: 'The Legend of Zelda: A Link to the Past',
     platform: 'SNES',
@@ -207,6 +226,9 @@ module.exports = [
   },
   {
     id: 'dkc-aquatic-ambiance',
+    sources: [
+      { title: 'Donkey Kong Country', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_Country' },
+    ],
     title: 'Coral Capers: The Level That Sounded Like the Future',
     game: 'Donkey Kong Country',
     platform: 'SNES',
@@ -241,6 +263,9 @@ module.exports = [
   },
   {
     id: 'sf2-ken-stage',
+    sources: [
+      { title: 'Street Fighter II: The World Warrior', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II%3A_The_World_Warrior' },
+    ],
     title: 'Ken\'s Stage: The Fighter\'s Hometown and Its Children',
     game: 'Street Fighter II: The World Warrior',
     platform: 'Arcade / SNES',
@@ -275,6 +300,9 @@ module.exports = [
   },
   {
     id: 'ff7-midgar-opening',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Midgar: The City That Games the Player',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -309,6 +337,9 @@ module.exports = [
   },
   {
     id: 'chrono-trigger-end-of-time',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'The End of Time: Hub Design as Narrative Architecture',
     game: 'Chrono Trigger',
     platform: 'SNES',
@@ -343,6 +374,9 @@ module.exports = [
   },
   {
     id: 'mega-man-2-metal-man',
+    sources: [
+      { title: 'Mega Man 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
     title: 'Metal Man\'s Stage: The Weapon Economy Lesson',
     game: 'Mega Man 2',
     platform: 'NES',
@@ -377,6 +411,9 @@ module.exports = [
   },
   {
     id: 'ecco-first-ocean',
+    sources: [
+      { title: 'Ecco the Dolphin (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ecco_the_Dolphin_(video_game)' },
+    ],
     title: 'Big Blue: Bewildering Freedom in an Alien Ocean',
     game: 'Ecco the Dolphin',
     platform: 'Sega Genesis',
@@ -411,6 +448,9 @@ module.exports = [
   },
   {
     id: 'goldeneye-facility',
+    sources: [
+      { title: 'GoldenEye 007 (1997 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)' },
+    ],
     title: 'GoldenEye 007 — Facility',
     game: 'GoldenEye 007',
     platform: 'Nintendo 64',
@@ -444,6 +484,9 @@ module.exports = [
   },
   {
     id: 'ocarina-of-time-water-temple',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'Ocarina of Time — Water Temple',
     game: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64',
@@ -477,6 +520,9 @@ module.exports = [
   },
   {
     id: 'half-life-black-mesa-inbound',
+    sources: [
+      { title: 'Half-Life (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Half-Life_(video_game)' },
+    ],
     title: 'Half-Life — Black Mesa Inbound',
     game: 'Half-Life',
     platform: 'PC',
@@ -510,6 +556,9 @@ module.exports = [
   },
   {
     id: 'sonic-green-hill-zone',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: 'Green Hill Zone: A Year of Work for Four Minutes of Play',
     game: 'Sonic the Hedgehog',
     platform: 'Sega Mega Drive / Genesis',
@@ -544,6 +593,9 @@ module.exports = [
   },
   {
     id: 'ff6-opera-house',
+    sources: [
+      { title: 'Final Fantasy VI', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VI' },
+    ],
     title: 'The Opera House: A JRPG Stages an Opera',
     game: 'Final Fantasy VI',
     platform: 'SNES',
@@ -578,6 +630,9 @@ module.exports = [
   },
   {
     id: 'half-life-2-ravenholm',
+    sources: [
+      { title: 'Half-Life 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Half-Life_2' },
+    ],
     title: 'We Don\'t Go to Ravenholm',
     game: 'Half-Life 2',
     platform: 'PC',
@@ -612,6 +667,9 @@ module.exports = [
   },
   {
     id: 'super-mario-64-bob-omb-battlefield',
+    sources: [
+      { title: 'Super Mario 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_64' },
+    ],
     title: 'Bob-omb Battlefield — Teaching a New Dimension',
     game: 'Super Mario 64',
     platform: 'Nintendo 64',
@@ -646,6 +704,9 @@ module.exports = [
   },
   {
     id: 'battletoads-turbo-tunnel',
+    sources: [
+      { title: 'Battletoads (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Battletoads_(video_game)' },
+    ],
     title: 'Turbo Tunnel — The Wall a Generation Hit',
     game: 'Battletoads',
     platform: 'Nintendo Entertainment System',
@@ -680,6 +741,9 @@ module.exports = [
   },
   {
     id: 'star-fox-64-corneria',
+    sources: [
+      { title: 'Star Fox 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_64' },
+    ],
     title: 'Corneria — The Branching First Mission',
     game: 'Star Fox 64',
     platform: 'Nintendo 64',

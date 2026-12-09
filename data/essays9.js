@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'infocom-text-adventures',
+    sources: [
+      { title: 'Infocom', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Infocom' },
+    ],
     title: 'Infocom and the Text Adventure',
     subtitle: 'How a MIT project became the most sophisticated storytelling in early gaming',
     category: 'History',
@@ -29,6 +32,9 @@ module.exports = [
   },
   {
     id: 'lemmings-design',
+    sources: [
+      { title: 'Lemmings (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lemmings_(video_game)' },
+    ],
     title: 'Lemmings and the Puzzle of Empathy',
     subtitle: 'How DMA Design turned helpless characters into gaming\'s most engaging puzzle mechanic',
     category: 'Design',
@@ -55,6 +61,9 @@ module.exports = [
   },
   {
     id: 'wing-commander-space-sim',
+    sources: [
+      { title: 'Wing Commander (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wing_Commander_(video_game)' },
+    ],
     title: 'Wing Commander and the Space Combat Simulator',
     subtitle: 'How Chris Roberts put cinematic storytelling inside cockpit-view space combat',
     category: 'History',
@@ -81,6 +90,9 @@ module.exports = [
   },
   {
     id: 'ultima-open-world',
+    sources: [
+      { title: 'Ultima (series)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultima_(series)' },
+    ],
     title: 'Richard Garriott and the Open World',
     subtitle: 'How Ultima built the template for virtual worlds before the internet existed to host them',
     category: 'History',
@@ -107,6 +119,9 @@ module.exports = [
   },
   {
     id: 'amiga-mod-music',
+    sources: [
+      { title: 'MOD (file format)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/MOD_(file_format)' },
+    ],
     title: 'The Amiga MOD Scene',
     subtitle: 'How bedroom musicians built a global music community on four audio channels',
     category: 'Culture',
@@ -133,6 +148,9 @@ module.exports = [
   },
   {
     id: 'fmv-game-craze',
+    sources: [
+      { title: 'Full-motion video game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Full-motion_video_game' },
+    ],
     title: 'The FMV Explosion',
     subtitle: 'When Hollywood production values met CD-ROM storage and created gaming\'s most divisive era',
     category: 'History',
@@ -153,12 +171,15 @@ module.exports = [
       },
       {
         title: 'The End of the Experiment',
-        html: '<p>The FMV game craze ended gradually rather than abruptly. Phantasmagoria (1995) sold over 300,000 copies as one of the last genuinely successful pure FMV productions; Gabriel Knight: The Beast Within (1995) demonstrated that FMV could enhance a point-and-click adventure without replacing it. The hybrid approach — using FMV for cutscenes within games with genuine interactive gameplay — became the dominant form by the mid-1990s, and Wing Commander III\'s Hollywood casting approach used FMV as narrative glue rather than the game itself.</p><p>The pure FMV game retreated to obscurity through the second half of the 1990s, becoming synonymous with poor design and wasted production budgets rather than the cinematic future that early CD-ROM enthusiasm had promised. The legacy is mixed: the hardware and production infrastructure that FMV games developed for compressing and delivering video content became the foundation for game cutscenes, intro sequences, and the pre-rendered cinematics that have been standard in games ever since. The ambition was correct; the execution demonstrated that full-motion video was a storytelling tool within games rather than a replacement for gameplay.</p>',
+        html: '<p>The FMV game craze ended gradually rather than abruptly. Phantasmagoria (1995) grossed $12 million in its opening weekend, one of the last genuinely successful pure FMV productions; Gabriel Knight: The Beast Within (1995) demonstrated that FMV could enhance a point-and-click adventure without replacing it. The hybrid approach — using FMV for cutscenes within games with genuine interactive gameplay — became the dominant form by the mid-1990s, and Wing Commander III\'s Hollywood casting approach used FMV as narrative glue rather than the game itself.</p><p>The pure FMV game retreated to obscurity through the second half of the 1990s, becoming synonymous with poor design and wasted production budgets rather than the cinematic future that early CD-ROM enthusiasm had promised. The legacy is mixed: the hardware and production infrastructure that FMV games developed for compressing and delivering video content became the foundation for game cutscenes, intro sequences, and the pre-rendered cinematics that have been standard in games ever since. The ambition was correct; the execution demonstrated that full-motion video was a storytelling tool within games rather than a replacement for gameplay.</p>',
       },
     ],
   },
   {
     id: 'simcity-god-game',
+    sources: [
+      { title: 'SimCity (1989 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/SimCity_(1989_video_game)' },
+    ],
     title: 'SimCity and the God Game',
     subtitle: 'How Will Wright invented a genre by removing the winning condition',
     category: 'Design',
@@ -185,6 +206,9 @@ module.exports = [
   },
   {
     id: 'dungeon-crawler-origins',
+    sources: [
+      { title: 'Dungeon crawl', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dungeon_crawl' },
+    ],
     title: 'The Dungeon Crawler: From Mainframe to Marketplace',
     subtitle: 'Tracing the lineage from Dungeons & Dragons to Wizardry and the RPG genre',
     category: 'History',
@@ -193,7 +217,7 @@ module.exports = [
     sections: [
       {
         title: 'Pedit5 and the Mainframe Origins',
-        html: '<p>The dungeon crawler did not begin in commercial software. It began on university mainframes in the 1970s, where students with access to computing resources used idle time to develop games. Pedit5 (1975), written by Rusty Rutherford on the PLATO network\'s CDC Cyber mainframe, was the first recognizable dungeon crawler: a player character moved through a dungeon, encountered monsters determined by random tables drawn from Dungeons & Dragons, and fought them in turn-based combat. It was deleted by PLATO administrators for using too many system resources; versions were hidden in obscure directories to survive successive deletion attempts.</p><p>The Dungeons & Dragons connection was direct and acknowledged. The tabletop game, published in 1974 by Gary Gygax and Dave Arneson, had defined a vocabulary — dungeons, hit points, experience levels, monster tables, treasure — that early computer game developers adopted wholesale. Colossal Cave Adventure (1975) was written by Will Crowther, a Dungeons & Dragons player, as an exploration game; later text adventures drew on the same vocabulary. The computer dungeon crawler was, in its first decade, primarily a means of automating D&D dungeon mastering for a single player.</p>',
+        html: '<p>The dungeon crawler did not begin in commercial software. It began on university mainframes in the 1970s, where students with access to computing resources used idle time to develop games. Pedit5 (1975), written by Rusty Rutherford on the PLATO network\'s CDC Cyber mainframe, was the first recognizable dungeon crawler: a player character moved through a dungeon, encountered monsters determined by random tables drawn from Dungeons & Dragons, and fought them in turn-based combat. It was deleted by PLATO administrators for using too many system resources; versions were hidden in obscure directories to survive successive deletion attempts.</p><p>The Dungeons & Dragons connection was direct and acknowledged. The tabletop game, published in 1974 by Gary Gygax and Dave Arneson, had defined a vocabulary — dungeons, hit points, experience levels, monster tables, treasure — that early computer game developers adopted wholesale. Colossal Cave Adventure (1976) was written by Will Crowther, a Dungeons & Dragons player, as an exploration game; later text adventures drew on the same vocabulary. The computer dungeon crawler was, in its first decade, primarily a means of automating D&D dungeon mastering for a single player.</p>',
       },
       {
         title: 'Wizardry and the Party System',
@@ -211,6 +235,9 @@ module.exports = [
   },
   {
     id: 'mascot-marketing-wars',
+    sources: [
+      { title: 'Console war', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Console_war' },
+    ],
     title: 'The Console Wars and Mascot Marketing',
     subtitle: 'How Sonic, Mario, and a generation of platform game characters fought a proxy war for market share',
     category: 'Culture',
@@ -237,6 +264,9 @@ module.exports = [
   },
   {
     id: 'game-difficulty-history',
+    sources: [
+      { title: 'Game difficulty', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_difficulty' },
+    ],
     title: 'The History of Difficulty in Games',
     subtitle: 'Why games got easier, and what was lost and gained in the transition',
     category: 'Design',
@@ -263,6 +293,9 @@ module.exports = [
   },
   {
     id: 'early-pc-gaming',
+    sources: [
+      { title: 'PC game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/PC_game' },
+    ],
     title: 'Early PC Gaming: The DOS Era',
     subtitle: 'How IBM\'s business computer became the dominant gaming platform of the 1990s',
     category: 'History',
@@ -289,6 +322,9 @@ module.exports = [
   },
   {
     id: 'atari-lynx-story',
+    sources: [
+      { title: 'Atari Lynx', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_Lynx' },
+    ],
     title: 'The Atari Lynx: The Portable That Almost Was',
     subtitle: 'How superior hardware and a better screen lost to worse technology at half the price',
     category: 'History',
@@ -315,6 +351,9 @@ module.exports = [
   },
   {
     id: '3do-story',
+    sources: [
+      { title: '3DO Interactive Multiplayer', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer' },
+    ],
     title: 'The 3DO: Trip Hawkins\'s $699 Gamble',
     subtitle: 'How the founder of Electronic Arts tried to reinvent the games industry and why it failed',
     category: 'History',
@@ -341,6 +380,9 @@ module.exports = [
   },
   {
     id: 'virtual-boy-story',
+    sources: [
+      { title: 'Virtual Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Virtual_Boy' },
+    ],
     title: 'The Virtual Boy: Nintendo\'s Red Mistake',
     subtitle: 'How Gunpei Yokoi\'s final major project became Nintendo\'s worst-reviewed console',
     category: 'History',
@@ -367,6 +409,9 @@ module.exports = [
   },
   {
     id: 'game-preservation-crisis-2',
+    sources: [
+      { title: 'Video game preservation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_preservation' },
+    ],
     title: 'Who Owns the Past? The Game Preservation Crisis',
     subtitle: 'Legal frameworks built for physical media are failing to preserve digital cultural heritage',
     category: 'Culture',
@@ -393,6 +438,9 @@ module.exports = [
   },
   {
     id: 'nintendo-64-retrospective',
+    sources: [
+      { title: 'Nintendo 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_64' },
+    ],
     title: 'The Nintendo 64: Triumph and Obstinacy',
     subtitle: 'How Nintendo\'s most technically advanced console stumbled on format and nearly lost the market to Sony',
     category: 'History',
@@ -419,6 +467,9 @@ module.exports = [
   },
   {
     id: 'sega-dreamcast-legacy',
+    sources: [
+      { title: 'Dreamcast', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dreamcast' },
+    ],
     title: 'The Dreamcast: Sega\'s Brilliant Last Stand',
     subtitle: 'How Sega\'s final console got almost everything right and still lost',
     category: 'History',
@@ -445,6 +496,9 @@ module.exports = [
   },
   {
     id: 'rpg-western-vs-japanese',
+    sources: [
+      { title: 'Japanese role-playing game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Japanese_role-playing_game' },
+    ],
     title: 'East vs. West: Two Traditions of the RPG',
     subtitle: 'How the role-playing game genre split into two distinct traditions with different design philosophies',
     category: 'Design',
@@ -471,6 +525,9 @@ module.exports = [
   },
   {
     id: 'video-game-music-concerts',
+    sources: [
+      { title: 'Video game music', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_music' },
+    ],
     title: 'When Game Music Found the Concert Hall',
     subtitle: 'The journey from chip beeps to symphony orchestras performing video game scores',
     category: 'Culture',

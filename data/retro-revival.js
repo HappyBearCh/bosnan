@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'cave-story',
+    sources: [
+      { title: 'Cave Story', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cave_Story' },
+    ],
     title: 'Cave Story',
     platform: 'PC (Windows)',
     year: 2004,
@@ -30,6 +33,9 @@ module.exports = [
   },
   {
     id: 'shovel-knight',
+    sources: [
+      { title: 'Shovel Knight', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shovel_Knight' },
+    ],
     title: 'Shovel Knight',
     platform: 'PC, Nintendo 3DS, Wii U',
     year: 2014,
@@ -37,7 +43,7 @@ module.exports = [
     inspiredBy: 'Mega Man, DuckTales, Castlevania III, Super Mario Bros. 3',
     era: '2010s',
     description: 'Shovel Knight was designed with an explicit manifesto of NES-precise constraints — limited colour palettes, defined tile sizes, artificial audio restrictions — and became one of the best-reviewed games of 2014 by treating its retro fidelity not as nostalgia but as a coherent design philosophy.',
-    longDescription: 'Yacht Club Games was founded by veterans of WayForward Technologies, and their first project was a statement of principle as much as a game. They published a detailed design document explaining the self-imposed constraints they were working within: a maximum of four colours per sprite panel mirroring NES hardware, tile-based level construction, audio composed to fit within the NES APU\'s channel limits, and a camera system that scrolled in tile-aligned steps. These were not technical requirements in 2014 — they were aesthetic choices made consciously to produce a game that felt as though it had been made on hardware that no longer constrained them.\n\nThe result was a platformer featuring a knight whose shovel served as both sword and pogo stick, exploring a kingdom of rival knights across non-linear stages. Each boss knight had a distinct visual theme, mechanical challenge, and relationship to the game\'s central story about loyalty and loss. The level design synthesised the obstacle-based challenge of Mega Man with the exploratory structure of Castlevania III and the power-up economy of DuckTales. Yacht Club identified the specific mechanics that made each of those games memorable and recombined them under a unified aesthetic language.\n\nThe game shipped after a successful Kickstarter campaign that raised over $300,000 against a $75,000 goal — early evidence that retro-styled games commanded genuine commercial enthusiasm. Four additional campaigns expanding the game with new playable knights followed, collectively known as the Shovel Knight: Treasure Trove compilation. The game has sold over 3.5 million copies and is frequently cited as the model of how a retro revival should be executed.',
+    longDescription: 'Yacht Club Games was founded by veterans of WayForward Technologies, and their first project was a statement of principle as much as a game. They published a detailed design document explaining the self-imposed constraints they were working within: a maximum of four colours per sprite panel mirroring NES hardware, tile-based level construction, audio composed to fit within the NES APU\'s channel limits, and a camera system that scrolled in tile-aligned steps. These were not technical requirements in 2014 — they were aesthetic choices made consciously to produce a game that felt as though it had been made on hardware that no longer constrained them.\n\nThe result was a platformer featuring a knight whose shovel served as both sword and pogo stick, exploring a kingdom of rival knights across non-linear stages. Each boss knight had a distinct visual theme, mechanical challenge, and relationship to the game\'s central story about loyalty and loss. The level design synthesised the obstacle-based challenge of Mega Man with the exploratory structure of Castlevania III and the power-up economy of DuckTales. Yacht Club identified the specific mechanics that made each of those games memorable and recombined them under a unified aesthetic language.\n\nThe game shipped after a successful Kickstarter campaign that raised over $300,000 against a $75,000 goal — early evidence that retro-styled games commanded genuine commercial enthusiasm. Four additional campaigns expanding the game with new playable knights followed, collectively known as the Shovel Knight: Treasure Trove compilation. The game had sold 2.65 million copies by September 2019 and is frequently cited as the model of how a retro revival should be executed.',
     keyFacts: [
       'Yacht Club published a design document detailing their NES-constraint philosophy before release, including colour limits and tile sizes',
       'Kickstarter campaign raised over $300,000 against a $75,000 goal in 2013, demonstrating commercial appetite for NES-faithful design',
@@ -57,6 +63,9 @@ module.exports = [
   },
   {
     id: 'mega-man-9',
+    sources: [
+      { title: 'Mega Man 9', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_9' },
+    ],
     title: 'Mega Man 9',
     platform: 'WiiWare, PlayStation Network, Xbox Live Arcade',
     year: 2008,
@@ -64,12 +73,12 @@ module.exports = [
     inspiredBy: 'Mega Man 2, Mega Man 3 (NES originals)',
     era: '2000s',
     description: 'Mega Man 9 was a deliberate act of regression: Capcom made a new mainline Mega Man game in 2008 using NES-era graphics and sound not as emulation but as genuine design methodology, abandoning the series\' drift toward complex narrative and updated visuals to return to the mechanics that made Mega Man 2 a classic.',
-    longDescription: 'By 2008 the Mega Man series had drifted far from its NES roots. The X series, the Zero series, the ZX series, and various spin-offs had collectively developed elaborate lore, advanced visual styles, and design conventions that little resembled the original six NES entries. Mega Man 9 was Capcom\'s decision — led by producer Hironobu Takeshita and director Makoto Tomozawa — to ignore twenty years of accumulated franchise drift and make a game that played, looked, and sounded exactly like Mega Man 2 (1988).\n\nThe game used pixel art rendered to NES resolution standards, a chiptune soundtrack composed under NES APU channel limits, no save feature by default (using the password system from the original games), and a difficulty curve calibrated against the hardest entries in the NES library. Capcom removed the slide (introduced in Mega Man 3) and the charged shot (introduced in Mega Man 4), returning the character to his most limited loadout. Eight robot masters — Galaxy Man, Jewel Man, Concrete Man, and five others — each controlled a stage designed around a single environmental gimmick and a boss weapon weakness.\n\nThe game released on WiiWare for 1,000 points (approximately $10) and sold extraordinarily well for a digital downloadable title in 2008, demonstrating that a major publisher could ship a deliberately retro product through digital storefronts at a price point that made commercial sense. Mega Man 10 followed in 2010 using the same approach. Mega Man 9 proved that retro aesthetics were not solely the province of independent developers — an established franchise could deliberately return to its own past as an artistic and commercial strategy.',
+    longDescription: 'By 2008 the Mega Man series had drifted far from its NES roots. The X series, the Zero series, the ZX series, and various spin-offs had collectively developed elaborate lore, advanced visual styles, and design conventions that little resembled the original six NES entries. Mega Man 9 was Capcom\'s decision — led by producers Keiji Inafune and Hironobu Takeshita and director Hayato Tsuru — to ignore twenty years of accumulated franchise drift and make a game that played, looked, and sounded exactly like Mega Man 2 (1988).\n\nThe game used pixel art rendered to NES resolution standards, a chiptune soundtrack composed under NES APU channel limits, no save feature by default (using the password system from the original games), and a difficulty curve calibrated against the hardest entries in the NES library. Capcom removed the slide (introduced in Mega Man 3) and the charged shot (introduced in Mega Man 4), returning the character to his most limited loadout. Eight robot masters — Galaxy Man, Jewel Man, Concrete Man, and five others — each controlled a stage designed around a single environmental gimmick and a boss weapon weakness.\n\nThe game released on WiiWare for 1,000 points (approximately $10) and sold extraordinarily well for a digital downloadable title in 2008, demonstrating that a major publisher could ship a deliberately retro product through digital storefronts at a price point that made commercial sense. Mega Man 10 followed in 2010 using the same approach. Mega Man 9 proved that retro aesthetics were not solely the province of independent developers — an established franchise could deliberately return to its own past as an artistic and commercial strategy.',
     keyFacts: [
       'Deliberately removed the slide (added in Mega Man 3) and the charged shot (added in Mega Man 4), returning to the series\' most basic loadout',
       'Uses NES-accurate pixel art and chiptune audio despite being a 2008 digital release — no attempt at graphical updating',
       'Released on WiiWare for 1,000 points ($10), demonstrating the viability of digital retro releases for major publishers',
-      'Directed by Makoto Tomozawa with producer Hironobu Takeshita; composer Ippo Yamada wrote the soundtrack under NES APU constraints',
+      'Directed by Hayato Tsuru, produced by Keiji Inafune and Hironobu Takeshita; composer Ippo Yamada wrote the soundtrack under NES APU constraints',
     ],
     sections: [
       {
@@ -84,6 +93,9 @@ module.exports = [
   },
   {
     id: 'la-mulana',
+    sources: [
+      { title: 'La-Mulana', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/La-Mulana' },
+    ],
     title: 'La-Mulana',
     platform: 'PC (Windows)',
     year: 2005,
@@ -111,6 +123,9 @@ module.exports = [
   },
   {
     id: 'spelunky',
+    sources: [
+      { title: 'Spelunky', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Spelunky' },
+    ],
     title: 'Spelunky',
     platform: 'PC (Windows)',
     year: 2008,
@@ -138,6 +153,9 @@ module.exports = [
   },
   {
     id: 'super-meat-boy',
+    sources: [
+      { title: 'Super Meat Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Meat_Boy' },
+    ],
     title: 'Super Meat Boy',
     platform: 'PC, Xbox 360',
     year: 2010,
@@ -145,7 +163,7 @@ module.exports = [
     inspiredBy: 'Super Mario Bros., Syobon Action, classic NES precision platformers',
     era: '2010s',
     description: 'Super Meat Boy was a precision platformer that treated NES-era difficulty as a feature rather than a flaw, building 300 levels of increasingly brutal obstacle courses around a character who respawned instantly — converting failure from frustration into a rapid feedback loop that made completion feel genuinely earned.',
-    longDescription: 'Edmund McMillen and Tommy Refenes, working as Team Meat, spent two years building Super Meat Boy as an expansion of McMillen\'s earlier Flash game Meat Boy. The design premise was explicit: they wanted to make the hardest platformer they could while remaining fair. Every death was the player\'s fault. Every obstacle was readable before the fatal attempt. Every mechanic was introduced clearly before being combined into more complex configurations. The difficulty was not arbitrary punishment but a precise calibration that demanded execution of skills the game had already taught.\n\nThe character controlled with the momentum-based physics of the best NES platformers — no swimming through air, immediate directional response, wall-jumping that required precise timing. Levels were designed to exploit these physics mercilessly, filling corridors with saw blades, salt, and projectiles that killed instantly and required millimetre routing. The key design decision was instant respawn: dying returned the player to the level start in under a second, with no loading screen, no death animation pause, no punishment beyond the time lost. This eliminated the frustration cycle of traditional difficult platformers, where the wait between attempts extended the pain.\n\nThe game shipped on XBLA in October 2010 to extraordinary critical reception and sold over 2 million copies within two years. Its PC release on Steam followed shortly after. Team Meat\'s transparency about the development process — including a documentary, Indie Game: The Movie, which captured the final months of production — made Super Meat Boy a cultural touchstone for the indie gaming movement alongside Minecraft and Fez.',
+    longDescription: 'Edmund McMillen and Tommy Refenes, working as Team Meat, spent two years building Super Meat Boy as an expansion of McMillen\'s earlier Flash game Meat Boy. The design premise was explicit: they wanted to make the hardest platformer they could while remaining fair. Every death was the player\'s fault. Every obstacle was readable before the fatal attempt. Every mechanic was introduced clearly before being combined into more complex configurations. The difficulty was not arbitrary punishment but a precise calibration that demanded execution of skills the game had already taught.\n\nThe character controlled with the momentum-based physics of the best NES platformers — no swimming through air, immediate directional response, wall-jumping that required precise timing. Levels were designed to exploit these physics mercilessly, filling corridors with saw blades, salt, and projectiles that killed instantly and required millimetre routing. The key design decision was instant respawn: dying returned the player to the level start in under a second, with no loading screen, no death animation pause, no punishment beyond the time lost. This eliminated the frustration cycle of traditional difficult platformers, where the wait between attempts extended the pain.\n\nThe game shipped on XBLA in October 2010 to extraordinary critical reception and sold over a million copies by January 2012. Its PC release on Steam followed shortly after. Team Meat\'s transparency about the development process — including a documentary, Indie Game: The Movie, which captured the final months of production — made Super Meat Boy a cultural touchstone for the indie gaming movement alongside Minecraft and Fez.',
     keyFacts: [
       'Instant respawn — under one second from death to retry — was the central design decision that converted brutal difficulty into acceptable repetition',
       'Over 300 main-game levels across seven chapters, each introducing a new environmental hazard, plus parallel dark-world versions of every level',
@@ -165,6 +183,9 @@ module.exports = [
   },
   {
     id: 'vvvvvv',
+    sources: [
+      { title: 'VVVVVV', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/VVVVVV' },
+    ],
     title: 'VVVVVV',
     platform: 'PC (Windows, Mac)',
     year: 2010,
@@ -192,6 +213,9 @@ module.exports = [
   },
   {
     id: 'undertale',
+    sources: [
+      { title: 'Undertale', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Undertale' },
+    ],
     title: 'Undertale',
     platform: 'PC (Windows, Mac)',
     year: 2015,
@@ -199,10 +223,10 @@ module.exports = [
     inspiredBy: 'EarthBound, Touhou Project, classic JRPGs',
     era: '2010s',
     description: 'Undertale was built by one person in Game Maker and used the visual language of SNES JRPGs to deliver a game that systematically interrogated the assumptions underlying every retro RPG the player might have loved — particularly the convention that combat was the primary means of progress.',
-    longDescription: 'Toby Fox had no professional game development background when he created Undertale; he was primarily known as a musician who had contributed fan arrangements to the Homestuck webcomic. He taught himself Game Maker and built Undertale over two and a half years, following a successful Kickstarter that raised $51,124 against a $5,000 goal. The game\'s visual aesthetic — character portraits, overworld sprites, battle UI — was modelled directly on SNES-era JRPGs, particularly EarthBound and the Mother series, which Fox cited as his primary influence.\n\nThe game\'s central innovation was a combat system that offered genuine pacifist alternatives to every encounter. Players could spare, comfort, flirt with, or flee from every enemy in the game without fighting. The bullet-hell combat sequences — in which the player\'s heart-shaped token dodged enemy attacks in the battle screen — existed to create tension during non-violent resolution attempts as well as during actual fights. A pacifist run was mechanically more demanding than a violent one: players had to learn each enemy\'s specific non-combat trigger, which required genuine engagement with the game\'s world rather than bypassing it.\n\nThis design deconstructed the RPG genre\'s fundamental assumption — that killing enemies was the appropriate and expected means of progress — by making the alternative both possible and rewarding. Players who completed pacifist runs received a different ending and a deeper story than those who fought through the game, inverting the standard relationship between combat efficiency and narrative reward. The game sold over 3.5 million copies and was named by numerous publications as a candidate for the best game of 2015.',
+    longDescription: 'Toby Fox had no professional game development background when he created Undertale; he was primarily known as a musician who had contributed fan arrangements to the Homestuck webcomic. He taught himself Game Maker and built Undertale over two and a half years, following a successful Kickstarter that raised $51,124 against a $5,000 goal. The game\'s visual aesthetic — character portraits, overworld sprites, battle UI — was modelled directly on SNES-era JRPGs, particularly EarthBound and the Mother series, which Fox cited as his primary influence.\n\nThe game\'s central innovation was a combat system that offered genuine pacifist alternatives to every encounter. Players could spare, comfort, flirt with, or flee from every enemy in the game without fighting. The bullet-hell combat sequences — in which the player\'s heart-shaped token dodged enemy attacks in the battle screen — existed to create tension during non-violent resolution attempts as well as during actual fights. A pacifist run was mechanically more demanding than a violent one: players had to learn each enemy\'s specific non-combat trigger, which required genuine engagement with the game\'s world rather than bypassing it.\n\nThis design deconstructed the RPG genre\'s fundamental assumption — that killing enemies was the appropriate and expected means of progress — by making the alternative both possible and rewarding. Players who completed pacifist runs received a different ending and a deeper story than those who fought through the game, inverting the standard relationship between combat efficiency and narrative reward. The game has sold at least five million copies and was named by numerous publications as a candidate for the best game of 2015.',
     keyFacts: [
       'Created entirely by Toby Fox — game design, art, and the entire soundtrack — with guest art from Temmie Chang',
-      'Kickstarter raised $51,124 against a $5,000 goal in 2013; sold over 3.5 million copies by 2019',
+      'Kickstarter raised $51,124 against a $5,000 goal in 2013; has sold at least five million copies',
       'A true pacifist run unlocks different endings than a violent playthrough; the game tracks all choices and comments on them',
       'The soundtrack, written entirely by Fox, received wide independent attention; "Megalovania" entered mainstream culture through Super Smash Bros. Ultimate (2018)',
     ],
@@ -219,6 +243,9 @@ module.exports = [
   },
   {
     id: 'ftl-faster-than-light',
+    sources: [
+      { title: 'FTL: Faster Than Light', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/FTL%3A_Faster_Than_Light' },
+    ],
     title: 'FTL: Faster Than Light',
     platform: 'PC (Windows, Mac, Linux)',
     year: 2012,
@@ -246,16 +273,19 @@ module.exports = [
   },
   {
     id: 'axiom-verge',
+    sources: [
+      { title: 'Axiom Verge', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Axiom_Verge' },
+    ],
     title: 'Axiom Verge',
     platform: 'PC, PlayStation 4, PlayStation Vita',
     year: 2015,
     developer: 'Tom Happ',
     inspiredBy: 'Super Metroid, Blaster Master, Contra',
     era: '2010s',
-    description: 'Axiom Verge was built entirely by one developer over seven years alongside a full-time job, producing a Metroidvania that engaged so deeply with Super Metroid\'s design language that experienced players reported moments of genuine uncertainty about which game they were playing — high praise offered and received as intended.',
-    longDescription: 'Tom Happ began building Axiom Verge in 2009 while employed as a game developer at Petroglyph Games. He worked on the project in evenings and weekends for six years before transitioning to full-time development in the final year before release. Every aspect of the game — code, art, music, design — was his work alone. The game\'s story involved a scientist who dies in a laboratory accident and awakens in an alien world, gradually acquiring weapons and abilities that allow access to previously closed areas in the Metroidvania structure made canonical by Super Metroid.\n\nHapp\'s engagement with Super Metroid was analytical as well as appreciative. He studied how Nintendo R&D1\'s 1994 game used environmental colour to communicate mood and progression, how it introduced abilities in an order that always gave players a visible objective before the means to reach it, and how its navigation was designed so that a player who understood the world map could always identify where to go next. Axiom Verge implemented these design principles faithfully while adding mechanics unavailable in 1994: a glitch gun that corrupted enemy behaviour into unpredictable but potentially useful states, an address disruptor that altered environmental geometry, and a drone that allowed indirect exploration.\n\nThe game shipped on PlayStation 4 in March 2015 and on PC in May 2015, receiving critical praise for its faithfulness to the Metroidvania template and the quality of its world design. Axiom Verge 2 followed in 2021 with a significantly different design philosophy, but the original remains the definitive example of a single developer engaging seriously with Super Metroid as a formal object rather than a childhood memory.',
+    description: 'Axiom Verge was built entirely by one developer over five years alongside a full-time job, producing a Metroidvania that engaged so deeply with Super Metroid\'s design language that experienced players reported moments of genuine uncertainty about which game they were playing — high praise offered and received as intended.',
+    longDescription: 'Tom Happ began building Axiom Verge in March 2010 while employed as a game developer at Petroglyph Games. He worked on the project in evenings and weekends for six years before transitioning to full-time development in the final year before release. Every aspect of the game — code, art, music, design — was his work alone. The game\'s story involved a scientist who dies in a laboratory accident and awakens in an alien world, gradually acquiring weapons and abilities that allow access to previously closed areas in the Metroidvania structure made canonical by Super Metroid.\n\nHapp\'s engagement with Super Metroid was analytical as well as appreciative. He studied how Nintendo R&D1\'s 1994 game used environmental colour to communicate mood and progression, how it introduced abilities in an order that always gave players a visible objective before the means to reach it, and how its navigation was designed so that a player who understood the world map could always identify where to go next. Axiom Verge implemented these design principles faithfully while adding mechanics unavailable in 1994: a glitch gun that corrupted enemy behaviour into unpredictable but potentially useful states, an address disruptor that altered environmental geometry, and a drone that allowed indirect exploration.\n\nThe game shipped on PlayStation 4 in March 2015 and on PC in May 2015, receiving critical praise for its faithfulness to the Metroidvania template and the quality of its world design. Axiom Verge 2 followed in 2021 with a significantly different design philosophy, but the original remains the definitive example of a single developer engaging seriously with Super Metroid as a formal object rather than a childhood memory.',
     keyFacts: [
-      'Developed entirely by one person over approximately seven years alongside a full-time game industry job',
+      'Developed entirely by one person over about five years alongside a full-time game industry job',
       'The glitch gun corrupts enemy AI into randomised behaviour — sometimes beneficial, sometimes harmful — a mechanic with no direct precedent in the games it emulates',
       'Happ has stated he studied Super Metroid\'s design systematically, identifying which specific techniques produced which specific player experiences',
       'The game\'s environmental storytelling — alien texts that can be decoded over multiple playthroughs — mirrors the archaeological quality of Metroid\'s worldbuilding',
@@ -267,12 +297,15 @@ module.exports = [
       },
       {
         title: 'The Seven-Year Project',
-        html: '<p>Six years of evening and weekend work is a different kind of game development than either commercial production or the shorter indie sprints that became standard after Cave Story normalised solo development. Axiom Verge accumulated over that period rather than being designed entirely upfront. Happ has described areas of the game being redesigned multiple times as his understanding of the project evolved. The world map is the product of iteration across years rather than planning across months.</p><p>This extended development produced a game that feels thoroughly inhabited — every area has been lived in by its designer for long enough that no room feels like a placeholder. The alien architecture of the game\'s underground world is geometrically consistent in a way that suggests someone spent years thinking about what the civilisation that built it might have valued. That quality of sustained attention is difficult to fake and difficult to produce under commercial time pressure. The seven-year development timeline was not a failure of efficiency but a prerequisite for the result.</p>',
+        html: '<p>Five years of evening and weekend work is a different kind of game development than either commercial production or the shorter indie sprints that became standard after Cave Story normalised solo development. Axiom Verge accumulated over that period rather than being designed entirely upfront. Happ has described areas of the game being redesigned multiple times as his understanding of the project evolved. The world map is the product of iteration across years rather than planning across months.</p><p>This extended development produced a game that feels thoroughly inhabited — every area has been lived in by its designer for long enough that no room feels like a placeholder. The alien architecture of the game\'s underground world is geometrically consistent in a way that suggests someone spent years thinking about what the civilisation that built it might have valued. That quality of sustained attention is difficult to fake and difficult to produce under commercial time pressure. The seven-year development timeline was not a failure of efficiency but a prerequisite for the result.</p>',
       },
     ],
   },
   {
     id: 'stardew-valley',
+    sources: [
+      { title: 'Stardew Valley', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Stardew_Valley' },
+    ],
     title: 'Stardew Valley',
     platform: 'PC (Windows, Mac, Linux)',
     year: 2016,
@@ -300,6 +333,9 @@ module.exports = [
   },
   {
     id: 'hotline-miami',
+    sources: [
+      { title: 'Hotline Miami', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hotline_Miami' },
+    ],
     title: 'Hotline Miami',
     platform: 'PC (Windows)',
     year: 2012,
@@ -307,12 +343,12 @@ module.exports = [
     inspiredBy: 'GTA 1 & 2 (top-down), Amiga action games, 1980s Miami aesthetic',
     era: '2010s',
     description: 'Hotline Miami fused the top-down perspective and brutal one-hit-kill mechanics of late-1990s GTA with a neon-soaked 1989 Miami aesthetic and an electronic soundtrack, creating a game where the violence was immediate, abstract, and accompanied by music that made it feel like the most intensely pleasurable thing in the world — then asked whether that feeling should be examined.',
-    longDescription: 'Jonatan Söderström and Dennis Wedin developed Hotline Miami over approximately two years, releasing it on Steam in October 2012. The game\'s mechanical foundation was the top-down perspective and one-hit-kill lethality of the original Grand Theft Auto (1997) and its sequel — games designed for the PlayStation era that used a severely limited camera to enforce a specific kind of strategic spatial awareness. In Hotline Miami, both the player character and all enemies died in a single hit, making every room a puzzle to be solved before entering it: who to hit first, which weapon to collect, which angle of approach minimised exposure.\n\nThe 1989 Miami setting — neon lights, pastel colours, cocaine-era design aesthetics, animal masks worn by the protagonist — was layered over this mechanical foundation along with an electronic soundtrack combining tracks by Perturbator, Jasper Byrne, El Huervo, and others that became one of the most widely discussed game soundtracks of 2012. The music was designed to make the violence feel euphoric, rhythmic, and beautiful. The game periodically interrupted this euphoria with moments of narrative strangeness — scenes that suggested the player character might not fully understand what he was doing or why — that worked against the pleasurable feedback loop the rest of the game had constructed.\n\nHotline Miami sold over 3 million copies and received a sequel, Hotline Miami 2: Wrong Number, in 2015. Its influence on subsequent indie games — particularly in its use of extreme violence in a deliberately distancing aesthetic context — is visible across dozens of subsequent titles.',
+    longDescription: 'Jonatan Söderström and Dennis Wedin developed Hotline Miami over approximately two years, releasing it on Steam in October 2012. The game\'s mechanical foundation was the top-down perspective and one-hit-kill lethality of the original Grand Theft Auto (1997) and its sequel — games designed for the PlayStation era that used a severely limited camera to enforce a specific kind of strategic spatial awareness. In Hotline Miami, both the player character and all enemies died in a single hit, making every room a puzzle to be solved before entering it: who to hit first, which weapon to collect, which angle of approach minimised exposure.\n\nThe 1989 Miami setting — neon lights, pastel colours, cocaine-era design aesthetics, animal masks worn by the protagonist — was layered over this mechanical foundation along with an electronic soundtrack combining tracks by Perturbator, Jasper Byrne, El Huervo, and others that became one of the most widely discussed game soundtracks of 2012. The music was designed to make the violence feel euphoric, rhythmic, and beautiful. The game periodically interrupted this euphoria with moments of narrative strangeness — scenes that suggested the player character might not fully understand what he was doing or why — that worked against the pleasurable feedback loop the rest of the game had constructed.\n\nHotline Miami sold 1.5 million copies by May 2015 and received a sequel, Hotline Miami 2: Wrong Number, in 2015. Its influence on subsequent indie games — particularly in its use of extreme violence in a deliberately distancing aesthetic context — is visible across dozens of subsequent titles.',
     keyFacts: [
       'The one-hit-kill system applies symmetrically to enemies and player, making each room a planning problem before becoming an execution problem',
       'The soundtrack — electronic music by multiple artists including Perturbator, Jasper Byrne, and El Huervo — was released separately and became widely popular in its own right',
       'Player character wears animal masks that modify gameplay behaviour — the tiger mask makes punches lethal, the horse mask makes doors lethal, and the starting rooster mask has no effect — adding systematic variety to the mechanic',
-      'Sold over 3 million copies; follow-up Hotline Miami 2: Wrong Number (2015) expanded the story while preserving the mechanical foundation',
+      'Sold 1.5 million copies by May 2015; follow-up Hotline Miami 2: Wrong Number (2015) expanded the story while preserving the mechanical foundation',
     ],
     sections: [
       {
@@ -327,6 +363,9 @@ module.exports = [
   },
   {
     id: 'hollow-knight',
+    sources: [
+      { title: 'Hollow Knight', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hollow_Knight' },
+    ],
     title: 'Hollow Knight',
     platform: 'PC / Switch / PlayStation / Xbox',
     year: 2017,
@@ -354,6 +393,9 @@ module.exports = [
   },
   {
     id: 'celeste',
+    sources: [
+      { title: 'Celeste (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Celeste_(video_game)' },
+    ],
     title: 'Celeste',
     platform: 'PC / Switch / PlayStation / Xbox',
     year: 2018,
@@ -381,6 +423,9 @@ module.exports = [
   },
   {
     id: 'bloodstained-curse-of-the-moon',
+    sources: [
+      { title: 'Bloodstained: Curse of the Moon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bloodstained%3A_Curse_of_the_Moon' },
+    ],
     title: 'Bloodstained: Curse of the Moon',
     platform: 'PC / Switch / 3DS / PlayStation 4 / Vita',
     year: 2018,
@@ -408,6 +453,9 @@ module.exports = [
   },
   {
     id: 'sonic-mania',
+    sources: [
+      { title: 'Sonic Mania', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_Mania' },
+    ],
     title: 'Sonic Mania',
     platform: 'PC, PlayStation 4, Xbox One, Nintendo Switch',
     year: 2017,
@@ -436,6 +484,9 @@ module.exports = [
   },
   {
     id: 'streets-of-rage-4',
+    sources: [
+      { title: 'Streets of Rage 4', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Streets_of_Rage_4' },
+    ],
     title: 'Streets of Rage 4',
     platform: 'PC, PlayStation 4, Xbox One, Nintendo Switch',
     year: 2020,
@@ -464,6 +515,9 @@ module.exports = [
   },
   {
     id: 'cuphead',
+    sources: [
+      { title: 'Cuphead', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cuphead' },
+    ],
     title: 'Cuphead',
     platform: 'PC, Xbox One, Nintendo Switch, PlayStation 4',
     year: 2017,
@@ -492,6 +546,9 @@ module.exports = [
   },
   {
     id: 'the-messenger',
+    sources: [
+      { title: 'The Messenger (2018 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Messenger_(2018_video_game)' },
+    ],
     title: 'The Messenger',
     platform: 'PC, Nintendo Switch, PlayStation 4, Xbox One',
     year: 2018,
@@ -520,6 +577,9 @@ module.exports = [
   },
   {
     id: 'owlboy',
+    sources: [
+      { title: 'Owlboy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Owlboy' },
+    ],
     title: 'Owlboy',
     platform: 'PC, Nintendo Switch, PlayStation 4, Xbox One',
     year: 2016,
@@ -548,6 +608,9 @@ module.exports = [
   },
   {
     id: 'fez',
+    sources: [
+      { title: 'Fez (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fez_(video_game)' },
+    ],
     title: 'Fez',
     platform: 'Xbox 360, PC, PlayStation 3, PlayStation Vita, Nintendo Switch',
     year: 2012,

@@ -11,7 +11,7 @@ module.exports = [
     era: '1980s',
     role: 'Protagonist',
     description: 'A mustachioed Italian plumber from Brooklyn who became the face of Nintendo and video gaming itself. Mario has starred in dozens of games across nearly every genre imaginable.',
-    longDescription: 'Mario\'s journey from a nameless "Jumpman" in Donkey Kong to the mascot of an entire industry is a singular rise story in entertainment history. His design — red cap, blue overalls, bushy mustache — was born from the technical limitations of early arcade hardware, yet became universally recognised. Super Mario Bros. in 1985 essentially single-handedly revived the North American video game market after the crash of 1983, setting templates for platformers that endure decades later. Across four decades, Mario has remained culturally relevant not through reinvention but through consistent excellence, with each mainline entry redefining what games could look and feel like.',
+    longDescription: 'Mario\'s journey from a nameless "Jumpman" in Donkey Kong to the mascot of an entire industry is a singular rise story in entertainment history. His design — red cap, blue overalls, bushy mustache — was born from the technical limitations of early arcade hardware, yet became universally recognised. Super Mario Bros. in 1985 helped revive the North American video game market after the crash of 1983, setting templates for platformers that endure decades later. Across four decades, Mario has remained culturally relevant not through reinvention but through consistent excellence, with each mainline entry redefining what games could look and feel like.',
     abilities: [
       'Jumping and aerial maneuverability',
       'Power-up transformations (Super Mushroom, Fire Flower, Super Star)',
@@ -34,7 +34,10 @@ module.exports = [
         title: 'Cultural Legacy',
         html: '<p>Mario\'s cultural footprint extends far beyond video games. The character became the de facto ambassador for an entire medium, the subject of academic study on game design, and a yardstick against which every subsequent platformer has been measured. His games have consistently pushed hardware to its limits while remaining approachable to players of all ages.</p><p>The 3D transition in Super Mario 64 (1996) was as significant for gaming as the introduction of sound in cinema was for film. Miyamoto and his team essentially invented the vocabulary of three-dimensional platforming — the camera system, the analog stick movement, the hub world structure — that countless games would borrow wholesale. Mario\'s ability to successfully navigate the shift to 3D is a testament to the strength of his core design principles.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Mario', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mario' },
+    ],
   },
   {
     id: 'link',
@@ -69,7 +72,10 @@ module.exports = [
         title: 'Evolving Across Eras',
         html: '<p>Link\'s visual design has evolved substantially across four decades while retaining core elements. The original 8-bit sprite gave way to the expressive cartoon Link of A Link to the Past, then the realistic young hero of Ocarina of Time, the cel-shaded Wind Waker incarnation, and ultimately the weathered, open-world explorer of Breath of the Wild. Each redesign reflected both the technical capabilities of its hardware and a deliberate creative statement about the tone of that particular entry.</p><p>The franchise\'s willingness to radically reinvent Link\'s world and aesthetic while keeping the character\'s core identity intact is a model of successful franchise management. Wind Waker\'s divisive cartoon look divided fans at announcement but is now celebrated as one of the series\' artistic peaks. This pattern — initial fan resistance followed by eventual acclaim — has repeated itself enough times that it has become part of the Zelda mythology itself.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Link', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)' },
+    ],
   },
   {
     id: 'samus-aran',
@@ -93,7 +99,7 @@ module.exports = [
       'Her gender reveal in the original Metroid\'s best ending was one of gaming\'s first major plot twists',
       'The Chozo, an ancient alien bird race, built her Power Suit and trained her as a warrior',
       'Super Metroid (1994) is consistently ranked among the greatest games ever made',
-      'Her design was inspired by Ridley Scott\'s Alien and the concept of a lone warrior in hostile space'
+      'Conceived by Makoto Kano and designed by Hiroji Kiyotake; the team voted mid-development to make her a woman',
     ],
     sections: [
       {
@@ -104,7 +110,10 @@ module.exports = [
         title: 'Defining the Metroidvania Genre',
         html: '<p>The gameplay architecture Samus inhabits — a large, interconnected map that reveals itself gradually as the player acquires new abilities — has spawned its own genre designation. "Metroidvania" names a style of design that has been adopted by hundreds of independent developers and major studios alike, a testament to how fundamentally sound the original Metroid\'s structure was.</p><p>Super Metroid on the Super Nintendo is the platonic ideal of this design philosophy. Its world of Zebes rewards exploration and punishes impatience; its atmosphere of isolation and menace is constructed through environmental cues rather than cutscenes; its final sequence is one of the most emotionally effective moments in 16-bit gaming. Samus, moving through that world with growing confidence as she reclaims her abilities, embodies the player\'s own sense of mastery and progression.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Samus Aran', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Samus_Aran' },
+    ],
   },
   {
     id: 'sonic',
@@ -133,13 +142,16 @@ module.exports = [
     sections: [
       {
         title: 'Speed as Philosophy',
-        html: '<p>The core innovation of Sonic\'s original trilogy is that speed is not a reward but a state of being. Mario games are about deliberate movement through carefully constructed obstacle courses; Sonic games are about achieving and maintaining momentum through environments that reward commitment to speed. This distinction sounds simple but required an entirely different approach to level design, physics, and player feedback.</p><p>The Mega Drive\'s "blast processing" marketing was largely fictional, but Sonic\'s genuine ability to scroll the screen faster than anything on the Super Nintendo was real and visually impressive. Sega understood that perceived speed was as important as actual speed, and they designed their console\'s showcase game around making the hardware feel alive in a way that Mario\'s more methodical pace could not replicate.</p><p>Sonic the Hedgehog 2 and 3 refined this philosophy to near-perfection, with Chemical Plant Zone and Hydrocity Zone among the finest examples of speed-based level design in gaming history. The sense of flow these games achieved — that feeling of being in sync with a system that rewards skill with exhilarating momentum — remains difficult to replicate.</p>'
+        html: '<p>The core innovation of Sonic\'s original trilogy is that speed is not a reward but a state of being. Mario games are about deliberate movement through carefully constructed obstacle courses; Sonic games are about achieving and maintaining momentum through environments that reward commitment to speed. This distinction sounds simple but required an entirely different approach to level design, physics, and player feedback.</p><p>The Mega Drive\'s "blast processing" marketing was largely hype, but Sonic\'s speed on screen was real and visually impressive. Sega understood that perceived speed was as important as actual speed, and they designed their console\'s showcase game around making the hardware feel alive in a way that Mario\'s more methodical pace could not replicate.</p><p>Sonic the Hedgehog 2 and 3 refined this philosophy to near-perfection, with Chemical Plant Zone and Hydrocity Zone among the finest examples of speed-based level design in gaming history. The sense of flow these games achieved — that feeling of being in sync with a system that rewards skill with exhilarating momentum — remains difficult to replicate.</p>'
       },
       {
         title: 'The Console Wars Icon',
         html: '<p>Sonic\'s role in the early 1990s console wars cannot be separated from his identity as a character. Sega\'s marketing positioned the hedgehog as a cooler alternative to Nintendo\'s family-friendly mascot, and this positioning resonated strongly with the teenage demographic that Nintendo was inadvertently ceding. Playground arguments about Sega versus Nintendo were, in large part, arguments about Sonic versus Mario.</p><p>The character\'s attitude — the finger-wagging at idle screens, the impatient foot-tapping, the knowing smirk — was calculated to appeal to a generation raised on MTV and early hip-hop culture. Sonic felt like a character who was above the childishness of video games even while existing entirely within them, a paradox that proved remarkably effective as a marketing position. His cultural peak coincided precisely with Sega\'s market peak, and his subsequent commercial decline mirrors Sega\'s own retreat from hardware manufacturing after the Dreamcast era.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Sonic the Hedgehog', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)' },
+    ],
   },
   {
     id: 'mega-man',
@@ -160,7 +172,6 @@ module.exports = [
       'E-Tank energy restoration'
     ],
     keyFacts: [
-      'The original Mega Man sold poorly at launch; the series only continued because of strong internal advocacy at Capcom',
       'Mega Man 2 introduced the now-standard eight Robot Masters format that defined the classic series',
       'Each Robot Master\'s name and design communicates their weakness — Fire Man is weak to Ice Man\'s weapon',
       'The series spawned multiple sub-series including Mega Man X, Mega Man Zero, and Mega Man Battle Network'
@@ -174,7 +185,10 @@ module.exports = [
         title: 'Design as Communication',
         html: '<p>The Robot Masters that populate Mega Man\'s rogues gallery are masterpieces of visual communication. Each one — Air Man, Wood Man, Crash Man, Quick Man — announces its theme and, implicitly, its weakness through design alone. This clarity is a sophisticated design choice: players who pay attention to visual cues are rewarded with strategic insight, while those who don\'t can still progress through trial and error.</p><p>Mega Man\'s own design is deceptively simple: a blue humanoid with a buster cannon for an arm. This simplicity makes him an ideal canvas for visual contrast against his more elaborate enemies, and it allows his expressions in cutscenes — the determined frown, the moment of doubt before confronting Dr. Wily — to read clearly despite minimal pixel counts. Keiji Inafune, who became closely associated with the character, understood that Mega Man\'s appeal was rooted in this clarity of purpose, visual and moral alike.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Mega Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(character)' },
+    ],
   },
   {
     id: 'cloud-strife',
@@ -198,7 +212,7 @@ module.exports = [
       'Cloud\'s memories for much of the game are false — he adopted the identity of his friend Zack Fair',
       'The Buster Sword was originally Zack\'s, passing to Cloud as a symbol of inherited legacy',
       'Cloud was the first Final Fantasy protagonist to appear in the Super Smash Bros. series (2015)',
-      'Tetsuya Nomura designed Cloud to be the "antithesis" of a traditional heroic protagonist'
+      'Director Yoshinori Kitase and planner Kazushige Nojima wanted a mysterious lead who acted atypically for a hero',
     ],
     sections: [
       {
@@ -209,7 +223,10 @@ module.exports = [
         title: 'Cultural Impact',
         html: '<p>Cloud Strife\'s cultural impact extends well beyond his home franchise. His aesthetic — the oversized weapon, the spiky hair, the leather and straps aesthetic — defined a particular strain of JRPG character design that dominated the late 1990s and 2000s. Countless protagonists from the era bear his influence, whether in their visual design or their troubled-loner personality archetype.</p><p>The character also played a crucial role in demonstrating that video game narratives could be genuinely sophisticated. Final Fantasy VII\'s commercial and critical success in 1997 proved that players would engage with complex psychological storytelling, unreliable narrators, and themes of grief, identity, and environmental destruction. The game helped legitimise the JRPG as a storytelling form capable of addressing adult themes, with Cloud as the flawed, complicated vehicle for that ambition.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Cloud Strife', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cloud_Strife' },
+    ],
   },
   {
     id: 'solid-snake',
@@ -231,9 +248,9 @@ module.exports = [
     ],
     keyFacts: [
       'Snake\'s gravelly voice in English (David Hayter) became one of gaming\'s most iconic vocal performances',
-      'His design was modelled on Michael Biehn\'s Kyle Reese from The Terminator',
+      'Chiefly inspired by Kurt Russell\'s Snake Plissken in Escape from New York; the original Metal Gear cover art resembles Michael Biehn\'s Kyle Reese',
       'The character is a clone of the legendary soldier Big Boss, a fact central to the series\' mythology',
-      'Metal Gear Solid 4 gave Snake an accelerated aging condition, depicting him as an old man by the end'
+      'Metal Gear Solid 4 gave Snake an accelerated aging condition, depicting him as an old man by the end',
     ],
     sections: [
       {
@@ -242,9 +259,12 @@ module.exports = [
       },
       {
         title: 'The Kojima Auteur Vehicle',
-        html: '<p>Hideo Kojima has described Snake as his alter ego — a character through whom he explores his own anxieties about conflict, legacy, and the role of artists and entertainers in a world of genuine suffering. This autobiographical dimension gives Snake a psychological specificity unusual for action game protagonists; he is clearly the creation of a single, idiosyncratic vision rather than a design-by-committee hero.</p><p>The Metal Gear series\' willingness to break the fourth wall — Psycho Mantis reading the player\'s memory card, the Colonel\'s increasingly surreal codec transmissions in MGS2 — consistently implicates the player in Snake\'s world, blurring the line between character and audience. Snake knows, on some level, that he exists in a game, and this self-awareness makes him a uniquely postmodern video game protagonist. His final appearance in Metal Gear Solid 4, old and broken, walking into a sunset with no expectation of return, is one of gaming\'s most genuinely moving conclusions.</p>'
+        html: '<p>Hideo Kojima has described Snake as his alter ego — a character through whom he explores his own anxieties about conflict, legacy, and the role of artists and entertainers in a world of genuine suffering. This autobiographical dimension gives Snake a psychological specificity unusual for action game protagonists; he is clearly the creation of a single, idiosyncratic vision rather than a design-by-committee hero.</p><p>The Metal Gear series\' willingness to break the fourth wall — Psycho Mantis reading the player\'s memory card, the Colonel\'s increasingly surreal codec transmissions in MGS2 — consistently implicates the player in Snake\'s world, blurring the line between character and audience. Snake knows, on some level, that he exists in a game, and this self-awareness makes him a uniquely postmodern video game protagonist. In Metal Gear Solid 4 he returns as the rapidly aged "Old Snake", fighting one last mission.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Solid Snake', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Solid_Snake' },
+    ],
   },
   {
     id: 'terra-branford',
@@ -265,7 +285,7 @@ module.exports = [
       'Emotional resonance with espers and magical creatures'
     ],
     keyFacts: [
-      'Terra is the first female lead character in the mainline Final Fantasy series',
+      'Final Fantasy VI was developed with the mindset that no single member of its cast was the protagonist',
       'Her Japanese name is Tina Branford; the localisation to Terra was made for Western markets',
       'Terra\'s theme doubles as the World of Balance overworld music',
       'She was born with magic — she is half-Esper — while most of the cast must learn it from Espers'
@@ -273,13 +293,16 @@ module.exports = [
     sections: [
       {
         title: 'Agency and Its Recovery',
-        html: '<p>Final Fantasy VI opens with Terra in chains — literally and figuratively. The Slave Crown controlling her mind is removed in the game\'s first act, but the psychological damage of having been used as a weapon takes far longer to heal. Terra\'s uncertainty about her own emotions, her inability to understand what love means, her fear of the magical power inside her — these are not plot devices but the carefully traced aftermath of systematic dehumanization.</p><p>Squaresoft\'s localisation team (led by Ted Woolsey under significant constraints) managed to preserve much of Terra\'s psychological depth in the English release, capturing her halting attempts at self-expression and the warmth of the supporting cast\'s effort to help her heal. The scene in Zozo where she awakens and asks what love is remains one of the most quietly powerful moments in SNES-era storytelling.</p><p>Terra\'s arc concludes not with a triumphant battle victory but with a choice: she finds a reason to live and continue fighting in the children she has been protecting, an resolution that prioritises emotional truth over spectacle. This quiet conclusion is deeply characteristic of Final Fantasy VI\'s approach to its large cast — each character\'s story ends on a note specific to who they are.</p>'
+        html: '<p>Final Fantasy VI opens with Terra in chains — literally and figuratively. The Slave Crown controlling her mind is removed in the game\'s first act, but the psychological damage of having been used as a weapon takes far longer to heal. Terra\'s uncertainty about her own emotions, her inability to understand what love means, her fear of the magical power inside her — these are not plot devices but the carefully traced aftermath of systematic dehumanization.</p><p>Squaresoft\'s localisation team (led by Ted Woolsey under significant constraints) managed to preserve much of Terra\'s psychological depth in the English release, capturing her halting attempts at self-expression and the warmth of the supporting cast\'s effort to help her heal. By the end, as a mother figure to the orphans of Mobliz, she has learned what it means to love and care for others.</p><p>Terra\'s arc concludes not with a triumphant battle victory but with a choice: she finds a reason to live and continue fighting in the children she has been protecting, an resolution that prioritises emotional truth over spectacle. This quiet conclusion is deeply characteristic of Final Fantasy VI\'s approach to its large cast — each character\'s story ends on a note specific to who they are.</p>'
       },
       {
         title: 'Magic as Identity',
         html: '<p>Terra\'s magical ability is not just a gameplay mechanic but a core element of her identity and her conflict. In a world where magic has been extinct for centuries and is now being artificially restored through enslaved Espers, Terra\'s natural magical ability makes her both uniquely powerful and uniquely vulnerable. The Empire wants her precisely because she can be weaponised; the Returners want her help because she can fight back against that same Empire.</p><p>This tension — between being used for her power and choosing how to use it herself — maps directly onto her psychological arc. Terra\'s eventual comfort with her magical nature, her acceptance that power need not mean danger, is the external expression of her internal healing. Final Fantasy VI is sophisticated enough to make this parallel legible without making it reductive; Terra\'s magic is never simply a metaphor but always also a literal and important story element.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Terra Branford', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Terra_Branford' },
+    ],
   },
   {
     id: 'crono',
@@ -301,7 +324,7 @@ module.exports = [
     ],
     keyFacts: [
       'Crono never speaks a single word of dialogue throughout the entire game',
-      'His death at the Ocean Palace is one of gaming\'s first major protagonist-death plot twists',
+      'He dies at the Ocean Palace partway through the story; Masato Kato and Yuji Horii first proposed his death',
       'Crono was designed by Dragon Ball creator Akira Toriyama, explaining his spiky-haired Goku-adjacent look',
       'He can permanently remain dead if the player chooses not to pursue his resurrection sidequest'
     ],
@@ -314,7 +337,10 @@ module.exports = [
         title: 'The Dream Team\'s Centerpiece',
         html: '<p>Chrono Trigger was the product of an extraordinary collaboration between Hironobu Sakaguchi (Final Fantasy creator), Yuji Horii (Dragon Quest creator) and Akira Toriyama (Dragon Ball artist), a grouping the gaming press dubbed the "Dream Team." Crono was Toriyama\'s design, and his resemblance to Son Goku — the spiky red hair, the athletic build, the cheerful competence — is unmistakable. This visual shorthand worked in the game\'s favor: players who knew Dragon Ball already had an emotional relationship with the archetype Crono embodied.</p><p>The Dream Team collaboration produced a game of unusual polish and coherence for its era. Each of the game\'s thirteen distinct endings, the multiple-era time travel structure, the innovative Dual and Triple Tech combat system — all reflect a creative team operating at the peak of their powers with sufficient development resources to realise their vision fully. Crono, at the centre of this achievement, became the mascot of what many consider the apex of 16-bit Japanese RPG design.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Crono', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Crono_(Chrono_Trigger)' },
+    ],
   },
   {
     id: 'lara-croft',
@@ -335,9 +361,9 @@ module.exports = [
       'Ancient language decipherment and archaeological expertise'
     ],
     keyFacts: [
-      'Lara\'s original design made her measurements accidentally 150% of intended due to a slider error — Toby Gard kept it',
+      'The story that Toby Gard accidentally enlarged her chest by 150% and kept it is, by Gard\'s account, a "silly remark made in an interview"',
       'Angelina Jolie portrayed her in two major Hollywood films (2001, 2003)',
-      'The original Tomb Raider\'s tank controls and fixed camera were technical necessities that became defining features'
+      'The original Tomb Raider\'s tank controls and fixed camera were technical necessities that became defining features',
     ],
     sections: [
       {
@@ -348,7 +374,10 @@ module.exports = [
         title: 'Technical Pioneer',
         html: '<p>Beyond her cultural significance, Lara Croft\'s debut game was a technical landmark. Tomb Raider\'s fully three-dimensional environments, navigated with a precise, grid-based system of movement and jumping, established templates for third-person action games that endure in the medium today. The game\'s use of large, open archaeological spaces — Egyptian tombs, Peruvian ruins, Atlantean chambers — demonstrated that 3D environments could convey genuine atmosphere and scale.</p><p>The fixed camera angles and "tank controls" that modern players find frustrating were creative responses to 1996 hardware limitations, and they gave the game a deliberate, considered pace that its successors, with full analog control, have never quite replicated. Learning Lara\'s movement system was itself a puzzle, and mastering it produced a sense of physical competence that mirrored the character\'s own. This alignment between player skill and character capability remains one of the original Tomb Raider\'s underappreciated design achievements.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Lara Croft', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Lara_Croft' },
+    ],
   },
   {
     id: 'donkey-kong',
@@ -369,10 +398,9 @@ module.exports = [
       'Cartwheel attack and vine swinging'
     ],
     keyFacts: [
-      'The name "Donkey Kong" was Miyamoto\'s attempt to convey "stubborn ape" in English — "donkey" meaning stubborn',
       'Universal Pictures sued Nintendo over Donkey Kong, claiming it infringed on King Kong — Nintendo won decisively',
       'Donkey Kong Country\'s pre-rendered graphics caused a sensation in 1994, appearing almost 3D on SNES hardware',
-      'Cranky Kong in DK Country is retconned as the original Donkey Kong from the 1981 arcade game'
+      'Cranky Kong in DK Country is retconned as the original Donkey Kong from the 1981 arcade game',
     ],
     sections: [
       {
@@ -383,7 +411,10 @@ module.exports = [
         title: 'The Arcade Foundation',
         html: '<p>Donkey Kong\'s 1981 arcade game was Shigeru Miyamoto\'s directorial debut and established several conventions that would define platforming for decades. The concept of climbing scaffolding while obstacles are thrown from above is elementally simple and immediately comprehensible — players understand the game\'s rules within seconds of their first quarter. This clarity of design, combined with the escalating difficulty that made arcade operators happy and players competitive, made Donkey Kong one of the defining arcade experiences of the early 1980s.</p><p>The game\'s cultural footprint was enormous: it was the subject of the 2007 documentary "The King of Kong," which chronicled the competitive high-score rivalry surrounding the game decades after its release. This sustained competitive interest is a testament to the purity of the original design. A game about climbing a construction site while a gorilla throws barrels at you needs no further explanation — it simply works, as it has for over forty years.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Donkey Kong', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Donkey_Kong_(character)' },
+    ],
   },
   {
     id: 'simon-belmont',
@@ -418,7 +449,10 @@ module.exports = [
         title: 'A Lineage of Hunters',
         html: '<p>Konami\'s decision to make the Belmont clan a hereditary line of vampire hunters rather than a single recurring hero was a sophisticated piece of franchise world-building. Simon is the founding figure of gaming\'s Castlevania lore, but his story takes place within a mythology that extends centuries backward and forward — Trevor Belmont in 1476, Juste Belmont in 1748, Richter Belmont in 1792. This temporal breadth gave the series a historical epic quality unusual for action games.</p><p>The weight of the Belmont legacy — the obligation to take up the Vampire Killer when Dracula resurfaces every hundred years — gives Simon\'s story a fatalistic dimension. He did not choose to be a monster hunter; he was born to it, trained for it, carries a weapon forged for it. This sense of predestination, of a character defined by lineage as much as by personal choice, distinguishes Simon from the self-made heroes of most action games and gives Castlevania\'s world a tragic grandeur that its 8-bit graphics could only hint at.</p>'
       }
-    ]
+    ],
+    sources: [
+      { title: 'Simon Belmont', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Simon_Belmont' },
+    ],
   },
   {
     id: 'pac-man',
@@ -430,7 +464,7 @@ module.exports = [
     era: 'Golden Age',
     role: 'Protagonist',
     description: 'A round yellow creature who eats dots while fleeing four coloured ghosts, Pac-Man became the most recognisable video game character in America and the mascot of an entire industry — designed deliberately to appeal beyond the young men who dominated arcades.',
-    longDescription: 'Pac-Man debuted in Namco\'s 1980 arcade maze game, originally titled Puck Man in Japan, where it was released on 22 May 1980 before Midway Manufacturing brought it to North America that October. Designed by Toru Iwatani leading a nine-man team, the game grew out of a deliberate ambition to break away from the war and sports themes that dominated arcades and appeal to women and couples as well as the young men who were the medium\'s core audience. That intent shaped everything from the non-violent premise of eating dots to the friendly, abstract simplicity of the character himself.\n\nThe design of Pac-Man is one of gaming\'s most famous origin stories. Iwatani has recounted seeing a pizza with a slice removed and recognising the remaining shape as a character built around the act of eating — though he has been careful to note in interviews that the pizza was only one of several inspirations. Equally important were the Japanese character for mouth, "kuchi" (口), and the onomatopoeia "paku paku," the sound of repeated chewing, which also gave the character his name. The result was a shape so simple it was instantly legible on primitive hardware yet endlessly expressive: a mouth that consumes the maze.\n\nThe game\'s mechanics gave Pac-Man his enduring drama. He must clear every dot from an enclosed maze while evading four coloured ghosts, each with its own pursuit behaviour, and his only recourse is the flashing Power Pellets that briefly turn the ghosts blue and edible, reversing predator and prey. This simple loop of tension and release proved universally appealing and made Pac-Man a phenomenon far beyond the arcade, spawning a hit single, a Saturday-morning cartoon, and a merchandising empire.\n\nPac-Man\'s cultural reach is difficult to overstate. In 2009 Guinness World Records listed him as the most recognisable video game character in the United States, recognised by 94% of the population — edging out even Mario. As Namco\'s enduring mascot and one of the founding icons of the medium, Pac-Man represents the moment video games broke into mainstream popular culture, and his simple yellow silhouette remains shorthand for the entire art form more than four decades later.',
+    longDescription: 'Pac-Man debuted in Namco\'s 1980 arcade maze game, originally titled Puck Man in Japan, where it was released on 22 May 1980 before Midway Manufacturing brought it to North America that October. Designed by Toru Iwatani leading a nine-man team, the game grew out of a deliberate ambition to break away from the war and sports themes that dominated arcades and appeal to women and couples as well as the young men who were the medium\'s core audience. That intent shaped everything from the non-violent premise of eating dots to the friendly, abstract simplicity of the character himself.\n\nThe design of Pac-Man is one of gaming\'s most famous origin stories. Iwatani has recounted seeing a pizza with a slice removed and recognising the remaining shape as a character built around the act of eating — though he has been careful to note in interviews that the pizza was only one of several inspirations. Equally important were the Japanese character for mouth, "kuchi" (口), and the onomatopoeia "paku paku," the sound of repeated chewing, which also gave the character his name. The result was a shape so simple it was instantly legible on primitive hardware yet endlessly expressive: a mouth that consumes the maze.\n\nThe game\'s mechanics gave Pac-Man his enduring drama. He must clear every dot from an enclosed maze while evading four coloured ghosts, each with its own pursuit behaviour, and his only recourse is the flashing Power Pellets that briefly turn the ghosts blue and edible, reversing predator and prey. This simple loop of tension and release proved universally appealing and made Pac-Man a phenomenon far beyond the arcade, spawning a hit single, a Saturday-morning cartoon, and a merchandising empire.\n\nPac-Man\'s cultural reach is difficult to overstate. According to the Davie-Brown Index, he has the highest brand awareness of any video game character among American consumers, recognised by 94 percent of them, with Mario second at 93 percent. As Namco\'s enduring mascot and one of the founding icons of the medium, Pac-Man represents the moment video games broke into mainstream popular culture, and his simple yellow silhouette remains shorthand for the entire art form more than four decades later.',
     abilities: [
       'Eating dots and clearing enclosed mazes',
       'Power Pellets that turn ghosts vulnerable and edible',
@@ -441,17 +475,14 @@ module.exports = [
       'Debuted as Puck Man in Japan on 22 May 1980; renamed Pac-Man for North America',
       'Designed by Toru Iwatani to appeal to women and couples, not just young men',
       'Shape inspired by a pizza missing a slice, the kanji for mouth, and the sound "paku paku"',
-      'Named the most recognisable US video game character by Guinness in 2009 (94% recognition)',
+      'Recognised by 94% of American consumers in the Davie-Brown Index, ahead of Mario at 93%',
     ],
     sections: [
-      {
-        title: 'Origins and Design',
-        html: '<p>Development began in early 1979 with Toru Iwatani leading a nine-person team at Namco, motivated by a desire to create a game that women and couples would enjoy at a time when arcades were dominated by shooting and sports titles aimed at young men. The famous account of Iwatani spotting a pizza with a slice removed and seeing a character defined by eating is genuine, but he has repeatedly stressed it was one influence among several — the Japanese character for mouth, "kuchi," and the chewing onomatopoeia "paku paku" mattered just as much, the latter giving the character his name. When Bally/Midway localised the game for America, they renamed it from Puck Man to Pac-Man out of fear that vandals would scratch the "P" into an obscenity.</p>',
-      },
-      {
-        title: 'Cultural Legacy',
-        html: '<p>Pac-Man escaped the arcade to become one of the first true multimedia franchises: a Billboard-charting novelty song ("Pac-Man Fever"), an animated television series, and a flood of merchandise turned the character into a household name. The design\'s abstract simplicity — a shape that reads clearly at any size and carries no cultural or linguistic baggage — helped it travel globally and endure across generations of hardware. By 2009 Guinness had certified him as the most recognisable video game character in the United States, and he remains Namco\'s mascot and a universal symbol of gaming itself, invoked whenever the medium\'s history and cultural arrival are discussed.</p>',
-      },
+      { title: 'Origins and Design', html: '<p>Development began in early 1979 with Toru Iwatani leading a team at Namco, motivated by a desire to create a game that women and couples would enjoy at a time when arcades were dominated by shooting and sports titles aimed at young men. The famous account of Iwatani spotting a pizza with a slice removed and seeing a character defined by eating is genuine, but he has repeatedly stressed it was one influence among several — the Japanese character for mouth, "kuchi," and the chewing onomatopoeia "paku paku" mattered just as much, the latter giving the character his name. When Bally/Midway localised the game for America, they renamed it from Puck Man to Pac-Man out of fear that vandals would scratch the "P" into an obscenity.</p>' },
+      { title: 'Cultural Legacy', html: '<p>Pac-Man escaped the arcade to become one of the first true multimedia franchises: a Billboard-charting novelty song ("Pac-Man Fever"), an animated television series, and a flood of merchandise turned the character into a household name. The design\'s abstract simplicity — a shape that reads clearly at any size and carries no cultural or linguistic baggage — helped it travel globally and endure across generations of hardware. He has the highest brand awareness of any video game character among American consumers, and he remains Namco\'s mascot and a universal symbol of gaming itself, invoked whenever the medium\'s history and cultural arrival are discussed.</p>' },
+    ],
+    sources: [
+      { title: 'Pac-Man', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pac-Man_(character)' },
     ],
   },
   {
@@ -464,7 +495,7 @@ module.exports = [
     era: '16-bit',
     role: 'Protagonist',
     description: 'A round pink puffball who inhales enemies and copies their abilities, Kirby debuted in 1992 as the deceptively simple creation of a young Masahiro Sakurai — a character built to be approachable for newcomers yet deep enough to anchor one of Nintendo\'s most enduring franchises.',
-    longDescription: 'Kirby made his debut in Kirby\'s Dream Land, a 1992 Game Boy platformer developed by HAL Laboratory and published by Nintendo. It was the first game in the Kirby series and the debut work of designer Masahiro Sakurai, who began designing the character at nineteen, who would later go on to create the Super Smash Bros. series. Sakurai conceived Kirby\'s Dream Land as a game that anyone unfamiliar with action titles could pick up and enjoy, an accessibility-first philosophy embodied in Kirby\'s signature ability to float — by puffing himself up with air — which let struggling players simply fly over obstacles they could not otherwise pass.\n\nKirby\'s most famous colour was, for a time, a matter of confusion. Sakurai always intended the character to be pink, and his concept art reflected that, but the Game Boy\'s monochrome screen made his colour impossible to display in the game itself. This led to a now-legendary situation in which other members of the team were unaware of his intended hue — Shigeru Miyamoto reportedly assumed Kirby was meant to be yellow. The disagreement surfaced when the character appeared in colour on the North American box art, and the definitive pink was ultimately cemented with the character\'s later appearances on colour-capable hardware.\n\nThe name "Kirby" carries a piece of gaming legal history. It was chosen partly in honour of John Kirby, the American lawyer who successfully defended Nintendo in the landmark Universal City Studios v. Nintendo case over Donkey Kong, and partly because the developers were amused by the contrast between the harsh, hard-consonant sound of the name and the character\'s round, cute appearance. That juxtaposition — gentle looks concealing genuine capability — became a running theme of the franchise.\n\nKirby\'s defining mechanic, the Copy Ability, was introduced in the 1993 sequel Kirby\'s Adventure rather than the original game: by inhaling and swallowing certain enemies, Kirby gains their powers, transforming into fire, sword, cutter, and dozens of other variants. This system gave the deceptively simple character remarkable depth and versatility, and it became the foundation of the series\' identity. More than three decades on, Kirby remains one of Nintendo\'s most beloved and recognisable mascots, a fixture of both his own long-running series and the Super Smash Bros. roster.',
+    longDescription: 'Kirby made his debut in Kirby\'s Dream Land, a 1992 Game Boy platformer developed by HAL Laboratory and published by Nintendo. It was the first game in the Kirby series and the debut work of designer Masahiro Sakurai, who began designing the character at nineteen, who would later go on to create the Super Smash Bros. series. Sakurai conceived Kirby\'s Dream Land as a game that anyone unfamiliar with action titles could pick up and enjoy, an accessibility-first philosophy embodied in Kirby\'s signature ability to float — by puffing himself up with air — which let struggling players simply fly over obstacles they could not otherwise pass.\n\nKirby\'s most famous colour was, for a time, a matter of confusion. Sakurai always intended the character to be pink, and his concept art reflected that, but the Game Boy\'s monochrome screen made his colour impossible to display in the game itself. This led to a now-legendary situation in which other members of the team were unaware of his intended hue — Shigeru Miyamoto reportedly assumed Kirby was meant to be yellow. Miyamoto nonetheless agreed that pink was the more distinctive choice, and his yellow was later reused in some games for second players.\n\nThe name "Kirby" carries a piece of gaming legal history. It was chosen partly in honour of John Kirby, the American lawyer who successfully defended Nintendo in the landmark Universal City Studios v. Nintendo case over Donkey Kong, and partly because the developers were amused by the contrast between the harsh, hard-consonant sound of the name and the character\'s round, cute appearance. That juxtaposition — gentle looks concealing genuine capability — became a running theme of the franchise.\n\nKirby\'s defining mechanic, the Copy Ability, was introduced in the 1993 sequel Kirby\'s Adventure rather than the original game: by inhaling and swallowing certain enemies, Kirby gains their powers, transforming into fire, sword, cutter, and dozens of other variants. This system gave the deceptively simple character remarkable depth and versatility, and it became the foundation of the series\' identity. More than three decades on, Kirby remains one of Nintendo\'s most beloved and recognisable mascots, a fixture of both his own long-running series and the Super Smash Bros. roster.',
     abilities: [
       'Inhaling enemies and objects',
       'Copy Ability — gaining the powers of swallowed enemies',
@@ -480,12 +511,15 @@ module.exports = [
     sections: [
       {
         title: 'Origins and Design',
-        html: '<p>Kirby began as the debut project of Masahiro Sakurai at HAL Laboratory, built around a design goal of total accessibility: Sakurai wanted a game that people with no experience of action titles could immediately enjoy, and Kirby\'s ability to inflate and float gave less-skilled players a way to bypass difficult sections by simply flying over them. The character\'s intended pink colouration could not be shown on the Game Boy\'s monochrome display, producing the famous internal uncertainty about his colour — Shigeru Miyamoto assumed yellow — that was only settled once the character reached colour hardware and box art. The name paired a deliberately harsh sound with a cute form, and nodded to lawyer John Kirby, who had defended Nintendo in the Universal City Studios case.</p>',
+        html: '<p>Kirby began as the debut project of Masahiro Sakurai at HAL Laboratory, built around a design goal of total accessibility: Sakurai wanted a game that people with no experience of action titles could immediately enjoy, and Kirby\'s ability to inflate and float gave less-skilled players a way to bypass difficult sections by simply flying over them. The character\'s intended pink colouration could not be shown on the Game Boy\'s monochrome display, producing the famous internal uncertainty about his colour — Shigeru Miyamoto assumed yellow — though Sakurai had always intended pink. The name paired a deliberately harsh sound with a cute form, and nodded to lawyer John Kirby, who had defended Nintendo in the Universal City Studios case.</p>',
       },
       {
         title: 'The Copy Ability',
         html: '<p>Though absent from the original Dream Land, the Copy Ability introduced in Kirby\'s Adventure (1993) became the franchise\'s defining mechanic. By inhaling and swallowing particular enemies, Kirby absorbs their powers and transforms — gaining swords, flames, cutters, and dozens of other abilities, each altering how he plays. This system turned a character defined by simplicity into one with enormous mechanical variety, letting the series continually reinvent itself while keeping Kirby himself approachable. It is the clearest expression of the franchise\'s core contrast: a soft, unintimidating hero who nonetheless commands a vast and adaptable arsenal, a duality that has kept Kirby a Nintendo mainstay for over thirty years.</p>',
       },
+    ],
+    sources: [
+      { title: 'Kirby', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Kirby_(character)' },
     ],
   },
   {
@@ -521,6 +555,9 @@ module.exports = [
         html: '<p>Although Ryu originated in 1987, it was Street Fighter II in 1991 that elevated him to worldwide fame, pairing him with his rival Ken as the mirror-matched "shoto" fighters at the centre of the game that ignited the fighting-game boom. Ryu\'s move set became the genre\'s shared language: the quarter-circle Hadoken, the anti-air Shoryuken, and the sweeping hurricane kick are inputs that virtually every fighting-game player learns, and countless characters across the medium are variations on his archetype. Through decades of sequels and crossovers he has remained Capcom\'s flagship fighter and one of gaming\'s most recognisable faces, the enduring symbol of the disciplined martial-arts hero.</p>',
       },
     ],
+    sources: [
+      { title: 'Ryu', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ryu_(Street_Fighter)' },
+    ],
   },
   {
     id: 'chun-li',
@@ -540,7 +577,7 @@ module.exports = [
       'Exceptional walk speed and kick reach, making her one of the strongest zoning characters in the original roster',
     ],
     keyFacts: [
-      'The first playable female character in a fighting game to achieve mainstream recognition',
+      'The first playable female character in a fighting game, dubbed the "first lady of fighting games"',
       'Director Akira Nishitani decided her fighting style first; her Chinese homeland came afterwards',
       'Designed by Akira "Akiman" Yasuda; the character had to be finalised in roughly five weeks',
       'Her motive — avenging her father\'s death at M. Bison\'s hands — gave her a stronger narrative than most of the original cast',
@@ -555,6 +592,9 @@ module.exports = [
         html: '<p>Chun-Li\'s cultural position is unusual: she is cited constantly as the first playable woman in fighting games, and the citation is doing real work. Street Fighter II was not merely a successful game but the template from which an entire genre was copied, and every studio that built a fighting game in its wake was copying a game with a woman on the roster who was demonstrably not there as decoration.</p><p>That does not mean the decade that followed handled its female fighters well — much of it did not. But Chun-Li established that the question had an answer, and that the answer did not have to cost anything competitively. She remains one of the two or three most recognisable characters Capcom has ever produced, and the only one from the original World Warrior roster whose defining trait is a kick.</p>',
       },
     ],
+    sources: [
+      { title: 'Chun-Li', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chun-Li' },
+    ],
   },
   {
     id: 'gordon-freeman',
@@ -566,7 +606,7 @@ module.exports = [
     era: '1990s',
     role: 'Silent Protagonist / Theoretical Physicist',
     description: 'A bespectacled MIT physicist with a crowbar who never speaks a word, never appears on screen, and never once relinquishes control to a cutscene.',
-    longDescription: 'Gordon Freeman was created by Gabe Newell and designed by Marc Laidlaw for Half-Life in 1998: a theoretical physicist with a PhD from MIT, employed at the Black Mesa Research Facility, defined visually by wire-rimmed glasses, brown hair and a circle beard, and defined behaviourally by an absolute refusal to say anything. The design is a philosophy statement. Half-Life has no cutscenes and no mission briefings; every event is witnessed through Gordon\'s eyes with the player retaining control of his body at nearly all times, and the character never speaks because a speaking character would be someone other than the player.\n\nLaidlaw has been explicit about the logic — Gordon Freeman is "just a name", an eyepiece into the Half-Life universe, a motive force that enables the player to move through it. The team wanted a figure who would not get in the way of the player exploring on their own while still making them feel they occupied a specific role. Newell has said Valve sees no reason to give Gordon a voice. Even the visual design was a committee effort of a strange kind: the head texture proved too large a job for one artist, so Valve combined references from four different people. An early iteration known internally as "Ivan the Space Biker" had a full beard, later trimmed; other passes gave him a ponytail, a helmet, and different glasses.',
+    longDescription: 'Gordon Freeman was created by Gabe Newell and designed by Marc Laidlaw for Half-Life in 1998: a theoretical physicist with a PhD from MIT, employed at the Black Mesa Research Facility, defined visually by wire-rimmed glasses, brown hair and a circle beard, and defined behaviourally by an absolute refusal to say anything. The design is a philosophy statement. Half-Life has no cutscenes and no mission briefings; every event is witnessed through Gordon\'s eyes with the player retaining control of his body at nearly all times, and the character never speaks because a speaking character would be someone other than the player.\n\nGabe Newell coined the name in a conversation with writer Marc Laidlaw in his car; Laidlaw had first called the character Dyson Poincaré, after Freeman Dyson and Henri Poincaré. Gordon never speaks, and there are no cutscenes or mission briefings: everything is seen through his eyes. The team wanted a figure who would not get in the way of the player exploring on their own while still making them feel they occupied a specific role. Newell has said Valve sees no reason to give Gordon a voice. Even the visual design was a committee effort of a strange kind: the head texture proved too large a job for one artist, so Valve combined references from four different people. An early iteration known internally as "Ivan the Space Biker" had a full beard, later trimmed; other passes gave him a ponytail, a helmet, and different glasses.',
     abilities: [
       'The crowbar — a melee weapon so associated with the character it became the series\' emblem',
       'The HEV suit, which supplies armour, health monitoring and the character\'s only actual dialogue (in the suit\'s synthesised voice)',
@@ -576,18 +616,15 @@ module.exports = [
     keyFacts: [
       'Created by Gabe Newell and designed by Marc Laidlaw; debuted in Half-Life in 1998',
       'Never speaks and never appears in a cutscene — the player retains control at nearly all times',
-      'Laidlaw described him as "just a name", an eyepiece into the game\'s world',
+      'Gabe Newell coined the name; Laidlaw had first called him Dyson Poincaré',
       'His head texture was built by combining photographic references from four different people',
     ],
     sections: [
-      {
-        title: 'The Argument for Silence',
-        html: '<p>Half-Life\'s design thesis is that immersion breaks the instant the game takes the camera away from you, and Gordon is the character that thesis requires. He cannot speak, because the moment he speaks he has opinions, and the moment he has opinions he is a person the player is watching rather than a person the player is being. He cannot appear in a cutscene, because a cutscene is a confession that the game has run out of ways to tell you something while you are still holding the controller.</p><p>The cost of this is real and Valve accepted it. Gordon cannot have an arc. He cannot be surprised, or afraid, or funny. Every scrap of characterisation has to be done by the people around him — by Alyx\'s exasperated affection, by Barney\'s familiarity, by the G-Man\'s proprietorial interest — which is why the Half-Life games are so unusually dense with NPCs who talk <em>at</em> a man who never answers.</p>',
-      },
-      {
-        title: 'The Blank That Isn\'t Blank',
-        html: '<p>The interesting thing about Gordon Freeman is that despite being designed as an empty vessel, he is not perceived as one. Players have a firm sense of who he is: competent, unflappable, faintly absurd — a physicist who solves an alien invasion with a crowbar and a great deal of applied violence. That characterisation was never written. It emerges entirely from what the game asks the player to do and from how other characters react to having done it.</p><p>That accidental personality is the strongest evidence for Valve\'s approach. A silent protagonist does not become characterless; the character simply gets assembled by the player out of their own actions and other people\'s reactions, and the version they assemble is one they are incapable of disliking, because it is partly them. The idea has been copied endlessly and rarely executed as rigorously, largely because most studios lose their nerve and let the hero talk.</p>',
-      },
+      { title: 'The Argument for Silence', html: '<p>Half-Life\'s design thesis is that immersion breaks the instant the game takes the camera away from you, and Gordon is the character that thesis requires. He cannot speak, because the moment he speaks he has opinions, and the moment he has opinions he is a person the player is watching rather than a person the player is being. He cannot appear in a cutscene, because a cutscene is a confession that the game has run out of ways to tell you something while you are still holding the controller.</p><p>The cost of this is real and Valve accepted it. Gordon cannot have an arc. He cannot be surprised, or afraid, or funny. Every scrap of characterisation has to be done by the people around him — by Alyx\'s exasperated affection, by Barney\'s familiarity, by the G-Man\'s proprietorial interest — which is why the Half-Life games are so unusually dense with NPCs who talk <em>at</em> a man who never answers.</p>' },
+      { title: 'The Blank That Isn\'t Blank', html: '<p>The interesting thing about Gordon Freeman is that despite being designed as an empty vessel, he is not perceived as one. Players have a firm sense of who he is: competent, unflappable, faintly absurd — a physicist who solves an alien invasion with a crowbar and a great deal of applied violence. That characterisation was never written. It emerges entirely from what the game asks the player to do and from how other characters react to having done it.</p><p>That accidental personality is the strongest evidence for Valve\'s approach. A silent protagonist does not become characterless; the character simply gets assembled by the player out of their own actions and other people\'s reactions, and the version they assemble is one they are incapable of disliking, because it is partly them. The idea has been copied endlessly and rarely executed as rigorously, largely because most studios lose their nerve and let the hero talk.</p>' },
+    ],
+    sources: [
+      { title: 'Gordon Freeman', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gordon_Freeman' },
     ],
   },
   {
@@ -623,6 +660,9 @@ module.exports = [
         html: '<p>Sub-Zero and Scorpion are, in commercial terms, Mortal Kombat. They appear on the boxes, the arcade marquees, the films and the merchandise, and they have anchored the roster of nearly every entry in the series. What makes the pairing work is that it is genuinely legible without a word of exposition: one is blue and cold and disciplined, the other is yellow and burning and driven by revenge, and their signature moves — a freeze and a spear — are perfect mechanical expressions of those temperaments.</p><p>The rivalry also gave Mortal Kombat something Street Fighter conspicuously lacked in 1992: a story that mattered inside the fights themselves. Capcom\'s roster was a tournament bracket. Midway\'s was a blood feud, and its two most iconic combatants hated each other for reasons the player could grasp from their colours alone.</p>',
       },
     ],
+    sources: [
+      { title: 'Sub-Zero', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sub-Zero_(Mortal_Kombat)' },
+    ],
   },
   {
     id: 'guybrush-threepwood',
@@ -656,6 +696,10 @@ module.exports = [
         title: 'Cultural Legacy',
         html: '<p>Guybrush became the mascot of the point-and-click adventure at its creative peak, and the developers who built him — Gilbert, Tim Schafer, and Dave Grossman — went on to shape the genre for a generation. He also became a symbol of a bittersweet industry reality: Gilbert created the character but left LucasArts in 1992 without owning him, and spent decades wanting to tell another Guybrush story he did not have the rights to make. When he finally returned with Return to Monkey Island in 2022, it was treated as the reunion of a creator with a character he had never stopped thinking about — a rare second act for both the hero and the man who named him after a graphics file.</p>'
       },
+    ],
+    sources: [
+      { title: 'Guybrush Threepwood', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Guybrush_Threepwood' },
+      { title: 'Monkey Island', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Monkey_Island' },
     ],
   },
   {
@@ -691,6 +735,9 @@ module.exports = [
         html: '<p>For a stretch of the late 1990s, Crash made the mascot war a three-way contest, and Sony\'s marketing leaned into it hard, including ads with a Crash mascot heckling Nintendo directly. But Crash\'s legacy is also a lesson in the business of characters: Naughty Dog created him without owning him, so when the studio moved on it moved on without Crash, and the franchise passed through other hands. The result is one of gaming\'s more unusual mascot stories — a character central to defining the PlayStation\'s identity, made by a studio that became legendary for completely different work, with the marsupial and his creators going their separate ways.</p>'
       },
     ],
+    sources: [
+      { title: 'Crash Bandicoot', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Crash_Bandicoot_(character)' },
+    ],
   },
   {
     id: 'rayman',
@@ -724,6 +771,9 @@ module.exports = [
         title: 'Cultural Legacy',
         html: '<p>Rayman gave Ubisoft its first mascot and a foundational commercial success, helping fuel the studio\'s growth into one of the industry\'s largest. His silhouette — unmistakable precisely because of the missing limbs — proved durable enough to carry a long-running series across 2D and 3D, and eventually to birth the Rabbids, which grew into a phenomenon of their own. More than the sales, though, Rayman endures as a favourite designer\'s tale: proof that some of the most memorable characters in games came not from a blank-cheque vision but from a team making the best of what the machine could actually do.</p>'
       },
+    ],
+    sources: [
+      { title: 'Rayman', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rayman_(character)' },
     ],
   },
   {
@@ -1000,7 +1050,7 @@ module.exports = [
     era: '1980s',
     role: 'Protagonist',
     description: 'An egg with boxing gloves, created by the teenage Oliver Twins for Codemasters in 1987, who became the star of one of Britain\'s most successful game series of the 8-bit era.',
-    longDescription: 'Dizzy first appeared in Dizzy – The Ultimate Cartoon Adventure, published by Codemasters in 1987. He was created by the Oliver Twins, Philip and Andrew Oliver, and he is about as simple as a character can be: an egg with big eyes, a smiling face and boxing gloves. The design suited the limited graphics of the 8-bit home computers, and his round body gave the games their distinctive tumbling, rolling movement.\n\nThe Dizzy games were puzzle-adventures: players explored a connected world, collected objects and worked out where to use them, while avoiding the many hazards that could break an egg. Treasure Island Dizzy (1988), Fantasy World Dizzy (1989) and Magicland Dizzy (1990) followed, and most of the series reached the top of the British charts. The series became one of the most successful British franchises of the late 1980s and early 1990s, sold at Codemasters\' budget prices to a huge audience.\n\nDizzy also reached consoles with Fantastic Dizzy (1991) on the NES. Further development effectively stopped because ownership of the character was split — the Olivers held the copyright and Codemasters the trademark — but a lost NES game was rediscovered and released in 2015 as Wonderland Dizzy.',
+    longDescription: 'Dizzy first appeared in Dizzy – The Ultimate Cartoon Adventure, published by Codemasters in 1987. He was created by the Oliver Twins, Philip and Andrew Oliver, and he is about as simple as a character can be: an egg with big eyes, a smiling face and boxing gloves. The design suited the limited graphics of the 8-bit home computers, and his round body gave the games their distinctive tumbling, rolling movement.\n\nThe Dizzy games were puzzle-adventures: players explored a connected world, collected objects and worked out where to use them, while avoiding the many hazards that could break an egg. Treasure Island Dizzy (1989), Fantasy World Dizzy (1989) and Magicland Dizzy (1990) followed, and most of the series reached the top of the British charts. The series became one of the most successful British franchises of the late 1980s and early 1990s, sold at Codemasters\' budget prices to a huge audience.\n\nDizzy also reached consoles with Fantastic Dizzy (1991) on the NES. Further development effectively stopped because ownership of the character was split — the Olivers held the copyright and Codemasters the trademark — but a lost NES game was rediscovered and released in 2015 as Wonderland Dizzy.',
     abilities: [
       'Rolls and somersaults when he jumps',
       'Carries a small inventory of objects to solve puzzles',

@@ -1,6 +1,9 @@
 'use strict'; module.exports = [
   {
     id: 'nintendo-world-championships-1990',
+    sources: [
+      { title: 'Nintendo World Championships', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_World_Championships' },
+    ],
     title: 'Nintendo World Championships 1990',
     year: 1990,
     game: 'Various',
@@ -29,6 +32,9 @@
   },
   {
     id: 'twin-galaxies-founding',
+    sources: [
+      { title: 'Twin Galaxies', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Twin_Galaxies' },
+    ],
     title: 'Twin Galaxies: Walter Day and the First Official Scoreboard',
     year: 1982,
     game: 'Various',
@@ -57,6 +63,9 @@
   },
   {
     id: 'billy-mitchell-donkey-kong',
+    sources: [
+      { title: 'Billy Mitchell (gamer)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Billy_Mitchell_(gamer)' },
+    ],
     title: 'Billy Mitchell\'s Donkey Kong World Record',
     year: 1982,
     game: 'Donkey Kong',
@@ -85,25 +94,29 @@
   },
   {
     id: 'nintendo-campus-challenge-1992',
+    sources: [
+      { title: 'Nintendo Campus Challenge', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Campus_Challenge' },
+      { title: 'Nintendo Campus Challenge 1992', publisher: 'SNES Central', url: 'https://snescentral.com/article.php?id=0790' },
+    ],
     title: 'Nintendo Campus Challenge 1992',
     year: 1992,
     game: 'Various',
     organizer: 'Nintendo of America',
     location: 'Nationwide, USA',
     era: '1990s',
-    description: 'The Nintendo Campus Challenge 1992 was a college-campus touring competition organised by Nintendo of America, using a custom Super Nintendo cartridge featuring Super Mario World, Super Mario Kart, and F-Zero to engage the college-age demographic.',
+    description: 'The Nintendo Campus Challenge 1992 was a college-campus touring competition organised by Nintendo of America, using a custom Super Nintendo cartridge featuring Super Mario World, F-Zero and Pilotwings to engage the college-age demographic.',
     longDescription: 'Building on the success of the 1990 World Championships, Nintendo organised the Campus Challenge specifically targeting college students, touring university campuses across the United States. The competition used a custom SNES cartridge that gave players a timed challenge across three games, with scoring structured to reward broad competency rather than single-game mastery. The format brought competitive gaming directly to college campuses in a format designed to feel like an event rather than a product demonstration, though promotional goals were clearly central to the initiative. The custom Campus Challenge cartridge is another prized collector item, with known surviving examples fetching substantial auction prices. The event helped establish Nintendo\'s presence in college demographics at a time when the SNES was competing directly with Sega\'s Genesis for market leadership.',
     winner: null,
     keyFacts: [
       'Specifically targeted college students, touring university campuses across the US',
-      'Used a custom SNES cartridge featuring Super Mario World, Super Mario Kart, and F-Zero',
+      'Used a custom SNES cartridge featuring Super Mario World, F-Zero and Pilotwings',
       'Only a handful of the custom cartridges are known to survive, making them highly valuable',
       'Part of Nintendo\'s strategy to maintain relevance in older demographics during the SNES vs. Genesis era'
     ],
     sections: [
       {
         title: 'Format and Campus Reception',
-        html: '<p>The Campus Challenge setup created a dedicated competition area at each university visit, with rows of SNES consoles running the custom cartridge under tournament conditions. Students signed up for timed sessions and received scores that could qualify them for regional finals. The atmosphere was designed to be festive rather than formal, with Nintendo representatives distributing promotional materials alongside the competition.</p><p>The three-game structure rewarded players who could efficiently allocate their time across Super Mario World\'s platforming, Super Mario Kart\'s racing, and F-Zero\'s high-speed track challenges. Players who specialised in one game at the expense of the others generally underperformed relative to those who could score consistently across all three.</p><p>College campuses proved receptive venues for the event, with competitive gaming fitting naturally into the social culture of dormitory gaming and student recreation that had been building throughout the late 1980s.</p>'
+        html: '<p>The Campus Challenge setup created a dedicated competition area at each university visit, with rows of SNES consoles running the custom cartridge under tournament conditions. Students signed up for timed sessions and received scores that could qualify them for regional finals. The atmosphere was designed to be festive rather than formal, with Nintendo representatives distributing promotional materials alongside the competition.</p><p>The three-game structure rewarded players who could efficiently allocate their time across Super Mario World\'s platforming, F-Zero\'s high-speed racing and Pilotwings\' flight challenges. Players who specialised in one game at the expense of the others generally underperformed relative to those who could score consistently across all three.</p><p>College campuses proved receptive venues for the event, with competitive gaming fitting naturally into the social culture of dormitory gaming and student recreation that had been building throughout the late 1980s.</p>'
       },
       {
         title: 'The Cartridge and Its Rarity',
@@ -113,6 +126,9 @@
   },
   {
     id: 'blockbuster-world-video-game-championship',
+    sources: [
+      { title: 'Blockbuster (retailer)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Blockbuster_(retailer)' },
+    ],
     title: 'Blockbuster World Video Game Championship',
     year: 1994,
     game: 'Various',
@@ -141,6 +157,9 @@
   },
   {
     id: 'red-annihilation-quake-1997',
+    sources: [
+      { title: 'Red Annihilation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Red_Annihilation' },
+    ],
     title: 'Red Annihilation: The First Major Quake Tournament',
     year: 1997,
     game: 'Quake',
@@ -169,17 +188,20 @@
   },
   {
     id: 'early-quakecon-1996',
+    sources: [
+      { title: 'QuakeCon', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/QuakeCon' },
+    ],
     title: 'QuakeCon 1996: The First Major LAN Gaming Gathering',
     year: 1996,
     game: 'Quake',
     organizer: 'id Software / Community',
     location: 'Garland, Texas, USA',
     era: '1990s',
-    description: 'The first QuakeCon in 1996 was an informal gathering of Quake fans in Garland, Texas, that evolved into a major LAN party event and competitive gaming landmark, drawing approximately 100 attendees for days of networked multiplayer competition.',
-    longDescription: 'QuakeCon originated as a spontaneous community gathering organised by Quake fans who wanted to play the newly released game together on a local area network rather than over the lag-prone internet connections of the era. The 1996 event attracted roughly 100 attendees who brought their own computers to a hotel in Garland, Texas, wiring them together for intensive deathmatch and team play. Id Software developers, including John Carmack, made an appearance that electrified the attendees and gave the event a legitimacy it could not have achieved as a purely fan-organised happening. The informal competition that emerged at the first QuakeCon laid groundwork for the structured tournaments of subsequent years, and the event grew exponentially with each annual iteration, eventually becoming one of gaming\'s largest annual gatherings.',
+    description: 'The first QuakeCon in 1996 was an informal gathering of Quake fans in Garland, Texas, that evolved into a major LAN party event and competitive gaming landmark, drawing around 40 attendees for days of networked multiplayer competition.',
+    longDescription: 'QuakeCon originated as a spontaneous community gathering organised by Quake fans who wanted to play the newly released game together on a local area network rather than over the lag-prone internet connections of the era. The 1996 event attracted around 40 attendees who brought their own computers to a hotel in Garland, Texas, wiring them together for intensive deathmatch and team play. Id Software developers, including John Carmack, made an appearance that electrified the attendees and gave the event a legitimacy it could not have achieved as a purely fan-organised happening. The informal competition that emerged at the first QuakeCon laid groundwork for the structured tournaments of subsequent years, and the event grew exponentially with each annual iteration, eventually becoming one of gaming\'s largest annual gatherings.',
     winner: null,
     keyFacts: [
-      'Approximately 100 attendees brought their own computers for the LAN event in its first year',
+      'Around 40 attendees brought their own computers for the LAN event in its first year',
       'Id Software developers including John Carmack attended, validating the community event',
       'Participants networked their own hardware together in a hotel — a precursor to the modern BYOC LAN format',
       'QuakeCon grew into one of gaming\'s largest annual events, eventually attracting thousands of attendees'
@@ -197,6 +219,9 @@
   },
   {
     id: 'cpl-1997',
+    sources: [
+      { title: 'Cyberathlete Professional League', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Cyberathlete_Professional_League' },
+    ],
     title: 'Cyberathlete Professional League 1997 Founding',
     year: 1997,
     game: 'Quake',
@@ -225,6 +250,9 @@
   },
   {
     id: 'starcraft-korea-1998',
+    sources: [
+      { title: 'Esports in South Korea', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Esports_in_South_Korea' },
+    ],
     title: 'Early Korean StarCraft Tournaments 1998',
     year: 1998,
     game: 'StarCraft',
@@ -253,6 +281,9 @@
   },
   {
     id: 'street-fighter-ii-arcade-championships',
+    sources: [
+      { title: 'Street Fighter II', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter_II' },
+    ],
     title: 'Street Fighter II Arcade Championships 1992',
     year: 1992,
     game: 'Street Fighter II',
@@ -281,6 +312,9 @@
   },
   {
     id: 'sega-sonic-tournaments-1993',
+    sources: [
+      { title: 'Sonic the Hedgehog 2', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2' },
+    ],
     title: 'Sega Sonic the Hedgehog Speed Competitions 1993',
     year: 1993,
     game: 'Sonic the Hedgehog',
@@ -309,6 +343,9 @@
   },
   {
     id: 'starcade-tv-show',
+    sources: [
+      { title: 'Starcade', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Starcade' },
+    ],
     title: 'Starcade: Television\'s First Gaming Competition Show',
     year: 1982,
     game: 'Various',
@@ -316,11 +353,11 @@
     location: 'Los Angeles, California, USA',
     era: '1980s',
     description: 'Starcade was a television game show that aired from 1982 to 1984 on TBS, featuring contestants competing on arcade games for prizes, becoming the first nationally broadcast television program centred on competitive video gaming.',
-    longDescription: 'Starcade debuted in 1982 as TBS sought to capitalise on the arcade gaming boom that was sweeping American entertainment culture. The show\'s format placed contestants on actual arcade machines in competition for the highest score, with the winner receiving a home version of the featured game and other prizes. Over its run Starcade featured dozens of the era\'s most popular arcade titles including Galaga, Tron, Dragon\'s Lair, and Zaxxon. The show ran for 133 episodes and introduced millions of American television viewers to the concept of gaming as a spectator activity. Host Geoff Edwards brought conventional game show energy to the format, treating video game skill as equivalent in prestige to the trivia and physical challenges that other shows offered. Starcade anticipated the esports broadcast format by over a decade.',
+    longDescription: 'Starcade debuted in 1982 as TBS sought to capitalise on the arcade gaming boom that was sweeping American entertainment culture. The show\'s format placed contestants on actual arcade machines in competition for the highest score, with the winner receiving a home version of the featured game and other prizes. Over its run Starcade featured dozens of the era\'s most popular arcade titles including Galaga, Tron, Dragon\'s Lair, and Zaxxon. The show ran for 123 episodes plus four pilots and introduced millions of American television viewers to the concept of gaming as a spectator activity. Host Geoff Edwards brought conventional game show energy to the format, treating video game skill as equivalent in prestige to the trivia and physical challenges that other shows offered. Starcade anticipated the esports broadcast format by over a decade.',
     winner: null,
     keyFacts: [
       'First nationally broadcast television show dedicated to competitive video gaming',
-      'Aired 133 episodes from 1982 to 1984 on TBS',
+      'Aired 123 episodes from 1982 to 1984, first on TBS and then in syndication',
       'Featured current arcade hits including Galaga, Tron, Dragon\'s Lair, and Zaxxon',
       'Treated gaming skill as a legitimate competitive achievement for a mainstream television audience'
     ],
@@ -337,6 +374,9 @@
   },
   {
     id: 'space-invaders-championship-1980',
+    sources: [
+      { title: 'Space Invaders', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Invaders' },
+    ],
     title: 'National Space Invaders Championship',
     year: 1980,
     game: 'Space Invaders',
@@ -365,6 +405,9 @@
   },
   {
     id: 'world-cyber-games-2000',
+    sources: [
+      { title: 'World Cyber Games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/World_Cyber_Games' },
+    ],
     title: 'World Cyber Games',
     year: 2000,
     game: 'StarCraft: Brood War, Quake III Arena, Age of Empires II, FIFA 2000',
@@ -393,6 +436,9 @@
   },
   {
     id: 'evo-moment-37',
+    sources: [
+      { title: 'Evo Moment 37', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Evo_Moment_37' },
+    ],
     title: 'Evo Moment 37 — The Daigo Parry',
     year: 2004,
     game: 'Street Fighter III: 3rd Strike',
@@ -421,6 +467,9 @@
   },
   {
     id: 'nintendo-powerfest-1994',
+    sources: [
+      { title: 'Nintendo PowerFest ’94', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_PowerFest_%2794' },
+    ],
     title: 'Nintendo PowerFest \'94',
     year: 1994,
     game: 'Super Mario Kart / Super Mario All-Stars / Ken Griffey Jr. Home Run Derby',
@@ -450,26 +499,29 @@
   },
   {
     id: 'dwango-doom-1994',
+    sources: [
+      { title: 'Dwango', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Dwango' },
+    ],
     title: 'DWANGO: Paying to Deathmatch',
     year: 1994,
     game: 'Doom / Doom II / Heretic / Duke Nukem 3D',
     organizer: 'Bob Huntley and Kee Kimbrell',
     location: 'Houston, Texas, USA',
     era: '1990s',
-    description: 'Before the internet was practical for gaming, ten thousand people were paying $9.95 a month to dial a phone number in Texas so they could shoot each other in Doom.',
-    longDescription: 'DWANGO — Dial-up Wide-Area Network Game Operation — was founded in 1994 in Houston, Texas by Bob Huntley and Kee Kimbrell, and it is the first commercially successful competitive online gaming service. The first version shipped alongside the shareware release of Heretic. The mechanism was crude and effective: a player paid a subscription, ran the DWANGO client, and the client dialled a DWANGO server over a modem. The interface was ASCII. Once connected, players sat in a lobby, chatted, and assembled matches for the game of their choice — which in practice meant Doom, and then Doom II, Heretic, Duke Nukem 3D, Blood and Shadow Warrior.\n\nThe crucial detail is the phone call. Initially there was one server, and it had a Houston telephone number, which meant that anyone outside the Houston local calling area was paying long-distance charges on top of the subscription in order to play. Servers in other cities followed, but even so: by early 1995, ten thousand subscribers were paying $9.95 a month, some of them dialling in from as far away as Italy and Australia. People were making international phone calls to deathmatch. DWANGO\'s dial-in model was rendered obsolete by the spread of the actual internet, and the service ceased operating in October 1998.',
+    description: 'Before the internet was practical for gaming, ten thousand people were paying $8.95 a month to dial a phone number in Texas so they could shoot each other in Doom.',
+    longDescription: 'DWANGO — Dial-up Wide-Area Network Game Operation — was founded in 1994 in Houston, Texas by Bob Huntley and Kee Kimbrell, and it is the first commercially successful competitive online gaming service. The first version shipped alongside the shareware release of Heretic. The mechanism was crude and effective: a player paid a subscription, ran the DWANGO client, and the client dialled a DWANGO server over a modem. The interface was ASCII. Once connected, players sat in a lobby, chatted, and assembled matches for the game of their choice — which in practice meant Doom, and then Doom II, Heretic, Duke Nukem 3D, Blood and Shadow Warrior.\n\nThe crucial detail is the phone call. Initially there was one server, and it had a Houston telephone number, which meant that anyone outside the Houston local calling area was paying long-distance charges on top of the subscription in order to play. Servers in other cities followed, but even so: by early 1995, ten thousand subscribers were paying $8.95 a month, some of them dialling in from as far away as Italy and Australia. People were making international phone calls to deathmatch. DWANGO\'s dial-in model was rendered obsolete by the spread of the actual internet, and the service ceased operating in October 1998.',
     winner: 'N/A — a service rather than a tournament',
     keyFacts: [
       'Founded 1994 in Houston by Bob Huntley and Kee Kimbrell; first shipped with the shareware release of Heretic',
       'Players dialled a DWANGO server by modem and used an ASCII lobby to arrange matches',
-      'By early 1995, ten thousand subscribers were paying $9.95 a month',
+      'By early 1995, ten thousand subscribers were paying $8.95 a month',
       'Some subscribers dialled in from Italy and Australia, incurring international call charges to play',
       'Killed by the rise of internet multiplayer; the service shut down in October 1998',
     ],
     sections: [
       {
         title: 'The Cost of Wanting to Play',
-        html: '<p>It is difficult to overstate what DWANGO\'s subscribers were willing to pay. The $9.95 monthly fee was the small part. The genuinely striking cost was the telephone call: a modem connection held open for the duration of a Doom session, billed at long-distance rates, from a household phone line that could not be used for anything else while the game was running. Somebody in Australia dialling Houston to play deathmatch in 1995 was making a decision with a real and recurring financial consequence.</p><p>They did it anyway, in numbers, which is the whole point. DWANGO is the earliest hard evidence that competitive online multiplayer was not a feature people would enjoy if it were convenient — it was something they wanted badly enough to pay through the nose for, under conditions of considerable technical friction. Every assumption the games industry now makes about online play rests on a proposition that DWANGO tested first, at $9.95 a month plus tolls.</p>',
+        html: '<p>It is difficult to overstate what DWANGO\'s subscribers were willing to pay. The $8.95 monthly fee was the small part. The genuinely striking cost was the telephone call: a modem connection held open for the duration of a Doom session, billed at long-distance rates, from a household phone line that could not be used for anything else while the game was running. Somebody in Australia dialling Houston to play deathmatch in 1995 was making a decision with a real and recurring financial consequence.</p><p>They did it anyway, in numbers, which is the whole point. DWANGO is the earliest hard evidence that competitive online multiplayer was not a feature people would enjoy if it were convenient — it was something they wanted badly enough to pay through the nose for, under conditions of considerable technical friction. Every assumption the games industry now makes about online play rests on a proposition that DWANGO tested first, at $8.95 a month plus tolls.</p>',
       },
       {
         title: 'Obsoleted by Success',
@@ -479,6 +531,9 @@
   },
   {
     id: 'major-league-gaming-founding',
+    sources: [
+      { title: 'Major League Gaming', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Major_League_Gaming' },
+    ],
     title: 'Major League Gaming Is Founded',
     year: 2002,
     game: 'Halo (and later Halo 2)',

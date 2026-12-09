@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'ultima-iv-feelies',
+    sources: [
+      { title: 'Ultima IV: Quest of the Avatar', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ultima_IV%3A_Quest_of_the_Avatar' },
+    ],
     title: 'Ultima IV: Quest of the Avatar — The Box of Virtues',
     game: 'Ultima IV: Quest of the Avatar',
     platform: 'PC (Apple II, C64, DOS)',
@@ -31,6 +34,9 @@ module.exports = [
   },
   {
     id: 'nes-black-box',
+    sources: [
+      { title: 'Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+    ],
     title: 'NES Black Box Series',
     game: 'Nintendo\'s early first-party NES library',
     platform: 'NES',
@@ -59,6 +65,9 @@ module.exports = [
   },
   {
     id: 'atari-2600-painted-art',
+    sources: [
+      { title: 'Atari 2600', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Atari_2600' },
+    ],
     title: 'Atari 2600 Hand-Painted Box Art',
     game: 'Atari 2600 Game Library',
     platform: 'Atari 2600',
@@ -87,6 +96,9 @@ module.exports = [
   },
   {
     id: 'earthbound-big-box',
+    sources: [
+      { title: 'EarthBound', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound' },
+    ],
     title: 'EarthBound — The Big Box with Strategy Guide and Scratch-and-Sniff Cards',
     game: 'EarthBound',
     platform: 'SNES',
@@ -115,6 +127,9 @@ module.exports = [
   },
   {
     id: 'halo-ce-big-box',
+    sources: [
+      { title: 'Halo: Combat Evolved', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved' },
+    ],
     title: 'Halo: Combat Evolved — Original Xbox Packaging',
     game: 'Halo: Combat Evolved',
     platform: 'Xbox',
@@ -143,6 +158,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-black-box',
+    sources: [
+      { title: 'Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII — Three-Disc Black Box',
     game: 'Final Fantasy VII',
     platform: 'PlayStation',
@@ -171,6 +189,9 @@ module.exports = [
   },
   {
     id: 'baldurs-gate-big-box-pc',
+    sources: [
+      { title: 'Baldur’s Gate (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Baldur%27s_Gate_(video_game)' },
+    ],
     title: 'Baldur\'s Gate — PC Big Box',
     game: 'Baldur\'s Gate',
     platform: 'PC',
@@ -199,6 +220,9 @@ module.exports = [
   },
   {
     id: 'wing-commander-joystick',
+    sources: [
+      { title: 'Wing Commander (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wing_Commander_(video_game)' },
+    ],
     title: 'Wing Commander — Claw Marks and the In-Universe Manual',
     game: 'Wing Commander',
     platform: 'PC (DOS)',
@@ -227,6 +251,9 @@ module.exports = [
   },
   {
     id: 'myst-jewel-case',
+    sources: [
+      { title: 'Myst', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Myst' },
+    ],
     title: 'Myst — Original CD-ROM Jewel Case',
     game: 'Myst',
     platform: 'Mac / PC',
@@ -255,6 +282,9 @@ module.exports = [
   },
   {
     id: 'pokemon-red-blue-launch',
+    sources: [
+      { title: 'Pokémon Red, Blue, and Yellow', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow' },
+    ],
     title: 'Pokémon Red Version / Blue Version — Twin Launch Boxes',
     game: 'Pokémon Red Version / Blue Version',
     platform: 'Game Boy',
@@ -283,6 +313,9 @@ module.exports = [
   },
   {
     id: 'doom-shareware-box',
+    sources: [
+      { title: 'Doom (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Doom_(1993_video_game)' },
+    ],
     title: 'Doom Shareware — Mail-Order Box',
     game: 'Doom',
     platform: 'PC (DOS)',
@@ -311,6 +344,9 @@ module.exports = [
   },
   {
     id: 'shining-force-cd-jewel',
+    sources: [
+      { title: 'Shining Force CD', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shining_Force_CD' },
+    ],
     title: 'Shining Force CD — Sega CD Packaging',
     game: 'Shining Force CD',
     platform: 'Sega CD',
@@ -339,6 +375,9 @@ module.exports = [
   },
   {
     id: 'infocom-feelies',
+    sources: [
+      { title: 'Feelies', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Feelies' },
+    ],
     title: 'Infocom Feelies',
     game: 'Deadline, Zork, and the Infocom catalogue',
     platform: 'PC / Home Computers',
@@ -367,6 +406,9 @@ module.exports = [
   },
   {
     id: 'monkey-island-dial-a-pirate',
+    sources: [
+      { title: 'The Secret of Monkey Island', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island' },
+    ],
     title: 'Dial-A-Pirate (The Secret of Monkey Island)',
     game: 'The Secret of Monkey Island',
     platform: 'PC / Amiga / Atari ST',
@@ -395,6 +437,9 @@ module.exports = [
   },
   {
     id: 'neo-geo-aes-packaging',
+    sources: [
+      { title: 'Neo Geo (system)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Neo_Geo_(system)' },
+    ],
     title: 'Neo Geo AES Cartridge Boxes',
     game: 'Neo Geo AES catalogue',
     platform: 'Neo Geo AES',
@@ -423,6 +468,9 @@ module.exports = [
   },
   {
     id: 'playstation-long-box',
+    sources: [
+      { title: 'Longbox', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Longbox' },
+    ],
     title: 'The PlayStation Long Box',
     game: 'PlayStation launch titles',
     platform: 'PlayStation',
@@ -452,6 +500,9 @@ module.exports = [
   },
   {
     id: 'metal-gear-solid-codec-box',
+    sources: [
+      { title: 'Metal Gear Solid (1998 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)' },
+    ],
     title: 'Metal Gear Solid — The Codec on the Back of the Box',
     game: 'Metal Gear Solid',
     platform: 'PlayStation',
@@ -481,6 +532,9 @@ module.exports = [
   },
   {
     id: 'fallout-big-box',
+    sources: [
+      { title: 'Fallout (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fallout_(video_game)' },
+    ],
     title: 'Fallout — The Big Box',
     game: 'Fallout: A Post Nuclear Role Playing Game',
     platform: 'PC',
@@ -510,6 +564,9 @@ module.exports = [
   },
   {
     id: 'genesis-clamshell-case',
+    sources: [
+      { title: 'Sega Genesis', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+    ],
     title: 'The Sega Genesis Clamshell',
     game: 'Sega Genesis Library',
     platform: 'Sega Genesis',
@@ -539,6 +596,9 @@ module.exports = [
   },
   {
     id: 'snes-cardboard-box',
+    sources: [
+      { title: 'Super Nintendo Entertainment System', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System' },
+    ],
     title: 'The SNES Cardboard Box',
     game: 'Super Nintendo Library',
     platform: 'SNES',
@@ -568,6 +628,9 @@ module.exports = [
   },
   {
     id: 'japanese-spine-cards',
+    sources: [
+      { title: 'Obi (publishing)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Obi_(publishing)' },
+    ],
     title: 'Japanese Spine Cards — The Obi Strip',
     game: 'Japanese Console Releases',
     platform: 'PC Engine, Mega Drive, PlayStation, Saturn',

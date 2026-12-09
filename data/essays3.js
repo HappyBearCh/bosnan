@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'gunpei-yokoi',
+    sources: [
+      { title: 'Gunpei Yokoi', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gunpei_Yokoi' },
+    ],
     title: 'Gunpei Yokoi and Withered Technology',
     subtitle: 'The philosophy behind the Game Boy, the Game & Watch, and one of the most counterintuitive ideas in product design',
     category: 'profile',
@@ -36,6 +39,9 @@ module.exports = [
   },
   {
     id: 'sega-story',
+    sources: [
+      { title: 'Sega', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sega' },
+    ],
     title: 'The Sega Story',
     subtitle: 'From amusement machines and Master System to Mega Drive dominance — and why the company that nearly won lost everything',
     category: 'history',
@@ -56,18 +62,21 @@ module.exports = [
         title: 'The Mega Drive and the console wars',
         html: `<p>The Sega Mega Drive — released in North America as the Sega Genesis in 1989 — was positioned with deliberate aggression against Nintendo. Sega of America's marketing, led by Tom Kalinske, targeted the demographic that Nintendo's family-friendly positioning had neglected: teenagers and young adults who found the NES too childish. "Genesis does what Nintendon't" was the advertising line. The comparison was explicit and the positioning was effective — Sega was the brand for people who thought Nintendo was for children.</p>
 <p>The Mega Drive's hardware was genuinely capable. Its Motorola 68000 processor and Yamaha FM sound chip produced results that the NES couldn't approach. The Blast Processing marketing claim — named after a real but obscure DMA technique — was mostly hype, but the games that used the hardware well looked and sounded significantly better than NES equivalents. Sonic the Hedgehog (1991), designed to compete directly with Mario as a platform mascot, demonstrated what the hardware could do with inspired design behind it.</p>
-<p>By 1993, Sega held approximately 55 percent of the US console market. This was the high-water mark — the moment at which a different set of decisions might have produced a different outcome to the console war. Sega had the market, the hardware, the software pipeline, and the cultural momentum.</p>`
+<p>In January 1992 Sega held 65 percent of the US 16-bit console market, and it still claimed 55 percent of 16-bit hardware sales in 1994. This was the high-water mark — the moment at which a different set of decisions might have produced a different outcome to the console war. Sega had the market, the hardware, the software pipeline, and the cultural momentum.</p>`
       },
       {
         title: 'The fragmentation and the fall',
         html: `<p>What happened next is a study in how rapidly accumulated advantage can be destroyed by poor strategic decisions. Sega released the Sega CD add-on in 1992 — a CD-ROM drive that attached to the Mega Drive — then the 32X in 1994 — another add-on that added 32-bit processing — then the Saturn in 1995 — a new console entirely. Each product required development resources and consumer attention. Each split the market for Sega software among incompatible hardware platforms. Publishers who needed to choose where to invest their development budget had no clear signal from Sega about which hardware to prioritise.</p>
 <p>The Saturn launched in North America in May 1995 at a surprise press announcement at E3, catching retailers who hadn't ordered stock and publishers who hadn't prepared software. It was priced at $399 against the PlayStation's $299. Sony's PlayStation, announced at the same E3 event with a price advantage of $100 and a cleaner, more developer-friendly hardware architecture, captured the market narrative that Sega had been building for four years.</p>
-<p>The Dreamcast (1998) was Sega's final attempt — a technically capable console with online connectivity before online gaming was mainstream, a controller design that was genuinely innovative, and a software library that included some of the most creatively ambitious games of the era. It sold just over 9 million units, which sounds significant until compared to the PlayStation 2's 155 million. Sega discontinued the Dreamcast in 2001 and exited the hardware business. The company that had once held 55 percent of the American console market became a software publisher, eventually merging with Sammy Corporation in 2004.</p>`
+<p>The Dreamcast (1998) was Sega's final attempt — a technically capable console with online connectivity before online gaming was mainstream, a controller design that was genuinely innovative, and a software library that included some of the most creatively ambitious games of the era. It sold just over 9 million units, which sounds significant until compared to the PlayStation 2's 155 million. Sega discontinued the Dreamcast in 2001 and exited the hardware business. The company that had once held 65 percent of the American 16-bit console market became a software publisher, eventually merging with Sammy Corporation in 2004.</p>`
       }
     ]
   },
   {
     id: 'lucasarts-golden-age',
+    sources: [
+      { title: 'LucasArts', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/LucasArts' },
+    ],
     title: 'The Golden Age of LucasArts',
     subtitle: 'Why the games made by George Lucas\'s game division between 1987 and 1998 feel different from everything made before or since',
     category: 'history',
@@ -101,6 +110,9 @@ module.exports = [
   },
   {
     id: 'toru-iwatani',
+    sources: [
+      { title: 'Toru Iwatani', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Toru_Iwatani' },
+    ],
     title: 'Toru Iwatani and the Design of Pac-Man',
     subtitle: 'How a designer who wanted to make a game for women and couples created the most successful arcade game in history',
     category: 'profile',
@@ -128,6 +140,9 @@ module.exports = [
   },
   {
     id: 'will-wright',
+    sources: [
+      { title: 'Will Wright (game designer)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Will_Wright_(game_designer)' },
+    ],
     title: 'Will Wright and the Art of the Toy',
     subtitle: 'Why SimCity, The Sims, and Spore were called games by publishers but designed as toys — and why the distinction matters',
     category: 'profile',
@@ -159,6 +174,9 @@ module.exports = [
   },
   {
     id: 'game-boy-why-it-won',
+    sources: [
+      { title: 'Game Boy', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_Boy' },
+    ],
     title: 'Why the Game Boy Won',
     subtitle: 'Battery life, Tetris, and the counterintuitive lesson that technical superiority rarely determines market outcomes',
     category: 'technology',
@@ -190,6 +208,9 @@ module.exports = [
   },
   {
     id: 'vector-graphics',
+    sources: [
+      { title: 'Vector monitor', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Vector_monitor' },
+    ],
     title: 'Vector Graphics',
     subtitle: 'How a display technology that drew lines instead of pixels created some of the most beautiful arcade games ever made',
     category: 'technology',
@@ -222,6 +243,9 @@ module.exports = [
   },
   {
     id: 'game-localisation',
+    sources: [
+      { title: 'Video game localization', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_localization' },
+    ],
     title: 'Lost in Translation',
     subtitle: 'How Japanese games became Western games — and what was changed, removed, or invented in the process',
     category: 'culture',
@@ -253,6 +277,9 @@ module.exports = [
   },
   {
     id: 'shareware-revolution',
+    sources: [
+      { title: 'Shareware', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Shareware' },
+    ],
     title: 'The Shareware Revolution',
     subtitle: 'How id Software, Epic, and Apogee gave away the first level to sell the rest — and accidentally invented modern game distribution',
     category: 'culture',
@@ -283,6 +310,9 @@ module.exports = [
   },
   {
     id: 'fighting-game-community',
+    sources: [
+      { title: 'Fighting game community', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fighting_game_community' },
+    ],
     title: 'The Fighting Game Community',
     subtitle: 'How Street Fighter II created a subculture, a competitive scene, and a vocabulary that shaped modern esports',
     category: 'culture',
@@ -313,6 +343,9 @@ module.exports = [
   },
   {
     id: 'procedural-generation',
+    sources: [
+      { title: 'Procedural generation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Procedural_generation' },
+    ],
     title: 'Procedural Generation',
     subtitle: 'From Rogue\'s random dungeons to No Man\'s Sky\'s infinite planets — how algorithms became a creative medium',
     category: 'design',
@@ -346,6 +379,9 @@ module.exports = [
   },
   {
     id: 'tutorial-problem',
+    sources: [
+      { title: 'Tutorial (video games)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tutorial_(video_games)' },
+    ],
     title: 'The Tutorial Problem',
     subtitle: 'How games learned to teach — and why the explicit tutorial is usually the wrong answer',
     category: 'design',
@@ -377,6 +413,9 @@ module.exports = [
   },
   {
     id: 'rpg-systems',
+    sources: [
+      { title: 'Role-playing video game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Role-playing_video_game' },
+    ],
     title: 'The RPG and Its Numbers',
     subtitle: 'Where the stat block came from, how it evolved, and what it\'s actually for',
     category: 'design',
@@ -408,6 +447,9 @@ module.exports = [
   },
   {
     id: 'narrative-in-games',
+    sources: [
+      { title: 'Video game writing', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_writing' },
+    ],
     title: 'Can Games Tell Stories?',
     subtitle: 'The thirty-year argument about whether games are a narrative medium — and what\'s actually at stake',
     category: 'design',
@@ -439,6 +481,9 @@ module.exports = [
   },
   {
     id: 'david-crane',
+    sources: [
+      { title: 'David Crane (programmer)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/David_Crane_(programmer)' },
+    ],
     title: 'David Crane and the Art of 2600 Programming',
     subtitle: 'How one programmer pushed the Atari 2600 further than Atari thought possible — and why his methods matter',
     category: 'profile',
@@ -470,6 +515,9 @@ module.exports = [
   },
   {
     id: 'attract-mode',
+    sources: [
+      { title: 'Attract mode', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Attract_mode' },
+    ],
     title: 'Attract Mode',
     subtitle: 'The arcade cabinet playing itself to an empty room, hoping someone walks past',
     category: 'design',
@@ -496,6 +544,9 @@ module.exports = [
   },
   {
     id: 'isometric-projection',
+    sources: [
+      { title: 'Isometric video game graphics', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Isometric_video_game_graphics' },
+    ],
     title: 'The Illusion of Depth',
     subtitle: 'How British bedroom coders faked three dimensions with a mathematical trick and a masking algorithm',
     category: 'technology',
@@ -522,6 +573,9 @@ module.exports = [
   },
   {
     id: 'loading-screens',
+    sources: [
+      { title: 'Loading screen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Loading_screen' },
+    ],
     title: 'The Loading Screen',
     subtitle: 'Five minutes of screeching tape, a picture appearing line by line, and the particular agony of a failed load',
     category: 'culture',

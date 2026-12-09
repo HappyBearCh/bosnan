@@ -3,6 +3,10 @@
 module.exports = [
   {
     id: 'valve-and-half-life',
+    sources: [
+      { title: 'Valve Corporation', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Valve_Corporation' },
+      { title: 'Half-Life (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Half-Life_(video_game)' },
+    ],
     title: 'How Valve Built Half-Life',
     subtitle: 'A Microsoft millionaire, a university research group, and a mod of Quake that became one of the most influential first-person shooters ever made',
     category: 'history',
@@ -33,6 +37,9 @@ module.exports = [
   },
   {
     id: 'microsoft-enters-gaming',
+    sources: [
+      { title: 'Xbox (console)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Xbox_(console)' },
+    ],
     title: 'How Microsoft Entered Console Gaming',
     subtitle: 'The internal debates, the DirectX engineers who pushed the idea, and the first Xbox\'s improbable path from PowerPoint presentation to launch hardware in four years',
     category: 'history',
@@ -63,6 +70,9 @@ module.exports = [
   },
   {
     id: 'mobile-gaming-rise',
+    sources: [
+      { title: 'Mobile game', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mobile_game' },
+    ],
     title: 'The Phone That Ate Games',
     subtitle: 'From Snake on Nokia handsets to the App Store to free-to-play economies — how mobile became the largest gaming platform in the world without anyone designing it that way',
     category: 'history',
@@ -93,6 +103,9 @@ module.exports = [
   },
   {
     id: 'mark-cerny',
+    sources: [
+      { title: 'Mark Cerny', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mark_Cerny' },
+    ],
     title: 'Mark Cerny',
     subtitle: 'The designer of Marble Madness who became the architect of Crash Bandicoot and then the engineer of PlayStation hardware — a career that spans every era of the medium',
     category: 'profile',
@@ -118,6 +131,9 @@ module.exports = [
   },
   {
     id: 'jane-jensen',
+    sources: [
+      { title: 'Jane Jensen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jane_Jensen' },
+    ],
     title: 'Jane Jensen',
     subtitle: 'The designer who brought genuine literary ambition to the point-and-click adventure — and why Gabriel Knight remains one of the most sophisticated narratives gaming has produced',
     category: 'profile',
@@ -143,6 +159,9 @@ module.exports = [
   },
   {
     id: 'john-romero',
+    sources: [
+      { title: 'John Romero', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/John_Romero' },
+    ],
     title: 'John Romero',
     subtitle: 'id Software\'s designer, Doom\'s level architect, the face of 1990s game culture, and the cautionary tale of Daikatana — what his career reveals about the gap between creativity and celebrity',
     category: 'profile',
@@ -170,6 +189,9 @@ module.exports = [
   },
   {
     id: 'game-engine-licensing',
+    sources: [
+      { title: 'Game engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Game_engine' },
+    ],
     title: 'The Rise of the Licensed Engine',
     subtitle: 'How id Software\'s Quake engine, then Epic\'s Unreal Engine, then Unity changed the economics of game development — and what it meant that studios no longer had to build their own tools',
     category: 'technology',
@@ -202,6 +224,9 @@ module.exports = [
   },
   {
     id: 'voice-acting-in-games',
+    sources: [
+      { title: 'Voice acting in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Voice_acting_in_video_games' },
+    ],
     title: 'When Games Learned to Speak',
     subtitle: 'The transition from text to voiced dialogue changed what games could say, who could make them, and how much they cost — and it happened faster than anyone anticipated',
     category: 'technology',
@@ -228,6 +253,9 @@ module.exports = [
   },
   {
     id: 'physics-in-games',
+    sources: [
+      { title: 'Physics engine', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Physics_engine' },
+    ],
     title: 'When Physics Came to Games',
     subtitle: 'Ragdoll characters, the Havok engine, Half-Life 2\'s gravity gun, and the decade in which physical simulation stopped being a showpiece and started being a design tool',
     category: 'technology',
@@ -258,6 +286,9 @@ module.exports = [
   },
   {
     id: 'gaming-journalism',
+    sources: [
+      { title: 'Video game journalism', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Video_game_journalism' },
+    ],
     title: 'The Rise and Fall of Games Journalism',
     subtitle: 'From EGM to IGN to YouTube — how the publications that told players what to think about games built, then lost, the authority to do it',
     category: 'culture',
@@ -288,6 +319,9 @@ module.exports = [
   },
   {
     id: 'esports-rise',
+    sources: [
+      { title: 'Esports', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Esports' },
+    ],
     title: 'The Making of Professional Gaming',
     subtitle: 'From Korean StarCraft leagues to $40 million Dota 2 prize pools — how competitive gaming acquired the institutional trappings of conventional sport',
     category: 'culture',
@@ -318,6 +352,9 @@ module.exports = [
   },
   {
     id: 'hub-world-design',
+    sources: [
+      { title: 'Hub world', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hub_world' },
+    ],
     title: 'The Hub World',
     subtitle: 'Peach\'s Castle, Spyro\'s dragon homeworld, Neversoft\'s skate parks — the design of the in-between spaces that make game worlds feel like places worth inhabiting',
     category: 'design',
@@ -348,6 +385,9 @@ module.exports = [
   },
   {
     id: 'skill-tree-design',
+    sources: [
+      { title: 'Technology tree', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Technology_tree' },
+    ],
     title: 'The Skill Tree',
     subtitle: 'How RPG skill systems turned player growth into self-expression — and why the design of specialisation choices is one of the most studied problems in game design',
     category: 'design',
@@ -378,6 +418,9 @@ module.exports = [
   },
   {
     id: 'game-camera',
+    sources: [
+      { title: 'Virtual camera system', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Virtual_camera_system' },
+    ],
     title: 'The Third Person\'s Eye',
     subtitle: 'Fixed camera horror, follow cameras in 3D platformers, free camera design — how the game camera became one of the most consequential and least discussed design decisions in the medium',
     category: 'design',
@@ -408,6 +451,9 @@ module.exports = [
   },
   {
     id: 'nintendo-game-counselors',
+    sources: [
+      { title: 'Nintendo Power', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_Power' },
+    ],
     title: 'The Game Counselors',
     subtitle: 'Before the internet, if you were stuck in a dungeon you picked up the telephone and a human being talked you through it — at $1.50 a minute',
     category: 'culture',
@@ -434,6 +480,9 @@ module.exports = [
   },
   {
     id: 'memory-card',
+    sources: [
+      { title: 'Memory card', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Memory_card' },
+    ],
     title: 'The Memory Card',
     subtitle: 'Sony took your save file out of the console and put it in your pocket — and quietly changed what a saved game was for',
     category: 'technology',
@@ -460,6 +509,9 @@ module.exports = [
   },
   {
     id: 'tim-sweeney',
+    sources: [
+      { title: 'Tim Sweeney', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tim_Sweeney' },
+    ],
     title: 'Tim Sweeney and the Text Editor That Became a Game',
     subtitle: 'How a Pascal text editor written in his parents\' Maryland house turned into ZZT, then into Epic MegaGames, then into the engine that half the industry licensed',
     category: 'profile',
@@ -485,6 +537,9 @@ module.exports = [
   },
   {
     id: 'brian-fargo',
+    sources: [
+      { title: 'Brian Fargo', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Brian_Fargo' },
+    ],
     title: 'Brian Fargo and the Interplay Years',
     subtitle: 'The founder who presented Fallout without designing it, built Wasteland out of Ultima and Mad Max, and lost his company to a French publisher in 2002',
     category: 'profile',
@@ -510,6 +565,9 @@ module.exports = [
   },
   {
     id: 'netcode-prediction',
+    sources: [
+      { title: 'Netcode', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Netcode' },
+    ],
     title: 'Client-Side Prediction and the Lag Problem',
     subtitle: 'Why the original Quake felt terrible over a modem, and how QuakeWorld made the lag disappear by letting the client guess',
     category: 'technology',

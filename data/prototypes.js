@@ -3,6 +3,9 @@
 module.exports = [
   {
     id: 'sonic-needlemouse-prototype',
+    sources: [
+      { title: 'Sonic the Hedgehog (1991 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)' },
+    ],
     title: "Sonic the Hedgehog — The \"Mr. Needlemouse\" Concept Phase",
     game: 'Sonic the Hedgehog',
     platform: 'Sega Mega Drive / Genesis',
@@ -39,6 +42,9 @@ module.exports = [
   },
   {
     id: 'ocarina-of-time-spaceworld-96',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time' },
+    ],
     title: 'The Legend of Zelda: Ocarina of Time — 1996 Spaceworld Demo',
     game: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64',
@@ -75,6 +81,9 @@ module.exports = [
   },
   {
     id: 'super-mario-64-tech-demo-1995',
+    sources: [
+      { title: 'Super Mario 64', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_64' },
+    ],
     title: 'Super Mario 64 — 1995 N64 Tech Demo ("Ultra 64")',
     game: 'Super Mario 64',
     platform: 'Nintendo 64',
@@ -111,6 +120,9 @@ module.exports = [
   },
   {
     id: 'goldeneye-007-prototype-arcade',
+    sources: [
+      { title: 'GoldenEye 007 (1997 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)' },
+    ],
     title: 'GoldenEye 007 — Early Arcade-Style Prototype',
     game: 'GoldenEye 007',
     platform: 'Nintendo 64',
@@ -147,6 +159,9 @@ module.exports = [
   },
   {
     id: 'doom-alpha-0-4',
+    sources: [
+      { title: 'Development of Doom', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Development_of_Doom' },
+    ],
     title: 'Doom — 0.4 and 0.5 Alpha Builds',
     game: 'Doom',
     platform: 'PC (DOS)',
@@ -183,6 +198,9 @@ module.exports = [
   },
   {
     id: 'mega-man-rockman-japanese-prototype',
+    sources: [
+      { title: 'Mega Man (1987 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)' },
+    ],
     title: "Mega Man — Original \"Rockman\" Development",
     game: 'Mega Man (Rockman)',
     platform: 'Nintendo Famicom / NES',
@@ -218,6 +236,9 @@ module.exports = [
   },
   {
     id: 'star-fox-snes-super-scope-origin',
+    sources: [
+      { title: 'Star Fox (1993 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)' },
+    ],
     title: 'Star Fox (SNES) — Argonaut\'s 3D Origins',
     game: 'Star Fox',
     platform: 'Super Nintendo Entertainment System',
@@ -253,6 +274,9 @@ module.exports = [
   },
   {
     id: 'earthbound-nes-prototype',
+    sources: [
+      { title: 'EarthBound Beginnings', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/EarthBound_Beginnings' },
+    ],
     title: 'EarthBound — Unreleased NES Prototype (Mother 1)',
     game: 'EarthBound Beginnings (Mother)',
     platform: 'Nintendo Entertainment System',
@@ -289,6 +313,9 @@ module.exports = [
   },
   {
     id: 'final-fantasy-vii-2d-prototype',
+    sources: [
+      { title: 'Development of Final Fantasy VII', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Development_of_Final_Fantasy_VII' },
+    ],
     title: 'Final Fantasy VII — Original Super Famicom Plans',
     game: 'Final Fantasy VII',
     platform: 'Super Nintendo Entertainment System (planned)',
@@ -325,6 +352,9 @@ module.exports = [
   },
   {
     id: 'chrono-trigger-original-concept',
+    sources: [
+      { title: 'Chrono Trigger', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+    ],
     title: 'Chrono Trigger — Early "Dream Team" Prototype Concepts',
     game: 'Chrono Trigger',
     platform: 'Super Nintendo Entertainment System',
@@ -361,6 +391,9 @@ module.exports = [
   },
   {
     id: 'castlevania-64-early-builds',
+    sources: [
+      { title: 'Castlevania (1999 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Castlevania_(1999_video_game)' },
+    ],
     title: "Castlevania 64 — Early Development Builds and Cut Content",
     game: 'Castlevania (Nintendo 64)',
     platform: 'Nintendo 64',
@@ -498,6 +531,9 @@ module.exports = [
   },
   {
     id: 'super-mario-128-spaceworld-2000',
+    sources: [
+      { title: 'Super Mario 128', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Super_Mario_128' },
+    ],
     title: 'Super Mario 128 — The Demo That Became Four Other Games',
     game: 'Super Mario 128',
     platform: 'Nintendo GameCube',
@@ -534,6 +570,9 @@ module.exports = [
   },
   {
     id: 'ura-zelda-64dd',
+    sources: [
+      { title: 'The Legend of Zelda: Ocarina of Time Master Quest', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time_Master_Quest' },
+    ],
     title: 'Ura Zelda — The 64DD Expansion That Became Master Quest',
     game: 'The Legend of Zelda: Ocarina of Time',
     platform: 'Nintendo 64DD',
@@ -570,6 +609,9 @@ module.exports = [
   },
   {
     id: 'resident-evil-4-hookman',
+    sources: [
+      { title: 'Resident Evil 4', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Resident_Evil_4' },
+    ],
     title: 'Resident Evil 4 "Hookman" — The Ghost Build',
     game: 'Resident Evil 4',
     platform: 'Nintendo GameCube',
@@ -614,7 +656,7 @@ module.exports = [
     source: 'Leaked Online',
     era: '1990s',
     description: 'A playable build shown at Nintendo Space World in November 1997 and leaked twenty-one years later, containing dozens of Pokémon that were redesigned, reslotted or cut before the games shipped.',
-    longDescription: 'Nintendo Space World ran from 21 to 23 November 1997, and the Pokémon Gold and Silver shown there was not the Pokémon Gold and Silver that reached players two years later. The demo is an early build in an unfinished state: much of the overworld outside the towns is incomplete, no new music had been written so the soundtrack is lifted wholesale from Red and Blue, and the roster of new Pokémon was still in flux to a degree that is startling in hindsight. Of the three starters on offer, only Chikorita survived to the final game. Dozens of other creatures appear in different evolutionary positions, with different typings, or in designs that were subsequently abandoned outright. For two decades this was known only through photographs of the show floor and the recollections of people who had queued to play it, which made it a standing subject of speculation. Then, on 26 May 2018, an anonymous user posted ROMs of the demos online. The provenance was unclear at the time and was later traced to the 2018 Nintendo data breach carried out by the hacker Zammis Clark — the same intrusion that produced a long series of Nintendo internal leaks over the following years. What made this one exceptional was that the material was complete and playable rather than fragmentary. Generation II\'s development had been unusually long and unusually opaque, and the Spaceworld build is the only substantial window into it: designs previously visible as a handful of blurry pixels turned out to exist as finished sprites, sitting in a ROM alongside the versions that replaced them.',
+    longDescription: 'Nintendo Space World ran from 21 to 23 November 1997, and the Pokémon Gold and Silver shown there was not the Pokémon Gold and Silver that reached players two years later. The demo is an early build in an unfinished state: much of the overworld outside the towns is incomplete, no new music had been written so the soundtrack is lifted wholesale from Red and Blue, and the roster of new Pokémon was still in flux to a degree that is startling in hindsight. Of the three starters on offer, only Chikorita survived to the final game. Dozens of other creatures appear in different evolutionary positions, with different typings, or in designs that were subsequently abandoned outright. For two decades this was known only through photographs of the show floor and the recollections of people who had queued to play it, which made it a standing subject of speculation. Then, in May 2018, an anonymous user posted ROMs of the demos to the Pokémon Reverse Engineering Tools Discord server. The provenance was unclear at the time and was later widely linked to the 2018 Nintendo data breach carried out by the hacker Zammis Clark — the same intrusion that produced a long series of Nintendo internal leaks over the following years. What made this one exceptional was that the material was complete and playable rather than fragmentary. Generation II\'s development had been unusually long and unusually opaque, and the Spaceworld build is the only substantial window into it: designs previously visible as a handful of blurry pixels turned out to exist as finished sprites, sitting in a ROM alongside the versions that replaced them.',
     differences: [
       'Only Chikorita of the three starter Pokémon survived unchanged into the final games',
       'Dozens of new Pokémon appear with different types, in different evolutionary slots, or in designs later abandoned',
@@ -624,8 +666,8 @@ module.exports = [
     ],
     keyFacts: [
       'Shown publicly at Nintendo Space World from 21 to 23 November 1997, roughly two years before the games shipped',
-      'ROMs of the demo appeared online on 26 May 2018',
-      'The dump originated in the 2018 Nintendo data breach carried out by the hacker Zammis Clark',
+      'ROMs of the demo appeared online in May 2018',
+      'The dump is widely linked to the 2018 Nintendo data breach carried out by the hacker Zammis Clark',
       'It is the most substantial surviving record of how Generation II was designed',
       'Designs known previously only from show-floor photographs turned out to exist as finished sprites',
     ],
