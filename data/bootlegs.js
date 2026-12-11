@@ -739,4 +739,53 @@
       }
     ]
   },
+  {
+    id: 'nintendo-counterfeits-china-taiwan-1994',
+    sources: [
+      {
+        title: 'Congressional Record, April 26, 1994: Counterfeit Video Games (Senator Slade Gorton)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/CREC-1994-04-26/CREC-1994-04-26-pt1-PgS62'
+      },
+      {
+        title: 'Federal Register, July 12, 1994: Identification of Priority Foreign Country and Initiation of Section 302 Investigation (China)',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1994-07-12/94-16826'
+      },
+      {
+        title: "Federal Register, March 7, 1995: Termination of Section 301 Investigation and Action Regarding China's Protection of Intellectual Property",
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/FR-1995-03-07/95-5664'
+      }
+    ],
+    title: 'Counterfeit Nintendo Games and the 1994 China Trade Fight',
+    baseGame: 'Nintendo Entertainment System library',
+    platform: 'NES / Famiclone',
+    year: 1994,
+    region: 'China / Taiwan',
+    type: 'Counterfeit Industry',
+    era: '1990s',
+    description: 'In 1994 a US senator told Congress that counterfeit Nintendo games, many made by Chinese state-owned firms such as Little Bawang, had cost the industry $2.5 to $3 billion in a single year.',
+    longDescription: 'On April 26, 1994, Senator Slade Gorton of Washington, home state of Nintendo of America, rose in the Senate to describe an industry "being severely injured by the foreign manufacture of counterfeit video games, particularly in China and Taiwan." He said counterfeiting had caused losses of $2.5 to $3 billion in 1993 to Nintendo of America, the more than 170 independent US companies that made Nintendo games, and the more than 300 companies, such as movie studios, that licensed properties for them.\n' +
+      '\n' +
+      'That February, Nintendo and other US game companies had filed a "special 301" comment with the US Trade Representative seeking action against China and Taiwan, which they named as the main manufacturers of counterfeit game products. The comment also described serious counterfeiting in Venezuela, Argentina, Panama and Paraguay.',
+    keyFacts: [
+      'Gorton put 1993 counterfeiting losses at $2.5 to $3 billion',
+      "Little Bawang advertised itself as China's largest video game producer",
+      'Tianjin New Star Electronics paid 20% of its profits to a Chinese ministry',
+      "A US court had entered a $24 million judgment against Taiwan's NTDEC",
+      'The US named China a priority foreign country on June 30, 1994'
+    ],
+    notableFor: 'A rare official account of the state-owned companies behind the 1990s boom in Chinese and Taiwanese Nintendo clones',
+    sections: [
+      {
+        title: 'The Counterfeiters',
+        html: "<p>Gorton said Chinese counterfeiting was dominated by state-owned enterprises, and that high tariffs on authentic games let counterfeits thrive. One of the largest, Tianjin New Star Electronics, was controlled by the government's Ministry of Electronics and Machinery, which received 20 percent of its profits. Another state-owned enterprise, Little Bawang, sold infringing Nintendo games and advertised itself as the largest producer of video games in China.</p><p>Many games assembled in China, he said, used infringing chips imported from Taiwan. At least 25 Taiwanese companies openly advertised infringing products in one widely circulated magazine. One was NTDEC, against which a US court had entered a $24 million judgment. Taiwan revoked its import and export privileges in December 1993, but it went on operating at its old address, under its own name and another, advertising a Nintendo game as its own product.</p>"
+      },
+      {
+        title: 'Washington Responds',
+        html: `<p>Both countries had signed agreements with the United States in 1992 to improve copyright enforcement. Gorton said Taiwan had taken steps but not fully complied, and that China's practices appeared to have worsened. He, Senator Patty Murray and Representative Maria Cantwell had met the Chinese ambassador but received no answer, and he urged that China be designated a "Priority Foreign Country" and Taiwan placed on the priority watch list.</p><p>On June 30, 1994, the US Trade Representative identified China as a priority foreign country for failing to protect intellectual property, after a June visit by a US team found little movement, and opened an investigation. On February 4, 1995 it ordered 100 percent duties on certain Chinese goods. The duties were dropped and the designation revoked on February 26, 1995, after China agreed to an action plan to enforce intellectual property rights.</p>`
+      }
+    ]
+  },
 ];

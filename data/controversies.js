@@ -1003,4 +1003,82 @@ module.exports = [
       'A 1994 jury awarded Alpex $208.27 million against Nintendo'
     ]
   },
+  {
+    id: 'interactive-violence-hearing-2000',
+    sources: [
+      {
+        title: 'The Impact of Interactive Violence on Children, Senate Commerce Committee hearing, March 21, 2000',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/CHRG-106shrg78656'
+      }
+    ],
+    title: 'The 2000 Senate Hearing on Interactive Violence',
+    year: 2000,
+    era: '2000s',
+    games: [
+      'Duke Nukem',
+      'Carmageddon',
+      'Twisted Metal',
+      'Grand Theft Auto 2',
+      'Area 51'
+    ],
+    description: "A year after Columbine, a Senate hearing on violent video games heard from a mother whose daughter was killed in the Paducah school shooting, while Sega, Nintendo, id Software, Midway and the industry's trade groups all declined to testify.",
+    longDescription: 'On March 21, 2000, Senator Sam Brownback chaired a Senate Commerce Committee hearing titled "The Impact of Interactive Violence on Children." He opened by listing the games that concerned him: Duke Nukem, which combined the killing of aliens with scantily clad women; Carmageddon and Twisted Metal, which rewarded running over pedestrians; and Grand Theft Auto 2, with its drive-by shootings, drug dealing and car theft.\n' +
+      '\n' +
+      'He also pointed to who was absent. The committee had invited executives from Sega, Hasbro, Hasbro Interactive, Nintendo, id Software, Midway Games, the Video Software Dealers Association, the American Amusement Machine Association and the Interactive Digital Software Association, and when their leaders cited other commitments it offered to hear any representative. Every one refused.',
+    outcome: 'No legislation followed directly. The researchers themselves disagreed about what the evidence showed, and later that year the FTC published its first report on the marketing of violent entertainment to children.',
+    sections: [
+      {
+        title: 'The Witnesses',
+        html: `<p>Sabrina Steger, a pediatrics nurse from Paducah, Kentucky, described the December 1, 1997 shooting at Heath High School, where a 14-year-old opened fire on students after watching them pray, killing her daughter Kayce and two other girls. Asked whether she believed violent games were related to the killer's actions, she answered, "Plain and simple, yes, I do," noting that he came from a two-parent home with no economic disadvantages.</p><p>Danielle Shimotakahara, a student from North Bend, Oregon, had started a petition to remove violent arcade machines from pizza parlors, bowling alleys and skating rinks, saying parents "just give out the quarters" without seeing the games. Asked what was most popular, she named Area 51.</p>`
+      },
+      {
+        title: 'The Researchers',
+        html: `<p>Craig Anderson of Iowa State University testified that "playing violent video games can cause increases in aggression and violence," though he acknowledged that much of the research behind his causal claims was new and still unpublished. Jeanne Funk, a clinical child psychologist at the University of Toledo, said there was "not yet a sufficient body of scientific research" to predict any individual's behaviour, while acknowledging an emerging body of research showing mainly negative effects.</p><p>David Walsh of the National Institute on Media and the Family argued that a player was a participant rather than an observer, which made games more engrossing than films, and Eugene Provenzo, a professor of education at the University of Miami, warned that children were spending ever more time in simulations rather than the real world.</p>`
+      }
+    ],
+    keyFacts: [
+      'The hearing was held on March 21, 2000, chaired by Sam Brownback',
+      'Sega, Nintendo, id Software, Midway and the IDSA all declined to testify',
+      'A Paducah mother whose daughter was killed in 1997 testified',
+      'A student witness named Area 51 as the most popular arcade game',
+      'Craig Anderson said violent games can cause increases in aggression'
+    ]
+  },
+  {
+    id: 'software-rental-act-cartridge-exemption-1990',
+    sources: [
+      {
+        title: 'Computer Software Rental Amendments Act, Senate Report 101-265 (Committee on the Judiciary), April 19, 1990',
+        publisher: 'GovInfo (U.S. Government Publishing Office)',
+        url: 'https://www.govinfo.gov/app/details/SERIALSET-13974_00_00-014-0265-0000'
+      }
+    ],
+    title: 'Why Game Cartridge Rental Stayed Legal: The 1990 Software Rental Act',
+    year: 1990,
+    era: '1990s',
+    games: [],
+    description: 'When Congress moved to ban the commercial rental of computer software in 1990, it deliberately left video game cartridges out, so video stores could keep renting console games.',
+    longDescription: 'By the late 1980s some businesses offered daily rental of popular software for a fraction of its purchase price. Under the first-sale doctrine that was legal, just as video stores could rent out cassettes, but software publishers argued that customers rented programs mainly to copy them. Senator Orrin Hatch introduced a bill in 1988, held a field hearing in Provo, Utah, and reintroduced it in the next Congress as S. 198, modelled on the Record Rental Amendments of 1984 that had stopped record rental before it became widespread.\n' +
+      '\n' +
+      "The Senate Judiciary Committee's report on the bill, filed by Senator Joseph Biden in April 1990, would bar renting, leasing or lending software for direct or indirect commercial gain without the copyright holder's permission. Two exceptions stood out: lending by nonprofit libraries and educational institutions, and the rental of video game cartridges.",
+    outcome: 'The Judiciary Committee approved the bill by voice vote on March 8, 1990, with the cartridge exemption, and said it would monitor the game rental business in case changes were needed.',
+    sections: [
+      {
+        title: 'The Cartridge Exception',
+        html: '<p>The bill excluded any computer program "embodied in electronic circuitry" in "a limited purpose computer designed primarily for playing home video games." The report acknowledged concerns about the many video stores that rented game cartridges, and explained that the case for banning software rental did not apply to them.</p><p>Cartridge software, it said, was embedded in chips rather than stored on magnetic media, was relatively inaccessible, and could not readily be copied. "The overwhelming reason for renting these games is not to make unauthorized copies," the committee wrote; "they are rented for their entertainment value." It found no evidence that rented cartridges were being illegally copied by the public.</p>'
+      },
+      {
+        title: 'The Case Against Software Rental',
+        html: '<p>The committee compared a compact disc selling for $16.95 with mass-market software costing several hundred dollars at retail and millions of dollars to develop, and argued that copy protection was proving impractical because buyers legitimately needed backup copies. It cited a US Trade Representative estimate that inadequate copyright protection abroad cost American software developers about $4.1 billion a year.</p><p>The bill did not stop publishers from licensing their software for rental; it only required that the copyright holder be a party to any such agreement.</p>'
+      }
+    ],
+    keyFacts: [
+      'Senate bill S. 198 was introduced by Senator Orrin Hatch',
+      'Senate Report 101-265 was filed by Senator Joseph Biden on April 19, 1990',
+      'Video game cartridges were expressly exempted from the rental ban',
+      'The committee found no evidence that rented cartridges were being copied',
+      'Nonprofit library lending was also exempted'
+    ]
+  },
 ];
