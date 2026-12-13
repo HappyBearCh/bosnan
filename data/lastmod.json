@@ -2115,6 +2115,10 @@
   "hash": "7bcd5941e05d7064",
   "date": "2026-12-10"
  },
+ "games:aerial-assault": {
+  "hash": "45c1a3c908de27f9",
+  "date": "2026-12-13"
+ },
  "games:aero-fighters": {
   "hash": "2a73fa73efe80e49",
   "date": "2026-10-25"
@@ -2491,6 +2495,10 @@
   "hash": "fd62d83b5aebac08",
   "date": "2026-12-10"
  },
+ "games:ariel-the-little-mermaid": {
+  "hash": "d4fd53c0241b7699",
+  "date": "2026-12-13"
+ },
  "games:ark-area": {
   "hash": "546fa052fb2ff1dd",
   "date": "2026-12-10"
@@ -2598,6 +2606,10 @@
  "games:atari-football": {
   "hash": "9d3c360a238006be",
   "date": "2026-12-07"
+ },
+ "games:atari-karts": {
+  "hash": "9511203803d57efb",
+  "date": "2026-12-13"
  },
  "games:athena-1986": {
   "hash": "4fcacf72f1c59d7a",
@@ -2726,6 +2738,10 @@
  "games:bakutotsu-kijutei": {
   "hash": "a47912fa9c22e8d6",
   "date": "2026-12-10"
+ },
+ "games:baldies": {
+  "hash": "01a3a4d33a25fc12",
+  "date": "2026-12-13"
  },
  "games:baldurs-gate": {
   "hash": "0a00e1c00524efbf",
@@ -2898,6 +2914,10 @@
  "games:battlecorps": {
   "hash": "7409acd333676ea3",
   "date": "2026-12-10"
+ },
+ "games:battlemorph": {
+  "hash": "48d10b13230baafc",
+  "date": "2026-12-13"
  },
  "games:battlespire": {
   "hash": "fff939857ae39cf0",
@@ -3082,6 +3102,10 @@
  "games:blades-of-steel": {
   "hash": "5602b1e5c99fb84e",
   "date": "2026-10-25"
+ },
+ "games:blades-of-vengeance": {
+  "hash": "34473d678e1d6f21",
+  "date": "2026-12-13"
  },
  "games:blake-stone-aliens-of-gold": {
   "hash": "5655de91a716f87f",
@@ -3351,6 +3375,10 @@
   "hash": "bb44b81b83463450",
   "date": "2026-10-22"
  },
+ "games:breakout-2000": {
+  "hash": "dbba24c70ae13f64",
+  "date": "2026-12-13"
+ },
  "games:breath-of-fire": {
   "hash": "0cfcdcc38a863f5e",
   "date": "2026-12-06"
@@ -3438,6 +3466,10 @@
  "games:bubsy-ii": {
   "hash": "cb9a80e3016a3ba8",
   "date": "2026-12-11"
+ },
+ "games:bubsy-in-fractured-furry-tales": {
+  "hash": "941f3011c4b3486b",
+  "date": "2026-12-13"
  },
  "games:buck-bumble": {
   "hash": "1b3a92450ad5e736",
@@ -3566,6 +3598,10 @@
  "games:caesar-iii": {
   "hash": "4c69a03e9ca34eb1",
   "date": "2026-10-26"
+ },
+ "games:caliber-50": {
+  "hash": "97e26a24a4927246",
+  "date": "2026-12-13"
  },
  "games:california-games-lynx": {
   "hash": "8bc66032e70d6250",
@@ -4511,6 +4547,10 @@
   "hash": "364fb58081104e3a",
   "date": "2026-12-09"
  },
+ "games:danan-the-jungle-fighter": {
+  "hash": "05391be43cd4067c",
+  "date": "2026-12-13"
+ },
  "games:dance-dance-revolution": {
   "hash": "453fc65cce13e67a",
   "date": "2026-12-07"
@@ -4551,9 +4591,17 @@
   "hash": "dfe7f0865f312f6b",
   "date": "2026-12-11"
  },
+ "games:dark-castle": {
+  "hash": "4215b4d2e35c7d6d",
+  "date": "2026-12-13"
+ },
  "games:dark-earth": {
   "hash": "fd29ab2879022850",
   "date": "2026-12-10"
+ },
+ "games:dark-legions": {
+  "hash": "36e27838f09540a1",
+  "date": "2026-12-13"
  },
  "games:dark-reign-2": {
   "hash": "93c226eda629e22d",
@@ -4631,6 +4679,10 @@
   "hash": "be98746883477208",
   "date": "2026-12-11"
  },
+ "games:dawn-patrol-1994": {
+  "hash": "9bdcdf8d664e38b9",
+  "date": "2026-12-13"
+ },
  "games:day-dreamin-davey": {
   "hash": "ba0aa6ee2268def4",
   "date": "2026-12-10"
@@ -4706,6 +4758,10 @@
  "games:deep-blue-1989": {
   "hash": "da1c31b4edc4092b",
   "date": "2026-12-10"
+ },
+ "games:deep-duck-trouble": {
+  "hash": "a088b66a75818426",
+  "date": "2026-12-13"
  },
  "games:deep-fear": {
   "hash": "8c3eeacc0a229156",
@@ -4886,6 +4942,14 @@
  "games:dino-rex": {
   "hash": "64ca3aa7171880e2",
   "date": "2026-12-10"
+ },
+ "games:dinocity": {
+  "hash": "22934035ffd457a8",
+  "date": "2026-12-13"
+ },
+ "games:dirty-larry-renegade-cop": {
+  "hash": "18404269308d72e9",
+  "date": "2026-12-13"
  },
  "games:disciples-sacred-lands": {
   "hash": "e97b7be4d545a937",
@@ -5122,6 +5186,10 @@
  "games:dragon-spirit-tg16": {
   "hash": "b7c410679fcb85ae",
   "date": "2026-12-06"
+ },
+ "games:dragon-the-bruce-lee-story": {
+  "hash": "6ea713d4e72a05e4",
+  "date": "2026-12-13"
  },
  "games:dragon-valor": {
   "hash": "6520274a4b94b5e2",
@@ -5647,6 +5715,10 @@
   "hash": "56d9c78f21364e03",
   "date": "2026-12-10"
  },
+ "games:f1-roc-race-of-champions": {
+  "hash": "5d8f9687b983d1ef",
+  "date": "2026-12-13"
+ },
  "games:f355-challenge": {
   "hash": "01d54391637a8492",
   "date": "2026-12-08"
@@ -5727,6 +5799,10 @@
   "hash": "f157a13974916662",
   "date": "2026-10-27"
  },
+ "games:far-east-of-eden-kabuki-klash": {
+  "hash": "44a819d1b982e9b6",
+  "date": "2026-12-13"
+ },
  "games:fascination-1991": {
   "hash": "b5dcac913612a571",
   "date": "2026-12-10"
@@ -5786,6 +5862,14 @@
  "games:fifa-soccer-95": {
   "hash": "0d3dace7983fd26f",
   "date": "2026-12-08"
+ },
+ "games:fight-fever": {
+  "hash": "e52636347df335d7",
+  "date": "2026-12-13"
+ },
+ "games:fight-for-life": {
+  "hash": "289f1a74460ffea0",
+  "date": "2026-12-13"
  },
  "games:fighter-pilot-1983": {
   "hash": "b16661f3306cee9d",
@@ -5975,6 +6059,10 @@
   "hash": "5200a31c7d24bd84",
   "date": "2026-12-10"
  },
+ "games:flip-out": {
+  "hash": "c64b5bce5b60a631",
+  "date": "2026-12-13"
+ },
  "games:floigan-bros": {
   "hash": "3200dcee76d26611",
   "date": "2026-12-10"
@@ -6095,6 +6183,10 @@
   "hash": "5f95ad971d4e5baa",
   "date": "2026-12-07"
  },
+ "games:frontier-first-encounters": {
+  "hash": "04957f89c407fdf5",
+  "date": "2026-12-13"
+ },
  "games:frostbite": {
   "hash": "f12b15f94826cae0",
   "date": "2026-10-26"
@@ -6147,6 +6239,10 @@
   "hash": "c3b9d61b88fd0e00",
   "date": "2026-12-10"
  },
+ "games:gadget-twins": {
+  "hash": "e41ffdcc9b5ea908",
+  "date": "2026-12-13"
+ },
  "games:gaiapolis": {
   "hash": "e25ede1e2ce7f976",
   "date": "2026-12-09"
@@ -6187,6 +6283,10 @@
   "hash": "d59d23031fb55fff",
   "date": "2026-12-10"
  },
+ "games:galaxy-5000": {
+  "hash": "2f827ae4b0414c72",
+  "date": "2026-12-13"
+ },
  "games:galaxy-fight": {
   "hash": "64dd0b872584351d",
   "date": "2026-10-26"
@@ -6218,6 +6318,10 @@
  "games:gang-wars-1989": {
   "hash": "d4b0fb4d5b60309b",
   "date": "2026-12-10"
+ },
+ "games:gangster-town": {
+  "hash": "c53279e5e368bb07",
+  "date": "2026-12-13"
  },
  "games:gangsters-organized-crime": {
   "hash": "61ba7129282f9f61",
@@ -6334,6 +6438,10 @@
  "games:gg-aleste": {
   "hash": "0a3008d2ef042e58",
   "date": "2026-10-27"
+ },
+ "games:gg-aleste-ii": {
+  "hash": "cc46f64d84fdf6e6",
+  "date": "2026-12-13"
  },
  "games:ghen-war": {
   "hash": "0ebaf7b549cba614",
@@ -6715,6 +6823,10 @@
   "hash": "eca58a6ced0b6dc0",
   "date": "2026-12-07"
  },
+ "games:gururin": {
+  "hash": "7ea4328498718aa9",
+  "date": "2026-12-13"
+ },
  "games:guwange": {
   "hash": "d90d7bdf3b2b8290",
   "date": "2026-10-26"
@@ -6834,6 +6946,10 @@
  "games:haunting-starring-polterguy": {
   "hash": "99d487fbfc2b8ff9",
   "date": "2026-12-09"
+ },
+ "games:head-buster": {
+  "hash": "45702223d650f3b7",
+  "date": "2026-12-13"
  },
  "games:head-on": {
   "hash": "d27c12df1a98def2",
@@ -7107,6 +7223,10 @@
   "hash": "b65beb4ecbfde02e",
   "date": "2026-10-25"
  },
+ "games:hydrofool": {
+  "hash": "6ded864f5aee48f2",
+  "date": "2026-12-13"
+ },
  "games:hyper-3-d-pinball": {
   "hash": "2453caafe11b7ccd",
   "date": "2026-12-11"
@@ -7315,9 +7435,17 @@
   "hash": "d6f336ff10b27697",
   "date": "2026-12-09"
  },
+ "games:iron-soldier-2": {
+  "hash": "9b81245e444131a3",
+  "date": "2026-12-13"
+ },
  "games:iron-tank": {
   "hash": "62161b0eed90f974",
   "date": "2026-12-11"
+ },
+ "games:ironclad-1996": {
+  "hash": "1e70c40bac4b4ba1",
+  "date": "2026-12-13"
  },
  "games:ironsword-wizards-and-warriors-ii": {
   "hash": "ac973f44b5f4a0a2",
@@ -7887,6 +8015,10 @@
   "hash": "da270b1d162c5f82",
   "date": "2026-12-07"
  },
+ "games:knife-edge-nose-gunner": {
+  "hash": "abde0eeffe41a3b1",
+  "date": "2026-12-13"
+ },
  "games:knight-lore": {
   "hash": "095fe510b15b088e",
   "date": "2026-10-06"
@@ -8011,6 +8143,10 @@
   "hash": "7ff28ec4b78c44e9",
   "date": "2026-12-10"
  },
+ "games:land-of-illusion": {
+  "hash": "e50ac935bf205668",
+  "date": "2026-12-13"
+ },
  "games:land-sea-air-squad": {
   "hash": "1ffb6dad261a2659",
   "date": "2026-12-10"
@@ -8079,6 +8215,10 @@
   "hash": "6ca63e7afc48fb04",
   "date": "2026-12-11"
  },
+ "games:league-bowling": {
+  "hash": "def750b1a2af12e0",
+  "date": "2026-12-13"
+ },
  "games:leander": {
   "hash": "95094c1643999868",
   "date": "2026-12-10"
@@ -8102,6 +8242,10 @@
  "games:legend-of-hero-tonma": {
   "hash": "2229db24458185df",
   "date": "2026-12-09"
+ },
+ "games:legend-of-illusion": {
+  "hash": "e76275b8d57f4cc9",
+  "date": "2026-12-13"
  },
  "games:legend-of-legaia": {
   "hash": "4a146a6cc007af70",
@@ -8447,6 +8591,10 @@
   "hash": "1df2cf87c0dc204e",
   "date": "2026-12-06"
  },
+ "games:magical-drop-iii": {
+  "hash": "31b007a55b6781e3",
+  "date": "2026-12-13"
+ },
  "games:magical-popn": {
   "hash": "7d03dec441551418",
   "date": "2026-12-10"
@@ -8571,6 +8719,10 @@
   "hash": "61081e7cae86a3b7",
   "date": "2026-10-21"
  },
+ "games:marios-time-machine": {
+  "hash": "081814ed4fd723c3",
+  "date": "2026-12-13"
+ },
  "games:mars-matrix": {
   "hash": "b25b88b29ebd197b",
   "date": "2026-12-08"
@@ -8670,6 +8822,10 @@
  "games:math-rescue": {
   "hash": "dfe39e9b263377c7",
   "date": "2026-12-11"
+ },
+ "games:matrimelee": {
+  "hash": "1fa10fe4fb862d32",
+  "date": "2026-12-13"
  },
  "games:maui-mallard-in-cold-shadow": {
   "hash": "840f7dcb93914e1d",
@@ -8915,6 +9071,10 @@
   "hash": "708c3130cfd79770",
   "date": "2026-12-11"
  },
+ "games:michael-owens-wls-2000": {
+  "hash": "63e3e9aa1bf51a62",
+  "date": "2026-12-13"
+ },
  "games:mickey-mania": {
   "hash": "b05f5c24ea38508f",
   "date": "2026-10-25"
@@ -9018,6 +9178,10 @@
  "games:missile-command": {
   "hash": "b32526bcfa41e372",
   "date": "2026-10-20"
+ },
+ "games:missile-command-3d": {
+  "hash": "e15044ad9d8b02b4",
+  "date": "2026-12-13"
  },
  "games:missile-command-atari": {
   "hash": "e9f52259ea3b3974",
@@ -9427,6 +9591,10 @@
   "hash": "242ac7882ba7496a",
   "date": "2026-12-09"
  },
+ "games:neo-drift-out": {
+  "hash": "a495c4cdc5bba40c",
+  "date": "2026-12-13"
+ },
  "games:neo-turf-masters": {
   "hash": "6ca6d28693616ac3",
   "date": "2026-10-26"
@@ -9506,6 +9674,10 @@
  "games:nightmare-creatures": {
   "hash": "5be22189ec74846c",
   "date": "2026-10-26"
+ },
+ "games:nightmare-in-the-dark": {
+  "hash": "53decae58a41eedd",
+  "date": "2026-12-13"
  },
  "games:nights-into-dreams": {
   "hash": "dca01a9916fa4f6c",
@@ -9867,6 +10039,10 @@
   "hash": "71e48abfdbdca228",
   "date": "2026-12-06"
  },
+ "games:panzer-dragoon-mini": {
+  "hash": "45eab1385397965a",
+  "date": "2026-12-13"
+ },
  "games:panzer-dragoon-saga": {
   "hash": "8ec60dc059d61cec",
   "date": "2026-10-22"
@@ -10047,6 +10223,10 @@
   "hash": "695358763e4552eb",
   "date": "2026-12-08"
  },
+ "games:pieces-1994": {
+  "hash": "e3aa5a79ce32cb5e",
+  "date": "2026-12-13"
+ },
  "games:pigskin-621-ad": {
   "hash": "59a0939d1d7707f7",
   "date": "2026-12-10"
@@ -10158,6 +10338,10 @@
  "games:plundered-hearts": {
   "hash": "c983aa9c743a5a51",
   "date": "2026-12-10"
+ },
+ "games:pochi-and-nyaa": {
+  "hash": "a74fc41b1f8d7cbe",
+  "date": "2026-12-13"
  },
  "games:pocket-bomberman": {
   "hash": "736548655906d42c",
@@ -10311,6 +10495,14 @@
   "hash": "82b480c09b137d17",
   "date": "2026-10-21"
  },
+ "games:power-drive-rally": {
+  "hash": "9d00393a3efe19b3",
+  "date": "2026-12-13"
+ },
+ "games:power-factor": {
+  "hash": "d01adb6ea7fff686",
+  "date": "2026-12-13"
+ },
  "games:power-golf-1989": {
   "hash": "625984ab5ea57675",
   "date": "2026-12-11"
@@ -10338,6 +10530,10 @@
  "games:prehistoric-isle": {
   "hash": "7236365b34adddb7",
   "date": "2026-12-10"
+ },
+ "games:prehistoric-isle-2": {
+  "hash": "2ec90aba878fdcde",
+  "date": "2026-12-13"
  },
  "games:prehistorik-man": {
   "hash": "0db9aec0ed6fc0ea",
@@ -10639,6 +10835,10 @@
   "hash": "91d3572f77c49b89",
   "date": "2026-12-11"
  },
+ "games:rage-of-the-dragons": {
+  "hash": "690030e7062e7239",
+  "date": "2026-12-13"
+ },
  "games:rage-racer": {
   "hash": "1c5404f151afa6a7",
   "date": "2026-10-25"
@@ -10754,6 +10954,10 @@
  "games:rastan-saga-ii": {
   "hash": "dee2d621b1dbd5eb",
   "date": "2026-12-09"
+ },
+ "games:rat-attack": {
+  "hash": "6ecfc46c2ddbb755",
+  "date": "2026-12-13"
  },
  "games:rave-racer": {
   "hash": "f2f1ddd3fbe5aedc",
@@ -10967,6 +11171,10 @@
   "hash": "f2db247e25589f29",
   "date": "2026-12-09"
  },
+ "games:revenge-of-the-mutant-camels": {
+  "hash": "2f53601270d690b1",
+  "date": "2026-12-13"
+ },
  "games:revolution-x": {
   "hash": "b1efefedbc284141",
   "date": "2026-12-08"
@@ -11002,6 +11210,10 @@
  "games:ridge-racer-64": {
   "hash": "7ebb8b921ff331a1",
   "date": "2026-12-09"
+ },
+ "games:riding-hero": {
+  "hash": "77926e86a36ddc35",
+  "date": "2026-12-13"
  },
  "games:rings-of-power": {
   "hash": "3de9f7b83b6d194d",
@@ -11259,6 +11471,10 @@
   "hash": "99333be6da93ee96",
   "date": "2026-12-10"
  },
+ "games:ruiner-pinball": {
+  "hash": "6ec2ba7ed04ce805",
+  "date": "2026-12-13"
+ },
  "games:run-saber": {
   "hash": "355d81899fc4ae43",
   "date": "2026-12-09"
@@ -11367,6 +11583,10 @@
   "hash": "90817c399e61be10",
   "date": "2026-10-25"
  },
+ "games:sango-fighter": {
+  "hash": "8f370420e1ed166a",
+  "date": "2026-12-13"
+ },
  "games:sanitarium": {
   "hash": "8d161606f7cf0d51",
   "date": "2026-10-26"
@@ -11410,6 +11630,10 @@
  "games:scion-1984": {
   "hash": "a194fdf52c0dc9ab",
   "date": "2026-12-11"
+ },
+ "games:scooby-doo-classic-creep-capers": {
+  "hash": "42ef00b6145ffa41",
+  "date": "2026-12-13"
  },
  "games:scorched-earth": {
   "hash": "90c66e4effcf51c3",
@@ -11683,6 +11907,10 @@
   "hash": "ea582a1fa96c7a7b",
   "date": "2026-12-07"
  },
+ "games:shining-force-the-sword-of-hajya": {
+  "hash": "b1df5cc2d9c0392f",
+  "date": "2026-12-13"
+ },
  "games:shining-in-the-darkness": {
   "hash": "ece42cb70797eaf1",
   "date": "2026-10-24"
@@ -11903,6 +12131,10 @@
   "hash": "cd7b7c9fbb21e283",
   "date": "2026-12-09"
  },
+ "games:slipstream-5000": {
+  "hash": "bde755cf9c365e45",
+  "date": "2026-12-13"
+ },
  "games:sly-spy": {
   "hash": "480f4eed42ffb934",
   "date": "2026-12-09"
@@ -11974,6 +12206,14 @@
  "games:snowboard-kids-2": {
   "hash": "efc450d116c28d69",
   "date": "2026-12-09"
+ },
+ "games:soccer-brawl": {
+  "hash": "56e69a33c2faaf8a",
+  "date": "2026-12-13"
+ },
+ "games:soccer-kid": {
+  "hash": "1a7dddcd9550d31c",
+  "date": "2026-12-13"
  },
  "games:socket": {
   "hash": "02d9f702f7f8d2df",
@@ -12070,6 +12310,10 @@
  "games:sonic-drift": {
   "hash": "f4bffaa27df95a1d",
   "date": "2026-10-26"
+ },
+ "games:sonic-drift-2": {
+  "hash": "427fdcc929a1edc6",
+  "date": "2026-12-13"
  },
  "games:sonic-jam": {
   "hash": "679a45236e1d7ab4",
@@ -12202,6 +12446,10 @@
  "games:space-harrier": {
   "hash": "521c40ba9565d3ca",
   "date": "2026-10-06"
+ },
+ "games:space-harrier-3-d": {
+  "hash": "419198d5ccd56fbd",
+  "date": "2026-12-13"
  },
  "games:space-harrier-ii": {
   "hash": "340619142a86e521",
@@ -12438,6 +12686,10 @@
  "games:spyro-year-of-the-dragon": {
   "hash": "8c437d033f281007",
   "date": "2026-10-26"
+ },
+ "games:stakes-winner": {
+  "hash": "4c9da2c2913d83b7",
+  "date": "2026-12-13"
  },
  "games:star-castle": {
   "hash": "b3a601391b57ea03",
@@ -12835,6 +13087,10 @@
   "hash": "7da41f9cdde1bc80",
   "date": "2026-10-25"
  },
+ "games:super-burnout": {
+  "hash": "c6ea1563165e02ae",
+  "date": "2026-12-13"
+ },
  "games:super-cars": {
   "hash": "b873938772784cb8",
   "date": "2026-12-10"
@@ -12962,6 +13218,10 @@
  "games:super-pang": {
   "hash": "d49188a77b03eef2",
   "date": "2026-12-11"
+ },
+ "games:super-pipeline": {
+  "hash": "8e3097b342c5ec7a",
+  "date": "2026-12-13"
  },
  "games:super-punch-out": {
   "hash": "f5fa81f72dd16f6d",
@@ -13291,6 +13551,10 @@
   "hash": "239804a52a8552b5",
   "date": "2026-10-20"
  },
+ "games:tecmo-cup-soccer-game": {
+  "hash": "44166a2b75c10544",
+  "date": "2026-12-13"
+ },
  "games:tecmo-knight": {
   "hash": "8e5179a41a5c405a",
   "date": "2026-12-11"
@@ -13298,6 +13562,10 @@
  "games:tecmo-super-bowl": {
   "hash": "f72009cb7237822f",
   "date": "2026-10-25"
+ },
+ "games:teddy-boy-blues": {
+  "hash": "ca8915eb88bea61e",
+  "date": "2026-12-13"
  },
  "games:tehkan-world-cup": {
   "hash": "8e95aa53ecf0279c",
@@ -13646,6 +13914,10 @@
  "games:the-last-ninja-c64": {
   "hash": "ac8cc159c1e2c395",
   "date": "2026-10-22"
+ },
+ "games:the-last-v8": {
+  "hash": "730facdd8a9010e0",
+  "date": "2026-12-13"
  },
  "games:the-legend-of-dragoon": {
   "hash": "8bcbfe1129441bd9",
@@ -14239,6 +14511,10 @@
   "hash": "2fb323b7d0d6905a",
   "date": "2026-12-10"
  },
+ "games:towers-ii-plight-of-the-stargazer": {
+  "hash": "74fc02aec2a221fd",
+  "date": "2026-12-13"
+ },
  "games:town-and-country-surf-designs": {
   "hash": "d0bed5f80182f842",
   "date": "2026-12-11"
@@ -14254,6 +14530,10 @@
  "games:toy-pop": {
   "hash": "d9c2e817bd2c462a",
   "date": "2026-12-09"
+ },
+ "games:toy-story-2-buzz-lightyear-to-the-rescue": {
+  "hash": "69fabd28bb7c803b",
+  "date": "2026-12-13"
  },
  "games:track-and-field": {
   "hash": "791438ec996738f2",
@@ -14278,6 +14558,10 @@
  "games:transarctica": {
   "hash": "e1e708cbf7bb60bd",
   "date": "2026-12-10"
+ },
+ "games:transformers-beast-wars-transmetals": {
+  "hash": "686cf880d30643c6",
+  "date": "2026-12-13"
  },
  "games:transport-tycoon": {
   "hash": "d1a632ecb20a63f2",
@@ -14547,6 +14831,10 @@
   "hash": "d2ac27e16823bb4e",
   "date": "2026-10-26"
  },
+ "games:ultra-vortek": {
+  "hash": "8145af903c298395",
+  "date": "2026-12-13"
+ },
  "games:ulysses-and-the-golden-fleece": {
   "hash": "161317b8fba2984d",
   "date": "2026-12-11"
@@ -14646,6 +14934,10 @@
  "games:vagrant-story": {
   "hash": "7b518914d1f41e80",
   "date": "2026-10-31"
+ },
+ "games:val-disere-skiing-and-snowboarding": {
+  "hash": "4382462f9ef6119a",
+  "date": "2026-12-13"
  },
  "games:valhalla": {
   "hash": "8b9595070214f314",
@@ -14786,6 +15078,10 @@
  "games:violent-storm": {
   "hash": "59791f4ad616f654",
   "date": "2026-12-08"
+ },
+ "games:virtua-chess": {
+  "hash": "ee46aada897264b9",
+  "date": "2026-12-13"
  },
  "games:virtua-cop": {
   "hash": "f3e4480d0c79df77",
@@ -15031,6 +15327,10 @@
   "hash": "1fc5035a611afd1b",
   "date": "2026-12-09"
  },
+ "games:white-men-cant-jump": {
+  "hash": "e6e73f7b224b1277",
+  "date": "2026-12-13"
+ },
  "games:who-framed-roger-rabbit-game-boy": {
   "hash": "9ab75d8489b0841f",
   "date": "2026-12-11"
@@ -15042,6 +15342,10 @@
  "games:whomp-em": {
   "hash": "ff5c115d53780490",
   "date": "2026-12-10"
+ },
+ "games:widget-1992": {
+  "hash": "7862b8bf1d39c0d0",
+  "date": "2026-12-13"
  },
  "games:wild-9": {
   "hash": "717b93588e867f69",
@@ -15371,6 +15675,10 @@
   "hash": "28dd18b1c4351357",
   "date": "2026-10-21"
  },
+ "games:xenophage-alien-bloodsport": {
+  "hash": "043e8b5cdc5fad24",
+  "date": "2026-12-13"
+ },
  "games:xenophobe": {
   "hash": "ff61968ba8cbe63d",
   "date": "2026-12-08"
@@ -15523,6 +15831,10 @@
   "hash": "23698828e00ccc9b",
   "date": "2026-12-10"
  },
+ "games:zen-intergalactic-ninja-1993": {
+  "hash": "ec56a1adb422e9a2",
+  "date": "2026-12-13"
+ },
  "games:zephyr-1994": {
   "hash": "82aa8d96bfb33ec0",
   "date": "2026-12-11"
@@ -15534,6 +15846,10 @@
  "games:zeppelin-giants-of-the-sky": {
   "hash": "3ecf547e34c8494a",
   "date": "2026-12-11"
+ },
+ "games:zero-5": {
+  "hash": "bd66283c50e1680b",
+  "date": "2026-12-13"
  },
  "games:zero-divide": {
   "hash": "c0713145517da1da",
@@ -15587,6 +15903,10 @@
   "hash": "ff622f02bc81eb28",
   "date": "2026-12-11"
  },
+ "games:zone-raiders": {
+  "hash": "1cd7863b570c289f",
+  "date": "2026-12-13"
+ },
  "games:zoo-keeper": {
   "hash": "8d2afd29e7c9c32e",
   "date": "2026-12-09"
@@ -15622,6 +15942,14 @@
  "games:zorro-1985": {
   "hash": "e2a2e27df831ff2b",
   "date": "2026-12-11"
+ },
+ "games:zupapa": {
+  "hash": "d24a74752b065295",
+  "date": "2026-12-13"
+ },
+ "games:zybex": {
+  "hash": "6b02467b40b77a97",
+  "date": "2026-12-13"
  },
  "games:zynaps": {
   "hash": "beabe1e17095c49f",
