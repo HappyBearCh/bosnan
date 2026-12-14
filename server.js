@@ -1469,11 +1469,14 @@ const DECADES = [...decadesIndex.keys()].sort();
 
 const relatedGamesIndex = new Map();
 for (const game of games) {
-  const byDev = games.filter(g => g.id !== game.id &&
-    g.developer.toLowerCase() === game.developer.toLowerCase()).slice(0, 4);
+  // `|| ''` so one malformed entry can't crash the boot and 500 every page.
+  const dev = (game.developer || '').toLowerCase();
+  const genre = (game.genre || '').toLowerCase();
+  const byDev = dev ? games.filter(g => g.id !== game.id &&
+    (g.developer || '').toLowerCase() === dev).slice(0, 4) : [];
   const usedIds = new Set([game.id, ...byDev.map(g => g.id)]);
-  const byGenre = games.filter(g => !usedIds.has(g.id) &&
-    g.genre.toLowerCase() === game.genre.toLowerCase()).slice(0, 4);
+  const byGenre = genre ? games.filter(g => !usedIds.has(g.id) &&
+    (g.genre || '').toLowerCase() === genre).slice(0, 4) : [];
   relatedGamesIndex.set(game.id, [...byDev, ...byGenre].slice(0, 6));
 }
 

@@ -127,6 +127,40 @@ try {
   warnings.push(String(e.stdout || 'data/lastmod.json is out of date').trim());
 }
 
+// games.json is not a data/*.js module, so the loop above never saw it. The
+// server indexes every game by developer and genre at boot, so one entry
+// missing either field crashes the whole site, not just that page.
+try {
+  const games = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'games.json'), 'utf8'));
+  const required = ['id', 'title', 'platform', 'developer', 'publisher', 'genre', 'description'];
+  const ids = new Set();
+  games.forEach((g, i) => {
+    const where = `games.json[${i}]${g && g.id ? ` (${g.id})` : ''}`;
+    for (const k of required) {
+      if (typeof g[k] !== 'string' || !g[k].trim()) errors.push(`${where}: missing or empty '${k}'`);
+    }
+    if (!Number.isInteger(g.year)) errors.push(`${where}: year is not an integer`);
+    if (g.id) {
+      if (ids.has(g.id)) errors.push(`${where}: duplicate id`);
+      ids.add(g.id);
+    }
+  });
+  totalEntries += games.length;
+} catch (e) {
+  errors.push(`games.json: ${e.message}`);
+}
+
+// Boot check: load server.js with listen() stubbed out, so a crash while
+// building indexes at startup (which takes down every page) is a hard error.
+try {
+  require('child_process').execFileSync(process.execPath, ['-e',
+    "require('express').application.listen=function(){return{close(){}}};require(process.argv[1]);process.exit(0)",
+    path.join(__dirname, '..', 'server.js')], { stdio: 'pipe', timeout: 120000 });
+} catch (e) {
+  const msg = String(e.stderr || e.message).split('\n').filter((l) => /Error|server\.js:\d+/.test(l)).slice(0, 3).join(' | ');
+  errors.push(`server.js fails to boot: ${msg}`);
+}
+
 // Hand-written search snippets: each must fit the 160 characters Google shows
 // and must not repeat another page's snippet.
 try {
