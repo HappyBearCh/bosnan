@@ -17,6 +17,10 @@ const PORT = process.env.PORT || 3000;
 // entity to recognise. Override with SITE_URL only to move the whole site.
 const SITE_URL = (process.env.SITE_URL || 'https://www.bosnan.net').replace(/\/+$/, '');
 const SITE_HOST = SITE_URL.replace(/^https?:\/\//, '');
+// Interactive tools whose content is drawn client-side: each serves fewer than
+// 150 words of its own text to a crawler. They stay linked for visitors but are
+// `noindex, follow` and out of the sitemap, so they don't count as thin pages.
+const NOINDEX_TOOL_PAGES = new Set(['/quiz', '/wordsearch', '/stats', '/on-this-day', '/map', '/compare']);
 // The registrable domain behind SITE_HOST, so the canonical-host guard below
 // can treat the apex and every subdomain of it as ours, whichever is canonical.
 const CANONICAL_APEX = SITE_HOST.split('.').slice(-2).join('.');
@@ -1446,10 +1450,26 @@ for (const f of FRANCHISES) {
 }
 
 const publisherGamesIndex = new Map();
+// A company with both a developer and a publisher page (Konami, Capcom, Taito…)
+// used to list the same game grid on both, so the two URLs read as near
+// duplicates. The publisher page now lists only what the company published for
+// other studios, and links to its developer twin for the in-house games.
+const publisherDevTwin = new Map(); // publisher id -> { dev, inHouse }
 for (const p of PUBLISHERS) {
-  publisherGamesIndex.set(p.id, games.filter(g =>
-    companyMatches(p, g.publisher) || companyMatches(p, g.developer)
-  ));
+  const all = games.filter(g => companyMatches(p, g.publisher) || companyMatches(p, g.developer));
+  let twin = null, shared = 0;
+  for (const d of DEVELOPERS) {
+    const dg = new Set(developerGamesIndex.get(d.id) || []);
+    const n = all.filter(g => dg.has(g)).length;
+    if (n > shared) { shared = n; twin = d; }
+  }
+  if (twin && shared >= 3 && shared >= all.length * 0.4) {
+    const dg = new Set(developerGamesIndex.get(twin.id));
+    publisherDevTwin.set(p.id, { dev: twin, inHouse: shared });
+    publisherGamesIndex.set(p.id, all.filter(g => !dg.has(g)));
+  } else {
+    publisherGamesIndex.set(p.id, all);
+  }
 }
 
 const arcadeBoardGamesIndex = new Map();
@@ -1467,17 +1487,50 @@ for (const g of games) {
 }
 const DECADES = [...decadesIndex.keys()].sort();
 
-const relatedGamesIndex = new Map();
-for (const game of games) {
-  // `|| ''` so one malformed entry can't crash the boot and 500 every page.
-  const dev = (game.developer || '').toLowerCase();
-  const genre = (game.genre || '').toLowerCase();
-  const byDev = dev ? games.filter(g => g.id !== game.id &&
-    (g.developer || '').toLowerCase() === dev).slice(0, 4) : [];
-  const usedIds = new Set([game.id, ...byDev.map(g => g.id)]);
-  const byGenre = genre ? games.filter(g => !usedIds.has(g.id) &&
-    (g.genre || '').toLowerCase() === genre).slice(0, 4) : [];
-  relatedGamesIndex.set(game.id, [...byDev, ...byGenre].slice(0, 6));
+// "More like this" on every game page. Taking the first four games by the
+// same developer and genre gave the earliest entries in games.json hundreds of
+// links each (Space Panic had 318) while 636 pages got one or two, and it
+// pointed readers and crawlers at noindexed thin pages. Each game now links
+// to its nearest indexable neighbours by year and platform, which spreads the
+// links across the archive. Built on first use, because thinness comes from
+// gameContent(), whose constants are declared further down the file.
+let relatedGamesIndex = null;
+function pairHash(a, b) {
+  let h = 0;
+  for (const ch of a + '|' + b) h = (h * 31 + ch.charCodeAt(0)) | 0;
+  return h;
+}
+function nearestGames(game, list, n, used) {
+  const year = Number(game.year) || 0;
+  return list.filter(g => !used.has(g.id))
+    .map(g => [g, Math.abs((Number(g.year) || 0) - year) + (g.platform === game.platform ? 0 : 3), pairHash(game.id, g.id)])
+    .sort((x, y) => x[1] - y[1] || x[2] - y[2])
+    .slice(0, n).map(x => x[0]);
+}
+function relatedGamesFor(game) {
+  if (!relatedGamesIndex) {
+    relatedGamesIndex = new Map();
+    const pool = games.filter(g => !gameContent(g).thin);
+    const group = key => {
+      const m = new Map();
+      for (const g of pool) {
+        const k = (g[key] || '').toLowerCase();
+        if (!k) continue;
+        if (!m.has(k)) m.set(k, []);
+        m.get(k).push(g);
+      }
+      return m;
+    };
+    const byDevKey = group('developer'), byGenreKey = group('genre');
+    for (const g of games) {
+      const used = new Set([g.id]);
+      const byDev = nearestGames(g, byDevKey.get((g.developer || '').toLowerCase()) || [], 4, used);
+      byDev.forEach(x => used.add(x.id));
+      const byGenre = nearestGames(g, byGenreKey.get((g.genre || '').toLowerCase()) || [], 6 - byDev.length, used);
+      relatedGamesIndex.set(g.id, [...byDev, ...byGenre]);
+    }
+  }
+  return relatedGamesIndex.get(game.id) || [];
 }
 
 // ── CSS merge: one HTTP request instead of two ──────────────────────────────
@@ -2059,7 +2112,7 @@ const HUB_TITLES = new Map(Object.entries({
   'prototypes': 'Game Prototypes and Beta Versions — Cut Retro Content',
   'publishers': 'Retro Game Publishers — Atari, EA, Activision, Taito',
   'quiz': 'Retro Gaming Trivia Quiz — Test Your 80s Game Knowledge',
-  'recent': 'Recently Added to the Bosnan Retro Games Archive',
+  'recent': 'Recently Updated Pages in the Bosnan Retro Games Archive',
   'regional': 'Regional Game Differences — Japan, US and PAL Versions',
   'retro-revival': 'Retro Revival Games — Modern Throwbacks to 8-bit Classics',
   'rom-hacks': 'ROM Hacks and Game Mods — Fan Translations and Remixes',
@@ -2295,7 +2348,11 @@ app.use((req, res, next) => {
       if (!body.includes('rel="canonical"')) extra += `\n    <link rel="canonical" href="${canonical}">`;
       // Opt in to full-size image thumbnails and full text snippets in the
       // SERP. An image-led archive loses clicks to the default small thumbnail.
-      if (!body.includes('name="robots"')) extra += `\n    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">`;
+      if (!body.includes('name="robots"')) {
+        extra += NOINDEX_TOOL_PAGES.has(cleanPath)
+          ? `\n    <meta name="robots" content="noindex, follow">`
+          : `\n    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">`;
+      }
       if (!body.includes('property="og:title"')) {
         const t = body.match(/<title>([^<]*)<\/title>/);
         if (t) extra += `\n    <meta property="og:title" content="${t[1]}">`;
@@ -2673,8 +2730,12 @@ function dayOfYear() {
   return Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
 }
 
+// Featured from the homepage, so only pages Google is allowed to index.
+let gotdPool = null;
 function gameOfDay() {
-  return games[dayOfYear() % games.length];
+  if (!gotdPool) gotdPool = games.filter(g => !gameContent(g).thin);
+  const pool = gotdPool.length ? gotdPool : games;
+  return pool[dayOfYear() % pool.length];
 }
 
 function gamesForPlatform(platform) {
@@ -2786,7 +2847,7 @@ const NAV_GROUPS = [
     ['decades', '/decades', 'By Decade'],
     ['timeline', '/timeline', 'Timeline'],
     ['on-this-day', '/on-this-day', 'On This Day'],
-    ['recent', '/recent', 'Recently Added'],
+    ['recent', '/recent', 'Recently Updated'],
     ['stats', '/stats', 'Stats'],
     ['glossary', '/glossary', 'Glossary'],
     ['quiz', '/quiz', 'Quiz'],
@@ -2894,7 +2955,7 @@ function buildCardHtml(list, eagerCount = 0, withFilterData = false) {
 // ── Routes ──────────────────────────────────────────────────────────────────
 
 // Kept in step with the Disallow list in robots.txt below.
-const SITEMAP_EXCLUDE = new Set(['/search', '/bookmarks']);
+const SITEMAP_EXCLUDE = new Set(['/search', '/bookmarks', ...NOINDEX_TOOL_PAGES]);
 
 // The real last-changed date of the page at a site path. Entry pages use their
 // own entry's date; year and decade pages the newest of the games they list;
@@ -2940,7 +3001,7 @@ function buildSitemapCache() {
     // per title, each already captioned. Declaring them as sitemap images is
     // the one discovery path Google Images has, since a crawler otherwise has
     // to reach them through the lazy-loaded card grids.
-    const gameUrls = games.map(g => `
+    const gameUrls = games.filter(g => !gameContent(g).thin).map(g => `
   <url>
     <loc>${base}/games/${g.id}</loc>
     <lastmod>${today}</lastmod>
@@ -4089,6 +4150,23 @@ ${toggleScript()}
 </html>`;
 }
 
+function homeRecentHtml() {
+  const list = recentUpdates().updatedGames.slice(0, 4);
+  if (!list.length) return '';
+  const cards = list.map(({ g }) => {
+    const d = String(g.description || '');
+    return `<a href="/games/${escapeHtml(g.id)}" class="enc-card"><div class="enc-card-name">${escapeHtml(g.title)}</div><div class="enc-card-era">${escapeHtml(String(g.year))} · ${escapeHtml(g.platform)}</div><p class="enc-card-desc">${escapeHtml(d.length > 150 ? d.slice(0, 150).replace(/\s+\S*$/, '') + '…' : d)}</p></a>`;
+  }).join('');
+  return `<div class="enc-section">
+    <div class="enc-header">
+        <h2>Recently Updated</h2>
+        <p>Game pages most recently written or revised from their sources</p>
+    </div>
+    <div class="enc-grid">${cards}</div>
+    <a href="/recent" class="enc-browse-btn">All recent updates &#8594;</a>
+</div>`;
+}
+
 function homepagePage(gotd) {
   const gotdHref = `/games/${gotd.id}`;
   const gotdImgPath = gameImagePath(gotd);
@@ -4156,6 +4234,8 @@ ${nav('home')}
         </div>
     </a>
 </div>
+
+${homeRecentHtml()}
 
 <div class="news-section" id="newsSection">
     <div class="news-header">
@@ -4354,6 +4434,49 @@ function paragraphs(text) {
     .map(t => `<p>${escapeHtml(t)}</p>`).join('\n        ');
 }
 
+// Many game entries carry trivia lines that only repeat the page's own text
+// ("It topped the Woolworths chart." under a paragraph saying so) and one-line
+// "Making of" sections that restate the info box ("Sega developed and
+// published it in 1991."). Repeated filler is what reads as mass-produced
+// content, so the page shows only lines that add a word of information the
+// rest of the page does not already have. Nothing is removed from the data.
+const FILLER_STOPWORDS = new Set(("a an the it its it's is was were be been are of in on at to for by with and or but as from " +
+  "into that this these those than then there their they he she his her him them who which what when where how also only " +
+  "first later one two three own has had have do did does not no so up out over after before about game games video " +
+  "version versions released release came come made make developed published publisher developer designed wrote " +
+  "composed called named set based uses used use can could would will player players").split(' '));
+function contentTokens(text) {
+  return String(text || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/)
+    .filter(t => t.length > 1 && !FILLER_STOPWORDS.has(t)).map(t => t.replace(/'s$/, ''));
+}
+const normText = s => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+const wordCount = s => String(s || '').split(/\s+/).filter(Boolean).length;
+// A game page whose own prose stays under this many words once filler is
+// hidden is kept out of the index (noindex, follow) and the sitemap until it
+// is rewritten; it rejoins both automatically when its text grows.
+const THIN_GAME_WORDS = 120;
+const gameContentCache = new Map();
+function gameContent(game) {
+  if (gameContentCache.has(game)) return gameContentCache.get(game);
+  const meta = [game.title, game.year, game.decade, game.genre, game.platform, game.developer, game.publisher].join(' ');
+  const body = `${game.description || ''} ${game.longDescription || ''}`;
+  const dev = String(game.devStory || '').trim();
+  const known = new Set(contentTokens(`${meta} ${body} ${dev}`));
+  const bodyText = normText(`${body} ${dev}`);
+  const trivia = (game.trivia || []).map(t => String(t).trim()).filter(Boolean).filter(t => {
+    const line = normText(t);
+    if (line.length > 12 && bodyText.includes(line)) return false;
+    return contentTokens(t).some(tok => !known.has(tok));
+  });
+  const metaKnown = new Set(contentTokens(`${meta} ${body}`));
+  const showDev = !!dev && !(wordCount(dev) < 25 && contentTokens(dev).every(tok => metaKnown.has(tok)));
+  const words = wordCount(game.description) + wordCount(game.longDescription) +
+    (showDev ? wordCount(dev) : 0) + trivia.reduce((n, t) => n + wordCount(t), 0);
+  const result = { trivia, showDev, words, thin: words < THIN_GAME_WORDS };
+  gameContentCache.set(game, result);
+  return result;
+}
+
 // Game descriptions are often one long sentence with nowhere clean to cut, so
 // metaDesc() would end them on an ellipsis. When the description neither fits
 // nor trims to a whole sentence, build the snippet from the page's own
@@ -4372,7 +4495,7 @@ function gameMetaDesc(game, max = 160) {
   const what = [genre, platform ? `for ${platform}` : '', who].filter(Boolean).join(' ');
   const core = `${game.title}${game.year ? ` (${game.year})` : ''}: ${what}${/[.!?]$/.test(what) ? "" : "."}`;
   if (core.length > max) return metaDesc(d, max);
-  const facts = (game.trivia || []).map(t => String(t).trim()).filter(Boolean);
+  const facts = gameContent(game).trivia;
   for (const t of facts) {
     const line = /[.!?]["”']?$/.test(t) ? t : t + '.';
     if (core.length + 1 + line.length <= max) return escapeHtml(`${core} ${line}`);
@@ -4387,8 +4510,9 @@ function gameDetailPage(game, base) {
   const imgUrl = shareImg ? `${base}/${shareImg}` : DEFAULT_OG_IMAGE;
   const pageImg = gameImagePath(game);
   const desc = gameMetaDesc(game);
+  const content = gameContent(game);
 
-  const related = relatedGamesIndex.get(game.id) || [];
+  const related = relatedGamesFor(game);
 
   const relatedHtml = related.length === 0 ? '' : `
 <div class="related-section">
@@ -4442,7 +4566,7 @@ function gameDetailPage(game, base) {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${pageTitle}</title>
+    <title>${pageTitle}</title>${content.thin ? '\n    <meta name="robots" content="noindex, follow">' : ''}
     <meta name="description" content="${desc}">
     <meta property="og:title" content="${pageTitle}">
     <meta property="og:description" content="${desc}">
@@ -4492,14 +4616,14 @@ ${nav('games')}
         <h2>${escapeHtml(game.title)} in Depth</h2>
         ${paragraphs(game.longDescription)}
       </div>
-      ${game.devStory ? `<div class="game-detail-desc">
+      ${content.showDev ? `<div class="game-detail-desc">
         <h2>Making ${escapeHtml(game.title)}</h2>
         ${paragraphs(game.devStory)}
       </div>` : ''}
-      ${game.trivia && game.trivia.length ? `<div class="game-detail-desc game-trivia">
+      ${content.trivia.length ? `<div class="game-detail-desc game-trivia">
         <h2>${escapeHtml(game.title)} Trivia</h2>
         <ul class="trivia-list">
-          ${game.trivia.map(t => `<li>${escapeHtml(t)}</li>`).join('\n          ')}
+          ${content.trivia.map(t => `<li>${escapeHtml(t)}</li>`).join('\n          ')}
         </ul>
       </div>` : ''}
       ${gameWikidataBlock(game)}
@@ -4637,8 +4761,37 @@ function platformCoverageHtml(platform) {
   </section>`;
 }
 
+// A few facts drawn from the platform's own games. Listed in the archive's
+// order, the arcade and DOS pages repeated long runs of /games card for card
+// (79–82% of the same text); oldest-first reads as the platform's timeline and
+// no longer mirrors the full listing.
+function platformSummaryHtml(platform, list) {
+  if (list.length < 3) return '';
+  const years = list.map(g => Number(g.year)).filter(Boolean);
+  const top = (key, n) => {
+    const counts = new Map();
+    for (const g of list) {
+      const v = (g[key] || '').trim();
+      if (v && !/^(various|multiple|unknown)$/i.test(v)) counts.set(v, (counts.get(v) || 0) + 1);
+    }
+    return [...counts].filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+  };
+  const name = escapeHtml(platform.shortName || platform.name);
+  const devs = top('developer', 3).map(([d, c]) => `${escapeHtml(d)} (${c})`);
+  const genres = top('genre', 3).map(([g]) => escapeHtml(/^[A-Z0-9]{2,}$/.test(g) ? g : g.toLowerCase()));
+  const list3 = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
+  let text = `The archive holds ${list.length} ${name} games`;
+  const lo = Math.min(...years), hi = Math.max(...years);
+  if (years.length) text += lo === hi ? `, all released in ${lo}` : `, released between ${lo} and ${hi}`;
+  text += '.';
+  if (devs.length) text += devs.length > 1 ? ` The best-represented developers are ${list3(devs)}.` : ` The best-represented developer is ${devs[0]}.`;
+  if (genres.length) text += genres.length > 1 ? ` The most common genres are ${list3(genres)}.` : ` The most common genre is ${genres[0]}.`;
+  return `<p class="platform-detail-desc">${text} They are listed below from oldest to newest.</p>`;
+}
+
 function platformDetailPage(platform) {
-  const platformGames = gamesForPlatform(platform);
+  const platformGames = [...gamesForPlatform(platform)].sort((a, b) =>
+    (Number(a.year) || 9999) - (Number(b.year) || 9999) || a.title.localeCompare(b.title));
   const cardHtml = buildCardHtml(platformGames, EAGER_IMAGES);
 
   return `<!DOCTYPE html>
@@ -4663,6 +4816,7 @@ ${nav('platforms')}
   </div>
 
   <h2 class="platform-games-heading">${platformGames.length} Games in Archive</h2>
+  ${platformSummaryHtml(platform, platformGames)}
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>
 ${platformCoverageHtml(platform)}
 ${sourcesBlock(platform)}
@@ -5309,13 +5463,23 @@ ${toggleScript()}
 function yearsListPage() {
   const cards = YEARS.map(y => {
     const count = (yearsIndex.get(y) || []).length;
-    const dec = y < 1970 ? '1960s' : y < 1980 ? '1970s' : y < 1990 ? '1980s' : '1990s';
+    const dec = `${Math.floor(y / 10) * 10}s`;
+    const review = YEAR_REVIEWS_MAP.get(String(y));
     return `<a href="/years/${y}" class="platform-card">
       <div class="platform-card-name">${y}</div>
       <div class="platform-card-era">${escapeHtml(dec)}</div>
       <div class="platform-card-count">${count} game${count !== 1 ? 's' : ''}</div>
+      ${review && review.headline ? `<p class="platform-card-desc">${escapeHtml(review.headline)}</p>` : ''}
     </a>`;
   }).join('');
+  // Facts for the intro, computed so they can't drift from the data.
+  const counts = YEARS.map(y => [y, (yearsIndex.get(y) || []).length]);
+  const [busiest, busiestN] = counts.reduce((m, c) => (c[1] > m[1] ? c : m), [0, 0]);
+  const reviewed = YEARS.filter(y => YEAR_REVIEWS_MAP.has(String(y)));
+  const intro = `The archive's ${games.length.toLocaleString('en-US')} games span ${YEARS[0]} to ${YEARS[YEARS.length - 1]}. `
+    + `Each year page lists every game released that year, and the ${reviewed.length} years from ${reviewed[0]} to ${reviewed[reviewed.length - 1]} also have a written review of that year's major releases, hardware launches and industry events. `
+    + `${busiest} is the best-represented year, with ${busiestN} games. `
+    + `The few entries before 1971 are non-commercial games written for mainframes, minicomputers and laboratory equipment, before the first coin-operated video games went on sale.`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5331,17 +5495,18 @@ ${nav('years')}
     <h1>By Year</h1>
     <p>Browse the archive by release year</p>
 </section>
+<p class="platform-detail-desc" style="max-width:var(--reading);margin:0 auto var(--sp-8);padding:0 var(--sp-4)">${escapeHtml(intro)}</p>
 <div class="platforms-grid">${cards}</div>
 ${toggleScript()}
 </body>
 </html>`;
 }
 
-// A year page with one or two game cards and no written review is a thinner
+// A year page with fewer than five game cards and no written review is a thinner
 // copy of those games' own pages. Keep it for visitors browsing by year, but
 // keep it out of the index and the sitemap.
 function isThinYear(year) {
-  return (yearsIndex.get(year) || []).length < 3 && !YEAR_REVIEWS_MAP.has(String(year));
+  return (yearsIndex.get(year) || []).length < 5 && !YEAR_REVIEWS_MAP.has(String(year));
 }
 
 function yearDetailPage(year, review) {
@@ -5445,7 +5610,7 @@ ${toggleScript()}
 
 function publishersListPage() {
   const cards = PUBLISHERS.map(p => {
-    const count = (publisherGamesIndex.get(p.id) || []).length;
+    const count = (publisherGamesIndex.get(p.id) || []).length + ((publisherDevTwin.get(p.id) || {}).inHouse || 0);
     return `<a href="/publishers/${p.id}" class="platform-card">
       <div class="platform-card-name">${escapeHtml(p.name)}</div>
       <div class="platform-card-era">${escapeHtml(p.country)} &middot; ${escapeHtml(p.era)}</div>
@@ -5500,7 +5665,12 @@ ${nav('publishers')}
     ${titleList ? `<div class="dev-notable"><strong>Notable Titles:</strong><ul class="trivia-list">${titleList}</ul></div>` : ''}
     ${factList ? `<div class="dev-notable"><strong>Key Facts:</strong><ul class="trivia-list">${factList}</ul></div>` : ''}
   </div>
-  ${pGames.length > 0 ? `<h2 class="platform-games-heading">${pGames.length} Game${pGames.length !== 1 ? 's' : ''} in Archive</h2>
+  ${(() => {
+    const twin = publisherDevTwin.get(pub.id);
+    if (!twin) return '';
+    return `<p class="platform-detail-desc">The ${twin.inHouse} game${twin.inHouse !== 1 ? 's' : ''} ${escapeHtml(pub.name)} developed itself ${twin.inHouse !== 1 ? 'are' : 'is'} listed on its <a href="/developers/${twin.dev.id}">developer page</a>.${pGames.length ? ' Below are the games it published for other studios.' : ''}</p>`;
+  })()}
+  ${pGames.length > 0 ? `<h2 class="platform-games-heading">${pGames.length} Game${pGames.length !== 1 ? 's' : ''} ${publisherDevTwin.has(pub.id) ? 'Published for Other Studios' : 'in Archive'}</h2>
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>` : ''}
 ${sourcesBlock(pub)}</div>
 ${toggleScript()}
@@ -6719,12 +6889,46 @@ function statsPage() {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Archive Stats – Bosnan</title><meta name="description" content="How the Bosnan retro archive breaks down: games per platform, genre and decade, plus totals for essays, playable titles and reference sections."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('stats')}<div class="essay-wrapper"><div class="essay-header"><h1 class="essay-title">Archive Stats</h1><p class="essay-subtitle">By the numbers</p></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;margin-bottom:2.5rem">${statCard('Games', games.length)}${statCard('Platforms', PLATFORMS.length)}${statCard('Essays', totalEssays)}${statCard('Playable', playable, 'with play link')}${statCard('Sections', totalSections, 'profiles & articles')}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;flex-wrap:wrap"><div><h2 style="margin-bottom:1rem">Top Platforms</h2>${topPlatforms.map(([p, c]) => barRow(p, c, topPlatforms[0][1])).join('')}</div><div><h2 style="margin-bottom:1rem">Top Genres</h2>${topGenres.map(([g, c]) => barRow(g, c, topGenres[0][1])).join('')}</div></div><div style="margin-top:2rem"><h2 style="margin-bottom:1rem">By Decade</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0.8rem">${Object.entries(byDecade).sort().map(([d, c]) => `<div style="background:var(--surface-1);border-radius:6px;padding:0.8rem 1rem;text-align:center"><div style="font-size:1.3em;font-weight:700;color:var(--accent)">${c}</div><div style="font-size:0.85em">${escapeHtml(d)}</div></div>`).join('')}</div></div></div>${toggleScript()}</body></html>`;
 }
 
+// What actually changed, by the dates scripts/lastmod.js records per entry.
+// Thin game pages are noindexed, so they are left off this crawlable hub.
+const RECENT_DATE_FMT = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const recentDateLabel = d => RECENT_DATE_FMT.format(new Date(d + 'T00:00:00Z'));
+function recentUpdates() {
+  const byDate = (a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title);
+  const updatedGames = games
+    .map(g => ({ g, title: g.title, date: entryLastmod('games', g) }))
+    .filter(x => x.date && !gameContent(x.g).thin)
+    .sort(byDate);
+  const others = [];
+  for (const [slug, data] of clDataBySlug) {
+    const label = clLabelBySlug.get(slug) || sectionLabel(slug);
+    if (!label || slug === 'games') continue;
+    for (const e of data || []) {
+      const title = e.title || e.name;
+      const date = entryLastmod(slug, e);
+      if (title && date) others.push({ slug, e, title, date, label });
+    }
+  }
+  others.sort(byDate);
+  return { updatedGames, others };
+}
+
 function recentPage() {
-  const recentGames = [...games].sort((a, b) => b.year - a.year).slice(0, 48);
-  const recentEssays = ESSAYS.slice(-12).reverse();
-  const cardHtml = buildCardHtml(recentGames, EAGER_IMAGES);
-  const essayLinks = recentEssays.map(e => `<a href="/essays/${e.id}" class="platform-card"><div class="platform-card-name">${escapeHtml(e.title)}</div><p class="platform-card-desc">${escapeHtml((e.summary || '').substring(0, 100))}</p></a>`).join('');
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Recently Added – Bosnan</title><meta name="description" content="The newest essays and games added to the Bosnan retro archive, listed newest first so you can see what has changed since your last visit."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('recent')}<section class="platforms-hero"><h1>Recently Added</h1><p>The newest content in the archive</p></section><h2 style="max-width:var(--content);margin:1.5rem auto 1rem;padding:0 var(--sp-5)">Latest Essays</h2><div class="platforms-grid">${essayLinks}</div><h2 style="max-width:var(--content);margin:2rem auto 1rem;padding:0 var(--sp-5)">Games by Year (Newest First)</h2><div class="games-grid">${cardHtml}</div>${toggleScript()}</body></html>`;
+  const { updatedGames, others } = recentUpdates();
+  const wrap = 'max-width:var(--content);margin:2rem auto 1rem;padding:0 var(--sp-5)';
+  const groups = new Map();
+  for (const x of updatedGames.slice(0, 48)) {
+    if (!groups.has(x.date)) groups.set(x.date, []);
+    groups.get(x.date).push(x.g);
+  }
+  const gameHtml = [...groups].map(([date, list], i) =>
+    `<h3 style="${wrap};margin-top:1.25rem;font-size:1rem"><time datetime="${date}">${recentDateLabel(date)}</time></h3><div class="games-grid">${buildCardHtml(list, i === 0 ? EAGER_IMAGES : 0)}</div>`).join('');
+  const otherHtml = others.slice(0, 24).map(x => {
+    const desc = String(x.e.description || x.e.summary || '');
+    return `<a href="/${x.slug}/${escapeHtml(x.e.id)}" class="platform-card"><div class="platform-card-name">${escapeHtml(x.title)}</div><div class="platform-card-era">${escapeHtml(x.label)} &middot; <time datetime="${x.date}">${recentDateLabel(x.date)}</time></div><p class="platform-card-desc">${escapeHtml(desc.length > 140 ? desc.slice(0, 140).replace(/\s+\S*$/, '') + '…' : desc)}</p></a>`;
+  }).join('');
+  const newest = updatedGames[0] ? recentDateLabel(updatedGames[0].date) : '';
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Recently Updated – Bosnan</title><meta name="description" content="The game pages and archive entries most recently written or revised on Bosnan, newest first, with the date each one last changed."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('recent')}<section class="platforms-hero"><h1>Recently Updated</h1><p>Entries that were written or substantially revised most recently${newest ? `, newest first. Last update: ${newest}.` : '.'}</p></section><h2 style="${wrap}">Game pages</h2>${gameHtml}<h2 style="${wrap}">Other entries</h2><div class="platforms-grid">${otherHtml}</div>${toggleScript()}</body></html>`;
 }
 
 function timelinePage() {
