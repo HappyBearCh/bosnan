@@ -928,11 +928,14 @@ function sourcesSchema(item, src) {
     return c;
   }).filter(Boolean);
   if (!citations.length) return '';
-  const headline = item.title || item.name || item.term || '';
+  // Speedrun entries have no title field, only game and category; an empty
+  // headline is invalid, so build one or leave the property out.
+  const headline = item.title || item.name || item.term ||
+    (item.game ? `${item.game}${item.category ? ` ${item.category}` : ''} speedrun` : '');
   const json = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline,
+    headline: headline || undefined,
     citation: citations,
   }).replace(/</g, '\\u003c');
   return `<script type="application/ld+json">${json}</script>`;
@@ -1556,7 +1559,7 @@ function cssHead() {
 const DECADE_TABS = [...new Set(games.map(g => g.decade).filter(Boolean))].sort();
 const EAGER_IMAGES = 8;
 
-let cachedGamesListHtml = null;
+const cachedGamesListHtml = new Map();
 let cachedGenresListHtml = null;
 let cachedEssaysListHtml = null;
 let cachedYearsListHtml = null;
@@ -2935,20 +2938,14 @@ function cardImage(g, imgAttrs) {
 }
 
 // eagerCount: first N images get fetchpriority=high (no lazy), rest get loading=lazy
-function buildCardHtml(list, eagerCount = 0, withFilterData = false) {
+function buildCardHtml(list, eagerCount = 0) {
   return list.map((g, i) => {
     const imgAttrs = i < eagerCount
       ? `fetchpriority="high" decoding="async"`
       : `loading="lazy" decoding="async"`;
-    // The /games hub filters these in place, so the haystack it matches on
-    // travels with the card. That is what lets all 427 ship as real anchors.
-    const filterData = withFilterData
-      ? ` data-decade="${escapeHtml(g.decade)}" data-s="${escapeHtml(
-          [g.title, g.genre, g.platform, g.developer, g.year].join(" ").toLowerCase())}"`
-      : '';
-    // Kept compact: the /games hub renders all 425 of these on one page, where
-    // per-card markup decides the page's DOM size and weight.
-    return `<a href="/games/${g.id}" class="game-card"${filterData}><div class="game-card-img-wrap">${cardImage(g, imgAttrs)}${g.playUrl ? '<div class="game-card-playable">&#9654; Play</div>' : ''}</div><div class="game-card-body"><h3 class="game-card-title">${escapeHtml(g.title)}</h3><div class="game-card-meta">${escapeHtml(String(g.year))} · ${escapeHtml(g.genre)}</div><p class="game-card-platform">${escapeHtml(g.platform)}</p></div></a>`;
+    // Kept compact: hub and catalogue pages render 100+ of these at a time,
+    // where per-card markup decides the page's DOM size and weight.
+    return `<a href="/games/${g.id}" class="game-card"><div class="game-card-img-wrap">${cardImage(g, imgAttrs)}${g.playUrl ? '<div class="game-card-playable">&#9654; Play</div>' : ''}</div><div class="game-card-body"><h3 class="game-card-title">${escapeHtml(g.title)}</h3><div class="game-card-meta">${escapeHtml(String(g.year))} · ${escapeHtml(g.genre)}</div><p class="game-card-platform">${escapeHtml(g.platform)}</p></div></a>`;
   }).join('');
 }
 
@@ -3001,6 +2998,14 @@ function buildSitemapCache() {
     // per title, each already captioned. Declaring them as sitemap images is
     // the one discovery path Google Images has, since a crawler otherwise has
     // to reach them through the lazy-loaded card grids.
+    // The A–Z catalogue pages after the first; /games itself is a static URL.
+    const gameListUrls = Array.from({ length: gamesPageCount() - 1 }, (_, i) => `
+  <url>
+    <loc>${base}/games/page/${i + 2}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>`).join('');
     const gameUrls = games.filter(g => !gameContent(g).thin).map(g => `
   <url>
     <loc>${base}/games/${g.id}</loc>
@@ -3462,7 +3467,7 @@ function buildSitemapCache() {
     // submitted to Search Console keeps working without resubmission.
     const GROUPS = [
       ['core', [staticUrls]],
-      ['games', [gameUrls]],
+      ['games', [gameListUrls, gameUrls]],
       ['hardware', [platformUrls, hardwareUrls, arcadeBoardUrls, peripheralUrls, controllerUrls,
         soundChipUrls, gameEngineUrls, failedConsoleUrls, packagingUrls]],
       ['people', [developerUrls, publisherUrls, studioUrls, composerUrls, designerUrls,
@@ -3481,7 +3486,7 @@ function buildSitemapCache() {
     // but forgotten in GROUPS would silently vanish from the sitemap — the exact
     // way sales-figures went unlisted before — so count both and fall back to
     // the single-file sitemap rather than publish a lossy index.
-    const flat = `${staticUrls}${platformUrls}${developerUrls}${composerUrls}${franchiseUrls}${hardwareUrls}${designerUrls}${publisherUrls}${arcadeBoardUrls}${peripheralUrls}${lostGameUrls}${regionalUrls}${genreUrls}${essayUrls}${yearUrls}${decadeUrls}${magazineUrls}${boxArtUrls}${portUrls}${voiceActorUrls}${pixelArtistUrls}${producerUrls}${collectionUrls}${controversyUrls}${failedConsoleUrls}${gameEngineUrls}${soundChipUrls}${easterEggUrls}${cheatCodeUrls}${sequelUrls}${romHackUrls}${adCampaignUrls}${speedrunUrls}${criticUrls}${cancelledUrls}${localizationUrls}${prototypeUrls}${strategyGuideUrls}${cabinetArtUrls}${merchandiseUrls}${bootlegUrls}${competitiveUrls}${endingUrls}${bossfightUrls}${soundtrackUrls}${manualUrls}${difficultyUrls}${characterUrls}${coverStoryUrls}${controllerUrls}${disappointmentUrls}${levelUrls}${urbanLegendUrls}${glitchUrls}${packagingUrls}${multiplayerUrls}${comicUrls}${studioUrls}${importUrls}${speedrunTechUrls}${famousBugUrls}${retroRevivalUrls}${soundEffectUrls}${salesFigureUrls}${gameUrls}`;
+    const flat = `${staticUrls}${platformUrls}${developerUrls}${composerUrls}${franchiseUrls}${hardwareUrls}${designerUrls}${publisherUrls}${arcadeBoardUrls}${peripheralUrls}${lostGameUrls}${regionalUrls}${genreUrls}${essayUrls}${yearUrls}${decadeUrls}${magazineUrls}${boxArtUrls}${portUrls}${voiceActorUrls}${pixelArtistUrls}${producerUrls}${collectionUrls}${controversyUrls}${failedConsoleUrls}${gameEngineUrls}${soundChipUrls}${easterEggUrls}${cheatCodeUrls}${sequelUrls}${romHackUrls}${adCampaignUrls}${speedrunUrls}${criticUrls}${cancelledUrls}${localizationUrls}${prototypeUrls}${strategyGuideUrls}${cabinetArtUrls}${merchandiseUrls}${bootlegUrls}${competitiveUrls}${endingUrls}${bossfightUrls}${soundtrackUrls}${manualUrls}${difficultyUrls}${characterUrls}${coverStoryUrls}${controllerUrls}${disappointmentUrls}${levelUrls}${urbanLegendUrls}${glitchUrls}${packagingUrls}${multiplayerUrls}${comicUrls}${studioUrls}${importUrls}${speedrunTechUrls}${famousBugUrls}${retroRevivalUrls}${soundEffectUrls}${salesFigureUrls}${gameListUrls}${gameUrls}`;
     const countLocs = str => (str.match(/<loc>/g) || []).length;
     const grouped = GROUPS.map(([name, parts]) => [name, parts.join('')]);
     const complete = grouped.reduce((n, [, xml]) => n + countLocs(xml), 0) === countLocs(flat);
@@ -3599,11 +3604,18 @@ app.get('/api/search', (req, res) => {
   res.json(results.map(d => ({ title: d.title, sub: d.sub || d.label, href: d.href })));
 });
 
-app.get('/games', (req, res) => {
-  if (!cachedGamesListHtml) cachedGamesListHtml = gamesListPage();
+function sendGamesListPage(res, page) {
+  if (!cachedGamesListHtml.has(page)) cachedGamesListHtml.set(page, gamesListPage(page));
   res.set('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
   res.set('Link', `<${CSS_PATH}>; rel=preload; as=style`);
-  res.send(cachedGamesListHtml);
+  res.send(cachedGamesListHtml.get(page));
+}
+app.get('/games', (req, res) => sendGamesListPage(res, 1));
+app.get('/games/page/:n', (req, res) => {
+  const n = /^[0-9]+$/.test(req.params.n) ? Number(req.params.n) : NaN;
+  if (n === 1) return res.redirect(301, '/games');
+  if (!(n >= 2 && n <= gamesPageCount())) return res.status(404).send(notFoundPage());
+  sendGamesListPage(res, n);
 });
 
 app.get('/games/:id', (req, res) => {
@@ -4325,104 +4337,154 @@ ${toggleScript()}
 </html>`;
 }
 
-function gamesListPage() {
-  // Every game renders as a real anchor: the decade tabs and the search box
-  // below filter the cards already in the DOM, so nothing here is gated on JS.
-  const cardHtml = buildCardHtml(gamesSlim, EAGER_IMAGES, true);
+// /games used to render every game in the archive as one page of 3,494 cards
+// (several megabytes of markup) with a client-side filter, and its card text
+// made the big platform hubs read as near copies of it. It is now a hub that
+// routes readers by decade, platform and genre, followed by an A–Z catalogue
+// paginated at /games/page/N. Every game is still linked from exactly one
+// catalogue page, and search goes to /search, which covers the whole archive.
+// About 120 per page, spread evenly so the last page is not a stub.
+const GAMES_PER_PAGE = Math.ceil(games.length / Math.ceil(games.length / 120));
+const sortTitle = t => String(t).replace(/^(the|a|an)\s+/i, '');
+let gamesAZ = null;
+function gamesAlphabetical() {
+  if (!gamesAZ) {
+    gamesAZ = [...gamesSlim].sort((a, b) =>
+      sortTitle(a.title).localeCompare(sortTitle(b.title), 'en', { sensitivity: 'base' }) ||
+      (Number(a.year) || 0) - (Number(b.year) || 0));
+  }
+  return gamesAZ;
+}
+function gamesPageCount() {
+  return Math.ceil(gamesAlphabetical().length / GAMES_PER_PAGE);
+}
+function gamesPageSlice(n) {
+  return gamesAlphabetical().slice((n - 1) * GAMES_PER_PAGE, n * GAMES_PER_PAGE);
+}
+function gamesPageUrl(n) {
+  return n === 1 ? '/games' : `/games/page/${n}`;
+}
+
+function gamesPagerHtml(current) {
+  const total = gamesPageCount();
+  const links = [];
+  for (let n = 1; n <= total; n++) {
+    const list = gamesPageSlice(n);
+    const range = `${list[0].title} to ${list[list.length - 1].title}`;
+    links.push(n === current
+      ? `<span class="games-pager-current" aria-current="page">${n}</span>`
+      : `<a href="${gamesPageUrl(n)}" title="${escapeHtml(range)}">${n}</a>`);
+  }
+  const prev = current > 1 ? `<a href="${gamesPageUrl(current - 1)}" rel="prev">&#8592; Previous</a>` : '';
+  const next = current < total ? `<a href="${gamesPageUrl(current + 1)}" rel="next">Next &#8594;</a>` : '';
+  return `<nav class="games-pager" aria-label="A–Z catalogue pages">${prev}${links.join('')}${next}</nav>`;
+}
+
+function gamesSearchForm() {
+  return `<form class="games-search" action="/search" method="GET" role="search">
+        <input type="search" name="q" placeholder="Search ${games.length} games, people, platforms..." aria-label="Search the archive">
+        <button type="submit" class="btn">Search</button>
+    </form>`;
+}
+
+// Facts for the hub's intro and browse lists, computed so they can't drift
+// from the data.
+function gamesHubBrowseHtml() {
+  const years = games.map(g => Number(g.year)).filter(Boolean);
+  const platformCounts = PLATFORMS.map(p => [p, gamesForPlatform(p).length]).filter(([, c]) => c > 0)
+    .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name));
+  const genreCounts = GENRES.map(g => [g, (genreGamesIndex.get(g.id) || []).length]).filter(([, c]) => c > 0)
+    .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name));
+  const decadeCounts = DECADE_TABS.map(d => [d, (decadesIndex.get(d) || []).length]);
+  const top3 = platformCounts.slice(0, 3).map(([p, c]) => `${escapeHtml(p.name)} (${c})`);
+  const chip = (href, label, count) => `<a class="filter-btn" href="${href}">${escapeHtml(label)} <span class="games-chip-count">${count}</span></a>`;
+  return `
+    <p class="games-intro">The archive covers ${games.length.toLocaleString('en-US')} games released between ${Math.min(...years)} and ${Math.max(...years)} on ${platformCounts.length} platforms, from early computer experiments to the consoles and home computers of the early 2000s. The best-represented platforms are ${top3.slice(0, -1).join(', ')} and ${top3[top3.length - 1]}. Each game page describes the game and the people who made it, and lists its sources. Browse by decade, platform or genre below, or work through the full catalogue from A to Z.</p>
+
+    <section class="games-browse">
+        <h2>Browse by decade</h2>
+        <div class="filter-tabs">${decadeCounts.map(([d, c]) => chip(`/decades/${encodeURIComponent(d)}`, d, c)).join('')}</div>
+        <h2>Browse by platform</h2>
+        <div class="filter-tabs">${platformCounts.map(([p, c]) => chip(`/platforms/${p.id}`, p.shortName || p.name, c)).join('')}</div>
+        <h2>Browse by genre</h2>
+        <div class="filter-tabs">${genreCounts.map(([g, c]) => chip(`/genres/${g.id}`, g.name, c)).join('')}</div>
+    </section>`;
+}
+
+function gamesListPage(page = 1) {
+  const total = gamesPageCount();
+  const list = gamesPageSlice(page);
+  const first = (page - 1) * GAMES_PER_PAGE + 1;
+  const last = first + list.length - 1;
+  const range = `${list[0].title} to ${list[list.length - 1].title}`;
+  const cardHtml = buildCardHtml(list, page === 1 ? 0 : EAGER_IMAGES);
+  const url = `${SITE_URL}${gamesPageUrl(page)}`;
 
   const itemListSchema = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: `Retro Games Archive – ${games.length} classic games`,
-    numberOfItems: games.length,
-    itemListElement: gamesSlim.slice(0, HUB_ITEMLIST_MAX).map((g, i) => ({
-      '@type': 'ListItem', position: i + 1, name: g.title, url: `${SITE_URL}/games/${g.id}`,
+    name: page === 1 ? `Retro Games Archive – ${games.length} classic games` : `Retro games A–Z, page ${page} of ${total}`,
+    numberOfItems: list.length,
+    itemListElement: list.map((g, i) => ({
+      '@type': 'ListItem', position: first + i, name: g.title, url: `${SITE_URL}/games/${g.id}`,
     })),
   });
 
-  return `<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All ${games.length} Retro Games, ${ARCHIVE_SPAN_DASH} – Bosnan Archive</title>
-    <meta name="description" content="Browse ${games.length} legendary retro games from ${ARCHIVE_SPAN}. Search by title, genre, platform, or decade.">
-    <meta property="og:title" content="Retro Games Archive – Bosnan">
-    <meta property="og:description" content="Browse ${games.length} legendary retro games from ${ARCHIVE_SPAN}.">
-    <meta property="og:type" content="website">
-    <script type="application/ld+json">${itemListSchema}</script>
-    ${cssHead()}
-</head>
-<body>
-${nav('games')}
+  const title = page === 1
+    ? `All ${games.length} Retro Games, ${ARCHIVE_SPAN_DASH} – Bosnan Archive`
+    : `Retro Games A–Z, Page ${page} of ${total} – Bosnan Archive`;
+  const description = page === 1
+    ? `Browse ${games.length} retro games from ${ARCHIVE_SPAN} by decade, platform or genre, or page through the full A–Z catalogue.`
+    : `Page ${page} of ${total} of the Bosnan archive's A–Z game catalogue: ${range}, games ${first} to ${last} of ${games.length}.`;
 
+  const header = page === 1 ? `
 <section class="games-hero">
     <h1>Retro Games Archive</h1>
     <p>A collection of legendary games from ${ARCHIVE_SPAN}</p>
 </section>
 
 <div class="games-controls">
-    <div class="search-wrapper">
-        <input type="text" id="searchInput" placeholder="Search games, genres, platforms..." autocomplete="off">
-        <span class="search-icon">&#9906;</span>
-    </div>
-    <div class="filter-tabs">
-        <button class="filter-btn active" data-decade="all">All Eras</button>
-        ${DECADE_TABS.map(d => `<button class="filter-btn" data-decade="${escapeHtml(d)}">${escapeHtml(d)}</button>`).join('')}
-    </div>
+    ${gamesSearchForm()}
 </div>
+<div class="games-hub">${gamesHubBrowseHtml()}
+</div>` : `
+<section class="games-hero">
+    <h1>All Games A–Z: Page ${page} of ${total}</h1>
+    <p>Games ${first} to ${last} of ${games.length}, from ${escapeHtml(list[0].title)} to ${escapeHtml(list[list.length - 1].title)}</p>
+</section>
 
-<div class="games-count" id="gamesCount">${gamesSlim.length} games in archive</div>
+<div class="games-controls">
+    ${gamesSearchForm()}
+</div>
+<p class="games-count"><a href="/games">&#8592; Browse by decade, platform or genre</a></p>`;
 
-<h2 class="sr-only">All games</h2>
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${escapeHtml(title)}</title>
+    <meta name="description" content="${escapeHtml(description)}">
+    <meta property="og:title" content="${escapeHtml(page === 1 ? 'Retro Games Archive – Bosnan' : title)}">
+    <meta property="og:description" content="${escapeHtml(description)}">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="${url}">${page > 1 ? `
+    <link rel="prev" href="${SITE_URL}${gamesPageUrl(page - 1)}">` : ''}${page < total ? `
+    <link rel="next" href="${SITE_URL}${gamesPageUrl(page + 1)}">` : ''}
+    <script type="application/ld+json">${itemListSchema}</script>
+    ${cssHead()}
+</head>
+<body>
+${nav('games')}
+${header}
+
+<h2 class="games-az-heading">${page === 1 ? `All games A–Z <span class="games-az-sub">page 1 of ${total}: ${escapeHtml(range)}</span>` : `Games ${first}–${last}`}</h2>
+${gamesPagerHtml(page)}
 <div class="games-grid" id="gamesGrid">${cardHtml}
 </div>
-
-<div class="no-results" id="noResults" style="display:none">
-    <p>No games found matching your search.</p>
-    <button class="btn" onclick="clearSearch()">Clear Search</button>
-</div>
+${gamesPagerHtml(page)}
 
 ${toggleScript()}
-<script>
-// Filters the server-rendered cards in place. The previous version shipped
-// every game a second time as a JSON array and rebuilt the grid from it,
-// which cost 93.6 KB and left 395 of 427 games reachable only by running JS.
-const cards = Array.from(document.querySelectorAll('#gamesGrid .game-card'));
-const grid = document.getElementById('gamesGrid');
-const noResults = document.getElementById('noResults');
-const countEl = document.getElementById('gamesCount');
-let currentDecade = 'all', currentQuery = '', debounceTimer = null;
-
-function applyFilter() {
-    const q = currentQuery.trim().toLowerCase();
-    let shown = 0;
-    for (const c of cards) {
-        const ok = (currentDecade === 'all' || c.dataset.decade === currentDecade)
-            && (!q || c.dataset.s.indexOf(q) !== -1);
-        c.style.display = ok ? '' : 'none';
-        if (ok) shown++;
-    }
-    countEl.textContent = shown === cards.length
-        ? cards.length + ' games in archive'
-        : shown + ' of ' + cards.length + ' games';
-    noResults.style.display = shown === 0 ? 'block' : 'none';
-    grid.style.display = shown === 0 ? 'none' : '';
-}
-function clearSearch() { document.getElementById('searchInput').value = ''; currentQuery = ''; applyFilter(); }
-document.getElementById('searchInput').addEventListener('input', e => {
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => { currentQuery = e.target.value; applyFilter(); }, 200);
-});
-document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentDecade = btn.dataset.decade;
-        applyFilter();
-    });
-});
-</script>
 </body>
 </html>`;
 }
@@ -4761,32 +4823,56 @@ function platformCoverageHtml(platform) {
   </section>`;
 }
 
+// Counts the most frequent values of one game field across a listing, ignoring
+// placeholders and anything that appears only once.
+function topValues(list, valueOf, n) {
+  const counts = new Map();
+  for (const g of list) {
+    const v = String(valueOf(g) || '').trim();
+    if (v && !/^(various|multiple|unknown)$/i.test(v)) counts.set(v, (counts.get(v) || 0) + 1);
+  }
+  return [...counts].filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+}
+
+const LISTING_FACETS = {
+  developer: { one: 'developer', many: 'developers', value: g => g.developer, show: (v, c) => `${escapeHtml(v)} (${c})` },
+  genre: { one: 'genre', many: 'genres', lead: 'most common', value: g => g.genre,
+    show: v => escapeHtml(/^[A-Z0-9]{2,}$/.test(v) ? v : v.toLowerCase()) },
+  platform: { one: 'platform', many: 'platforms', value: g => {
+    const p = PLATFORMS.find(P => P.id === resolvePlatformId(g.platform));
+    return p ? (p.shortName || p.name) : '';
+  }, show: (v, c) => `${escapeHtml(v)} (${c})` },
+};
+
+// A few facts drawn from a listing's own games, so that the listing reads as
+// more than a run of cards repeated from /games and the other hubs.
+function listingSummaryHtml(list, noun, facets, closing, cls = 'platform-detail-desc', showYears = true) {
+  if (list.length < 3) return '';
+  const years = list.map(g => Number(g.year)).filter(Boolean);
+  const joinAnd = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
+  let text = `The archive holds ${list.length.toLocaleString('en-US')} ${noun}`;
+  if (showYears && years.length) {
+    const lo = Math.min(...years), hi = Math.max(...years);
+    text += lo === hi ? `, all released in ${lo}` : `, released between ${lo} and ${hi}`;
+  }
+  text += '.';
+  for (const key of facets) {
+    const f = LISTING_FACETS[key];
+    const vals = topValues(list, f.value, 3).map(([v, c]) => f.show(v, c));
+    if (!vals.length) continue;
+    const lead = f.lead || 'best-represented';
+    text += vals.length > 1 ? ` The ${lead} ${f.many} are ${joinAnd(vals)}.` : ` The ${lead} ${f.one} is ${vals[0]}.`;
+  }
+  return `<p class="${cls}">${text}${closing ? ` ${closing}` : ''}</p>`;
+}
+
 // A few facts drawn from the platform's own games. Listed in the archive's
 // order, the arcade and DOS pages repeated long runs of /games card for card
 // (79–82% of the same text); oldest-first reads as the platform's timeline and
 // no longer mirrors the full listing.
 function platformSummaryHtml(platform, list) {
-  if (list.length < 3) return '';
-  const years = list.map(g => Number(g.year)).filter(Boolean);
-  const top = (key, n) => {
-    const counts = new Map();
-    for (const g of list) {
-      const v = (g[key] || '').trim();
-      if (v && !/^(various|multiple|unknown)$/i.test(v)) counts.set(v, (counts.get(v) || 0) + 1);
-    }
-    return [...counts].filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
-  };
-  const name = escapeHtml(platform.shortName || platform.name);
-  const devs = top('developer', 3).map(([d, c]) => `${escapeHtml(d)} (${c})`);
-  const genres = top('genre', 3).map(([g]) => escapeHtml(/^[A-Z0-9]{2,}$/.test(g) ? g : g.toLowerCase()));
-  const list3 = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
-  let text = `The archive holds ${list.length} ${name} games`;
-  const lo = Math.min(...years), hi = Math.max(...years);
-  if (years.length) text += lo === hi ? `, all released in ${lo}` : `, released between ${lo} and ${hi}`;
-  text += '.';
-  if (devs.length) text += devs.length > 1 ? ` The best-represented developers are ${list3(devs)}.` : ` The best-represented developer is ${devs[0]}.`;
-  if (genres.length) text += genres.length > 1 ? ` The most common genres are ${list3(genres)}.` : ` The most common genre is ${genres[0]}.`;
-  return `<p class="platform-detail-desc">${text} They are listed below from oldest to newest.</p>`;
+  return listingSummaryHtml(list, `${escapeHtml(platform.shortName || platform.name)} games`,
+    ['developer', 'genre'], 'They are listed below from oldest to newest.');
 }
 
 function platformDetailPage(platform) {
@@ -4950,6 +5036,7 @@ ${nav('genres')}
 
     <div class="genre-games-section" id="games-section">
       <h2 class="genre-games-heading">${count} Game${count !== 1 ? 's' : ''} in Archive</h2>
+      ${listingSummaryHtml(genreGames, 'games in this genre', ['platform', 'developer'])}
       <div class="games-grid" id="gamesGrid">${cardHtml}</div>
     </div>
   </div>
@@ -5179,6 +5266,7 @@ ${nav('developers')}
   </div>
 
   <h2 class="platform-games-heading">${devGames.length} Game${devGames.length !== 1 ? 's' : ''} in Archive</h2>
+  ${listingSummaryHtml(devGames, `games developed or published by ${escapeHtml(dev.name)}`, ['platform', 'genre'])}
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>
 ${sourcesBlock(dev)}</div>
 
@@ -5541,6 +5629,7 @@ ${nav('years')}
   </div>
   ${reviewHtml}
   <h2 style="margin-bottom:1rem">Games from ${year}</h2>
+  ${listingSummaryHtml(yGames, `games released in ${year}`, ['platform', 'genre', 'developer'], '', 'platform-detail-desc', false)}
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>
   ${review ? sourcesBlock(review, true) : ''}
 </div>
@@ -5671,6 +5760,7 @@ ${nav('publishers')}
     return `<p class="platform-detail-desc">The ${twin.inHouse} game${twin.inHouse !== 1 ? 's' : ''} ${escapeHtml(pub.name)} developed itself ${twin.inHouse !== 1 ? 'are' : 'is'} listed on its <a href="/developers/${twin.dev.id}">developer page</a>.${pGames.length ? ' Below are the games it published for other studios.' : ''}</p>`;
   })()}
   ${pGames.length > 0 ? `<h2 class="platform-games-heading">${pGames.length} Game${pGames.length !== 1 ? 's' : ''} ${publisherDevTwin.has(pub.id) ? 'Published for Other Studios' : 'in Archive'}</h2>
+  ${listingSummaryHtml(pGames, publisherDevTwin.has(pub.id) ? `games ${escapeHtml(pub.name)} published for other studios` : `games published by ${escapeHtml(pub.name)}`, ['platform', 'developer', 'genre'])}
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>` : ''}
 ${sourcesBlock(pub)}</div>
 ${toggleScript()}
@@ -5929,6 +6019,7 @@ ${nav('decades')}
     <p>${dGames.length} game${dGames.length !== 1 ? 's' : ''} in the archive from this decade</p>
 </section>${overview}
 <h2 class="${overview ? 'decade-games-heading' : 'sr-only'}">Games from the ${escapeHtml(decade)}</h2>
+${listingSummaryHtml(dGames, `games from the ${escapeHtml(decade)}`, ['platform', 'genre', 'developer'], 'They are listed below from oldest to newest.', 'decade-games-summary')}
 <div class="games-grid" id="gamesGrid">${cardHtml}</div>
 ${toggleScript()}
 </body>

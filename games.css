@@ -1908,3 +1908,114 @@ body > .crumbs {
     font-size: var(--fs-xs);
     color: var(--text-faint);
 }
+
+/* ================== HUB + A-Z PAGES ================== */
+.games-search {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.games-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    background: var(--surface-1);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    font-size: 15px;
+}
+
+.games-search input:focus {
+    outline: 2px solid var(--focus);
+    outline-offset: 1px;
+}
+
+.games-hub {
+    max-width: var(--content);
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.games-intro {
+    max-width: 760px;
+    margin: 18px auto 8px;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+.games-browse h2,
+.games-az-heading {
+    font-size: 20px;
+    color: var(--accent);
+    margin: 28px 0 12px;
+}
+
+.games-az-heading {
+    max-width: var(--content);
+    margin: 36px auto 12px;
+    padding: 0 20px;
+}
+
+.games-az-sub {
+    font-size: 14px;
+    font-weight: normal;
+    color: var(--text-faint);
+}
+
+a.filter-btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.games-chip-count {
+    color: var(--text-faint);
+    font-weight: normal;
+    margin-left: 4px;
+}
+
+.games-pager {
+    max-width: var(--content);
+    margin: 16px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+}
+
+.games-pager a,
+.games-pager span {
+    padding: 6px 11px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--text-muted);
+}
+
+.games-pager a:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+.games-pager .games-pager-current {
+    background: var(--accent-strong);
+    border-color: var(--accent);
+    color: var(--on-accent-strong);
+}
+
+/* Listing summary on decade pages */
+.decade-games-summary {
+    max-width: var(--content);
+    margin: 0 auto var(--sp-6);
+    padding: 0 20px;
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
