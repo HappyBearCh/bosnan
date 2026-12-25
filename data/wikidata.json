@@ -103904,40 +103904,6 @@
     "gamefaqs": "https://gamefaqs.gamespot.com/-/577445-"
    }
   },
-  "kaeru-no-tame-ni-kane-wa-naru": {
-   "qid": "Q6346017",
-   "wiki": "Kaeru no Tame ni Kane wa Naru",
-   "released": [
-    {
-     "date": "1992-09-04",
-     "region": null,
-     "platform": null
-    }
-   ],
-   "credits": {
-    "producer": [
-     {
-      "qid": "Q3280923",
-      "name": "Makoto Kano"
-     }
-    ],
-    "composer": [
-     {
-      "qid": "Q1371555",
-      "name": "Kazumi Totaka"
-     }
-    ]
-   },
-   "verified": true,
-   "modes": [
-    "single-player video game"
-   ],
-   "links": {
-    "mobygames": "https://www.mobygames.com/game/25580/",
-    "igdb": "https://www.igdb.com/games/kaeru-no-tame-ni-kane-wa-naru",
-    "gamefaqs": "https://gamefaqs.gamespot.com/-/569755-"
-   }
-  },
   "super-soccer-1991": {
    "qid": "Q1724425",
    "wiki": "Super Formation Soccer",

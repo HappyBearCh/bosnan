@@ -25,6 +25,21 @@ const NOINDEX_TOOL_PAGES = new Set(['/quiz', '/wordsearch', '/stats', '/on-this-
 // can treat the apex and every subdomain of it as ours, whichever is canonical.
 const CANONICAL_APEX = SITE_HOST.split('.').slice(-2).join('.');
 const SITE_NAME = 'Bosnan Retro Games Archive';
+
+// ---- Advertising and contact settings --------------------------------------
+// AdSense publisher ID ("ca-pub-" + 16 digits). Empty means no ad code, no
+// ads.txt and the strict CSP. Set it here or as the ADSENSE_CLIENT env var.
+const ADSENSE_CLIENT = (process.env.ADSENSE_CLIENT || '').trim();
+const ADS_ENABLED = /^ca-pub-\d{16}$/.test(ADSENSE_CLIENT);
+if (ADSENSE_CLIENT && !ADS_ENABLED) console.warn('[ads] ADSENSE_CLIENT is not a valid ca-pub-… ID; ads stay off');
+// Optional public address for /contact and /privacy. Without it, both point to
+// the project's public issue tracker.
+const CONTACT_EMAIL = (process.env.CONTACT_EMAIL || '').trim();
+const ISSUES_URL = 'https://github.com/HappyBearCh/bosnan/issues';
+// Off: these links lead to third-party copies of commercial games, mostly with
+// no evidence the rights holder agreed. AdSense's copyright policy covers
+// linking to such copies as well as hosting them. The data is kept.
+const SHOW_THIRD_PARTY_GAME_LINKS = false;
 // Derived from the newest data file's mtime, so it moves only when content
 // actually changes — a per-request "today" lastmod teaches crawlers to ignore
 // the field entirely, and a hardcoded date goes stale the moment data lands.
@@ -310,6 +325,8 @@ for (const [retired, kept] of [
   // Slugs that named a different game than the page holds.
   ['q10-tankbuster', 'xenon'],
   ['lemmings-early', 'rick-dangerous'],
+  // Japanese and English titles of one game.
+  ['kaeru-no-tame-ni-kane-wa-naru', 'for-the-frog-the-bell-tolls'],
 ]) GAME_ALIASES.set(retired, kept);
 
 // Structured facts from Wikidata (CC0 1.0), written by scripts/sync-wikidata.js
@@ -325,6 +342,7 @@ for (const g of games) {
   const w = WIKIDATA.games[g.id];
   if (w && w.play && !g.playUrl) g.playUrl = w.play;
 }
+if (!SHOW_THIRD_PARTY_GAME_LINKS) for (const g of games) { delete g.playUrl; delete g.downloadUrl; }
 const GENRES = dedupe(require('./data/genres'));
 // Essays are deduped on title, not id: an essay title is its identity, and the
 // two "The Demo Scene" entries landed under different slugs.
@@ -336,6 +354,13 @@ const FRANCHISES = require('./data/franchises');
 const HARDWARE = require('./data/hardware');
 const DESIGNERS = require('./data/designers');
 const REGIONAL = require('./data/regional');
+// Reading times are worked out from the text. The figures typed into the data
+// files claimed about three times the real length, so they are ignored.
+const READING_WPM = 230;
+for (const e of [...ESSAYS, ...REGIONAL]) {
+  const text = [e.summary, ...(e.sections || []).map(s => `${s.title} ${s.html}`)].join(' ').replace(/<[^>]+>/g, ' ');
+  e.readTime = `${Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / READING_WPM))} min read`;
+}
 const PUBLISHERS = require('./data/publishers');
 const ARCADE_BOARDS = require('./data/arcade-boards');
 const PERIPHERALS = require('./data/peripherals');
@@ -516,14 +541,12 @@ const NAMED_ENTITY_SECTIONS = new Map([
   // the site — they do not need the help.
 ]);
 const essayTitleByLen = new Map();
-let essayMaxTitleWords = 0;
 const addMinedName = (raw) => {
   const k = clNorm(raw);
   const n = k ? k.split(' ').length : 0;
   if (n < 2) return;
   if (!essayTitleByLen.has(n)) essayTitleByLen.set(n, new Map());
   if (!essayTitleByLen.get(n).has(k)) essayTitleByLen.get(n).set(k, String(raw));
-  if (n > essayMaxTitleWords) essayMaxTitleWords = n;
 };
 for (const [, data] of NAMED_ENTITY_SECTIONS) {
   if (Array.isArray(data)) for (const e of data) if (e) addMinedName(clTitle(e));
@@ -545,7 +568,6 @@ for (const g of games) {
   if (n < 2) continue;
   if (!essayTitleByLen.has(n)) essayTitleByLen.set(n, new Map());
   if (!essayTitleByLen.get(n).has(k)) essayTitleByLen.get(n).set(k, g.title);
-  if (n > essayMaxTitleWords) essayMaxTitleWords = n;
 }
 // Longest-match-wins scan, so "Super Mario Bros. 3" is not recorded as the
 // separate game "Super Mario Bros.".
@@ -553,37 +575,48 @@ for (const g of games) {
 // to spell a name: "the one" (The One magazine), "space race", "life force".
 // A hit only counts if the prose writes it as a name, with each capitalised
 // word of the name capitalised in the text too.
-const mentionPatterns = new Map();
-function writtenAsName(title, text) {
-  if (!mentionPatterns.has(title)) {
-    const toks = String(title).match(/[\p{L}\p{N}]+/gu) || [];
-    const src = toks.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[^\\p{L}\\p{N}]+');
+// Both steps compare whole words, so the text is split once. Running a Unicode
+// regex per title and joining every word run used to take most of the boot time.
+const nameTokens = new Map();
+const splitWords = t => String(t).match(/[\p{L}\p{N}]+/gu) || [];
+function writtenAsName(title, words, lower) {
+  if (!nameTokens.has(title)) {
+    const toks = splitWords(title);
     // Which words must keep their capital: capitalised words longer than two
     // letters ("Live A Live" -> both Lives), except a leading "The", which
     // prose lowercases ("the Bitmap Brothers"). "The One" still needs "One".
     const caps = toks.map((t, i) => t.length > 2 && t[0] !== t[0].toLowerCase() && !(i === 0 && toks.length > 1 && t === 'The'));
-    mentionPatterns.set(title, toks.length ? { re: new RegExp(`(?<![\\p{L}\\p{N}])${src}(?![\\p{L}\\p{N}])`, 'giu'), caps } : null);
+    nameTokens.set(title, { toks: toks.map(t => t.toLowerCase()), caps });
   }
-  const p = mentionPatterns.get(title);
-  if (!p) return true;
-  p.re.lastIndex = 0;
-  for (const m of text.matchAll(p.re)) {
-    const got = m[0].match(/[\p{L}\p{N}]+/gu) || [];
-    if (p.caps.every((c, i) => !c || (got[i] && got[i][0] !== got[i][0].toLowerCase()))) return true;
+  const { toks, caps } = nameTokens.get(title);
+  if (!toks.length) return true;
+  for (let at = lower.indexOf(toks[0]); at !== -1; at = lower.indexOf(toks[0], at + 1)) {
+    if (toks.every((t, i) => lower[at + i] === t
+      && (!caps[i] || words[at + i][0] !== lower[at + i][0]))) return true;
   }
   return false;
 }
+// First word of a title -> the title lengths worth trying from that word.
+const titleLengthsByFirstWord = new Map();
+for (const [n, bucket] of [...essayTitleByLen].sort((a, b) => b[0] - a[0])) {
+  for (const k of bucket.keys()) {
+    const first = k.slice(0, k.indexOf(' '));
+    if (!titleLengthsByFirstWord.has(first)) titleLengthsByFirstWord.set(first, new Set());
+    titleLengthsByFirstWord.get(first).add(n);
+  }
+}
 function mineGameMentions(text) {
-  const words = clNorm(text).split(' ');
+  const norm = clNorm(text).split(' ');
   const hits = new Set();
-  for (let i = 0; i < words.length; i++) {
-    for (let n = Math.min(essayMaxTitleWords, words.length - i); n >= 2; n--) {
-      const bucket = essayTitleByLen.get(n);
-      const title = bucket && bucket.get(words.slice(i, i + n).join(' '));
+  for (let i = 0; i < norm.length; i++) {
+    for (const n of titleLengthsByFirstWord.get(norm[i]) || []) {
+      if (n > norm.length - i) continue;
+      const title = essayTitleByLen.get(n).get(norm.slice(i, i + n).join(' '));
       if (title) { hits.add(title); i += n - 1; break; }
     }
   }
-  return [...hits].filter(t => writtenAsName(t, text));
+  const words = splitWords(text), lower = words.map(w => w.toLowerCase());
+  return [...hits].filter(t => writtenAsName(t, words, lower));
 }
 // Every string an entry carries, flattened, so the miner reads the same prose a
 // visitor does: the text fields, the bullet arrays (`keyFacts`,
@@ -1497,7 +1530,10 @@ const DECADES = [...decadesIndex.keys()].sort();
 // to its nearest indexable neighbours by year and platform, which spreads the
 // links across the archive. Built on first use, because thinness comes from
 // gameContent(), whose constants are declared further down the file.
-let relatedGamesIndex = null;
+// Neighbours are ranked per game on request: ranking all 3,494 up front made the
+// first game page after a cold start wait for every other game's list.
+let relatedGroups = null;
+const relatedGamesIndex = new Map();
 function pairHash(a, b) {
   let h = 0;
   for (const ch of a + '|' + b) h = (h * 31 + ch.charCodeAt(0)) | 0;
@@ -1511,8 +1547,7 @@ function nearestGames(game, list, n, used) {
     .slice(0, n).map(x => x[0]);
 }
 function relatedGamesFor(game) {
-  if (!relatedGamesIndex) {
-    relatedGamesIndex = new Map();
+  if (!relatedGroups) {
     const pool = games.filter(g => !gameContent(g).thin);
     const group = key => {
       const m = new Map();
@@ -1524,16 +1559,16 @@ function relatedGamesFor(game) {
       }
       return m;
     };
-    const byDevKey = group('developer'), byGenreKey = group('genre');
-    for (const g of games) {
-      const used = new Set([g.id]);
-      const byDev = nearestGames(g, byDevKey.get((g.developer || '').toLowerCase()) || [], 4, used);
-      byDev.forEach(x => used.add(x.id));
-      const byGenre = nearestGames(g, byGenreKey.get((g.genre || '').toLowerCase()) || [], 6 - byDev.length, used);
-      relatedGamesIndex.set(g.id, [...byDev, ...byGenre]);
-    }
+    relatedGroups = { byDev: group('developer'), byGenre: group('genre') };
   }
-  return relatedGamesIndex.get(game.id) || [];
+  if (!relatedGamesIndex.has(game.id)) {
+    const used = new Set([game.id]);
+    const byDev = nearestGames(game, relatedGroups.byDev.get((game.developer || '').toLowerCase()) || [], 4, used);
+    byDev.forEach(x => used.add(x.id));
+    const byGenre = nearestGames(game, relatedGroups.byGenre.get((game.genre || '').toLowerCase()) || [], 6 - byDev.length, used);
+    relatedGamesIndex.set(game.id, [...byDev, ...byGenre]);
+  }
+  return relatedGamesIndex.get(game.id);
 }
 
 // ── CSS merge: one HTTP request instead of two ──────────────────────────────
@@ -1590,7 +1625,7 @@ app.use(compression());
 // those out is a larger job. What it does fix is the source list — scripts can
 // only come from this origin and Google Tag Manager, nothing can frame the
 // site, and no <form>, <base> or plugin can point off-site.
-const CSP = [
+const CSP_STRICT = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
   "style-src 'self' 'unsafe-inline'",
@@ -1602,6 +1637,23 @@ const CSP = [
   "form-action 'self'",
   "frame-ancestors 'none'",
 ].join('; ');
+// Ads and Google's consent dialog load scripts, frames and images from hosts
+// Google does not publish as a fixed list, so a host allowlist breaks them.
+// Used only while ads are on; the non-ad protections stay the same.
+const CSP_ADS = [
+  "default-src 'self' https:",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:",
+  "style-src 'self' 'unsafe-inline' https:",
+  "img-src 'self' data: blob: https:",
+  "connect-src 'self' https:",
+  "frame-src 'self' https:",
+  "font-src 'self' data: https:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join('; ');
+const CSP = ADS_ENABLED ? CSP_ADS : CSP_STRICT;
 app.use((req, res, next) => {
   res.set({
     'Content-Security-Policy': CSP,
@@ -1800,10 +1852,28 @@ const GA_MEASUREMENT_ID = 'G-7PKQSXLCD8';
 // main-thread blocking on mobile), competing with the first render. Commands are
 // queued in dataLayer immediately, so the pageview is still recorded; only the
 // library download waits until the page has loaded and the browser is idle.
+const CONSENT_REGIONS = ('AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE ' +
+  'IS LI NO GB CH').split(' ');
+// The account tag proves ownership on every page; the ad script goes only on
+// indexable content pages. Google does not allow ads on error, search or
+// navigation-only screens, nor on policy pages worth keeping clean.
+const AD_FREE_PATHS = new Set(['/about', '/privacy', '/contact', '/browse', '/search', '/bookmarks']);
+function adsHead(cleanPath, body, status) {
+  if (!ADS_ENABLED) return '';
+  let out = `\n    <meta name="google-adsense-account" content="${ADSENSE_CLIENT}">`;
+  if (status === 200 && !AD_FREE_PATHS.has(cleanPath) && !NOINDEX_TOOL_PAGES.has(cleanPath)
+    && !/<meta name="robots" content="noindex/.test(body)) {
+    out += `\n    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
+  }
+  return out;
+}
 const GA_SNIPPET = `\n    <!-- Google tag (gtag.js), loaded after the page -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      // No analytics or ad cookies in the EEA, UK or Switzerland until a
+      // consent dialog reports that the visitor agreed.
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500, region: ${JSON.stringify(CONSENT_REGIONS)} });
       gtag('js', new Date());
       gtag('config', '${GA_MEASUREMENT_ID}');
       window.addEventListener('load', function () {
@@ -1889,14 +1959,12 @@ const clDataBySlug = new Map([
 // override here.
 const SIBLING_SECTION_LABELS = new Map([['genres', 'Genres']]);
 const SIBLING_COUNT = 4;
-const siblingCache = new Map(); // slug -> Map(entry id -> [{ slug, id, title }])
+const siblingCache = new Map(); // slug -> function(entry id) -> [{ slug, id, title }]
 
 function buildSiblingIndex(slug) {
   const data = clDataBySlug.get(slug);
   const docs = Array.isArray(data) ? data.filter(e => e && e.id) : [];
-  const byId = new Map();
-  siblingCache.set(slug, byId);
-  if (docs.length < 2) return byId;
+  if (docs.length < 2) { siblingCache.set(slug, () => null); return; }
 
   const terms = docs.map(siblingTerms);
   // term -> the documents holding it, so scoring walks only the entries that
@@ -1914,7 +1982,11 @@ function buildSiblingIndex(slug) {
   const maxDf = Math.max(2, Math.floor(n * 0.4));
   const ref = i => ({ slug, id: docs[i].id, title: clTitle(docs[i]) });
 
-  for (let i = 0; i < n; i++) {
+  // Each entry is scored when its own page is first asked for. Scoring the whole
+  // section at once is quadratic, and with 3,494 games it stalled a cold start.
+  const indexById = new Map(docs.map((d, i) => [d.id, i]));
+  const byId = new Map();
+  const rank = i => {
     const scores = new Map();
     for (const w of terms[i]) {
       const post = postings.get(w);
@@ -1934,9 +2006,12 @@ function buildSiblingIndex(slug) {
       const j = (i + k) % n;
       if (j !== i && !picked.includes(j)) picked.push(j);
     }
-    byId.set(docs[i].id, picked.slice(0, SIBLING_COUNT).map(ref));
-  }
-  return byId;
+    return picked.slice(0, SIBLING_COUNT).map(ref);
+  };
+  siblingCache.set(slug, id => {
+    if (!byId.has(id)) byId.set(id, indexById.has(id) ? rank(indexById.get(id)) : null);
+    return byId.get(id);
+  });
 }
 
 // "More in Essays" — the section's closest entries to this one. Reuses the
@@ -1946,7 +2021,7 @@ function siblingsBlock(cleanPath) {
   const [, slug, id] = cleanPath.split('/');
   if (!slug || !id || !clDataBySlug.has(slug)) return '';
   if (!siblingCache.has(slug)) buildSiblingIndex(slug);
-  const sibs = siblingCache.get(slug).get(id);
+  const sibs = siblingCache.get(slug)(id);
   if (!sibs || !sibs.length) return '';
   const label = SIBLING_SECTION_LABELS.get(slug) || sectionLabel(slug) || slug;
   const links = sibs.map(r =>
@@ -2348,6 +2423,7 @@ app.use((req, res, next) => {
 
       let extra = '';
       if (!body.includes(GA_MEASUREMENT_ID)) extra += GA_SNIPPET;
+      extra += adsHead(cleanPath, body, res.statusCode);
       if (!body.includes('rel="canonical"')) extra += `\n    <link rel="canonical" href="${canonical}">`;
       // Opt in to full-size image thumbnails and full text snippets in the
       // SERP. An image-led archive loses clicks to the default small thumbnail.
@@ -2696,6 +2772,20 @@ app.get('/about', (req, res) => {
   res.send(cachedAboutHtml);
 });
 
+for (const [route, render] of [['/privacy', privacyPage], ['/contact', contactPage]]) {
+  app.get(route, (req, res) => {
+    res.set('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+    res.send(render());
+  });
+}
+app.get('/ads.txt', (req, res, next) => {
+  if (!ADS_ENABLED) return next();
+  res.type('text/plain');
+  res.set('Cache-Control', 'public, max-age=86400');
+  // f08c47fec0942fa0 is Google's own certification authority ID.
+  res.send(`google.com, ${ADSENSE_CLIENT.slice(3)}, DIRECT, f08c47fec0942fa0\n`);
+});
+
 // Legacy static URLs → canonical routes (avoid duplicate content)
 app.get('/games.html', (req, res) => res.redirect(301, '/games'));
 // /game.html hosted the Bosnan game launcher, since removed. The URL is
@@ -2909,7 +2999,7 @@ function footerHtml() {
     ${cols}
   </div>
   <div class="footer-bottom">
-    <a href="/">${SITE_NAME}</a> &middot; <a href="/about">About</a> &middot; <a href="/browse">All sections</a> &middot; <a href="/sitemap.xml">Sitemap</a>
+    <a href="/">${SITE_NAME}</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/browse">All sections</a> &middot; <a href="/sitemap.xml">Sitemap</a>
   </div>
 </footer>`;
   }
@@ -2986,7 +3076,7 @@ function buildSitemapCache() {
     // forgotten — minus the pages robots.txt disallows or that render nothing
     // server-side. Submitting a URL that robots.txt blocks is a Search Console
     // error, and /bookmarks is an empty shell filled from localStorage.
-    const staticUrls = ['', '/about', '/browse', ...NAV_GROUPS.flatMap(g => g.items.map(([, p]) => p))]
+    const staticUrls = ['', '/about', '/contact', '/privacy', '/browse', ...NAV_GROUPS.flatMap(g => g.items.map(([, p]) => p))]
       .filter(p => !SITEMAP_EXCLUDE.has(p)).map(p => `
   <url>
     <loc>${base}${p}</loc>
@@ -4110,10 +4200,15 @@ ${nav('about')}
     <p>An independent archive of video game history, ${ARCHIVE_SPAN_DASH}</p>
 </section>
 <div class="essay-wrapper">
-  <p><strong>Bosnan</strong> is a free, independent, non-commercial reference archive for the
+  <p><strong>Bosnan</strong> is a free, independent reference archive for the
   first five decades of video games — the mainframe experiments of the 1950s and 60s, the arcade
   boom, the 8-bit consoles and home-computer scenes that grew up beside them, and the 16- and
   32-bit machines that closed out the century.</p>
+
+  <h2>Who runs this site</h2>
+  <p>I've been crazy about playing games since I was 7 years old. I grew up with the Commodore 64, and
+  seeing <a href="/games/doom-1993">Doom</a> on a PC after that was unbelievable. The sections marked
+  "My Notes" on game pages are my own memories of games I've played.</p>
 
   <h2>What is in the archive</h2>
   <p>The archive currently holds <strong>${games.length} game entries</strong> and
@@ -4137,11 +4232,13 @@ ${nav('about')}
   of a game the archive already covers.</p>
 
   <h2>How entries are written</h2>
-  <p>Every entry is written for this site rather than syndicated. Entries are cross-referenced:
+  <p>Entries are written for this site from the sources named at the foot of each page. For most
+  games that source is the English Wikipedia article, with structured facts from Wikidata; other
+  sections also draw on specialist wikis, articles and government records. Where an entry and
+  its cited source differ, treat the source as the authority. Entries are cross-referenced:
   a game links to its developer, platform, genre and franchise, and those pages link back, so the
-  archive can be read as a network rather than a list. Where an entry draws on a specific
-  published source, that source is named on the entry itself.</p>
-  <p>Corrections are welcome and wanted. Retro gaming history is full of figures that get copied
+  archive can be read as a network rather than a list.</p>
+  <p>Corrections are welcome and wanted: <a href="/contact">report an error</a>. Retro gaming history is full of figures that get copied
   between sites without anyone checking them, and this archive is not immune to that.</p>
 
   <h2>Independence</h2>
@@ -4149,8 +4246,8 @@ ${nav('about')}
   manufacturer or rights holder mentioned in the archive. Company names, game titles and
   trademarks belong to their respective owners and are used here for identification and
   commentary. The archive does not host or distribute game ROMs.</p>
-  <p>There is no advertising, no paywall, no tracking beyond what the host records, and nothing
-  for sale.</p>
+  <p>There is no paywall and nothing for sale. ${ADS_ENABLED ? 'Advertising from Google pays for the site; advertisers have no say in what is written.' : 'The site may carry advertising to cover its costs; advertisers would have no say in what is written.'}
+  The <a href="/privacy">privacy policy</a> explains which cookies and services are used.</p>
 
   <h2>Start here</h2>
   <p>New readers usually start with the <a href="/games">game index</a>, the
@@ -4160,6 +4257,112 @@ ${nav('about')}
 ${toggleScript()}
 </body>
 </html>`;
+}
+
+// Shared shell for the plain text pages a reader (and an ad reviewer) looks
+// for first: who to contact, and what data the site handles.
+function policyPage({ slug, title, heading, lead, desc, html }) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${title}</title>
+    <meta name="description" content="${escapeHtml(desc)}">
+    ${breadcrumbSchema([{ name: 'Home', path: '/' }, { name: heading, path: `/${slug}` }])}
+    ${cssHead()}
+</head>
+<body>
+${nav(slug)}
+<section class="platforms-hero">
+    <h1>${heading}</h1>
+    <p>${lead}</p>
+</section>
+<div class="essay-wrapper policy-text">
+${html}
+</div>
+${toggleScript()}
+</body>
+</html>`;
+}
+
+const contactLink = () => CONTACT_EMAIL
+  ? `<a href="mailto:${escapeHtml(CONTACT_EMAIL)}">${escapeHtml(CONTACT_EMAIL)}</a>`
+  : `<a href="${ISSUES_URL}" rel="noopener">the project's issue tracker on GitHub</a>`;
+
+function contactPage() {
+  return policyPage({
+    slug: 'contact', title: 'Contact Bosnan — Corrections and Rights Requests', heading: 'Contact',
+    lead: 'Corrections, copyright requests and questions about the archive',
+    desc: 'How to reach Bosnan: report a factual error, ask for copyrighted material to be removed, or ask a question about the retro games archive.',
+    html: `  <p>Write to ${contactLink()}.${CONTACT_EMAIL ? '' : ' Issues there are public and need a free GitHub account, so please leave out personal details.'}</p>
+  <h2>Report an error</h2>
+  <p>Give the address of the page, the sentence that is wrong, and a source for the right version
+  if you have one. A magazine scan, manual, interview or credits screen is ideal.</p>
+  <h2>Copyright and image requests</h2>
+  <p>Screenshots and box art are shown to identify and discuss the games. If you hold the rights to
+  something here and want it credited differently or removed, name the page and the work.</p>
+  <h2>What the archive cannot help with</h2>
+  <p>Bosnan does not supply games, ROMs, serial numbers or technical support, and does not value
+  collections.</p>`,
+  });
+}
+
+function privacyPage() {
+  const ext = (url, text) => `<a href="${url}" rel="noopener">${text}</a>`;
+  return policyPage({
+    slug: 'privacy', title: 'Privacy Policy — Cookies, Analytics and Ads – Bosnan', heading: 'Privacy Policy',
+    lead: 'What this site records, and the choices you have',
+    desc: 'How the Bosnan retro games archive handles data: hosting logs, Google Analytics, advertising cookies, browser storage and your choices.',
+    html: `  <p><em>Last updated: 24 December 2026</em></p>
+  <p>You can read all of Bosnan without an account. The site has no sign-up, comments or newsletter.</p>
+  <h2>Hosting</h2>
+  <p>The site runs on Vercel, which processes your IP address, browser type and the page requested
+  in order to deliver pages and guard against abuse. See
+  ${ext('https://vercel.com/legal/privacy-policy', "Vercel's privacy policy")}.</p>
+  <h2>Analytics</h2>
+  <p>Google Analytics measures which pages are read, using cookies, your approximate location and
+  details of your device. In the European Economic Area, the UK and Switzerland its cookies are off
+  unless you agree to them; Google still receives cookieless signals that a page was viewed. You can
+  block it everywhere with ${ext('https://tools.google.com/dlpage/gaoptout', "Google's opt-out add-on")}.</p>
+  <h2>Advertising</h2>
+  <p>${ADS_ENABLED ? 'This site shows ads through Google AdSense.' : 'This site does not show ads at present. If it starts to, they will come from Google AdSense, and the following will apply.'}</p>
+  <ul>
+    <li>Third-party vendors, including Google, use cookies to serve ads based on your earlier visits
+    to this and other websites.</li>
+    <li>Google's advertising cookies let it and its partners serve ads based on those visits.</li>
+    <li>You can turn off personalised ads in ${ext('https://adssettings.google.com', 'Google Ads Settings')},
+    or opt out of other vendors' cookies at ${ext('https://www.aboutads.info/choices/', 'aboutads.info')}
+    or ${ext('https://www.youronlinechoices.eu/', 'youronlinechoices.eu')}.</li>
+    <li>Where the law requires consent, you will be asked before personalised ads are shown.</li>
+  </ul>
+  <p>Google explains ${ext('https://policies.google.com/technologies/partner-sites', 'how it uses information from sites that use its services')}.</p>
+  <h2>Storage in your browser</h2>
+  <p>Your colour theme and bookmarks are saved in your browser's local storage. They are not sent to
+  this site. Clearing site data in your browser removes them.</p>
+  <h2>Searches and outside links</h2>
+  <p>Words you type into the search box are sent to this site to find results, and appear in the page
+  address that hosting logs and analytics can record. Links to other websites are covered by those
+  sites' own policies.</p>
+  <h2>Your rights</h2>
+  <p>Depending on where you live, you may have the right to see, correct or delete personal data, to
+  object to its use, and to complain to a data protection authority. For questions, write to
+  ${contactLink()}, or see the <a href="/contact">contact page</a>.</p>`,
+  });
+}
+
+function homeEssaysHtml() {
+  const picks = ['crash-of-1983', 'british-bedroom-coder', 'how-amiga-worked', 'coin-op-economy']
+    .map(id => ESSAYS.find(e => e.id === id)).filter(Boolean);
+  const cards = picks.map(e => `<a href="/essays/${escapeHtml(e.id)}" class="enc-card"><div class="enc-card-name">${escapeHtml(e.title)}</div><div class="enc-card-era">${escapeHtml(e.readTime || 'Essay')}</div><p class="enc-card-desc">${escapeHtml(e.summary)}</p></a>`).join('');
+  return `<div class="enc-section">
+    <div class="enc-header">
+        <h2>Featured Essays</h2>
+        <p>Longer reads on how the games, machines and businesses worked</p>
+    </div>
+    <div class="enc-grid">${cards}</div>
+    <a href="/essays" class="enc-browse-btn">All ${ESSAYS.length} essays &#8594;</a>
+</div>`;
 }
 
 function homeRecentHtml() {
@@ -4247,17 +4450,9 @@ ${nav('home')}
     </a>
 </div>
 
-${homeRecentHtml()}
+${homeEssaysHtml()}
 
-<div class="news-section" id="newsSection">
-    <div class="news-header">
-        <h2>Retro Gaming News</h2>
-        <p>Latest from around the web, updated daily</p>
-    </div>
-    <div class="news-grid" id="newsGrid">
-        <div class="news-loading">Loading news&#8230;</div>
-    </div>
-</div>
+${homeRecentHtml()}
 
 <div class="enc-section">
     <div class="enc-header">
@@ -4297,6 +4492,16 @@ ${homeRecentHtml()}
     </div>
 </div>
 
+<div class="news-section" id="newsSection">
+    <div class="news-header">
+        <h2>Retro Gaming News</h2>
+        <p>Headlines from other sites, linked to the original articles</p>
+    </div>
+    <div class="news-grid" id="newsGrid">
+        <div class="news-loading">Loading news&#8230;</div>
+    </div>
+</div>
+
 <script>
 (function() {
   function timeAgo(iso) {
@@ -4321,7 +4526,6 @@ ${homeRecentHtml()}
         return '<a href="' + esc(a.link) + '" class="news-card" target="_blank" rel="noopener noreferrer">' +
           '<div class="news-card-source">' + esc(a.source) + ' &middot; ' + timeAgo(a.pubDate) + '</div>' +
           '<h3 class="news-card-title">' + esc(a.title) + '</h3>' +
-          (a.description ? '<p class="news-card-desc">' + esc(a.description) + '&hellip;</p>' : '') +
           '</a>';
       }).join('');
     })
@@ -4517,6 +4721,15 @@ const wordCount = s => String(s || '').split(/\s+/).filter(Boolean).length;
 // hidden is kept out of the index (noindex, follow) and the sitemap until it
 // is rewritten; it rejoins both automatically when its text grows.
 const THIN_GAME_WORDS = 120;
+// Clipped trivia ("The villain is a walrus.") must bring a fact, not just another
+// word for one the page already has: these words do not count as new.
+const CLIPPED_WORDS = 8;
+const CLIPPED_GENERIC = new Set(("hero heroine villain protagonist character star stars play plays named name title titled scored " +
+  "main lead story enemy enemies boss bosses fight fights debut debuts here appear appears feature features").split(' '));
+// "weapon"/"weapons" and "localized"/"localization" count as the same word.
+const wordStem = t => /\d/.test(t) ? t : t.replace(/(?:ing|ed|es|s)$/, '').slice(0, 7);
+// A development story this short is a release line, not a section of its own.
+const SHORT_DEV_WORDS = 35;
 const gameContentCache = new Map();
 function gameContent(game) {
   if (gameContentCache.has(game)) return gameContentCache.get(game);
@@ -4525,16 +4738,27 @@ function gameContent(game) {
   const dev = String(game.devStory || '').trim();
   const known = new Set(contentTokens(`${meta} ${body} ${dev}`));
   const bodyText = normText(`${body} ${dev}`);
-  const trivia = (game.trivia || []).map(t => String(t).trim()).filter(Boolean).filter(t => {
+  const listed = (game.trivia || []).map(t => String(t).trim()).filter(Boolean).filter(t => {
     const line = normText(t);
     if (line.length > 12 && bodyText.includes(line)) return false;
     return contentTokens(t).some(tok => !known.has(tok));
   });
   const metaKnown = new Set(contentTokens(`${meta} ${body}`));
-  const showDev = !!dev && !(wordCount(dev) < 25 && contentTokens(dev).every(tok => metaKnown.has(tok)));
+  const devAdds = !!dev && !(wordCount(dev) < 25 && contentTokens(dev).every(tok => metaKnown.has(tok)));
+  // Indexing is decided on this count, before the stricter display rules below,
+  // so tidying what a page shows never silently drops it from the sitemap.
   const words = wordCount(game.description) + wordCount(game.longDescription) +
-    (showDev ? wordCount(dev) : 0) + trivia.reduce((n, t) => n + wordCount(t), 0);
-  const result = { trivia, showDev, words, thin: words < THIN_GAME_WORDS };
+    (devAdds ? wordCount(dev) : 0) + listed.reduce((n, t) => n + wordCount(t), 0);
+  const knownStems = new Set([...known].map(wordStem));
+  const trivia = listed.filter(t => wordCount(t) > CLIPPED_WORDS ||
+    contentTokens(t).some(tok => !CLIPPED_GENERIC.has(tok) && !knownStems.has(wordStem(tok))));
+  // Short stories that add a fact (usually a release date) close the "in Depth"
+  // text; only longer ones get a "Making" heading.
+  const shortDev = wordCount(dev) <= SHORT_DEV_WORDS;
+  const metaStems = new Set([...metaKnown].map(wordStem));
+  const showDev = devAdds && !shortDev;
+  const devNote = devAdds && shortDev && contentTokens(dev).some(tok => !metaStems.has(wordStem(tok))) ? dev : '';
+  const result = { trivia, showDev, devNote, words, thin: words < THIN_GAME_WORDS };
   gameContentCache.set(game, result);
   return result;
 }
@@ -4557,13 +4781,89 @@ function gameMetaDesc(game, max = 160) {
   const what = [genre, platform ? `for ${platform}` : '', who].filter(Boolean).join(' ');
   const core = `${game.title}${game.year ? ` (${game.year})` : ''}: ${what}${/[.!?]$/.test(what) ? "" : "."}`;
   if (core.length > max) return metaDesc(d, max);
-  const facts = gameContent(game).trivia;
+  const { trivia: facts, showDev } = gameContent(game);
   for (const t of facts) {
     const line = /[.!?]["”']?$/.test(t) ? t : t + '.';
     if (core.length + 1 + line.length <= max) return escapeHtml(`${core} ${line}`);
   }
-  const tail = ' History, trivia and how it was made.';
+  const tail = facts.length && showDev ? ' History, trivia and how it was made.' : facts.length ? ' History and trivia.' : ' History and gameplay.';
   return escapeHtml(core.length + tail.length <= max ? core + tail : core);
+}
+
+// "How X compares": a hand-written comparison where the entry has one
+// (comparison: { with, text } in games.json), then the game beside its nearest
+// relatives. The table is facts only. No sentences are generated from the
+// fields, because the same sentence on 3,494 pages is filler.
+const COMPARE_COLUMNS = [
+  ['Year', g => String(g.year || '')],
+  ['Platform', g => g.platform || ''],
+  ['Developer', g => g.developer || ''],
+  ['Genre', g => g.genre || ''],
+  ['Modes', g => ((WIKIDATA.games[g.id] || {}).modes || []).map(m => m.replace(/ video game$/, '')).sort().reverse().join(', ')],
+];
+// "More like this" may show anything by the same developer. A comparison only
+// makes sense between games of a kind, so genre decides, then series,
+// platform and year. Genre labels vary ("Platformer", "Action Platform"), so
+// they are matched on their words.
+const GENRE_WORDS = { platformer: 'platform', shooter: 'shoot', shooting: 'shoot', em: '', up: '', and: '', game: '', games: '', the: '', of: '',
+  rpg: 'roleplaying', role: 'roleplaying', playing: '', racer: 'racing', driving: 'racing', fighter: 'fighting', simulator: 'simulation', sim: 'simulation' };
+let comparePool = null;
+const compareKey = g => {
+  const w = WIKIDATA.games[g.id] || {};
+  return {
+    g, year: Number(g.year) || 0,
+    genre: new Set(clNorm(g.genre).split(' ').map(t => (t in GENRE_WORDS ? GENRE_WORDS[t] : t)).filter(t => t.length > 1)),
+    series: new Set((w.series || []).map(x => x.qid || x.name)),
+  };
+};
+function comparisonPeers(game, n) {
+  if (!comparePool) comparePool = games.filter(g => !gameContent(g).thin).map(compareKey);
+  const me = compareKey(game);
+  const scored = [];
+  for (const o of comparePool) {
+    if (o.g === game || o.g.title === game.title) continue;
+    let shared = 0;
+    for (const t of me.genre) if (o.genre.has(t)) shared++;
+    if (!shared) continue;
+    const alike = shared / (me.genre.size + o.genre.size - shared);
+    const series = [...me.series].some(x => o.series.has(x));
+    const score = 10 * alike + (series ? 4 : 0) + (o.g.platform === game.platform ? 2.5 : 0)
+      + (o.g.developer === game.developer ? 1.5 : 0) - 0.6 * Math.min(10, Math.abs(o.year - me.year));
+    scored.push([o.g, score, pairHash(game.id, o.g.id)]);
+  }
+  return scored.sort((a, b) => b[1] - a[1] || a[2] - b[2]).slice(0, n).map(x => x[0]);
+}
+// The site owner's own words about a game they played (ownerNote in games.json).
+// Only ever text the owner supplied: never write or embellish one for them.
+function ownerNoteBlock(game) {
+  if (!game.ownerNote) return '';
+  return `<section class="game-detail-desc owner-note" aria-labelledby="note-h">
+        <h2 id="note-h">My Notes on ${escapeHtml(game.title)}</h2>
+        <blockquote>${paragraphs(game.ownerNote)}</blockquote>
+        <p class="owner-note-by">A personal note from the person who runs this site</p>
+      </section>`;
+}
+
+function comparisonBlock(game) {
+  const written = game.comparison;
+  const partner = written && gamesById.get(written.with);
+  const peers = [...new Set([partner, ...comparisonPeers(game, 4)])].filter(g => g && g !== game).slice(0, 3);
+  if (!peers.length) return '';
+  const rows = [game, ...peers];
+  // Year, platform and developer always show. Genre and modes only when they
+  // tell the games apart and most rows have a value.
+  const cols = COMPARE_COLUMNS.filter(([label, get]) => {
+    if (label !== 'Genre' && label !== 'Modes') return true;
+    const vals = rows.map(g => clNorm(get(g)));
+    return vals[0] && vals.filter(Boolean).length > rows.length / 2 && new Set(vals).size > 1;
+  });
+  const title = escapeHtml(game.title);
+  return `<section class="game-detail-desc compare-block" aria-labelledby="cmp-h">
+        <h2 id="cmp-h">How ${title} Compares</h2>
+        ${partner ? `<h3>${title} and <a href="/games/${escapeHtml(partner.id)}">${escapeHtml(partner.title)}</a></h3>
+        ${paragraphs(written.text)}` : ''}
+        <div class="compare-scroll"><table class="wd-table"><thead><tr><th scope="col">Game</th>${cols.map(([l]) => `<th scope="col">${l}</th>`).join('')}</tr></thead><tbody>${rows.map(g => `<tr${g === game ? ' class="compare-self"' : ''}><th scope="row">${g === game ? title : `<a href="/games/${escapeHtml(g.id)}">${escapeHtml(g.title)}</a>`}</th>${cols.map(([, get]) => `<td>${escapeHtml(get(g) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+      </section>`;
 }
 
 function gameDetailPage(game, base) {
@@ -4674,9 +4974,11 @@ ${nav('games')}
         <h2>About ${escapeHtml(game.title)}</h2>
         <p>${escapeHtml(game.description)}</p>
       </div>
+      ${ownerNoteBlock(game)}
       <div class="game-detail-desc">
         <h2>${escapeHtml(game.title)} in Depth</h2>
         ${paragraphs(game.longDescription)}
+        ${paragraphs(content.devNote)}
       </div>
       ${content.showDev ? `<div class="game-detail-desc">
         <h2>Making ${escapeHtml(game.title)}</h2>
@@ -4688,6 +4990,7 @@ ${nav('games')}
           ${content.trivia.map(t => `<li>${escapeHtml(t)}</li>`).join('\n          ')}
         </ul>
       </div>` : ''}
+      ${comparisonBlock(game)}
       ${gameWikidataBlock(game)}
       <div class="game-play-actions">
         ${game.playUrl ? `<a href="${escapeHtml(game.playUrl)}" target="_blank" rel="noopener" class="btn btn-play">&#9654; Play Online</a>` : ''}
@@ -6977,7 +7280,7 @@ function statsPage() {
   const barRow = (label, count, max) => `<div style="display:grid;grid-template-columns:160px 1fr 2.5rem;gap:0.8rem;align-items:center;margin-bottom:0.5rem"><span style="font-size:0.9em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${escapeHtml(label)}</span><div style="background:var(--surface-3);border-radius:3px;height:8px;overflow:hidden"><div style="background:var(--accent);height:100%;width:${Math.round(count / max * 100)}%"></div></div><span style="font-size:0.85em;color:var(--text-muted);text-align:right">${count}</span></div>`;
   const totalEssays = ESSAYS.length;
   const totalSections = [PLATFORMS, DEVELOPERS, COMPOSERS, DESIGNERS, PUBLISHERS, ARCADE_BOARDS, PERIPHERALS, LOST_GAMES, MAGAZINES, BOX_ART, PORTS, VOICE_ACTORS, PIXEL_ARTISTS, PRODUCERS, COLLECTIONS, GENRES, FRANCHISES, HARDWARE, REGIONAL].reduce((s, a) => s + a.length, 0);
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Archive Stats – Bosnan</title><meta name="description" content="How the Bosnan retro archive breaks down: games per platform, genre and decade, plus totals for essays, playable titles and reference sections."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('stats')}<div class="essay-wrapper"><div class="essay-header"><h1 class="essay-title">Archive Stats</h1><p class="essay-subtitle">By the numbers</p></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;margin-bottom:2.5rem">${statCard('Games', games.length)}${statCard('Platforms', PLATFORMS.length)}${statCard('Essays', totalEssays)}${statCard('Playable', playable, 'with play link')}${statCard('Sections', totalSections, 'profiles & articles')}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;flex-wrap:wrap"><div><h2 style="margin-bottom:1rem">Top Platforms</h2>${topPlatforms.map(([p, c]) => barRow(p, c, topPlatforms[0][1])).join('')}</div><div><h2 style="margin-bottom:1rem">Top Genres</h2>${topGenres.map(([g, c]) => barRow(g, c, topGenres[0][1])).join('')}</div></div><div style="margin-top:2rem"><h2 style="margin-bottom:1rem">By Decade</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0.8rem">${Object.entries(byDecade).sort().map(([d, c]) => `<div style="background:var(--surface-1);border-radius:6px;padding:0.8rem 1rem;text-align:center"><div style="font-size:1.3em;font-weight:700;color:var(--accent)">${c}</div><div style="font-size:0.85em">${escapeHtml(d)}</div></div>`).join('')}</div></div></div>${toggleScript()}</body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Archive Stats – Bosnan</title><meta name="description" content="How the Bosnan retro archive breaks down: games per platform, genre and decade, plus totals for essays and reference sections."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('stats')}<div class="essay-wrapper"><div class="essay-header"><h1 class="essay-title">Archive Stats</h1><p class="essay-subtitle">By the numbers</p></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;margin-bottom:2.5rem">${statCard('Games', games.length)}${statCard('Platforms', PLATFORMS.length)}${statCard('Essays', totalEssays)}${playable ? statCard('Playable', playable, 'with play link') : ''}${statCard('Sections', totalSections, 'profiles & articles')}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;flex-wrap:wrap"><div><h2 style="margin-bottom:1rem">Top Platforms</h2>${topPlatforms.map(([p, c]) => barRow(p, c, topPlatforms[0][1])).join('')}</div><div><h2 style="margin-bottom:1rem">Top Genres</h2>${topGenres.map(([g, c]) => barRow(g, c, topGenres[0][1])).join('')}</div></div><div style="margin-top:2rem"><h2 style="margin-bottom:1rem">By Decade</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0.8rem">${Object.entries(byDecade).sort().map(([d, c]) => `<div style="background:var(--surface-1);border-radius:6px;padding:0.8rem 1rem;text-align:center"><div style="font-size:1.3em;font-weight:700;color:var(--accent)">${c}</div><div style="font-size:0.85em">${escapeHtml(d)}</div></div>`).join('')}</div></div></div>${toggleScript()}</body></html>`;
 }
 
 // What actually changed, by the dates scripts/lastmod.js records per entry.

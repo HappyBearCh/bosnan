@@ -2019,3 +2019,27 @@ a.filter-btn {
     line-height: 1.75;
     color: var(--text-secondary);
 }
+
+/* ================== PRIVACY / CONTACT ================== */
+.policy-text { line-height: 1.7; }
+.policy-text h2 { margin: var(--sp-6) 0 var(--sp-2); }
+.policy-text p, .policy-text ul { margin-bottom: var(--sp-4); }
+.policy-text ul { padding-left: var(--sp-5); }
+.policy-text li { margin-bottom: var(--sp-2); }
+.policy-text a { color: var(--accent); }
+
+/* ================== GAME COMPARISONS ================== */
+.compare-block h3 { font-size: var(--fs-md, 1rem); margin: 0 0 var(--sp-2); }
+.compare-block a { color: var(--accent); }
+.compare-scroll { overflow-x: auto; margin-top: var(--sp-4); }
+.compare-scroll .wd-table { min-width: 460px; }
+.compare-scroll tbody th { background: none; border-bottom: 1px solid var(--surface-2); vertical-align: top; }
+.compare-self th, .compare-self td { color: var(--text); }
+/* Hold the text column to the screen, so on phones only the table scrolls. */
+.game-detail-info-col { max-width: 100%; }
+
+/* ================== OWNER'S NOTES ================== */
+.owner-note blockquote { margin: 0; padding-left: var(--sp-4); border-left: 3px solid var(--accent); }
+.owner-note blockquote p { margin: 0; font-style: italic; }
+.owner-note blockquote p + p { margin-top: var(--sp-3); }
+.owner-note-by { margin-top: var(--sp-2); font-size: .875rem; color: var(--text-secondary); }

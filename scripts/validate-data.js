@@ -141,6 +141,12 @@ try {
     }
     if (!Number.isInteger(g.year)) errors.push(`${where}: year is not an integer`);
     if (g.id) {
+      if ('ownerNote' in g && (typeof g.ownerNote !== 'string' || !g.ownerNote.trim())) errors.push(`${where}: ownerNote is empty`);
+      if (g.comparison) {
+        const { with: other, text } = g.comparison;
+        if (other === g.id || !games.some(x => x.id === other)) errors.push(`${where}: comparison.with '${other}' is not another game`);
+        if (typeof text !== 'string' || text.split(/\s+/).length < 40) errors.push(`${where}: comparison.text is missing or under 40 words`);
+      }
       if (ids.has(g.id)) errors.push(`${where}: duplicate id`);
       ids.add(g.id);
     }
