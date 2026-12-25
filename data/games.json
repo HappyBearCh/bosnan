@@ -51520,7 +51520,7 @@
     "platform": "Atari Lynx",
     "image": "images/games/scrapyard-dog.png",
     "description": "Scrapyard Dog (1990) is an Atari platformer in which Louie rescues his kidnapped dog Scraps from Mr. Big across a blighted city.",
-    "longDescription": "Louie's dog Scraps has been kidnapped by Mr. Big, and the player must rescue him across a series of stages.\n\nThe Atari 7800 original has 17 stages, while the 1991 Lynx version has 33.\n\nIGN's Robert Jung gave the Lynx version 8 out of 10 for its 'good clean fun', and Atari 7800 Forever praised its urban setting and surprises but found some jumps cheaply difficult.",
+    "longDescription": "Louie's dog Scraps has been kidnapped by Mr. Big, and the player must rescue him across a series of stages.\n\nThe Atari 7800 original has 17 stages, while the 1991 Lynx version has 33.\n\nIGN's Robert Jung gave the Lynx version 8 out of 10 for its 'good clean fun', and Atari 7800 Forever praised its urban setting and surprises but found some jumps cheaply difficult.\n\nThe kidnapper gives orders by telephone, so each stretch of the chase ends at a pay phone. Louie fights by throwing cans, which bounce along the ground, and spends bags of money in shops hidden along the way. Every shop sells just one thing, perhaps bombs, a shield or an extra life, and there is no telling which until he walks in. Other doors lead to small games, such as playing a tune by jumping on a giant keyboard. Reviewers who returned to it liked those detours and disliked the steep difficulty, above all the sewer in the third stage, with its jumps to platforms that cannot be seen.",
     "trivia": [
       "The dog is named Scraps.",
       "The villain is Mr. Big.",
@@ -51534,6 +51534,16 @@
         "title": "Scrapyard Dog",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Scrapyard_Dog"
+      },
+      {
+        "title": "Review: Scrapyard Dog (Atari 7800)",
+        "publisher": "Freezenet",
+        "url": "https://freezenet.ca/?p=5484"
+      },
+      {
+        "title": "Scrapyard Dog (Atari 7800 review)",
+        "publisher": "Retro Game Reviews",
+        "url": "https://www.retrogamesreview.co.uk/2025/04/scrapyard-dog-atari-7800-review.html"
       }
     ],
     "comparison": {
@@ -54621,7 +54631,7 @@
     "platform": "Amiga",
     "image": "images/games/the-killing-game-show.png",
     "description": "The Killing Game Show (1990) is Psygnosis's deadly game show platformer, in which a robot contestant flees rising acid through 12 levels.",
-    "longDescription": "The player controls a robo-contestant fighting for its life on a lethal game show, avoiding booby traps, Hostile Artificial Life Forms (H.A.L.F.s) and ever-rising acid.\n\nThere are 12 levels.\n\nDeveloped for the Amiga and Atari ST, it was later released on the Genesis by Electronic Arts as Fatal Rewind.",
+    "longDescription": "The player controls a robo-contestant fighting for its life on a lethal game show, avoiding booby traps, Hostile Artificial Life Forms (H.A.L.F.s) and ever-rising acid.\n\nThere are 12 levels.\n\nDeveloped for the Amiga and Atari ST, it was later released on the Genesis by Electronic Arts as Fatal Rewind.\n\nIts cleverest idea is what happens after a mistake. When a life is lost the game rewinds and plays back everything the player did, and pressing fire at any moment takes over again from that point, just before the fatal error. The playback can also be speeded up. This is where the American title, Fatal Rewind, comes from. In between, the task is to climb out of a pit before the liquid catches up, jumping, scaling walls and finding keys for locked gates. Martyn Chudley designed and programmed it. His studio, Raising Hell, later became Bizarre Creations.",
     "trivia": [
       "Acid constantly rises.",
       "Enemies are called H.A.L.F.s.",
@@ -54635,6 +54645,16 @@
         "title": "The Killing Game Show",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Killing_Game_Show"
+      },
+      {
+        "title": "The Killing Game Show",
+        "publisher": "German Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/The_Killing_Game_Show"
+      },
+      {
+        "title": "The Killing Game Show",
+        "publisher": "French Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/The_Killing_Game_Show"
       }
     ],
     "comparison": {
@@ -57857,7 +57877,7 @@
     "platform": "Arcade / TurboGrafx-16",
     "image": "images/games/cratermaze.png",
     "description": "Cratermaze (1987) is Nichibutsu's time-travelling maze game, Booby Kids in Japan, whose heroes dig instant pits to bury enemies.",
-    "longDescription": "Seen from above, the Booby Kids can instantly dig booby traps in front of them to bury enemies hunting them.\n\nCompared with its predecessor, it relies more on puzzle-solving. Its 21 levels move from prehistory to feudal Japan and science-fiction futures, with five bonus levels.\n\nIt began as an arcade game and was ported to the Famicom; Hudson Soft's TurboGrafx-16 version was released in the West as Cratermaze. A Game Boy sequel, Booby Boys, followed in 1993.",
+    "longDescription": "Seen from above, the Booby Kids can instantly dig booby traps in front of them to bury enemies hunting them.\n\nCompared with its predecessor, it relies more on puzzle-solving. Its 21 levels move from prehistory to feudal Japan and science-fiction futures, with five bonus levels.\n\nIt began as an arcade game and was ported to the Famicom; Hudson Soft's TurboGrafx-16 version was released in the West as Cratermaze. A Game Boy sequel, Booby Boys, followed in 1993.\n\nThe original arcade game was called Kid no Hore Hore Daisakusen. Its designer, Shigeki Fujiwara, liked Hudson's Bomberman and wanted to make something of the kind himself; he later worked on the Bomberman series at Hudson. The goal of each stage is to open every treasure chest, take the key that then appears and leave through the door. In Japan the PC Engine version starred Doraemon and his friends, with new maps for all 60 rounds and an easy setting in which players cannot fall into their own holes. For North America the original characters were put back.",
     "trivia": [
       "Its heroes dig instant pits.",
       "It has 21 levels.",
@@ -57871,6 +57891,11 @@
         "title": "Cratermaze",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cratermaze"
+      },
+      {
+        "title": "キッドのホレホレ大作戦",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%83%89%E3%81%AE%E3%83%9B%E3%83%AC%E3%83%9B%E3%83%AC%E5%A4%A7%E4%BD%9C%E6%88%A6"
       }
     ],
     "comparison": {
@@ -57973,7 +57998,7 @@
     "platform": "TurboGrafx-16",
     "image": "images/games/psychic-storm.png",
     "description": "Psychic Storm (1992) is a Super CD-ROM² vertical shooter whose enemy ships have a creature-like look.",
-    "longDescription": "A vertically scrolling shooter for the PC Engine's Super CD-ROM², it was released by Telenet's Laser Soft.\n\nFamitsu gave it average ratings, highlighting its creature-like enemy ships. TurboPlay found it easy but praised its presentation and co-op mode.\n\nIt was included in the 2023 Telenet Shooting Collection for the Switch.",
+    "longDescription": "A vertically scrolling shooter for the PC Engine's Super CD-ROM², it was released by Telenet's Laser Soft.\n\nFamitsu gave it average ratings, highlighting its creature-like enemy ships. TurboPlay found it easy but praised its presentation and co-op mode.\n\nIt was included in the 2023 Telenet Shooting Collection for the Switch.\n\nInsect-like aliens are eating their way through the planets, and four pilots fly ships modelled on the enemy. Alex has a vulcan cannon, Nastassia a short, strong burst of flame, Joe a powerful weapon backed by nuclear missiles, and Charr a hard-hitting shot with very little reach. Up to three times a stage a ship can turn into a giant insect for a limited time: Joe's becomes a scorpion and Alex's a butterfly. It is a larger target in that form but far stronger, which is one reason the game is considered easy. After the first two stages, the next four can be played in any order.",
     "trivia": [
       "Enemy ships look like creatures.",
       "It has a co-op mode.",
@@ -57987,6 +58012,11 @@
         "title": "Psychic Storm",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Psychic_Storm"
+      },
+      {
+        "title": "Psychic Storm import review",
+        "publisher": "Classic Games.net",
+        "url": "https://www.classic-games.net/pc-engine/psychic-storm/"
       }
     ],
     "comparison": {
@@ -59077,7 +59107,7 @@
     "platform": "PC Engine",
     "image": "images/games/download-pc-engine.png",
     "description": "Download (1990) is NEC Avenue's PC Engine shooter, known for its Engrish and later adapted into an anime OVA.",
-    "longDescription": "Download, styled Down Load, is a horizontally scrolling shooter for the PC Engine.\n\nMost of its text is in Japanese, but it includes infamous examples of 'Engrish'.\n\nIt was generally well reviewed: Micom BASIC Magazine ranked it sixteenth in popularity in November 1990. It was followed by Download 2 and inspired an anime OVA.",
+    "longDescription": "Download, styled Down Load, is a horizontally scrolling shooter for the PC Engine.\n\nMost of its text is in Japanese, but it includes infamous examples of 'Engrish'.\n\nIt was generally well reviewed: Micom BASIC Magazine ranked it sixteenth in popularity in November 1990. It was followed by Download 2 and inspired an anime OVA.\n\nIts hero, Syd, is a hacker who plugs his mind into a computer network, and the red flying motorbike he rides is also his way in. The opening finds him asleep on a sofa, then waking to the news that his partner Deva has been arrested, and the first stage is the ride to the police station to get her out. Cutscenes like these were unusual in a shooter, and more so on a small HuCard. Before each stage the player settles on a main weapon, either a wide vulcan or a piercing laser, and a secondary one such as homing missiles, a shield or bombs, and cannot change until the stage is over. The manga artist Masaomi Kanzaki designed the characters.",
     "trivia": [
       "It inspired an anime OVA.",
       "It is famous for its Engrish.",
@@ -59091,6 +59121,16 @@
         "title": "Download (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Download_(video_game)"
+      },
+      {
+        "title": "Download",
+        "publisher": "Hardcore Gaming 101",
+        "url": "https://www.hardcoregaming101.net/download/"
+      },
+      {
+        "title": "ダウンロード (ゲーム)",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89_(%E3%82%B2%E3%83%BC%E3%83%A0)"
       }
     ],
     "comparison": {
@@ -60009,7 +60049,7 @@
     "platform": "Arcade",
     "image": "images/games/finalizer.png",
     "description": "Finalizer (1985) is Konami's Japan-only vertical shooter in which a jet powers up into a mecha over American airspace.",
-    "longDescription": "The player starts as a fighter jet flying over American airspace and picks up increasingly powerful gear and weapons, becoming a mecha.\n\nGame Machine listed it as Japan's fourth most successful table arcade unit in mid-January 1986. Micom BASIC Magazine's Akira Yamashita suggested its idea may have been reworked into Knightmare.\n\nIt was released only in Japan, in December 1985.",
+    "longDescription": "The player starts as a fighter jet flying over American airspace and picks up increasingly powerful gear and weapons, becoming a mecha.\n\nGame Machine listed it as Japan's fourth most successful table arcade unit in mid-January 1986. Micom BASIC Magazine's Akira Yamashita suggested its idea may have been reworked into Knightmare.\n\nIt was released only in Japan, in December 1985.\n\nThe year is 2050, and Odes-301, an automated defence system, has slipped out of control and declared war on mankind. The Finalizer is the Earth forces' answer. It changes shape in two steps as parts are collected from capsules. The first robot hits harder and carries a shield; the second, larger one can hold a different weapon in each hand, with a button for each arm, and falls back to being a jet when hit instead of being destroyed. The price of all that power is a much bigger target. The game reached Xbox 360 through Game Room in 2010, and Arcade Archives followed on PlayStation 4 and Switch in August 2024.",
     "trivia": [
       "The jet becomes a mecha.",
       "It is set over America.",
@@ -60023,6 +60063,11 @@
         "title": "Finalizer (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Finalizer_(video_game)"
+      },
+      {
+        "title": "ファイナライザー",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC"
       }
     ],
     "comparison": {
@@ -70362,7 +70407,7 @@
     "platform": "Arcade",
     "image": "images/games/mega-zone-1983.png",
     "description": "Mega Zone (1983) is Konami's Xevious-like vertical shooter with one weapon for air and ground and branching paths.",
-    "longDescription": "The player flies over rivers, trees and futuristic emplacements, hitting both aerial and ground targets with one projectile instead of Xevious' separate shots and bombs.\n\nAt certain points the player chooses the left or right fork of a branching path.\n\nReleased in Japan in March 1983 and in North America by Interlogic that November, it came to Arcade Archives in 2026.",
+    "longDescription": "The player travels over rivers, trees and futuristic emplacements, hitting both aerial and ground targets with one projectile instead of Xevious' separate shots and bombs.\n\nAt certain points the player chooses the left or right fork of a branching path.\n\nReleased in Japan in March 1983 and in North America by Interlogic that November, it came to Arcade Archives in 2026.\n\nThe player's vehicle is a tank, and its best trick comes at a price. After twelve round energy pods have been collected, an item marked MEG appears. Taking it uses up one of the player's spare lives, but the tank swells to a giant size and hits much harder. It is also easier to hit, and a single blow shrinks it again. Destroying the bases shaped like eyeballs releases a teardrop that clears every enemy from the screen, and taking several in a row is the way to a big score. The fork chosen in the road changes the difficulty a little.",
     "trivia": [
       "It is like Xevious.",
       "One weapon hits everything.",
@@ -70376,6 +70421,11 @@
         "title": "Mega Zone (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mega_Zone_(video_game)"
+      },
+      {
+        "title": "メガゾーン",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AC%E3%82%BE%E3%83%BC%E3%83%B3"
       }
     ],
     "comparison": {
@@ -70902,7 +70952,7 @@
     "platform": "Arcade",
     "image": "images/games/plotting.png",
     "description": "Plotting (1989) is Taito's tile-matching puzzle game, known as Flipull in Japan, ranked highly by Amiga Power.",
-    "longDescription": "A tile-matching puzzler released in Japan as Flipull, it bears strong graphical and some gameplay similarities to Puzznic.\n\nIt was ported to the Famicom and Game Boy, and as Plotting to the ST, Amiga, C64, CPC, GX4000 and Spectrum. Amiga Power ranked it the 23rd best game of all time.\n\nIt was included in Taito Legends in 2005 and came to Arcade Archives in 2022.",
+    "longDescription": "A tile-matching puzzler released in Japan as Flipull, it bears strong graphical and some gameplay similarities to Puzznic.\n\nIt was ported to the Famicom and Game Boy, and as Plotting to the ST, Amiga, C64, CPC, GX4000 and Spectrum. Amiga Power ranked it the 23rd best game of all time.\n\nIt was included in Taito Legends in 2005 and came to Arcade Archives in 2022.\n\nThe player stands at one side holding a block and throws it at the pile. If it meets one with the same symbol, that block disappears, along with any matching ones directly behind it. When the thrown block then reaches a different symbol the two change places, and the new one flies back into the player's hands, so every throw decides what the next one can be. Blocks that hit a wall or a pipe drop straight down, so a pile can be attacked from above as well as from the side. When no throw can remove anything, a special block that matches everything gets the player out of trouble, as long as one is left.",
     "trivia": [
       "It is Flipull in Japan.",
       "It resembles Puzznic.",
@@ -70916,6 +70966,11 @@
         "title": "Plotting (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Plotting_(video_game)"
+      },
+      {
+        "title": "フリップル",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%83%E3%83%97%E3%83%AB"
       }
     ],
     "comparison": {
@@ -81143,7 +81198,7 @@
     "platform": "Arcade",
     "image": "images/games/chopper-i.png",
     "description": "Chopper I (1988) is SNK's two-player vertical shooter starring attack helicopters.",
-    "longDescription": "Up to two players fly helicopters through levels, shooting both soldiers on the ground and enemy aircraft, and collecting power-ups for stronger firepower.\n\nSome bosses throw nets that leave a helicopter briefly unable to move or shoot.\n\nGame Machine's July 15, 1988 issue listed it as the month's ninth most successful table arcade unit in Japan, where it was called The Legend of Air Cavalry. It was later included in the SNK 40th Anniversary Collection.",
+    "longDescription": "Up to two players fly helicopters through levels, shooting both soldiers on the ground and enemy aircraft, and collecting power-ups for stronger firepower.\n\nSome bosses throw nets that leave a helicopter briefly unable to move or shoot.\n\nGame Machine's July 15, 1988 issue listed it as the month's ninth most successful table arcade unit in Japan, where it was called The Legend of Air Cavalry. It was later included in the SNK 40th Anniversary Collection.\n\nThe story is a simple one: the pilots are fighting to bring peace back to their homeland. Besides items that strengthen the main gun, there are three kinds of special ammunition to pick up. Being caught in an enemy net is dangerous mostly because the main gun stops working until the helicopter gets free. Hamster has since re-released the game under its Japanese title in the Arcade Archives series, with saving, rewinding and a separate mode for chasing high scores, and the Arcade Archives 2 edition adds a time attack.",
     "trivia": [
       "Two helicopters fly together.",
       "Bosses throw nets.",
@@ -81157,6 +81212,11 @@
         "title": "Chopper I",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chopper_I"
+      },
+      {
+        "title": "航空騎兵物語",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%88%AA%E7%A9%BA%E9%A8%8E%E5%85%B5%E7%89%A9%E8%AA%9E"
       }
     ],
     "comparison": {
@@ -81175,7 +81235,7 @@
     "platform": "Arcade",
     "image": "images/games/bermuda-triangle-1987.png",
     "description": "Bermuda Triangle (1987) is SNK's vertical shooter about a time-travelling fighter jet that must fly each level twice.",
-    "longDescription": "The player flies a time-travelling fighter jet, shooting enemies, collecting power-ups and defeating bosses.\n\nA bar grows as levels progress, letting the player improve defense and firepower. At the end of each level, the player has to fly another lap in reverse to finish it.\n\nIt was released in Japan and North America in February 1987, and later included in SNK Arcade Classics 0 and the SNK 40th Anniversary Collection.",
+    "longDescription": "The player flies a time-travelling fighter jet, shooting enemies, collecting power-ups and defeating bosses.\n\nA bar grows as levels progress, letting the player improve defense and firepower. At the end of each level, the player has to fly another lap in reverse to finish it.\n\nIt was released in Japan and North America in February 1987, and later included in SNK Arcade Classics 0 and the SNK 40th Anniversary Collection.\n\nThe craft, called the ZIG, is far bigger than the usual ship in a shooter, so dodging everything is not realistic. To make up for that it can absorb several hits, with a fuel bar in place of a stock of lives: every hit drains some, and an empty bar ends the game. One button fires and the other rearranges the small escort ships that fly alongside, adding firepower and shielding the ZIG from damage. Power-ups alter the look of the ship itself. The war runs from the present back into the past, across nine levels that each belong to a different period of history. Three months later SNK brought out a revised version in Japan, World Wars, with new graphics and a ship of ordinary size.",
     "trivia": [
       "The jet travels in time.",
       "Levels are flown in reverse.",
@@ -81189,6 +81249,11 @@
         "title": "Bermuda Triangle (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bermuda_Triangle_(video_game)"
+      },
+      {
+        "title": "Bermuda Triangle (videogioco)",
+        "publisher": "Italian Wikipedia",
+        "url": "https://it.wikipedia.org/wiki/Bermuda_Triangle_(videogioco)"
       }
     ],
     "comparison": {
@@ -81207,7 +81272,7 @@
     "platform": "Arcade",
     "image": "images/games/ark-area.png",
     "description": "Ark Area (1987) is UPL's Japan-only multidirectional shooter and direct sequel to Nova 2001.",
-    "longDescription": "The player pilots a futuristic spacecraft through 23 levels, shooting enemies, collecting power-ups and defeating bosses.\n\nLosing a life ends the game, although players can insert more credits to continue.\n\nIt was released only in Japan as a direct sequel to Nova 2001. Hamster Corporation acquired UPL's games and re-released it in its Arcade Archives series.",
+    "longDescription": "The player pilots a futuristic spacecraft through 23 levels, shooting enemies, collecting power-ups and defeating bosses.\n\nLosing a life ends the game, although players can insert more credits to continue.\n\nIt was released only in Japan as a direct sequel to Nova 2001. Hamster Corporation acquired UPL's games and re-released it in its Arcade Archives series.\n\nThe craft can fire in every direction, which it needs to do because enemies arrive from all sides instead of filing down from the top of the screen. Capsules and pallets picked up along the way make it stronger, and some of the 23 stages play with after-images. Sources disagree about the game's age: Wikipedia gives 1987, while the publisher of the modern re-release dates it to 1989.",
     "trivia": [
       "It follows Nova 2001.",
       "It has 23 levels.",
@@ -81221,6 +81286,11 @@
         "title": "Ark Area",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ark_Area"
+      },
+      {
+        "title": "Arcade Archives Ark Area",
+        "publisher": "Nintendo",
+        "url": "https://www.nintendo.com/us/store/products/arcade-archives-ark-area-switch/"
       }
     ],
     "comparison": {
@@ -81411,7 +81481,7 @@
     "platform": "Arcade",
     "image": "images/games/hyper-crash.png",
     "description": "Hyper Crash (1987) is Konami's Out Run-style racer that runs on fuel refilled by smashing rival cars.",
-    "longDescription": "The player drives across six checkpoints alongside other cars, much like Sega's Out Run.\n\nUnlike Out Run, there is no timer extended at checkpoints. The car runs on fuel instead, and the player refuels and scores by ramming or jumping onto rival cars to destroy them and take the lead.\n\nIt was released in Japan and North America in September 1987, and later appeared on Microsoft's Game Room service.",
+    "longDescription": "The player drives across six checkpoints alongside other cars, much like Sega's Out Run.\n\nUnlike Out Run, there is no timer extended at checkpoints. The car runs on fuel instead, and the player refuels and scores by ramming or jumping onto rival cars to destroy them and take the lead.\n\nIt was released in Japan and North America in September 1987, and later appeared on Microsoft's Game Room service.\n\nEach of the six stages has its own backdrop, from mountains and deserts to big cities, and one of them gathers famous landmarks into a single place. Oil slicks and barrels lie across the road, so the driver has to watch the surface as well as the traffic. For years the Game Room version of 2010 was about the only way to play it at home. That changed in July 2026, when Hamster released it on Switch, Switch 2, PlayStation 4 and 5 and Xbox Series X and S.",
     "trivia": [
       "Rival cars refill fuel.",
       "It has six checkpoints.",
@@ -81425,6 +81495,11 @@
         "title": "Hyper Crash",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hyper_Crash"
+      },
+      {
+        "title": "Become the king of the road in this arcade racer from Konami",
+        "publisher": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/07/become-the-king-of-the-road-in-this-fast-and-furious-arcade-racer-from-konami-coming-to-arcade-archives"
       }
     ],
     "comparison": {
@@ -82163,7 +82238,7 @@
     "platform": "Arcade",
     "image": "images/games/navarone-1980.png",
     "description": "Navarone (1980) is one of Namco's last black-and-white games, a boat circling an island fortress.",
-    "longDescription": "The player's boat moves around the edge of an island, shooting pellets, mines and a central skull for points while dodging fire from indestructible gun turrets.\n\nBeing hit costs a life. Clearing the island adds the remaining time to the score in 100-point steps and moves on to the next round.\n\nReleased only in Japan in February 1980, it is one of Namco's last monochrome games. Hamster's Arcade Archives release was its first outside Japan.",
+    "longDescription": "The player's boat moves around the edge of an island, shooting pellets, mines and a central skull for points while dodging fire from indestructible gun turrets.\n\nBeing hit costs a life. Clearing the island adds a bonus to the score and moves on to the next round.\n\nReleased only in Japan in February 1980, it is one of Namco's last monochrome games. Hamster's Arcade Archives release was its first outside Japan.\n\nMines are the key to a good score. Shooting one also destroys whatever stands in the eight spaces around it, and if another mine is among them the blast carries on. Every tenth shot takes 100 points off the bonus for finishing the round, so one well-chosen mine is worth more than a steady stream of fire. After five mines a gap opens in the wall around the central fortress, and it moves on with each further mine. Staying still too long is fatal, because the boat blows itself up. Namco made the game to use up leftover Gee Bee circuit boards; Shigeru Yokoyama and Toru Iwatani, later the creator of Pac-Man, planned it.",
     "trivia": [
       "The hero is a boat.",
       "Turrets can't be destroyed.",
@@ -82177,6 +82252,11 @@
         "title": "Navarone (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Navarone_(video_game)"
+      },
+      {
+        "title": "ナバロン",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%90%E3%83%AD%E3%83%B3"
       }
     ],
     "comparison": {
@@ -82307,7 +82387,7 @@
     "platform": "Arcade",
     "image": "images/games/formation-armed-f.png",
     "description": "Formation Armed F (1988) is Nichibutsu's vertical shooter, whose ship can rearrange its firing formation.",
-    "longDescription": "The player flies the spacecraft Vowger, shooting enemies, collecting power-ups and defeating bosses to advance.\n\nThe Vowger can switch between many formations to fire in different directions.\n\nIt was released in Japanese arcades in 1988, and Pack-In-Video ported it to the PC Engine in 1990. Hamster re-released it as Armed F.",
+    "longDescription": "The player flies the spacecraft Vowger, shooting enemies, collecting power-ups and defeating bosses to advance.\n\nThe Vowger can switch between many formations to fire in different directions.\n\nIt was released in Japanese arcades in 1988, and Pack-In-Video ported it to the PC Engine in 1990. Hamster re-released it as Armed F.\n\nArmour pods clip on to both sides of the ship. Nothing can destroy them, so they block bullets and can even be pushed into an enemy, and a button turns their fire from front to back. There are four types, giving a strong laser, shots to the sides, a wide diagonal spread or homing missiles launched from behind. A stock of F marks powers the formation itself: spending one throws the pods out diagonally ahead of the ship and boosts its main gun for a while. The Japanese title is simply Armed F, and adding the word Formation is a common mistake there. The PC Engine version has plainer backgrounds and less forgiving collisions, and Famitsu's reviewers gave it 23 out of 40.",
     "trivia": [
       "The ship is the Vowger.",
       "Formations change fire direction.",
@@ -82321,6 +82401,11 @@
         "title": "Formation Armed F",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Formation_Armed_F"
+      },
+      {
+        "title": "アームドF",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%A0%E3%83%89F"
       }
     ],
     "comparison": {
@@ -82423,7 +82508,7 @@
     "platform": "Arcade",
     "image": "images/games/blade-master.png",
     "description": "Blade Master (1991) is Irem's hack-and-slash arcade game, with heroes Roy and Arnold battling monster hordes.",
-    "longDescription": "Two heroes, Roy and Arnold, try to save their land from hordes of monsters, breaking objects and collecting power-ups as was typical of the genre.\n\nGame Machine listed it as Japan's fifteenth most successful table arcade unit of August 1991, ahead of Vimana and King of the Monsters.\n\nThe One called it a \"masterpiece\", praising its animated sprites, backgrounds, sampled sound and satisfying combat.",
+    "longDescription": "Two heroes, Roy and Arnold, try to save their land from hordes of monsters, breaking objects and collecting power-ups as was typical of the genre.\n\nGame Machine listed it as Japan's fifteenth most successful table arcade unit of August 1991, ahead of Vimana and King of the Monsters.\n\nThe One called it a \"masterpiece\", praising its animated sprites, backgrounds, sampled sound and satisfying combat.\n\nIn Japan the game was called Cross Blades! Roy fights with two swords and Arnold with a spear and flail, and they are on their way to free Roy's girlfriend, Princess Emina, whom a demon lord has taken because she knows the spell that can seal him away. Long combos matter less here than in most brawlers. Fights turn on parrying and on picking the moment to strike back, and many bosses can be knocked over and attacked on the ground. One later reviewer admired the huge bosses, among them a kraken, but found that the scenery repeats too often over seven long stages.",
     "trivia": [
       "Roy and Arnold are heroes.",
       "Monsters overrun the land.",
@@ -82437,6 +82522,11 @@
         "title": "Blade Master",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Blade_Master"
+      },
+      {
+        "title": "Blade Master (1991)",
+        "publisher": "Swords and Sorcery and Video Games",
+        "url": "https://swordsorcerygames.blogspot.com/search?q=blade+master"
       }
     ],
     "comparison": {
@@ -82487,7 +82577,7 @@
     "platform": "Arcade",
     "image": "images/games/the-battle-road.png",
     "description": "The Battle-Road (1984) is Irem's vertical driving shooter with 32 possible routes.",
-    "longDescription": "The player drives a car armed with front and side guns down a road full of enemy cars, motorcycles, trucks and helicopters, which shoot back.\n\nBranching paths give 32 possible routes.\n\nGame Machine's November 15, 1984 issue listed it as the month's seventh most successful table arcade unit in Japan.",
+    "longDescription": "The player drives a car armed with front and side guns down a road full of enemy cars, motorcycles, trucks and helicopters, which shoot back.\n\nBranching paths give 32 possible routes.\n\nGame Machine's November 15, 1984 issue listed it as the month's seventh most successful table arcade unit in Japan.\n\nA collision does not cost a life. It burns some of the fuel, and running dry is the usual way for a game to end. There are more dramatic ways too: losing all four tyres, driving over a mine, being hit by a helicopter's rocket, or failing to shake off a car that has hooked on with a rope, whose passenger climbs across carrying a bomb. At the end of a route a crew refuels the car and replaces missing tyres, with a bonus for those still in place and a larger one for a clean run. Then the player picks the next road. After five of them the journey starts again.",
     "trivia": [
       "It has 32 routes.",
       "The car has side guns.",
@@ -82501,6 +82591,11 @@
         "title": "The Battle-Road",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/The_Battle-Road"
+      },
+      {
+        "title": "The Battle-Road",
+        "publisher": "Italian Wikipedia",
+        "url": "https://it.wikipedia.org/wiki/The_Battle-Road"
       }
     ],
     "comparison": {
@@ -83095,7 +83190,7 @@
     "platform": "Arcade",
     "image": "images/games/labyrinth-runner.png",
     "description": "Labyrinth Runner (1988), Trick Trap in Europe, is Konami's run and gun about a prince rescuing Princess Papaya.",
-    "longDescription": "A prince sets out to rescue Princess Papaya of Vegetaria from the Devil, crossing levels on foot.\n\nHe fights with ammunition, bombs and a laser he can pick up, switching freely between them, and pressing both buttons uses power-ups that damage every enemy on screen.\n\nIf the time limit runs out, an immortal enemy comes to kill him. It was later part of Microsoft's Game Room and Hamster's Arcade Archives.",
+    "longDescription": "A prince sets out to rescue Princess Papaya of Vegetaria from the Devil, crossing levels on foot.\n\nHe fights with ammunition, bombs and a laser he can pick up, switching freely between them, and pressing both buttons uses power-ups that damage every enemy on screen.\n\nIf the time limit runs out, an immortal enemy comes to kill him. It was later part of Microsoft's Game Room and Hamster's Arcade Archives.\n\nThe Japanese version tells the story in fruit and vegetables. The hero is Smash, Princess Papaya comes from the kingdom of Kiwi, and the villain is Emperor Pumpkin, whose stronghold is Castle Onion. On the way there Smash crosses forests, moats and mazes and rides a mine cart, with a compass pointing to the exit. Each weapon behaves differently: the basic shot grows into a three-way and then a five-way spread, the laser bounces off walls, and bombs fly in an arc. It was the first game scored by Konami's Junichiro Kaneda, known as J_KANE.",
     "trivia": [
       "The princess is Papaya.",
       "The kingdom is Vegetaria.",
@@ -83109,6 +83204,11 @@
         "title": "Labyrinth Runner",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Labyrinth_Runner"
+      },
+      {
+        "title": "ラビリンスランナー",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%93%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC"
       }
     ],
     "comparison": {
@@ -83407,7 +83507,7 @@
     "platform": "Arcade",
     "image": "images/games/gyrodine.png",
     "description": "Gyrodine (1984) is a vertical shooter by Crux in which a helicopter hits both air and ground targets.",
-    "longDescription": "This top-down, vertically scrolling shooter puts the player in a helicopter.\n\nThe helicopter can shoot both air and ground targets.\n\nGame Machine listed it as Japan's ninth most successful table arcade unit of July 1984. Conversions for the Famicom and MSX followed.",
+    "longDescription": "This top-down, vertically scrolling shooter puts the player in a helicopter.\n\nThe helicopter can shoot both air and ground targets.\n\nGame Machine listed it as Japan's ninth most successful table arcade unit of July 1984. Conversions for the Famicom and MSX followed.\n\nIts story is set in 2000, when a superpower allied with aliens is building a secret weapon at a huge base called Gordos. Xevious, a hit the year before, was the obvious model, with separate buttons for air and ground targets and hidden characters that appear when the right spot is hit. The helicopter gives it a character of its own. It turns its nose as it moves, so the guns can be angled to either side, and trees sway in the wind from its rotor. Pressing both buttons launches a single homing missile. Shooting houses or people costs points and makes the game harder for a time.",
     "trivia": [
       "The player flies a helicopter.",
       "Crux developed it.",
@@ -83421,6 +83521,11 @@
         "title": "Gyrodine",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gyrodine"
+      },
+      {
+        "title": "ジャイロダイン",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AD%E3%83%80%E3%82%A4%E3%83%B3"
       }
     ],
     "comparison": {
@@ -83467,7 +83572,7 @@
     "platform": "Arcade",
     "image": "images/games/fighting-hawk.png",
     "description": "Fighting Hawk (1989) is Taito's vertical shooter about a plane fighting its way to a larger, more advanced aircraft.",
-    "longDescription": "The player flies a plane over battlefields, destroying enemies on land and in the air on the way to a larger, more advanced plane.\n\nPower-ups increase the number of bullets fired, and a bomb attack is also available.\n\nThe game ends when the final boss falls or the plane is shot down. Hamster's Arcade Archives release was its first outside Japan.",
+    "longDescription": "The player flies a plane over battlefields, destroying enemies on land and in the air on the way to a larger, more advanced plane.\n\nPower-ups increase the number of bullets fired, and a bomb attack is also available.\n\nThe game ends when the final boss falls or the plane is shot down. Hamster's Arcade Archives release was its first outside Japan.\n\nA Japanese magazine wondered in 1989 whether this was a sequel to Flying Shark. It was not, but its planner later said that he had been playing that game almost daily and wanted to make a shooter in the same spirit. The shot can be strengthened up to ten times. Missiles are scarcer, with no more than five in stock, and firing one also cancels enemy bullets, so they serve as an escape as well as an attack. Any left at the end of a stage are worth 1,000 points each. Unlike in many games of its type, the view does not slide sideways as the plane moves.",
     "trivia": [
       "A giant plane is the target.",
       "It has a bomb attack.",
@@ -83481,6 +83586,11 @@
         "title": "Fighting Hawk",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fighting_Hawk"
+      },
+      {
+        "title": "ファイティングホーク",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%9B%E3%83%BC%E3%82%AF"
       }
     ],
     "comparison": {
@@ -87224,7 +87334,7 @@
     "platform": "PlayStation",
     "image": "images/games/hot-shots-golf-2.png",
     "description": "Hot Shots Golf 2 (1999), Everybody's Golf 2 in Europe, is the series' second game and Clap Hanz's debut.",
-    "longDescription": "It is the second game in Sony's Everybody's Golf series, known in North America as Hot Shots Golf 2 and in Japan as Minna no Golf 2.\n\nIt was the first in the series not made by Camelot Software Planning and the first game from Clap Hanz, with additional work by Sony Computer Entertainment Japan.\n\nIt was well reviewed, and Famitsu scored it 34 out of 40. It was released in Japan on 29 July 1999 and in North America in March 2000.",
+    "longDescription": "It is the second game in Sony's Everybody's Golf series, known in North America as Hot Shots Golf 2 and in Japan as Minna no Golf 2.\n\nIt was the first in the series not made by Camelot Software Planning and the first game from Clap Hanz, with additional work by Sony Computer Entertainment Japan.\n\nIt was well reviewed, and Famitsu scored it 34 out of 40. It was released in Japan on 29 July 1999 and in North America in March 2000.\n\nThe swing takes three steps: aim, press once to set the power and again for the moment of impact. Holding a direction before that last press adds spin, and backspin sends the ball higher, where the wind can catch it. IGN's reviewer, who admitted to being bad at golf games, found it easy to learn and called it the best-looking golf game on the PlayStation. Most of the 13 golfers are hidden at first and have to be beaten in one-on-one matches. All the greens are flat, unusually for the series, so putting depends on reading the grain of the grass. In Japan it shipped 1.49 million copies.",
     "trivia": [
       "It was Clap Hanz's debut.",
       "Camelot didn't make it.",
@@ -87238,6 +87348,16 @@
         "title": "Hot Shots Golf 2",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hot_Shots_Golf_2"
+      },
+      {
+        "title": "Hot Shots Golf 2 review",
+        "publisher": "IGN",
+        "url": "https://www.ign.com/articles/2000/03/07/hot-shots-golf-2"
+      },
+      {
+        "title": "みんなのGOLF",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AEGOLF"
       }
     ],
     "comparison": {
@@ -87740,7 +87860,7 @@
     "platform": "Genesis",
     "image": "images/games/warrior-of-rome.png",
     "description": "Warrior of Rome (1991) is Micronet's Genesis real-time strategy game about Julius Caesar's campaigns in 48 BCE.",
-    "longDescription": "A fictional story follows Julius Caesar and the Roman army in 48 BCE, across four maps set in Crete and then Egypt.\n\nOn the Section Map players give each unit one of six orders, including approach speed, retreating to recover strength and setting traps.\n\nWhen units meet, a side-on Battle Screen shows the fight. Progress is saved or kept by password. Known in Japan as Caesar no Yabou, it had a sequel, Warrior of Rome II.",
+    "longDescription": "A fictional story follows Julius Caesar and the Roman army in 48 BCE, across four maps set in Crete and then Egypt.\n\nOn the Section Map players give each unit one of six orders, including approach speed, retreating to recover strength and setting traps.\n\nWhen units meet, a side-on Battle Screen shows the fight. Progress is saved or kept by password. Known in Japan as Caesar no Yabou, it had a sequel, Warrior of Rome II.\n\nThe ten units are not equal. The first four are the best fighters, the next three are reserves, and the last three are engineers who lay traps, put up barriers and clear obstacles. All of them tire quickly and need long rests. The four stages have different goals: reach the ships, win a battle at sea, attack Alexandria and storm the palace to rescue Cleopatra. The site Sega Does was not won over. It found the pace slow and the best troops too weak, and it disliked the way beaten enemies reappear in several stages, though it noted how young real-time strategy still was in 1991.",
     "trivia": [
       "It is set in 48 BCE.",
       "Caesar leads the army.",
@@ -87754,6 +87874,11 @@
         "title": "Warrior of Rome",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Warrior_of_Rome"
+      },
+      {
+        "title": "Warrior of Rome (Genesis, 1991)",
+        "publisher": "Sega Does",
+        "url": "https://segadoes.com/2020/02/08/warrior-of-rome/"
       }
     ],
     "comparison": {
@@ -88268,7 +88393,7 @@
     "platform": "Apple II",
     "image": "images/games/mission-asteroid.png",
     "description": "Mission Asteroid (1980) is Ken and Roberta Williams' easy introductory adventure, released as Hi-Res Adventure #0.",
-    "longDescription": "Ken and Roberta Williams wrote it as an introduction to the adventure genre, so it is easier than the other Hi-Res Adventures.\n\nIt was numbered Hi-Res Adventures #0 even though it came out after Mystery House and Wizard and the Princess. The manual and title screen call it Mission: Asteroid.\n\nComputer Gaming World called it \"the simplest of the group\", needing only a few hours. It was ported to Atari 8-bit computers, the Commodore 64 and Japanese computers.",
+    "longDescription": "Ken and Roberta Williams wrote it as an introduction to the adventure genre, so it is easier than the other Hi-Res Adventures.\n\nIt was numbered Hi-Res Adventures #0 even though it came out after Mystery House and Wizard and the Princess. The manual and title screen call it Mission: Asteroid.\n\nComputer Gaming World called it \"the simplest of the group\", needing only a few hours. It was ported to Atari 8-bit computers, the Commodore 64 and Japanese computers.\n\nThe asteroid is due at 7:15 in the evening, and the clock in the game moves with every action, so exploring has a cost. The astronaut's watch gives the password for the briefing room, a general explains the mission, and a doctor will not let anyone near the rocket who has not exercised and washed. A modern reviewer lost a whole planet while trying to work the shower, because the command it wanted turned out to be \"take shower\". The computer on the base, which holds the flight plan, turns out to be an Apple II, the machine the game was written for.",
     "trivia": [
       "It is Hi-Res Adventure #0.",
       "It was made easy on purpose.",
@@ -88282,6 +88407,11 @@
         "title": "Mission Asteroid",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mission_Asteroid"
+      },
+      {
+        "title": "Missed Classic 8: Mission: Asteroid (1980)",
+        "publisher": "The Adventurers' Guild",
+        "url": "https://advgamer.blogspot.com/2015/05/missed-classic-8-mission-asteroid-1980.html"
       }
     ],
     "comparison": {
@@ -95032,7 +95162,7 @@
     "platform": "MSX",
     "image": "images/games/magical-tree.png",
     "description": "Magical Tree (1984) is Konami's vertically scrolling MSX platformer of climbing a giant tree to a castle.",
-    "longDescription": "The player hops between branches and climbs vines and ladders up a giant tree, dodging larvae, owls and lightning, and can dangle from branches.\n\nApples, arrows, daggers and coronets give points. A gauge tracks altitude, and after each of nine levels the game shows how far is left to the castle on top.\n\nAfter the ninth level a curtain reveals the castle, then play restarts at the base. Its hero is an \"Indian brave\" stereotype. It was in Konami Antiques MSX Collection Vol. 2 in 1998.",
+    "longDescription": "The player hops between branches and climbs vines and ladders up a giant tree, dodging larvae, owls and lightning, and can dangle from branches.\n\nApples, arrows, daggers and coronets give points. A gauge tracks altitude, and after each of nine levels the game shows how far is left to the castle on top.\n\nAfter the ninth level a curtain reveals the castle, then play restarts at the base. Its hero is an \"Indian brave\" stereotype. It was in Konami Antiques MSX Collection Vol. 2 in 1998.\n\nOne reviewer who came to it decades later praised how clear it is. Each enemy and object behaves in its own easily recognised way, so a player soon learns what every one of them does and how to get past it. Extra lives arrive at certain scores, which makes the fruit and treasure worth a detour. The same reviewer singled out the height counter, which ticks up with every metre climbed and stays on screen all the time: it gives each attempt a number to beat, and a reason to try once more.",
     "trivia": [
       "It has nine levels.",
       "Owls are hazards.",
@@ -95046,6 +95176,11 @@
         "title": "Magical Tree",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Magical_Tree"
+      },
+      {
+        "title": "Magical Tree (MSX)",
+        "publisher": "Lunatic Obscurity",
+        "url": "https://lunaticobscurity.blogspot.com/2020/05/magical-tree-msx.html"
       }
     ],
     "comparison": {
@@ -95572,7 +95707,7 @@
     "platform": "Arcade",
     "image": "images/games/alpine-ski.png",
     "description": "Alpine Ski (1981) is Taito's vertically scrolling arcade skiing game of downhill, slalom and ski jump events.",
-    "longDescription": "The player controls a skier on a vertically scrolling course, moving left and right or speeding up.\n\nThe aim is to get through a downhill course, a slalom and a ski jumping competition in the shortest time possible. Two players can compete against each other.\n\nTaito released it in Japan in December 1981 and internationally in 1982. It was first re-released on Taito Legends 2, and Hamster added it to Arcade Archives on Switch and PS4 in 2019.",
+    "longDescription": "The player controls a skier on a vertically scrolling course, moving left and right or speeding up.\n\nThe aim is to get through a downhill course, a slalom and a ski jumping competition in the shortest time possible. Two players can compete against each other.\n\nTaito released it in Japan in December 1981 and internationally in 1982. It was first re-released on Taito Legends 2, and Hamster added it to Arcade Archives on Switch and PS4 in 2019.\n\nThe clock is the real opponent. By default it starts at two minutes, a fall costs ten seconds, and finishing a stage gives twenty back. Points buy time as well: once the score passes a set mark the player may carry on after the clock reaches zero, although every extension runs down faster than the last. In the slalom, passing between two flags scores a bonus and running over a flag loses points, while the jump rewards a well-timed press of the button with distance. The tune heard on the slopes comes from Zwölf Mädchen und ein Mann, a film starring the skier Toni Sailer.",
     "trivia": [
       "It has three events.",
       "Two can compete.",
@@ -95586,6 +95721,16 @@
         "title": "Alpine Ski",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alpine_Ski"
+      },
+      {
+        "title": "アルペンスキー (ゲーム)",
+        "publisher": "Japanese Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%9A%E3%83%B3%E3%82%B9%E3%82%AD%E3%83%BC_(%E3%82%B2%E3%83%BC%E3%83%A0)"
+      },
+      {
+        "title": "Alpine Ski",
+        "publisher": "Italian Wikipedia",
+        "url": "https://it.wikipedia.org/wiki/Alpine_Ski"
       }
     ],
     "comparison": {
@@ -95636,7 +95781,7 @@
     "platform": "Arcade",
     "image": "images/games/scion-1984.png",
     "description": "Scion (1984) is Seibu Denshi's vertical shooter of peeling layers off a sprawling megacity to rescue friends.",
-    "longDescription": "The player flies a spaceship to rescue the pilot's friends in a sprawling megacity.\n\nEach level loops around one layer of the city, held together by loose points that only bombs can destroy. The player fights enemies until finding the bomb item, then tears the layer off to clear the level.\n\nSigma Enterprises released it in Japan and Cinematronics in North America. Hamster later added it to its Arcade Archives series.",
+    "longDescription": "The player flies a spaceship to rescue the pilot's friends in a sprawling megacity.\n\nEach level loops around one layer of the city, held together by loose points that only bombs can destroy. The player fights enemies until finding the bomb item, then tears the layer off to clear the level.\n\nSigma Enterprises released it in Japan and Cinematronics in North America. Hamster later added it to its Arcade Archives series.\n\nThe city has a name, Crystal Heaven, and the pilot's friends are held at its core, so each layer torn away brings the rescue closer. This was the second shooter from Seibu Denshi, after the sideways-scrolling Stinger of 1983. The company later changed its name to Seibu Kaihatsu and became known for Dynamite Duke and, above all, Raiden, which makes Scion an early look at a studio that would do its best-known work in vertical shooters. The Arcade Archives release came on 30 October 2025, for Switch, Switch 2, PlayStation 4 and 5 and Xbox Series X and S.",
     "trivia": [
       "Bombs peel off city layers.",
       "Levels loop around.",
@@ -95650,6 +95795,11 @@
         "title": "Scion (video game)",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Scion_(video_game)"
+      },
+      {
+        "title": "Early arcade shoot 'em up from the developer behind Raiden comes to consoles",
+        "publisher": "Time Extension",
+        "url": "https://www.timeextension.com/news/2025/10/this-early-arcade-shoot-em-up-from-the-developer-behind-raiden-is-finally-coming-to-consoles"
       }
     ],
     "comparison": {
