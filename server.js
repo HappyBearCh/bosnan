@@ -4728,6 +4728,14 @@ const CLIPPED_GENERIC = new Set(("hero heroine villain protagonist character sta
   "main lead story enemy enemies boss bosses fight fights debut debuts here appear appears feature features").split(' '));
 // "weapon"/"weapons" and "localized"/"localization" count as the same word.
 const wordStem = t => /\d/.test(t) ? t : t.replace(/(?:ing|ed|es|s)$/, '').slice(0, 7);
+const GENERIC_STEMS = new Set([...CLIPPED_GENERIC].map(wordStem));
+// Verbs and connectors that carry no fact of their own. A trivia line whose only
+// difference from a sentence on the page is one of these still repeats it.
+const LINK_STEMS = new Set(("include includes following follow added adding reached reach began became become becomes gave give given gives " +
+  "offered offer offers required requires need needed needs started start starts drew took take takes let lets got get gets " +
+  "allow allows while until because through among instead rather both some every others other featuring contains contained " +
+  "bought kept written listed ranked named involved appearing described representing returned return returns stands stand " +
+  "provided provides created creates inspired resembles resemble resembling worked works wanted looks look like").split(' ').map(wordStem));
 // A development story this short is a release line, not a section of its own.
 const SHORT_DEV_WORDS = 35;
 const gameContentCache = new Map();
@@ -4750,7 +4758,7 @@ function gameContent(game) {
   const words = wordCount(game.description) + wordCount(game.longDescription) +
     (devAdds ? wordCount(dev) : 0) + listed.reduce((n, t) => n + wordCount(t), 0);
   const knownStems = new Set([...known].map(wordStem));
-  const trivia = listed.filter(t => wordCount(t) > CLIPPED_WORDS ||
+  const unclipped = listed.filter(t => wordCount(t) > CLIPPED_WORDS ||
     contentTokens(t).some(tok => !CLIPPED_GENERIC.has(tok) && !knownStems.has(wordStem(tok))));
   // Short stories that add a fact (usually a release date) close the "in Depth"
   // text; only longer ones get a "Making" heading.
@@ -4758,6 +4766,18 @@ function gameContent(game) {
   const metaStems = new Set([...metaKnown].map(wordStem));
   const showDev = devAdds && !shortDev;
   const devNote = devAdds && shortDev && contentTokens(dev).some(tok => !metaStems.has(wordStem(tok))) ? dev : '';
+  // A line whose every telling word already sits in one sentence of the page is
+  // that sentence reworded ("Its heroes fight with yo-yos.").
+  const metaOnly = new Set(contentTokens(meta).map(wordStem));
+  const sentences = `${body} ${showDev || devNote ? dev : ''}`.split(/(?<=[.!?]["”']?)\s+/)
+    .map(x => new Set(contentTokens(x).map(wordStem)));
+  const trivia = unclipped.filter(t => {
+    const telling = contentTokens(t).map(wordStem).filter(x => !metaOnly.has(x) && !GENERIC_STEMS.has(x));
+    return !telling.length || !sentences.some(x => {
+      const extra = telling.filter(w => !x.has(w));
+      return !extra.length || (telling.length >= 4 && extra.length === 1 && LINK_STEMS.has(extra[0]));
+    });
+  });
   const result = { trivia, showDev, devNote, words, thin: words < THIN_GAME_WORDS };
   gameContentCache.set(game, result);
   return result;
