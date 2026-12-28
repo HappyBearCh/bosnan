@@ -178,7 +178,7 @@
   {
     id: 'tmnt-nes-dam',
     sources: [
-      { title: 'Teenage Mutant Ninja Turtles (1989 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1989_video_game)' },
+      { title: 'Teenage Mutant Ninja Turtles (NES video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)' },
     ],
     title: 'Teenage Mutant Ninja Turtles NES — The Underwater Dam Level That Broke Childhoods',
     game: 'Teenage Mutant Ninja Turtles',

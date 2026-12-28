@@ -410,14 +410,12 @@
 
 .trivia-list li {
     counter-increment: trivia;
-    display: grid;
-    grid-template-columns: 22px 1fr;
-    gap: 10px;
-    align-items: baseline;
+    /* Not a grid: a link in the middle of the sentence would become a cell. */
+    position: relative;
     font-size: 15px;
     color: var(--text-secondary);
     line-height: 1.65;
-    padding: 10px 0;
+    padding: 10px 0 10px 32px;
     border-bottom: 1px solid var(--surface-2);
 }
 .trivia-list li:last-child { border-bottom: none; }
@@ -426,20 +424,24 @@
 /* Game titles in these lists are linked to their archive page where one
    exists. Without this they fall back to the UA's blue-and-underlined default,
    which reads as broken against the dark theme. */
-.trivia-list a {
+.trivia-list a,
+.prose-link {
     color: var(--text-secondary);
     text-decoration: none;
     border-bottom: 1px dotted var(--accent-border);
     transition: color 0.18s, border-color 0.18s;
 }
 
-.trivia-list a:hover {
+.trivia-list a:hover,
+.prose-link:hover {
     color: var(--accent);
     border-bottom-color: var(--accent-strong);
 }
 
 .trivia-list li::before {
     content: counter(trivia);
+    position: absolute;
+    left: 0;
     color: var(--text-faint);
     font-size: 13px;
     font-variant-numeric: tabular-nums;
@@ -2043,3 +2045,46 @@ a.filter-btn {
 .owner-note blockquote p { margin: 0; font-style: italic; }
 .owner-note blockquote p + p { margin-top: var(--sp-3); }
 .owner-note-by { margin-top: var(--sp-2); font-size: .875rem; color: var(--text-secondary); }
+
+/* /platforms/<machine>/<genre> lists */
+.game-list-chips { margin: 0 0 24px; }
+.game-list-picks { list-style: none; padding: 0; margin: 20px 0 36px; font-size: 15px; line-height: 1.75; color: var(--text-secondary); }
+.game-list-picks li { padding: 8px 0; border-bottom: 1px solid var(--border); }
+.game-list-years { margin: 16px 0 36px; font-size: 15px; line-height: 1.9; }
+.game-list-years dt { float: left; clear: left; width: 64px; color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.game-list-years dd { margin: 0 0 12px 64px; color: var(--text-secondary); }
+.game-list-years span { color: var(--text-faint); font-size: 13px; }
+.game-list-picks a,
+.game-list-years a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--accent-border); }
+.game-list-picks a:hover,
+.game-list-years a:hover { color: var(--accent); }
+
+/* Long labels ("Genre-establishing game") used to push the values out of the box. */
+.genre-infobox-table { width: 100%; table-layout: fixed; }
+.genre-infobox-table th, .genre-infobox-table td, .genre-infobox-table td:first-child { white-space: normal; overflow-wrap: break-word; }
+.genre-infobox-table tr > :first-child { width: 48%; font-size: 12px; letter-spacing: 0; }
+
+/* Genre pictures: screenshots fill the box, title cards are shown whole. */
+.genre-infobox-image img { height: 190px; }
+.genre-infobox-image img.is-titlecard { height: auto; aspect-ratio: 1200 / 630; object-fit: contain; }
+.genre-card-img-wrap img.is-titlecard { object-fit: contain; background: var(--bg); }
+
+/* Introductions on the section pages (data/hub-intros.js) */
+.hub-intro { max-width: 760px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
+.hub-intro p { margin: 0 0 16px; font-size: 16px; line-height: 1.8; color: var(--text-secondary); }
+.hub-intro a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--accent-border); }
+.hub-intro a:hover { color: var(--accent); }
+.hub-intro h2 { margin: 36px 0 8px; font-size: 22px; text-align: center; color: var(--text); }
+
+/* /collections/<id> ranked lists */
+.list-entries { list-style: none; padding: 0; margin: 16px 0 36px; }
+.list-entry { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--border); }
+.list-entry-rank { flex: 0 0 36px; font-size: 24px; font-weight: 900; line-height: 1.2; color: var(--accent); text-align: center; }
+.list-entry-body { flex: 1; min-width: 0; }
+.list-entry-body h2 { font-size: 17px; margin: 0 0 4px; }
+.list-entry-body h2 a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--accent-border); }
+.list-entry-body h2 a:hover { color: var(--accent); }
+.list-entry-body p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-secondary); }
+.list-entry-body .list-entry-facts { font-size: 13px; color: var(--text-faint); margin-bottom: 6px; }
+.list-entry-thumb { flex: 0 0 160px; width: 160px; height: 100px; object-fit: contain; border-radius: 6px; background: var(--surface-2); }
+@media (max-width: 600px) { .list-entry-thumb { display: none; } }

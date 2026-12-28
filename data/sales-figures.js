@@ -160,7 +160,7 @@ module.exports = [
       'SNES outsold Genesis globally 49.1M to 30.75M despite entering the market a year later',
       'In Japan the Super Famicom sold approximately 17 million units versus the Mega Drive\'s 3.6 million',
       'The SNES library is regularly cited as the highest average quality library of the 16-bit era',
-      'Super Mario World (20.6M copies) and Donkey Kong Country (9.3M copies) are the platform\'s best-selling titles',
+      'Super Mario World (20.6M copies) and Super Mario All-Stars (10.55M copies) are the platform\'s best-selling titles',
     ],
     keyFacts: [
       'Launched Japan November 1990, North America August 1991',

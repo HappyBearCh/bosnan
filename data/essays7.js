@@ -132,17 +132,17 @@ module.exports = [
   {
     id: 'jane-jensen',
     sources: [
-      { title: 'Jane Jensen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jane_Jensen' },
+      { title: 'Jane Jensen', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Jane_Jensen_(video_game_designer)' },
     ],
     title: 'Jane Jensen',
     subtitle: 'The designer who brought genuine literary ambition to the point-and-click adventure — and why Gabriel Knight remains one of the most sophisticated narratives gaming has produced',
     category: 'profile',
-    summary: 'Jane Jensen joined Sierra On-Line in 1989 and created Gabriel Knight, a mystery series that treated the adventure game format as a serious literary vehicle. Her career is the case for what the genre could have become if commercial forces had allowed it.',
+    summary: 'Jane Jensen left a job as a systems programmer for Sierra On-Line and created Gabriel Knight, a mystery series that treated the adventure game format as a serious literary vehicle. Her career is the case for what the genre could have become if commercial forces had allowed it.',
     readTime: '10 min read',
     sections: [
       {
         title: 'Sierra and the design education',
-        html: `<p>Jane Jensen studied computer science at DePauw University and began her games career at Sierra On-Line in 1989, joining as a designer on King's Quest VI (1992). Sierra's adventure game design methodology — Ken Williams's production system of branching storylines, illustrated locations, and text-parser or point-and-click interaction — was the commercial standard of the genre in the early 1990s, and Jensen's work on King's Quest VI was sufficiently accomplished that Sierra gave her the creative lead on her own project.</p>
+        html: `<p>Jane Jensen studied computer science at Anderson University in Indiana and worked as a systems programmer for Hewlett-Packard before she joined Sierra On-Line as a writer. She worked on Police Quest III and EcoQuest, and then Roberta Williams chose her as co-designer of King's Quest VI (1992), for which she wrote the text and dialogue. Sierra's adventure game design methodology — Ken Williams's production system of branching storylines, illustrated locations, and text-parser or point-and-click interaction — was the commercial standard of the genre in the early 1990s, and Jensen's work on King's Quest VI was sufficiently accomplished that Sierra gave her the creative lead on her own project.</p>
 <p>The design skills Jensen developed at Sierra were conventional in their form — narrative structure, puzzle design, character development within adventure game conventions — and unconventional in their application. Jensen was interested in the adventure game as a vehicle for adult-oriented narrative: stories with psychological depth, moral ambiguity, and research-based engagement with real historical and cultural material. The Sierra house style favoured family-accessible fantasy and comedy; Jensen wanted to write games that dealt with the darker registers of human experience that good crime fiction, horror, and psychological drama occupied.</p>`,
       },
       {
@@ -152,7 +152,7 @@ module.exports = [
       },
       {
         title: 'After Sierra',
-        html: `<p>Jensen left Sierra in 1999, as Vivendi's acquisition of the company and subsequent restructuring eliminated the creative autonomy that the earlier Sierra had offered its designers. She founded Oberon Media and later Pinkerton Road Studio with her husband Robert Holmes (who had composed the Gabriel Knight scores) as a small independent studio. Her post-Sierra work — the Gray Matter (2010) adventure game and the Moebius: Empire Rising (2014) adventure game — attracted the audiences of players who valued the Gabriel Knight series specifically, without reaching the commercial scale that would have justified larger production investment.</p>
+        html: `<p>No fourth Gabriel Knight was commissioned: the sequels had been expensive, and adventure games were selling less and less, at Sierra above all. Jensen co-founded Oberon Media, where she designed casual games, and in 2012 Pinkerton Road Studio with her husband Robert Holmes (who had composed the Gabriel Knight scores) as a small independent studio. Her post-Sierra work — the Gray Matter (2010) adventure game and the Moebius: Empire Rising (2014) adventure game — attracted the audiences of players who valued the Gabriel Knight series specifically, without reaching the commercial scale that would have justified larger production investment.</p>
 <p>Jensen's career sits in the specific position of a designer whose ambition exceeded her genre's commercial context. The adventure game's decline through the late 1990s closed the space in which literary-quality adventure game narratives had been commercially viable; the genre's subsequent revival in independent game development produced games (Firewatch, Disco Elysium, What Remains of Edith Finch) that descended from Jensen's tradition without restoring the commercial ecosystem that had sustained her work at Sierra. Gabriel Knight's status as a design reference — among the games cited by designers who want to demonstrate what adventure game narrative could achieve — is the residue of work that found a better critical reception thirty years after its commercial moment than the commercial moment itself produced.</p>`,
       },
     ],

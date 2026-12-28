@@ -371,7 +371,7 @@ module.exports = [
   {
     id: 'street-fighter-movie-game',
     sources: [
-      { title: 'Street Fighter: The Movie (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter%3A_The_Movie_(video_game)' },
+      { title: 'Street Fighter: The Movie (console video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Street_Fighter%3A_The_Movie_(console_video_game)' },
     ],
     title: 'Street Fighter: The Movie (Game) — The Film Tie-In That Forgot the Fighting',
     series: 'Street Fighter',

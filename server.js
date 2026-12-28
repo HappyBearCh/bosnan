@@ -1,6 +1,7 @@
 const express = require('express');
 const compression = require('compression');
 const crypto = require('crypto');
+const { createProseLinker } = require('./prose-links');
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
@@ -344,6 +345,8 @@ for (const g of games) {
 }
 if (!SHOW_THIRD_PARTY_GAME_LINKS) for (const g of games) { delete g.playUrl; delete g.downloadUrl; }
 const GENRES = dedupe(require('./data/genres'));
+// Written pages for one kind of game on one machine, /platforms/snes/rpg.
+const GAME_LISTS = require('./data/game-lists');
 // Essays are deduped on title, not id: an essay title is its identity, and the
 // two "The Demo Scene" entries landed under different slugs.
 const ESSAYS = dedupe(dedupe([...require('./data/essays'), ...require('./data/essays2'), ...require('./data/essays3'), ...require('./data/essays4'), ...require('./data/essays5'), ...require('./data/essays6'), ...require('./data/essays7'), ...require('./data/essays8'), ...require('./data/essays9'), ...require('./data/essays10'), ...require('./data/essays11')],
@@ -947,20 +950,23 @@ function citationList(item) {
 // Emit schema.org citations for any entry that carries sources, so the
 // references render as machine-readable structured data. Injected alongside
 // sourcesBlock, so it covers every sourced category entry automatically.
+function citationNodes(src) {
+  const out = (src || []).filter(s => s && s.url).map(s => {
+    const c = { '@type': 'CreativeWork', name: s.title || s.url, url: s.url };
+    if (s.publisher) c.publisher = { '@type': 'Organization', name: s.publisher };
+    return c;
+  });
+  return out.length ? out : undefined;
+}
+
 function sourcesSchema(item, src) {
   // Entity sections (people, companies, products, magazines) get a typed
   // Person/Organization/Product node from autoSchema(). Emitting this Article
   // first made autoSchema() see the page as covered, so a composer's page was
   // typed as a generic Article. Leave those pages to the typed node.
   if (ENTRY_SCHEMA_TYPE.has(clSlugByEntry.get(item))) return '';
-  const citations = src.map(s => {
-    if (typeof s === 'string') return null;
-    if (!s.url) return null;
-    const c = { '@type': 'CreativeWork', name: s.title || s.url, url: s.url };
-    if (s.publisher) c.publisher = { '@type': 'Organization', name: s.publisher };
-    return c;
-  }).filter(Boolean);
-  if (!citations.length) return '';
+  const citations = citationNodes(src);
+  if (!citations) return '';
   // Speedrun entries have no title field, only game and category; an empty
   // headline is invalid, so build one or leave the property out.
   const headline = item.title || item.name || item.term ||
@@ -1582,7 +1588,10 @@ const CSS_PATH = `/app.${cssHash}.css`;
 
 function cssHead() {
   return `<link rel="preload" href="${CSS_PATH}" as="style"><link rel="stylesheet" href="${CSS_PATH}">
-    <link rel="icon" href="/logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" sizes="any">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="Bosnan – Retro Gaming Essays" href="/feed.xml">
     <meta name="theme-color" content="#0b0b0c">
     <script>try{if(localStorage.getItem("bosnan_theme")==="light"){document.documentElement.dataset.theme="light";document.querySelector('meta[name="theme-color"]').content="#f6f5f2"}}catch(e){}</script>`;
 }
@@ -2228,6 +2237,13 @@ function metaDescriptionFor(cleanPath) {
   return metaDescriptions.get(cleanPath) || null;
 }
 
+// Written introductions for the section pages, placed between the heading and
+// the grid of entries by the res.send middleware (data/hub-intros.js).
+const HUB_INTROS = new Map(Object.entries(require('./data/hub-intros')).map(([slug, h]) => {
+  const para = t => `<p>${escapeHtml(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g,
+    (m, text, id) => `<a href="${id.startsWith('/') ? id : `/${slug}/${id}`}">${text}</a>`)}</p>`;
+  return [slug, `<section class="hub-intro">${h.text.map(para).join('')}<h2>${escapeHtml(h.list)}</h2></section>`];
+}));
 const HUB_DESCRIPTIONS = new Map(Object.entries({
   'cancelled': 'Retro games announced, previewed and then killed before release — from Star Fox 2 to Sonic X-treme — and the reasons each one died.',
   'controllers': 'How the game controller evolved: the NES d-pad, the analogue stick, shoulder buttons, rumble and the input ideas that stuck.',
@@ -2373,6 +2389,24 @@ function trimTitle(raw, max = 60) {
   return out === text ? null : escapeHtml(out);
 }
 
+// Built on first use: PLATFORMS is declared further down than the registry.
+let proseLinker = null;
+function linkProse(body, cleanPath) {
+  if (!proseLinker) {
+    const from = (slug, data) => data.filter(e => e && e.id).map(e => ({ slug, id: e.id, name: clTitle(e) }));
+    // Where two sections profile the same name, the earlier one gets the link.
+    const order = ['designers', 'composers', 'producers', 'developers', 'publishers', 'studios', 'franchises',
+      'hardware', 'failed-consoles', 'magazines', 'critics', 'voice-actors', 'pixel-artists', 'game-engines',
+      'arcade-boards', 'peripherals', 'controllers', 'sound-chips', 'characters'];
+    proseLinker = createProseLinker({ games, entities: [
+      ...PLATFORMS.map(p => ({ slug: 'platforms', id: p.id, name: p.name })),
+      ...order.flatMap(slug => from(slug, NAMED_ENTITY_SECTIONS.get(slug) || [])),
+      ...from('essays', ESSAYS.filter(e => e.category === 'Profile')),
+    ] });
+  }
+  return proseLinker(body, cleanPath);
+}
+
 app.use((req, res, next) => {
   const origSend = res.send.bind(res);
   res.send = (body) => {
@@ -2408,6 +2442,10 @@ app.use((req, res, next) => {
       if (hubSlug && HUB_DESCRIPTIONS.has(hubSlug)) {
         body = body.replace(/<meta name="description" content="[^"]*"/,
           `<meta name="description" content="${escapeHtml(HUB_DESCRIPTIONS.get(hubSlug))}"`);
+      }
+      if (hubSlug && HUB_INTROS.has(hubSlug)) {
+        const grid = hubSlug === 'genres' ? '<div class="genres-grid">' : hubSlug === 'timeline' ? '<div style="margin-top:2rem">' : '<div class="platforms-grid">';
+        body = body.replace(grid, () => HUB_INTROS.get(hubSlug) + grid);
       }
       const handDesc = metaDescriptionFor(cleanPath);
       if (handDesc) {
@@ -2492,6 +2530,10 @@ app.use((req, res, next) => {
           }
         }
       }
+
+      // Link the first mention of each game, person, company or machine that has
+      // its own page. Before the related blocks, whose text is links already.
+      if ((pathSegments.length === 2 || gameListByPath(cleanPath)) && res.statusCode === 200) body = linkProse(body, cleanPath);
 
       // "Related across the archive". Only ten of the ~80 renderers called
       // relatedBlock(), so 1,489 entry pages offered no route sideways. The
@@ -2596,7 +2638,11 @@ function pageTrail(cleanPath, body) {
     ? unescapeHtml(h1Match[1].replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim()
     : entry;
   const trail = [{ name: 'Home', path: '/' }, { name: label, path: `/${slug}` }];
-  if (entry) trail.push({ name: h1Text, path: `/${slug}/${entry}` });
+  const list = gameListByPath(cleanPath);
+  if (list) {
+    const p = PLATFORMS.find(x => x.id === entry);
+    trail.push({ name: p.name, path: `/platforms/${entry}` }, { name: h1Text, path: cleanPath });
+  } else if (entry) trail.push({ name: h1Text, path: `/${slug}/${entry}` });
   return trail;
 }
 
@@ -2676,7 +2722,10 @@ function autoSchema(cleanPath, body) {
       [type === 'Article' ? 'headline' : 'name']:
         type === 'Article' && h1Text.length > 110 ? `${h1Text.slice(0, 109).trimEnd()}\u2026` : h1Text,
       description: desc ? unescapeHtml(desc[1]) : undefined,
-      image: img ? unescapeHtml(img[1]) : DEFAULT_OG_IMAGE,
+      // The site's stand-in screenshot is not a picture of a person or a
+      // company, so an entity node only gets an image that is its own.
+      image: isArticle ? (img ? unescapeHtml(img[1]) : DEFAULT_OG_IMAGE)
+        : (img && unescapeHtml(img[1]) !== DEFAULT_OG_IMAGE ? unescapeHtml(img[1]) : undefined),
       url,
       inLanguage: isArticle ? 'en' : undefined,
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -2799,6 +2848,15 @@ app.use('/images', express.static(path.join(__dirname, 'images'), {
     res.setHeader('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
   },
 }));
+
+// Search results and home screens want a bitmap icon; browsers also ask for
+// /favicon.ico unprompted. Both are drawn from logo.svg.
+for (const icon of ['favicon.ico', 'apple-touch-icon.png']) {
+  app.get(`/${icon}`, (req, res) => {
+    res.set('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
+    res.sendFile(path.join(__dirname, 'images', icon));
+  });
+}
 
 app.get('/logo.svg', (req, res) => {
   res.set('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
@@ -3111,6 +3169,13 @@ function buildSitemapCache() {
     const platformUrls = PLATFORMS.map(p => `
   <url>
     <loc>${base}/platforms/${p.id}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>`).join('');
+    const machineGenreUrls = GAME_LISTS.map(l => `
+  <url>
+    <loc>${base}${gameListPath(l)}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -3558,7 +3623,7 @@ function buildSitemapCache() {
     const GROUPS = [
       ['core', [staticUrls]],
       ['games', [gameListUrls, gameUrls]],
-      ['hardware', [platformUrls, hardwareUrls, arcadeBoardUrls, peripheralUrls, controllerUrls,
+      ['hardware', [platformUrls, machineGenreUrls, hardwareUrls, arcadeBoardUrls, peripheralUrls, controllerUrls,
         soundChipUrls, gameEngineUrls, failedConsoleUrls, packagingUrls]],
       ['people', [developerUrls, publisherUrls, studioUrls, composerUrls, designerUrls,
         producerUrls, voiceActorUrls, pixelArtistUrls, criticUrls, characterUrls]],
@@ -3576,7 +3641,7 @@ function buildSitemapCache() {
     // but forgotten in GROUPS would silently vanish from the sitemap — the exact
     // way sales-figures went unlisted before — so count both and fall back to
     // the single-file sitemap rather than publish a lossy index.
-    const flat = `${staticUrls}${platformUrls}${developerUrls}${composerUrls}${franchiseUrls}${hardwareUrls}${designerUrls}${publisherUrls}${arcadeBoardUrls}${peripheralUrls}${lostGameUrls}${regionalUrls}${genreUrls}${essayUrls}${yearUrls}${decadeUrls}${magazineUrls}${boxArtUrls}${portUrls}${voiceActorUrls}${pixelArtistUrls}${producerUrls}${collectionUrls}${controversyUrls}${failedConsoleUrls}${gameEngineUrls}${soundChipUrls}${easterEggUrls}${cheatCodeUrls}${sequelUrls}${romHackUrls}${adCampaignUrls}${speedrunUrls}${criticUrls}${cancelledUrls}${localizationUrls}${prototypeUrls}${strategyGuideUrls}${cabinetArtUrls}${merchandiseUrls}${bootlegUrls}${competitiveUrls}${endingUrls}${bossfightUrls}${soundtrackUrls}${manualUrls}${difficultyUrls}${characterUrls}${coverStoryUrls}${controllerUrls}${disappointmentUrls}${levelUrls}${urbanLegendUrls}${glitchUrls}${packagingUrls}${multiplayerUrls}${comicUrls}${studioUrls}${importUrls}${speedrunTechUrls}${famousBugUrls}${retroRevivalUrls}${soundEffectUrls}${salesFigureUrls}${gameListUrls}${gameUrls}`;
+    const flat = `${staticUrls}${platformUrls}${machineGenreUrls}${developerUrls}${composerUrls}${franchiseUrls}${hardwareUrls}${designerUrls}${publisherUrls}${arcadeBoardUrls}${peripheralUrls}${lostGameUrls}${regionalUrls}${genreUrls}${essayUrls}${yearUrls}${decadeUrls}${magazineUrls}${boxArtUrls}${portUrls}${voiceActorUrls}${pixelArtistUrls}${producerUrls}${collectionUrls}${controversyUrls}${failedConsoleUrls}${gameEngineUrls}${soundChipUrls}${easterEggUrls}${cheatCodeUrls}${sequelUrls}${romHackUrls}${adCampaignUrls}${speedrunUrls}${criticUrls}${cancelledUrls}${localizationUrls}${prototypeUrls}${strategyGuideUrls}${cabinetArtUrls}${merchandiseUrls}${bootlegUrls}${competitiveUrls}${endingUrls}${bossfightUrls}${soundtrackUrls}${manualUrls}${difficultyUrls}${characterUrls}${coverStoryUrls}${controllerUrls}${disappointmentUrls}${levelUrls}${urbanLegendUrls}${glitchUrls}${packagingUrls}${multiplayerUrls}${comicUrls}${studioUrls}${importUrls}${speedrunTechUrls}${famousBugUrls}${retroRevivalUrls}${soundEffectUrls}${salesFigureUrls}${gameListUrls}${gameUrls}`;
     const countLocs = str => (str.match(/<loc>/g) || []).length;
     const grouped = GROUPS.map(([name, parts]) => [name, parts.join('')]);
     const complete = grouped.reduce((n, [, xml]) => n + countLocs(xml), 0) === countLocs(flat);
@@ -3790,6 +3855,16 @@ function sectionRoutes(slug, entries, listPage, detailPage) {
 }
 
 sectionRoutes('platforms', PLATFORMS, platformsListPage, platformDetailPage);
+const cachedGameListHtml = {};
+app.get('/platforms/:platform/:genre', (req, res) => {
+  const list = gameListByPath(`/platforms/${req.params.platform}/${req.params.genre}`);
+  if (!list) return res.status(404).send(notFoundPage());
+  const key = gameListPath(list);
+  if (!cachedGameListHtml[key]) cachedGameListHtml[key] = gameListPage(list);
+  res.set('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+  res.set('Link', `<${CSS_PATH}>; rel=preload; as=style`);
+  res.send(cachedGameListHtml[key]);
+});
 
 app.get('/genres', (req, res) => {
   if (!cachedGenresListHtml) cachedGenresListHtml = genresListPage();
@@ -4612,6 +4687,8 @@ function gamesHubBrowseHtml() {
         <div class="filter-tabs">${platformCounts.map(([p, c]) => chip(`/platforms/${p.id}`, p.shortName || p.name, c)).join('')}</div>
         <h2>Browse by genre</h2>
         <div class="filter-tabs">${genreCounts.map(([g, c]) => chip(`/genres/${g.id}`, g.name, c)).join('')}</div>
+        <h2>Lists with a guide to where to start</h2>
+        ${gameListChips(() => true)}
     </section>`;
 }
 
@@ -4974,7 +5051,7 @@ ${nav('games')}
   <div class="game-detail-card">
     <div class="game-detail-image-col">
       ${pageImg
-        ? `<img src="/${escapeHtml(pageImg)}" alt="${escapeHtml(game.title)} (${game.year}) ${isTitleCard(pageImg) ? `title card — ${escapeHtml(game.platform)}, ${escapeHtml(game.genre)}` : 'gameplay screenshot'}" class="game-detail-img${isTitleCard(pageImg) ? ' is-titlecard' : ''}"${isTitleCard(pageImg) ? ' width="1200" height="630"' : ''}
+        ? `<img src="/${escapeHtml(pageImg)}" alt="${escapeHtml(game.title)} (${game.year})${isTitleCard(pageImg) ? ` title card — ${escapeHtml(game.platform)}, ${escapeHtml(game.genre)}` : `, ${escapeHtml(game.platform)}`}" class="game-detail-img${isTitleCard(pageImg) ? ' is-titlecard' : ''}"${isTitleCard(pageImg) ? ' width="1200" height="630"' : ''}
            fetchpriority="high" onerror="this.src='/images/games/placeholder.svg'">`
         : `<div class="game-detail-img game-detail-noimg" role="img" aria-label="No image of ${escapeHtml(game.title)} yet"><span>${escapeHtml(game.title)}</span><small>${escapeHtml(game.platform)} &middot; ${escapeHtml(String(game.year))}</small></div>`}
       <div class="game-meta">
@@ -5076,6 +5153,11 @@ ${nav('platforms')}
     <h1>Platforms</h1>
     <p>The machines that defined a golden age of gaming</p>
 </section>
+
+<div class="platform-detail-wrapper">
+  <h2 class="platform-games-heading">Where to Start on Each Machine</h2>
+  ${gameListChips(() => true)}
+</div>
 
 <div class="platforms-grid">
     ${cards}
@@ -5198,6 +5280,73 @@ function platformSummaryHtml(platform, list) {
     ['developer', 'genre'], 'They are listed below from oldest to newest.');
 }
 
+const gameListPath = l => `/platforms/${l.platform}/${l.genre}`;
+const gameListsByPath = new Map(GAME_LISTS.map(l => [gameListPath(l), l]));
+function gameListByPath(p) { return gameListsByPath.get(p); }
+function gamesForList(l) {
+  const ids = new Set((genreGamesIndex.get(l.genre) || []).map(g => g.id));
+  return (platformGamesIndex.get(l.platform) || []).filter(g => ids.has(g.id))
+    .sort((a, b) => (Number(a.year) || 9999) - (Number(b.year) || 9999) || a.title.localeCompare(b.title));
+}
+function gameListChips(match) {
+  const chips = GAME_LISTS.filter(match).map(l =>
+    `<a class="filter-btn" href="${gameListPath(l)}">${escapeHtml(l.name)} <span class="games-chip-count">${gamesForList(l).length}</span></a>`);
+  return chips.length ? `<div class="filter-tabs game-list-chips">${chips.join('')}</div>` : '';
+}
+function gameListPage(l) {
+  const list = gamesForList(l);
+  const platform = PLATFORMS.find(p => p.id === l.platform);
+  const genre = GENRES.find(g => g.id === l.genre);
+  const name = escapeHtml(l.name);
+  const picks = l.picks.map(([id, why]) => [gamesById.get(id), why]).filter(([g]) => g);
+  const byYear = new Map();
+  for (const g of list) byYear.set(g.year, [...(byYear.get(g.year) || []), g]);
+  const schema = JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: l.name, description: l.description,
+    url: SITE_URL + gameListPath(l), isPartOf: { '@id': `${SITE_URL}/#website` },
+    mainEntity: { '@type': 'ItemList', numberOfItems: list.length,
+      itemListElement: list.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: `${SITE_URL}/games/${g.id}` })) },
+  }).replace(/</g, '\\u003c');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${l.name.length > 31 ? `${name}: Full List` : `${name}: Where to Start and Full List – Bosnan`}</title>
+    <meta name="description" content="${metaDesc(l.description)}">
+    ${cssHead()}
+    <script type="application/ld+json">${schema}</script>
+</head>
+<body>
+${nav('platforms')}
+
+<div class="platform-detail-wrapper">
+  <a href="/platforms/${platform.id}" class="back-link">&#8592; ${escapeHtml(platform.name)}</a>
+  <div class="platform-detail-header">
+    <h1>${name}</h1>
+    <div class="platform-detail-desc">${l.intro.map(p => `<p>${escapeHtml(p)}</p>`).join('\n    ')}</div>
+  </div>
+
+  <h2 class="platform-games-heading">Where to Start</h2>
+  <div class="games-grid">${buildCardHtml(picks.map(([g]) => g), EAGER_IMAGES)}</div>
+  <ul class="game-list-picks">${picks.map(([g, why]) =>
+    `<li><a href="/games/${g.id}">${escapeHtml(g.title)}</a> (${escapeHtml(g.year)}): ${escapeHtml(why)}</li>`).join('')}</ul>
+
+  <h2 class="platform-games-heading">All ${list.length} by Year</h2>
+  ${listingSummaryHtml(list, 'games of this kind', ['developer'])}
+  <dl class="game-list-years">${[...byYear].map(([y, gs]) => `<dt>${escapeHtml(y)}</dt><dd>${gs.map(g =>
+    `<a href="/games/${g.id}">${escapeHtml(g.title)}</a> <span>${escapeHtml(g.developer || '')}</span>`).join('<br>')}</dd>`).join('')}</dl>
+
+  <h2 class="platform-games-heading">More Lists</h2>
+  ${gameListChips(o => o !== l && (o.platform === l.platform || o.genre === l.genre))}
+  <p class="platform-detail-desc">See also <a class="prose-link" href="/platforms/${platform.id}">every ${escapeHtml(platform.shortName || platform.name)} game</a> and <a class="prose-link" href="/genres/${genre.id}">${escapeHtml(genre.name)} on all systems</a>.</p>
+</div>
+
+${toggleScript()}
+</body>
+</html>`;
+}
+
 function platformDetailPage(platform) {
   const platformGames = [...gamesForPlatform(platform)].sort((a, b) =>
     (Number(a.year) || 9999) - (Number(b.year) || 9999) || a.title.localeCompare(b.title));
@@ -5226,6 +5375,7 @@ ${nav('platforms')}
 
   <h2 class="platform-games-heading">${platformGames.length} Games in Archive</h2>
   ${platformSummaryHtml(platform, platformGames)}
+  ${gameListChips(l => l.platform === platform.id)}
   <div class="games-grid" id="gamesGrid">${cardHtml}</div>
 ${platformCoverageHtml(platform)}
 ${sourcesBlock(platform)}
@@ -5241,7 +5391,7 @@ function genresListPage() {
     const count = (genreGamesIndex.get(g.id) || []).length;
     return `<a href="/genres/${g.id}" class="genre-card">
       <div class="genre-card-img-wrap">
-        <img src="${g.image}" alt="${escapeHtml(g.imageAlt)}" loading="lazy" onerror="this.style.display='none'">
+        <img src="${g.image}" alt="${escapeHtml(g.imageAlt)}"${isTitleCard(g.image.slice(1)) ? ' class="is-titlecard"' : ''} loading="lazy">
       </div>
       <div class="genre-card-body">
         <div class="genre-card-era">${escapeHtml(g.era)}</div>
@@ -5316,7 +5466,7 @@ function genreDetailPage(genre) {
     <meta name="description" content="${desc}">
     <meta property="og:title" content="${escapeHtml(genre.name)} – Game Encyclopedia – Bosnan">
     <meta property="og:description" content="${desc}">
-    <meta property="og:image" content="${genre.image}">
+    <meta property="og:image" content="${SITE_URL}${genre.image}">
     <meta property="og:type" content="article">
     ${cssHead()}
 </head>
@@ -5333,9 +5483,9 @@ ${nav('genres')}
     <div class="genre-infobox">
       <div class="genre-infobox-title">${escapeHtml(genre.shortName || genre.name)}</div>
       <div class="genre-infobox-image">
-        <img src="${genre.image}" alt="${escapeHtml(genre.imageAlt)}" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <img src="${genre.image}" alt="${escapeHtml(genre.imageAlt)}"${isTitleCard(genre.image.slice(1)) ? ' class="is-titlecard"' : ''}>
       </div>
-      <div class="genre-infobox-caption">${escapeHtml(genre.imageCaption)}<br><span class="genre-infobox-license">License: ${escapeHtml(genre.imageLicense)}</span></div>
+      <div class="genre-infobox-caption"><a href="${genre.imageGame}">${escapeHtml(genre.imageCaption.split(' (')[0])}</a>${escapeHtml(genre.imageCaption.slice(genre.imageCaption.indexOf(' (')))}</div>
       <table class="genre-infobox-table">
         ${statsRows}
       </table>
@@ -5360,6 +5510,7 @@ ${nav('genres')}
     <div class="genre-games-section" id="games-section">
       <h2 class="genre-games-heading">${count} Game${count !== 1 ? 's' : ''} in Archive</h2>
       ${listingSummaryHtml(genreGames, 'games in this genre', ['platform', 'developer'])}
+      ${gameListChips(l => l.genre === genre.id)}
       <div class="games-grid" id="gamesGrid">${cardHtml}</div>
     </div>
   </div>
@@ -5466,6 +5617,7 @@ function essayDetailPage(essay) {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: essay.title,
+    citation: citationNodes(essay.sources),
     description: essay.summary,
     articleSection: categoryLabel,
     url: `${SITE_URL}/essays/${essay.id}`,
@@ -5511,7 +5663,7 @@ ${nav('essays')}
 
     <article class="essay-body">
       ${articleSections}
-      ${sourcesBlock(essay)}
+      ${sourcesBlock(essay, true)}
     </article>
   </div>
 </div>
@@ -6573,6 +6725,18 @@ function buildSearchIndex() {
       });
     }
   }
+  // Machine + genre lists. The alias holds the words people type instead of the
+  // page's own name: "snes rpg", "mega drive platformer", "playstation racing".
+  for (const l of GAME_LISTS) {
+    const p = PLATFORMS.find(x => x.id === l.platform);
+    const kind = l.genre.replace(/-/g, ' ');
+    const names = [p.shortName, p.name, ...({ genesis: ['Mega Drive'], playstation: ['PS1'], 'pc-dos': ['PC', 'DOS'], nes: ['Famicom'] }[l.platform] || [])];
+    add({
+      slug: 'lists', label: 'List', title: l.name, href: gameListPath(l), sub: 'Where to start and full list',
+      alias: [...new Set(names.filter(Boolean))].map(n => `${n} ${kind} games`).join(' '),
+      blurb: l.description, prose: l.intro.join(' '),
+    });
+  }
   // Section hubs, so "glossary" or "sound chips" lands on the section itself.
   for (const g of NAV_GROUPS) for (const [slug, href, label] of g.items) {
     if (SITEMAP_EXCLUDE.has(href)) continue;
@@ -7282,8 +7446,22 @@ function collectionsListPage() {
 }
 
 function collectionDetailPage(col) {
-  const itemsHtml = (col.items || []).map(item => `<div style="display:grid;grid-template-columns:2.5rem 1fr;gap:0.8rem;align-items:start;padding:0.9rem 0;border-bottom:1px solid var(--surface-3)"><div style="font-size:1.5em;font-weight:900;color:var(--accent);text-align:center;padding-top:0.1rem">${item.rank}</div><div><div style="font-weight:700;margin-bottom:0.2rem">${escapeHtml(item.title)}</div><div style="color:var(--text-secondary);font-size:0.9em;line-height:1.5">${escapeHtml(item.note)}</div></div></div>`).join('');
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${escapeHtml(col.title)} – Bosnan</title><meta name="description" content="${metaDesc(col.description)}"><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('collections')}<div class="essay-wrapper"><a href="/collections" class="back-link">&#8592; All Lists</a><div class="essay-header"><div class="essay-meta">${escapeHtml(col.category)}</div><h1 class="essay-title">${escapeHtml(col.title)}</h1><p class="essay-subtitle">${escapeHtml(col.subtitle || col.description)}</p>${col.subtitle && col.description ? `<p class="platform-detail-desc">${escapeHtml(col.description)}</p>` : ''}</div><div style="margin-top:1rem">${itemsHtml}</div>${sourcesBlock(col)}</div>${toggleScript()}</body></html>`;
+  const items = col.items || [];
+  const itemsHtml = items.map(item => {
+    const game = item.page && item.page.startsWith('/games/') ? gamesById.get(item.page.slice(7)) : null;
+    const title = item.page ? `<a href="${item.page}">${escapeHtml(item.title)}</a>` : escapeHtml(item.title);
+    const src = game && gameImagePath(game);
+    const thumb = src ? `<img class="list-entry-thumb" src="/${escapeHtml(src)}" alt="${escapeHtml(game.title)}" width="160" height="100" loading="lazy">` : '';
+    const facts = game ? `<p class="list-entry-facts">${[game.developer, game.genre, game.platform].filter(Boolean).map(escapeHtml).join(' &middot; ')}</p>` : '';
+    return `<li class="list-entry"><span class="list-entry-rank">${item.rank}</span><div class="list-entry-body"><h2>${title}</h2>${facts}<p>${escapeHtml(item.note)}</p></div>${thumb}</li>`;
+  }).join('');
+  const schema = JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'ItemList', name: col.title, description: col.description,
+    numberOfItems: items.length,
+    itemListElement: items.map(i => ({ '@type': 'ListItem', position: i.rank, name: i.title, ...(i.page ? { url: SITE_URL + i.page } : {}) })),
+  }).replace(/</g, '\\u003c');
+  const more = col.more ? `<div class="essay-section"><h2>Also Worth a Look</h2><div class="essay-body">${col.more.map(p => `<p>${escapeHtml(p)}</p>`).join('')}</div></div>` : '';
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${escapeHtml(col.title)} – Bosnan</title><meta name="description" content="${metaDesc(col.description)}"><script type="application/ld+json">${schema}</script><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('collections')}<div class="essay-wrapper"><a href="/collections" class="back-link">&#8592; All Lists</a><div class="essay-header"><div class="essay-meta">${escapeHtml(col.category)}</div><h1 class="essay-title">${escapeHtml(col.title)}</h1><p class="essay-subtitle">${escapeHtml(col.subtitle || col.description)}</p>${col.subtitle && col.description ? `<p class="platform-detail-desc">${escapeHtml(col.description)}</p>` : ''}</div><ol class="list-entries">${itemsHtml}</ol>${more}${sourcesBlock(col)}</div>${toggleScript()}</body></html>`;
 }
 
 function statsPage() {
@@ -7380,7 +7558,7 @@ function timelinePage() {
 
   const eventsHtml = events.map((e, i) => `<div style="display:grid;grid-template-columns:5rem 1px 1fr;gap:0 1.5rem;align-items:start;padding-bottom:1.5rem"><div style="text-align:right;font-size:1.1em;font-weight:900;color:var(--accent);padding-top:0.15rem">${e.year}</div><div style="background:${i % 2 === 0 ? 'var(--accent)' : 'var(--border-strong)'};width:1px;min-height:100%;margin:0 auto"></div><div style="padding-bottom:0.5rem"><div style="font-weight:700;margin-bottom:0.3rem">${escapeHtml(e.title)}</div><div style="color:var(--text-secondary);font-size:0.9em;line-height:1.6">${escapeHtml(e.desc)}</div></div></div>`).join('');
 
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Timeline – Bosnan</title><meta name="description" content="A year-by-year timeline of video game history from Tennis for Two in 1958 to the PlayStation 2 era, covering hardware launches and landmark releases."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('timeline')}<div class="essay-wrapper"><div class="essay-header"><h1 class="essay-title">Timeline</h1><p class="essay-subtitle">Gaming history from Spacewar! to the PS2 era — a chronological view</p></div><div style="margin-top:2rem">${eventsHtml}</div></div>${toggleScript()}</body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Timeline – Bosnan</title><meta name="description" content="A year-by-year timeline of video game history from Tennis for Two in 1958 to the PlayStation 2 era, covering hardware launches and landmark releases."><style>h1,h2{font-family:inherit}</style>${cssHead()}</head><body>${nav('timeline')}<div class="essay-wrapper"><div class="essay-header"><h1 class="essay-title">Timeline</h1><p class="essay-subtitle">Gaming history from Tennis for Two to the PS2 era, in order</p></div><div style="margin-top:2rem">${eventsHtml}</div></div>${toggleScript()}</body></html>`;
 }
 
 function glitchesListPage() {

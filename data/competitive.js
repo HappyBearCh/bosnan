@@ -251,7 +251,7 @@
   {
     id: 'starcraft-korea-1998',
     sources: [
-      { title: 'Esports in South Korea', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Esports_in_South_Korea' },
+      { title: 'StarCraft in esports', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/StarCraft_in_esports' },
     ],
     title: 'Early Korean StarCraft Tournaments 1998',
     year: 1998,

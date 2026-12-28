@@ -139,7 +139,7 @@ module.exports = [
       {
         title: 'Pajitnov and the royalties',
         html: `<p>Through all of this — the competing licences, the lawsuits, the Nintendo deal, the tens of millions of Game Boys sold — Alexey Pajitnov received nothing. The rights to Tetris had reverted to ELORG as a Soviet state entity, and ELORG's commercial arrangements did not include any payment to the game's creator. Pajitnov emigrated to the United States in 1991 and worked at various companies, including Microsoft, while watching his game continue to sell millions of units annually.</p>
-<p>In 1996, Pajitnov co-founded The Tetris Company with Henk Rogers specifically to take back control of the Tetris licence when the original ten-year ELORG arrangements expired. The Tetris Company has managed the IP aggressively since then, pursuing unofficial uses and unlicensed clones. Pajitnov now receives royalties from Tetris sales and has for the past three decades — but the twelve years from 1984 to 1996 during which his game sold in numbers that are difficult to estimate precisely but run to hundreds of millions of units, and he received nothing, remain one of the more striking examples in cultural history of a creator separated from the value they produced.</p>`
+<p>In 1996, Pajitnov co-founded The Tetris Company with Henk Rogers specifically to take back control of the Tetris licence when the original ten-year ELORG arrangements expired. The Tetris Company has managed the IP aggressively since then, pursuing unofficial uses and unlicensed clones. Pajitnov now receives royalties from Tetris sales and has for the past three decades — but the twelve years from 1984 to 1996, during which his game sold tens of millions of copies and he received nothing, remain one of the more striking examples in cultural history of a creator separated from the value they produced.</p>`
       }
     ]
   },
@@ -295,7 +295,7 @@ module.exports = [
       },
       {
         title: 'The joystick and the Atari standard',
-        html: `<p>The Atari CX40 joystick, released with the Atari 2600 in 1977, established the standard for home game controllers for a decade. A rigid stick with eight directional positions and a single fire button, it was not an elegant design — the stick had a tendency to break, the diagonal positions were imprecise, and a single fire button was immediately limiting for games that needed more inputs. It was, however, cheap, durable enough for most use, and simple enough to understand without instruction.</p>
+        html: `<p>The Atari CX40 joystick, which about a year later replaced the CX10 sold with the first Atari 2600 consoles in 1977, established the standard for home game controllers for a decade. A rigid stick with eight directional positions and a single fire button, it was not an elegant design — the stick had a tendency to break, the diagonal positions were imprecise, and a single fire button was immediately limiting for games that needed more inputs. It was, however, cheap, durable enough for most use, and simple enough to understand without instruction.</p>
 <p>The CX40's influence came from its adoption as an industry standard. Because the Atari 2600 was the dominant home console from 1977 to 1983, and because third parties built joysticks compatible with its nine-pin connector, the connector became standard across platforms. Commodore 64, Amiga, Atari 8-bit computers, Amstrad CPC — all used the same nine-pin connector. A joystick bought for one platform worked on all the others. This compatibility created a large accessory market and a familiar interface for the mainstream audience.</p>`
       },
       {
@@ -463,7 +463,7 @@ module.exports = [
     sections: [
       {
         title: 'Origins',
-        html: `<p>The boss fight as a distinct game element — a large, powerful enemy that serves as the climax of a level or section — is most commonly traced to Space Invaders (1978), where the UFO that appeared periodically at the top of the screen scored bonus points when destroyed. The UFO wasn't a boss in the modern sense — it didn't block progress, it didn't have a fight pattern, and it wasn't required to complete the game. But it was a special enemy with special reward, differentiated from the main content of the game.</p>
+        html: `<p>The boss fight as a distinct game element — a large, powerful enemy that serves as the climax of a level or section — goes back to dnd (1975), a dungeon game on the PLATO university network that is usually named as the first video game with a boss. In the arcades, the UFO of Space Invaders (1978) was an early special enemy with a special reward, though it did not block progress and nobody had to destroy it. The arcade boss proper arrived in 1980, in games such as Sega's Samurai and in Phoenix, whose fifth and last stage is a battle with a giant mothership.</p>
 <p>Galaxian (1979) introduced the diving flagship that could be shot for bonus points with its escorts — the first enemy that required a specific strategy to defeat at maximum value. Donkey Kong (1981) had King Donkey Kong himself as the obstacle at the top of each screen, smashing the platforms that Jumpman climbed — but again, not a boss in the complete sense, because there was no direct confrontation.</p>
 <p>Dragon's Lair (1983) had genuine bosses in the modern sense: large, distinct enemies at the climax of specific sections that required specific actions to defeat. But Dragon's Lair was a LaserDisc game where the player's agency was limited to pressing the correct button at the correct moment — the boss was a test of pattern recognition and timing rather than of skill applied to a complex system.</p>`
       },
@@ -633,17 +633,17 @@ module.exports = [
     title: 'Masaya Nakamura: From Rocking Horses to Pac-Man',
     subtitle: 'A shipbuilding graduate started with two coin-operated horses on a department store roof and ended up owning Atari Japan',
     category: 'profile',
-    summary: 'Nakamura founded what became Namco in 1955 to run children\'s rides on a Yokohama rooftop. The slogan was "From Rocking Horses to Monorails." Pac-Man arrived twenty-five years later.',
+    summary: 'Nakamura founded what became Namco in 1955 to run children\'s rides on a Yokohama rooftop. Its first machines were two rocking horses. Pac-Man arrived twenty-five years later.',
     readTime: '11 min read',
     sections: [
       {
         title: 'Rooftop amusements',
         html: `<p>Masaya Nakamura graduated from the Yokohama Institute of Technology in 1948 with a degree in shipbuilding, which tells you something about the state of Japanese industry in the immediate postwar years and nothing whatsoever about where he ended up. In 1955 he founded Nakamura Manufacturing, and the entire business consisted of operating children's rides on the roof of a department store in Yokohama.</p>
-<p>The company slogan captures the ambition exactly: "From Rocking Horses to Monorails." That is a statement about amusement as an industry — the idea that the impulse driving a child onto a coin-operated horse scales, that it does not stop at small rides, and that a company organised around providing fun could grow indefinitely along that axis. Nakamura was not in the toy business or the machine business. He was in the business of charging people for a good time, and the specific apparatus was negotiable.</p>`
+<p>It began with two hand-cranked rocking horses. What came later suggests that he saw amusement as an industry: the impulse that puts a child on a rocking horse does not stop at small rides, and a company organised around providing fun could grow indefinitely along that axis. Nakamura was not in the toy business or the machine business. He was in the business of charging people for a good time, and the specific apparatus was negotiable.</p>`
       },
       {
         title: 'Becoming Namco',
-        html: `<p>In 1958 the firm was reorganised as the Nakamura Amusement Machine Manufacturing Company — a name whose initials would eventually contract into the acronym everyone knows. It was formally renamed Namco in 1977, and released its first in-house video game the following year: Gee Bee (1978), designed by Toru Iwatani.</p>
+        html: `<p>In 1959 the firm was reorganised under the name Nakamura Seisakusho, or Nakamura Manufacturing Company. From 1971 it used Namco as a brand for some of its machines, and it formally took that name in 1977, and released its first in-house video game the following year: Gee Bee (1978), designed by Toru Iwatani.</p>
 <p>The move into video games came through an acquisition that reads, in hindsight, as one of the great bargains in the industry's history. In 1974 Nakamura bought the struggling Japanese division of Atari, and with it the right to distribute games like Breakout in Japan. He was buying a distribution business from a company that had decided Japan was not working out. What he had actually acquired was a position in the arcade video game market at the moment it was about to become the largest entertainment business on earth.</p>`
       },
       {
@@ -654,7 +654,7 @@ module.exports = [
       {
         title: 'The long view',
         html: `<p>The through-line from 1955 to 1980 is the part worth extracting. Nakamura's business changed medium completely — mechanical rides to electromechanical machines to video games — while the underlying proposition never moved an inch. Put an amusement where people are, charge them a small amount, make the experience good enough that they come back. A rooftop rocking horse and a Pac-Man cabinet are the same business model executed with twenty-five years of intervening technology.</p>
-<p>This is why the Atari Japan acquisition looks like foresight rather than luck. Nakamura was not betting on video games as a technology; he was recognising a new kind of amusement machine and moving into it the way he had moved into every previous kind. Companies that understood themselves as being in the electronics business, or the toy business, had a much harder time making that transition, because their self-definition was attached to an apparatus rather than to a purpose. "From Rocking Horses to Monorails" was not marketing copy. It was an accurate description of a company that knew what it was for, and it is the reason Namco was standing in the right place in 1980.</p>`
+<p>This is why the Atari Japan acquisition looks like foresight rather than luck. Nakamura was not betting on video games as a technology; he was recognising a new kind of amusement machine and moving into it the way he had moved into every previous kind. Companies that understood themselves as being in the electronics business, or the toy business, had a much harder time making that transition, because their self-definition was attached to an apparatus rather than to a purpose. Nakamura knew what his company was for, and it is the reason Namco was standing in the right place in 1980.</p>`
       }
     ]
   }

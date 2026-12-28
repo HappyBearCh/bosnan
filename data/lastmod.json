@@ -108,8 +108,8 @@
   "date": "2026-10-02"
  },
  "alexey-pajitnov": {
-  "hash": "027d1465e7f516de",
-  "date": "2026-12-08"
+  "hash": "98e94a1862997c5b",
+  "date": "2026-12-28"
  },
  "alpex-patent-litigation": {
   "hash": "4dee0c31dcde0ff8",
@@ -128,8 +128,12 @@
   "date": "2026-11-27"
  },
  "amiga-paula": {
-  "hash": "9c626e8902f2374a",
-  "date": "2026-12-08"
+  "hash": "f2a8f3f8b8dabfaf",
+  "date": "2026-12-28"
+ },
+ "amiga-platformer": {
+  "hash": "acbe90aa09813f8c",
+  "date": "2026-12-28"
  },
  "amiga-power": {
   "hash": "b72146fee4c81f22",
@@ -167,6 +171,10 @@
   "hash": "74807fb427cb3f58",
   "date": "2026-10-31"
  },
+ "apple-ii-rpg": {
+  "hash": "ce2b86063fea8e3c",
+  "date": "2026-12-28"
+ },
  "arcade-attract-mode": {
   "hash": "e9a98380cab669fc",
   "date": "2026-12-08"
@@ -174,6 +182,10 @@
  "arcade-decline": {
   "hash": "ddf6a9fb5a6aa1df",
   "date": "2026-12-08"
+ },
+ "arcade-fighting": {
+  "hash": "5e0fb83d869cdaa3",
+  "date": "2026-12-28"
  },
  "arcade-hardware": {
   "hash": "b21f02df2c67e17f",
@@ -186,6 +198,26 @@
  "arcade-perfect": {
   "hash": "62cec327f4c99390",
   "date": "2026-12-08"
+ },
+ "arcade-platformer": {
+  "hash": "5e32ad0090e2d964",
+  "date": "2026-12-28"
+ },
+ "arcade-puzzle": {
+  "hash": "d06527be2ec13830",
+  "date": "2026-12-28"
+ },
+ "arcade-racing": {
+  "hash": "8689682e9beb0c2b",
+  "date": "2026-12-28"
+ },
+ "arcade-shoot-em-up": {
+  "hash": "b262a9f308a2834c",
+  "date": "2026-12-28"
+ },
+ "arcade-sports": {
+  "hash": "c680c16ec4af040c",
+  "date": "2026-12-28"
  },
  "argonaut-software": {
   "hash": "b9f97266c3dcb109",
@@ -211,6 +243,10 @@
   "hash": "3162f01ee55d6501",
   "date": "2026-12-08"
  },
+ "atari-2600-shoot-em-up": {
+  "hash": "cfb70026b6e05912",
+  "date": "2026-12-28"
+ },
  "atari-2600-units": {
   "hash": "1413bca25d115791",
   "date": "2026-12-08"
@@ -232,8 +268,8 @@
   "date": "2026-12-07"
  },
  "atari-cx40-joystick": {
-  "hash": "ac33586eb62c578e",
-  "date": "2026-12-08"
+  "hash": "17c5f4c1884c104b",
+  "date": "2026-12-28"
  },
  "atari-driving-controller": {
   "hash": "20e0cf9d1db621f0",
@@ -372,24 +408,24 @@
   "date": "2026-10-01"
  },
  "best-arcade-games": {
-  "hash": "1fdb6e68e4a3c18e",
-  "date": "2026-12-08"
+  "hash": "db272c21da321fdb",
+  "date": "2026-12-28"
  },
  "best-fighting-games": {
-  "hash": "5b5c186656b497ef",
-  "date": "2026-12-08"
+  "hash": "8d07cc16eecdf560",
+  "date": "2026-12-28"
  },
  "best-soundtracks": {
-  "hash": "80a3c8f3b7f2fe82",
-  "date": "2026-12-08"
+  "hash": "c1d54bb9b45d85ea",
+  "date": "2026-12-28"
  },
  "big-rigs-broken-release": {
   "hash": "ba20ed8ffe540bb6",
   "date": "2026-10-02"
  },
  "bill-kunkel": {
-  "hash": "ba0a64c3088f599c",
-  "date": "2026-12-08"
+  "hash": "01ac267a623757eb",
+  "date": "2026-12-28"
  },
  "billy-mitchell-donkey-kong": {
   "hash": "bf094217fbf5656e",
@@ -472,8 +508,8 @@
   "date": "2026-10-04"
  },
  "boss-fight-history": {
-  "hash": "f2345ae53e66766f",
-  "date": "2026-12-08"
+  "hash": "9f25047b552b4372",
+  "date": "2026-12-28"
  },
  "boss-rush": {
   "hash": "0399dc7c4b904fb7",
@@ -536,8 +572,8 @@
   "date": "2026-11-26"
  },
  "capcom-cps1": {
-  "hash": "956c5d472b53838a",
-  "date": "2026-10-02"
+  "hash": "a0936fb224fe6caa",
+  "date": "2026-12-28"
  },
  "capcom-cps2": {
   "hash": "36e0f1e899e8577c",
@@ -548,8 +584,8 @@
   "date": "2026-10-02"
  },
  "capcom-golden-decade": {
-  "hash": "79dfaacee3e17038",
-  "date": "2026-12-08"
+  "hash": "d72ed514b760a3ca",
+  "date": "2026-12-28"
  },
  "captain-n-comic": {
   "hash": "cca35016ac5c009b",
@@ -806,6 +842,10 @@
  "commodore-64-hardware": {
   "hash": "987695ab1664f3bf",
   "date": "2026-12-08"
+ },
+ "commodore-64-platformer": {
+  "hash": "2f07cd480ff2252d",
+  "date": "2026-12-28"
  },
  "commodore-64-user": {
   "hash": "355fb6ae26e902f2",
@@ -1344,16 +1384,16 @@
   "date": "2026-12-08"
  },
  "dungeon-crawler-origins": {
-  "hash": "a0c84535c3147688",
-  "date": "2026-12-08"
+  "hash": "21cddfc31d5e8879",
+  "date": "2026-12-28"
  },
  "dwango-doom-1994": {
   "hash": "51bdcb474614edeb",
   "date": "2026-12-08"
  },
  "early-pc-gaming": {
-  "hash": "b265ff84d4520f28",
-  "date": "2026-12-08"
+  "hash": "21cc23fdfbf754b8",
+  "date": "2026-12-28"
  },
  "early-quakecon-1996": {
   "hash": "e4efe7ef48fa80f7",
@@ -1552,28 +1592,28 @@
   "date": "2026-12-08"
  },
  "essential-game-boy-games": {
-  "hash": "0d08f2168010ccd2",
-  "date": "2026-12-08"
+  "hash": "0ec2e71bd1539287",
+  "date": "2026-12-28"
  },
  "essential-nintendo-64-games": {
-  "hash": "d1f93131dcb66be2",
-  "date": "2026-12-08"
+  "hash": "b73b8d5c0487e29d",
+  "date": "2026-12-28"
  },
  "essential-playstation-games": {
-  "hash": "976953808e73d385",
-  "date": "2026-12-08"
+  "hash": "24b5717c3b615fb5",
+  "date": "2026-12-28"
  },
  "essential-sega-saturn-games": {
-  "hash": "be2d07f3dbd5f46b",
-  "date": "2026-12-08"
+  "hash": "9d2f55dfad3f628f",
+  "date": "2026-12-28"
  },
  "et-atari-2600": {
   "hash": "a4ceb66cff19b750",
   "date": "2026-12-08"
  },
  "eugene-jarvis": {
-  "hash": "ea363fcd2fb02694",
-  "date": "2026-12-09"
+  "hash": "18268bfc29176d4d",
+  "date": "2026-12-28"
  },
  "everquest-train-exploit": {
   "hash": "8b8ed3fc796d0fc4",
@@ -1816,8 +1856,8 @@
   "date": "2026-12-08"
  },
  "forgotten-masterpieces": {
-  "hash": "a0a4da555dad99fc",
-  "date": "2026-12-08"
+  "hash": "b366b4f1badc79e5",
+  "date": "2026-12-28"
  },
  "fox-mccloud": {
   "hash": "796150f045ea547b",
@@ -1895,29 +1935,41 @@
   "hash": "15d3302765d63cf1",
   "date": "2026-12-08"
  },
+ "game-boy-platformer": {
+  "hash": "3b7bb597d4891fe4",
+  "date": "2026-12-28"
+ },
  "game-boy-pop-culture": {
   "hash": "a5bc2757ea77cd14",
   "date": "2026-12-08"
+ },
+ "game-boy-puzzle": {
+  "hash": "6d8db59e82c6988e",
+  "date": "2026-12-28"
+ },
+ "game-boy-rpg": {
+  "hash": "7d05642d4cc2acb2",
+  "date": "2026-12-28"
  },
  "game-boy-units": {
   "hash": "8692d768db04c185",
   "date": "2026-12-08"
  },
  "game-boy-why-it-won": {
-  "hash": "2b32447d4b39c32f",
-  "date": "2026-12-08"
+  "hash": "e010c804752e33a7",
+  "date": "2026-12-28"
  },
  "game-camera": {
   "hash": "ab6cbb4044cab3a1",
   "date": "2026-12-08"
  },
  "game-controller-history": {
-  "hash": "8f4c967579fecdb2",
-  "date": "2026-12-08"
+  "hash": "a82d02d96a6d777f",
+  "date": "2026-12-28"
  },
  "game-difficulty-history": {
-  "hash": "834fd317594dd6d7",
-  "date": "2026-12-08"
+  "hash": "d23238036feb91b3",
+  "date": "2026-12-28"
  },
  "game-engine-licensing": {
   "hash": "e039a12c332dd8e5",
@@ -3332,8 +3384,8 @@
   "date": "2026-10-22"
  },
  "games:boulder-dash": {
-  "hash": "52e654b948093367",
-  "date": "2026-12-27"
+  "hash": "75d4b7151fcae2d5",
+  "date": "2026-12-28"
  },
  "games:bounder": {
   "hash": "17e2201c7ec498fa",
@@ -3740,8 +3792,8 @@
   "date": "2026-12-18"
  },
  "games:castlevania": {
-  "hash": "ed4e46a4660cef24",
-  "date": "2026-12-27"
+  "hash": "966610dac6601fbb",
+  "date": "2026-12-28"
  },
  "games:castlevania-64": {
   "hash": "dd4284bc9319ddce",
@@ -6468,12 +6520,12 @@
   "date": "2026-12-25"
  },
  "games:ghosts-n-goblins": {
-  "hash": "cc3a836cb333a781",
-  "date": "2026-12-27"
+  "hash": "d390a68966e40464",
+  "date": "2026-12-28"
  },
  "games:ghosts-n-goblins-nes": {
-  "hash": "e7806fe6093705c1",
-  "date": "2026-10-20"
+  "hash": "abd5104b9309bb01",
+  "date": "2026-12-28"
  },
  "games:ghoul-panic": {
   "hash": "93fcc5bbe1455263",
@@ -6648,8 +6700,8 @@
   "date": "2026-10-25"
  },
  "games:gradius-ii": {
-  "hash": "d0f4e7784b408d5f",
-  "date": "2026-12-27"
+  "hash": "f94bd7ce7c198f9a",
+  "date": "2026-12-28"
  },
  "games:gradius-iii": {
   "hash": "657026ca8ada967f",
@@ -6880,8 +6932,8 @@
   "date": "2026-12-25"
  },
  "games:hang-on": {
-  "hash": "c79eefdf53c95743",
-  "date": "2026-12-27"
+  "hash": "e9112defd3a98f02",
+  "date": "2026-12-28"
  },
  "games:hard-drivin": {
   "hash": "bc9a7a844ff8e1eb",
@@ -8108,8 +8160,8 @@
   "date": "2026-12-17"
  },
  "games:kung-fu-master": {
-  "hash": "5813124eee9ce455",
-  "date": "2026-12-27"
+  "hash": "4b63d5aba37410b8",
+  "date": "2026-12-28"
  },
  "games:kurikinton": {
   "hash": "6b37dc0eb59a0113",
@@ -8500,8 +8552,8 @@
   "date": "2026-10-22"
  },
  "games:lunar-lander-1969": {
-  "hash": "babfa410beeefbed",
-  "date": "2026-12-25"
+  "hash": "b9d1124f44de9e6d",
+  "date": "2026-12-28"
  },
  "games:lunar-pool": {
   "hash": "b049e49c76b6f5bb",
@@ -10264,8 +10316,8 @@
   "date": "2026-12-17"
  },
  "games:pirates": {
-  "hash": "9ef76024a7411805",
-  "date": "2026-12-25"
+  "hash": "5cb087e8dee33135",
+  "date": "2026-12-28"
  },
  "games:pistol-daimyo-no-boken": {
   "hash": "29c21a3aded4291c",
@@ -10944,8 +10996,8 @@
   "date": "2026-12-17"
  },
  "games:rastan": {
-  "hash": "f61291af18f78d87",
-  "date": "2026-12-06"
+  "hash": "9adba5abca374aac",
+  "date": "2026-12-28"
  },
  "games:rastan-saga-ii": {
   "hash": "dee2d621b1dbd5eb",
@@ -11508,8 +11560,8 @@
   "date": "2026-12-26"
  },
  "games:sabre-wulf": {
-  "hash": "b1ef6c6f3421ae67",
-  "date": "2026-12-27"
+  "hash": "0254bc477372d9b5",
+  "date": "2026-12-28"
  },
  "games:sacred-armour-of-antiriad": {
   "hash": "ae9f5b17cc626019",
@@ -12516,8 +12568,8 @@
   "date": "2026-12-21"
  },
  "games:space-wars": {
-  "hash": "6c4100e9947edbe6",
-  "date": "2026-12-07"
+  "hash": "475018519443c631",
+  "date": "2026-12-28"
  },
  "games:space-zap": {
   "hash": "13ef8d014878b284",
@@ -12664,8 +12716,8 @@
   "date": "2026-12-27"
  },
  "games:spy-vs-spy": {
-  "hash": "ac432cb684b46c36",
-  "date": "2026-12-27"
+  "hash": "87fdac7ac045b3dd",
+  "date": "2026-12-28"
  },
  "games:spycraft-the-great-game": {
   "hash": "38619924abf19ea0",
@@ -12808,8 +12860,8 @@
   "date": "2026-12-18"
  },
  "games:stargate": {
-  "hash": "f6db3e5dec12ded6",
-  "date": "2026-10-22"
+  "hash": "bcf2e1fc829e9a0c",
+  "date": "2026-12-28"
  },
  "games:starglider": {
   "hash": "30569d8e64f5ddaa",
@@ -13452,8 +13504,8 @@
   "date": "2026-12-21"
  },
  "games:tail-gunner": {
-  "hash": "04905c170662d2dc",
-  "date": "2026-10-22"
+  "hash": "d3fab933be7c718e",
+  "date": "2026-12-28"
  },
  "games:tail-of-the-sun": {
   "hash": "29f4f42d0dba0cec",
@@ -14660,8 +14712,8 @@
   "date": "2026-10-26"
  },
  "games:truxton": {
-  "hash": "4e7d0b6d87afc256",
-  "date": "2026-10-22"
+  "hash": "635272f826302f03",
+  "date": "2026-12-28"
  },
  "games:truxton-ii": {
   "hash": "9e410436c4f304f0",
@@ -15240,8 +15292,8 @@
   "date": "2026-12-18"
  },
  "games:warlords": {
-  "hash": "8d7b19ff5a2f0d9c",
-  "date": "2026-10-22"
+  "hash": "6d55c777db5ada4e",
+  "date": "2026-12-28"
  },
  "games:warlords-ii": {
   "hash": "8cb7019fd23c6326",
@@ -15968,8 +16020,8 @@
   "date": "2026-12-08"
  },
  "gaming-magazines-print-era": {
-  "hash": "0afa8fc35f0a98c7",
-  "date": "2026-12-08"
+  "hash": "c35b3b8f5bdd5bdc",
+  "date": "2026-12-28"
  },
  "ganon-link-to-the-past": {
   "hash": "4de8f3a4e2bd38e6",
@@ -16004,12 +16056,28 @@
   "date": "2026-12-08"
  },
  "genesis-defining-games": {
-  "hash": "3e8a0efa96b37b86",
-  "date": "2026-12-08"
+  "hash": "587d46016096d3f5",
+  "date": "2026-12-28"
  },
  "genesis-does": {
   "hash": "ff2d237277d0a4ef",
   "date": "2026-10-29"
+ },
+ "genesis-fighting": {
+  "hash": "1aaa42a7c1a071d8",
+  "date": "2026-12-28"
+ },
+ "genesis-platformer": {
+  "hash": "4a691b5e6580683f",
+  "date": "2026-12-28"
+ },
+ "genesis-rpg": {
+  "hash": "c7ffbc37b582a92f",
+  "date": "2026-12-28"
+ },
+ "genesis-shoot-em-up": {
+  "hash": "21b25bb32c829f18",
+  "date": "2026-12-28"
  },
  "genesis-six-button": {
   "hash": "4d225e3b36fef107",
@@ -16024,8 +16092,8 @@
   "date": "2026-11-27"
  },
  "genre-defining-games": {
-  "hash": "f82fb6cbbe008567",
-  "date": "2026-12-08"
+  "hash": "4fde86fe3ebf8050",
+  "date": "2026-12-28"
  },
  "geoff-keighley": {
   "hash": "fe6dec5d3f4098d0",
@@ -16068,8 +16136,8 @@
   "date": "2026-12-08"
  },
  "golden-axe": {
-  "hash": "18586f4ce79f11d8",
-  "date": "2026-10-31"
+  "hash": "4fc714ac9fb91fc9",
+  "date": "2026-12-28"
  },
  "golden-axe-level-select": {
   "hash": "a085a965ece6c63b",
@@ -16148,20 +16216,20 @@
   "date": "2026-12-09"
  },
  "graphical-milestones": {
-  "hash": "6153fa4c7a7a9341",
-  "date": "2026-12-08"
+  "hash": "4fdcc747d7800149",
+  "date": "2026-12-28"
  },
  "greatest-designers": {
-  "hash": "8b955637f888d70a",
-  "date": "2026-12-08"
+  "hash": "13549db4f8d32275",
+  "date": "2026-12-28"
  },
  "greatest-pc-games-1990s": {
-  "hash": "ad697a1d82a57bbb",
-  "date": "2026-12-08"
+  "hash": "622f03148c8ad73a",
+  "date": "2026-12-28"
  },
  "greatest-shoot-em-ups": {
-  "hash": "9f27f10b180e65ef",
-  "date": "2026-12-08"
+  "hash": "cce6bad0a3bafcc1",
+  "date": "2026-12-28"
  },
  "gremlin-graphics": {
   "hash": "85c8984b10b4c9f5",
@@ -16252,8 +16320,8 @@
   "date": "2026-12-08"
  },
  "hardest-retro-games": {
-  "hash": "6d9b4e160609051b",
-  "date": "2026-12-08"
+  "hash": "1a27b75521946dea",
+  "date": "2026-12-28"
  },
  "hayao-nakayama": {
   "hash": "1ca2f3e46da0cf9e",
@@ -16512,8 +16580,8 @@
   "date": "2026-12-08"
  },
  "jane-jensen": {
-  "hash": "28ada8662667037b",
-  "date": "2026-12-08"
+  "hash": "5e7ab61fe0535db3",
+  "date": "2026-12-28"
  },
  "japan-takeover": {
   "hash": "78c842f8ca9e4c5e",
@@ -16580,8 +16648,8 @@
   "date": "2026-10-01"
  },
  "jordan-mechner": {
-  "hash": "6ad73c48bbf10176",
-  "date": "2026-12-08"
+  "hash": "480304d624a3fb79",
+  "date": "2026-12-28"
  },
  "jrpg-goes-west": {
   "hash": "426e2a27966be3d7",
@@ -16708,8 +16776,8 @@
   "date": "2026-10-18"
  },
  "koji-kondo": {
-  "hash": "9956b56d9d90a7dc",
-  "date": "2026-12-08"
+  "hash": "5320e8e80b69d7d6",
+  "date": "2026-12-28"
  },
  "koji-kondo-composer": {
   "hash": "992e667d287ac581",
@@ -16992,8 +17060,8 @@
   "date": "2026-10-02"
  },
  "masaya-nakamura-namco": {
-  "hash": "41b52d6e367365b4",
-  "date": "2026-12-08"
+  "hash": "8b0031dc8c31b21e",
+  "date": "2026-12-28"
  },
  "masayuki-uemura": {
   "hash": "707a43c83674f702",
@@ -17216,8 +17284,8 @@
   "date": "2026-11-26"
  },
  "mike-singleton": {
-  "hash": "b396393f852cb6d3",
-  "date": "2026-12-08"
+  "hash": "657e77236d40d728",
+  "date": "2026-12-28"
  },
  "mike-tyson-punch-out": {
   "hash": "b3ee5c5b939d9a19",
@@ -17284,8 +17352,8 @@
   "date": "2026-12-08"
  },
  "moral-panics": {
-  "hash": "fbb2d51f9b08d3ae",
-  "date": "2026-12-08"
+  "hash": "52c9482e73783c5b",
+  "date": "2026-12-28"
  },
  "mortal-kombat": {
   "hash": "ca3a39c7bf93c376",
@@ -17356,16 +17424,16 @@
   "date": "2026-11-26"
  },
  "mos-sid-6581": {
-  "hash": "2528875b46500696",
-  "date": "2026-12-08"
+  "hash": "c008a80452855c40",
+  "date": "2026-12-28"
  },
  "mos-vic-ii": {
   "hash": "7d0fd4183bb2e3dd",
   "date": "2026-10-02"
  },
  "most-influential-games": {
-  "hash": "c7623c7f56188091",
-  "date": "2026-12-08"
+  "hash": "ad88374466487732",
+  "date": "2026-12-28"
  },
  "mother-3-fan-translation": {
   "hash": "a093bc9a260879ea",
@@ -17472,8 +17540,8 @@
   "date": "2026-12-08"
  },
  "naughty-dog": {
-  "hash": "8e269d4813ba866c",
-  "date": "2026-12-08"
+  "hash": "287f8164f72e61b6",
+  "date": "2026-12-28"
  },
  "nazca": {
   "hash": "6fed156d3ae86469",
@@ -17519,6 +17587,10 @@
   "hash": "0c5c02f4da6914bb",
   "date": "2026-10-02"
  },
+ "neo-geo-fighting": {
+  "hash": "0c085e322b85314c",
+  "date": "2026-12-28"
+ },
  "neo-geo-lspc": {
   "hash": "274b09834c03b536",
   "date": "2026-11-26"
@@ -17530,6 +17602,10 @@
  "neo-geo-pocket-color": {
   "hash": "63b65a493af671c9",
   "date": "2026-12-07"
+ },
+ "neo-geo-shoot-em-up": {
+  "hash": "300929b351b03c3e",
+  "date": "2026-12-28"
  },
  "neo-geo-story": {
   "hash": "ef06e34406cafe91",
@@ -17552,20 +17628,32 @@
   "date": "2026-12-08"
  },
  "nes-defining-games": {
-  "hash": "09055a473581dcca",
-  "date": "2026-12-08"
+  "hash": "619968fd5ce3980f",
+  "date": "2026-12-28"
  },
  "nes-hardware": {
   "hash": "25718ff286ad6101",
   "date": "2026-12-08"
  },
+ "nes-platformer": {
+  "hash": "ffef95cbada5b756",
+  "date": "2026-12-28"
+ },
  "nes-playing-with-power": {
   "hash": "c1245214b884b4cb",
   "date": "2026-12-08"
  },
+ "nes-rpg": {
+  "hash": "6fa617adf609f593",
+  "date": "2026-12-28"
+ },
  "nes-saved-industry": {
   "hash": "da6053abf26f562b",
   "date": "2026-12-08"
+ },
+ "nes-shoot-em-up": {
+  "hash": "d2b8ef1721febe72",
+  "date": "2026-12-28"
  },
  "nes-tetris-kill-screen": {
   "hash": "be264702c850b061",
@@ -17626,6 +17714,14 @@
  "nintendo": {
   "hash": "2f272d3277b1d59e",
   "date": "2026-10-31"
+ },
+ "nintendo-64-platformer": {
+  "hash": "16137a4eecdc0410",
+  "date": "2026-12-28"
+ },
+ "nintendo-64-racing": {
+  "hash": "cf51f91795deebb6",
+  "date": "2026-12-28"
  },
  "nintendo-64-retrospective": {
   "hash": "2d22657b14d5d050",
@@ -17903,6 +17999,18 @@
   "hash": "f1bab041e0af68db",
   "date": "2026-12-06"
  },
+ "pc-dos-adventure": {
+  "hash": "f8d05cb6b2114604",
+  "date": "2026-12-28"
+ },
+ "pc-dos-first-person-shooter": {
+  "hash": "36f17c8d24ac9852",
+  "date": "2026-12-28"
+ },
+ "pc-dos-strategy": {
+  "hash": "d5a349f5237cfd50",
+  "date": "2026-12-28"
+ },
  "pc-gamer": {
   "hash": "242c1214518079be",
   "date": "2026-11-27"
@@ -17991,6 +18099,10 @@
   "hash": "42aa768d2dc0629f",
   "date": "2026-12-08"
  },
+ "playstation-adventure": {
+  "hash": "49212c058acd5718",
+  "date": "2026-12-28"
+ },
  "playstation-cpu-gte": {
   "hash": "aee637f4df64411b",
   "date": "2026-10-02"
@@ -18014,6 +18126,18 @@
  "playstation-long-box": {
   "hash": "12adaf5e89179b64",
   "date": "2026-12-08"
+ },
+ "playstation-platformer": {
+  "hash": "45db639f5ef6ae09",
+  "date": "2026-12-28"
+ },
+ "playstation-racing": {
+  "hash": "cd3ba35a347309a3",
+  "date": "2026-12-28"
+ },
+ "playstation-rpg": {
+  "hash": "25c473c726339b34",
+  "date": "2026-12-28"
  },
  "playstation-spu": {
   "hash": "1a154fa5059d8c14",
@@ -18300,8 +18424,8 @@
   "date": "2026-12-08"
  },
  "rare": {
-  "hash": "2bfb13ed24771b48",
-  "date": "2026-12-08"
+  "hash": "d0d0becd7b19c711",
+  "date": "2026-12-28"
  },
  "rare-nintendo-partnership": {
   "hash": "0a0c0e8c5dfbd4f2",
@@ -18920,24 +19044,36 @@
   "date": "2026-12-08"
  },
  "snes-defining-games": {
-  "hash": "b9a562f4f327928e",
-  "date": "2026-12-08"
+  "hash": "086381c95abeefac",
+  "date": "2026-12-28"
  },
  "snes-mode-7": {
   "hash": "bd4d426dc50a645b",
   "date": "2026-12-08"
  },
+ "snes-platformer": {
+  "hash": "1f5bd7628f3334be",
+  "date": "2026-12-28"
+ },
+ "snes-rpg": {
+  "hash": "f2e3f77f1680a4f8",
+  "date": "2026-12-28"
+ },
  "snes-rpg-golden-age": {
   "hash": "37636d79e41b25c8",
   "date": "2026-12-08"
+ },
+ "snes-shoot-em-up": {
+  "hash": "1a9d97327393fbba",
+  "date": "2026-12-28"
  },
  "snes-spc700": {
   "hash": "93f5e03719e7bb2f",
   "date": "2026-11-27"
  },
  "snes-units": {
-  "hash": "43d19611162e9562",
-  "date": "2026-12-08"
+  "hash": "9e6956600bd41316",
+  "date": "2026-12-28"
  },
  "snk": {
   "hash": "e4eee58722c90313",
@@ -19212,8 +19348,8 @@
   "date": "2026-10-02"
  },
  "starcraft-korea-1998": {
-  "hash": "30c389c7361416a6",
-  "date": "2026-12-08"
+  "hash": "4dda8c8cac79414f",
+  "date": "2026-12-28"
  },
  "starcraft-map-hack-esports": {
   "hash": "6cb8aed85d46bec3",
@@ -19356,8 +19492,8 @@
   "date": "2026-12-08"
  },
  "street-fighter-movie-game": {
-  "hash": "32478186bd81c12e",
-  "date": "2026-12-08"
+  "hash": "af76cf650fa03663",
+  "date": "2026-12-28"
  },
  "street-fighter-udon": {
   "hash": "35d9195e38d3f01d",
@@ -19392,8 +19528,8 @@
   "date": "2026-12-08"
  },
  "stuart-campbell": {
-  "hash": "16af17c084e52f6f",
-  "date": "2026-12-08"
+  "hash": "58010a942b793fc5",
+  "date": "2026-12-28"
  },
  "sub-zero": {
   "hash": "d92fbee18dd43645",
@@ -19736,8 +19872,8 @@
   "date": "2026-10-04"
  },
  "ti-sn76489": {
-  "hash": "47de82b65a815273",
-  "date": "2026-12-08"
+  "hash": "56879300552559c6",
+  "date": "2026-12-28"
  },
  "ti-tms9918": {
   "hash": "9d0b27652b267b8d",
@@ -19792,8 +19928,8 @@
   "date": "2026-10-29"
  },
  "tmnt-nes-dam": {
-  "hash": "c41289851e2867cb",
-  "date": "2026-12-08"
+  "hash": "42fe97119e1dddfb",
+  "date": "2026-12-28"
  },
  "toaplan": {
   "hash": "6b88db6ae44bee10",
@@ -19856,8 +19992,8 @@
   "date": "2026-12-08"
  },
  "trip-hawkins": {
-  "hash": "560cbc60fefe54dd",
-  "date": "2026-12-08"
+  "hash": "bc9e8449b0de0adf",
+  "date": "2026-12-28"
  },
  "tron-upright": {
   "hash": "833b6f1f89662c5c",
@@ -20160,8 +20296,8 @@
   "date": "2026-10-04"
  },
  "yamaha-ym2151": {
-  "hash": "947757ea63bbd007",
-  "date": "2026-12-08"
+  "hash": "be47d73ecd9a1181",
+  "date": "2026-12-28"
  },
  "yamaha-ym2203": {
   "hash": "59c8ff1e88f52415",
@@ -20176,8 +20312,8 @@
   "date": "2026-10-02"
  },
  "yamaha-ym2612": {
-  "hash": "87983d856ce02f47",
-  "date": "2026-12-08"
+  "hash": "51a152b15f001cc7",
+  "date": "2026-12-28"
  },
  "yasunori-mitsuda": {
   "hash": "f2db8cbc11f691c9",
@@ -20320,8 +20456,8 @@
   "date": "2026-11-27"
  },
  "yoko-shimomura": {
-  "hash": "7b5c413e4a478d5c",
-  "date": "2026-12-09"
+  "hash": "9a5955bead9ad85b",
+  "date": "2026-12-28"
  },
  "yoshi": {
   "hash": "55e71d2e4493d1fa",
@@ -20434,6 +20570,14 @@
  "zilog-z80": {
   "hash": "7f4ca85cdb150cee",
   "date": "2026-11-27"
+ },
+ "zx-spectrum-adventure": {
+  "hash": "7eb88517d7138132",
+  "date": "2026-12-28"
+ },
+ "zx-spectrum-platformer": {
+  "hash": "9c16e12216bdebe7",
+  "date": "2026-12-28"
  },
  "zzap-64": {
   "hash": "fb5352dd683ea049",

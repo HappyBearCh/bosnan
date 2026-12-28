@@ -186,7 +186,7 @@ module.exports = [
       {
         title: 'The competitive landscape',
         html: `<p>The handheld gaming market that the Game Boy entered in 1989 already had or was about to receive several technically superior competitors. The Atari Lynx, launched the same year, had a colour backlit screen, a faster processor, and a screen that could be flipped for left-handed play. The Sega Game Gear, launched in 1990, had a full-colour backlit display and could receive television signals with a tuner accessory. The NEC TurboExpress, also 1990, could play actual TurboGrafx-16 game cartridges — the same software as a home console — on a full-colour handheld device.</p>
-<p>Against these competitors, the Game Boy's specification sheet was embarrassing. Its 2.6-inch monochrome screen showed images in four shades of grey-green with severe motion blur. Its 4.19 MHz processor was slower than the Lynx and the Game Gear. It produced sound from a single speaker. There was no backlight. In every measurable hardware dimension, it was the worst handheld on the market.</p>`
+<p>Against these competitors, the Game Boy's specification sheet was embarrassing. Its 2.6-inch monochrome screen showed images in four shades of grey-green with severe motion blur. Its processor ran at 4.19 MHz, on paper no slower than its rivals', but it had none of the Lynx's special graphics hardware. It produced sound from a single speaker. There was no backlight. In every measurable hardware dimension, it was the worst handheld on the market.</p>`
       },
       {
         title: 'The battery calculation',
