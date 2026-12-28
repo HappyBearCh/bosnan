@@ -4,7 +4,7 @@
     sources: [
       { title: 'The Legend of Zelda (video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)' },
     ],
-    title: 'The Legend of Zelda Manual — Building a World in 38 Pages',
+    title: 'The Legend of Zelda Manual — Building a World on Paper',
     game: 'The Legend of Zelda',
     platform: 'NES',
     year: 1987,
@@ -204,7 +204,7 @@
     era: '1980s',
     pageCount: 48,
     description: 'Nintendo\'s bundled manual for Dragon Warrior — included free with Nintendo Power subscriptions — constructed the kingdom of Alefgard with the thoroughness of a travel guide, covering history, monsters, items, and spells in a document that functioned as both lore primer and reference sheet.',
-    longDescription: 'Dragon Warrior arrived in North America under unusual circumstances: Nintendo of America published it at retail in 1989 and later gave copies away free to Nintendo Power subscribers, and it shipped with a manual that had to do double duty as introduction and walkthrough. The result was a 48-page document that presented Alefgard\'s history through in-fiction prose — the legend of Erdrick told as myth rather than instruction — while simultaneously providing monster stats, spell descriptions, and item effect tables. Players who kept the manual beside them during play had a resource that compressed what might otherwise require dozens of hours of trial-and-error exploration into accessible reference data. It was among the most complete game documents Nintendo had produced for an RPG.',
+    longDescription: 'Dragon Warrior arrived in North America under unusual circumstances: Nintendo of America published it at retail in 1989 and later gave copies away free to Nintendo Power subscribers, and it shipped with a manual that had to do double duty as introduction and walkthrough. The result was a booklet that presented Alefgard\'s history through in-fiction prose — the legend of Erdrick told as myth rather than instruction — while simultaneously providing monster stats, spell descriptions, and item effect tables. Players who kept the manual beside them during play had a resource that compressed what might otherwise require dozens of hours of trial-and-error exploration into accessible reference data. It was among the most complete game documents Nintendo had produced for an RPG.',
     keyFacts: [
       'Distributed free to Nintendo Power subscribers, reaching players who did not purchase the game retail',
       'Included a full monster compendium with experience and gold drop values',
@@ -299,12 +299,11 @@
     publisher: 'Nintendo',
     era: '1990s',
     pageCount: 118,
-    description: 'Nintendo\'s SNES version of SimCity came with a 118-page manual partly written as an in-fiction advisory document from Dr. Wright — the game\'s invented advisor character — giving city-planning guidance through a persona rather than a technical voice.',
-    longDescription: 'The SNES SimCity manual was extraordinary in its length and its commitment to an invented voice. Nintendo introduced Dr. Wright as the player\'s in-game advisor — a character absent from the Maxis PC original — and then extended this fiction into the documentation itself. Sections of the manual adopted Wright\'s advisory tone, offering city-planning guidance as though from a knowledgeable colleague rather than a game corporation. The practical content was comprehensive: zoning theory, power grid management, disaster response, and the economic model underlying tax rates were all explained with a depth that made the manual function as both a game guide and an introduction to real urban planning concepts. At 118 pages, it was among the longest single-game manuals Nintendo had produced.',
+    description: 'Nintendo\'s SNES version of SimCity came with a manual partly written as an in-fiction advisory document from Dr. Wright — the game\'s invented advisor character — giving city-planning guidance through a persona rather than a technical voice.',
+    longDescription: 'The SNES SimCity manual was extraordinary in its length and its commitment to an invented voice. Nintendo introduced Dr. Wright as the player\'s in-game advisor — a character absent from the Maxis PC original — and then extended this fiction into the documentation itself. Sections of the manual adopted Wright\'s advisory tone, offering city-planning guidance as though from a knowledgeable colleague rather than a game corporation. The practical content was comprehensive: zoning theory, power grid management, disaster response, and the economic model underlying tax rates were all explained with a depth that made the manual function as both a game guide and an introduction to real urban planning concepts. ',
     keyFacts: [
       'Dr. Wright was invented by Nintendo for the SNES version and did not appear in the Maxis original',
       'Manual sections written in Wright\'s voice blended game instruction with genuine urban planning concepts',
-      'At 118 pages, one of the longest manuals ever bundled with a Nintendo console game',
       'Included charts and graphs explaining the economic simulation\'s underlying variables'
     ],
     notableFor: 'Using an invented in-game character as the manual\'s primary voice, turning game documentation into an in-fiction relationship between advisor and player.',

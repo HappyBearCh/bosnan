@@ -28,8 +28,8 @@
   "date": "2026-10-01"
  },
  "accolade": {
-  "hash": "6337de0ce1e8adfc",
-  "date": "2026-11-26"
+  "hash": "7053214a0b80c6f8",
+  "date": "2026-12-28"
  },
  "ace-attorney-investigations-2-translation": {
   "hash": "e95af979e162b43b",
@@ -40,8 +40,8 @@
   "date": "2026-10-02"
  },
  "action": {
-  "hash": "ec53d06bd81cb85c",
-  "date": "2026-10-30"
+  "hash": "0cd95d16fa0a2719",
+  "date": "2026-12-28"
  },
  "action-52": {
   "hash": "04c93087475631a1",
@@ -60,8 +60,8 @@
   "date": "2026-12-08"
  },
  "adventure": {
-  "hash": "3ded4317e8222442",
-  "date": "2026-10-30"
+  "hash": "edb8c5206ef5ce30",
+  "date": "2026-12-28"
  },
  "adventure-warren-robinett": {
   "hash": "9acf7bb7dacfdd02",
@@ -1248,8 +1248,8 @@
   "date": "2026-12-08"
  },
  "doom-moral-panic": {
-  "hash": "9054f764052c0d29",
-  "date": "2026-10-01"
+  "hash": "b7a32a07dcf0bf83",
+  "date": "2026-12-28"
  },
  "doom-noclip-idclip": {
   "hash": "5f70e7656a47b231",
@@ -1328,8 +1328,8 @@
   "date": "2026-12-08"
  },
  "dragon-warrior-manual": {
-  "hash": "511d30b9c6443b10",
-  "date": "2026-12-08"
+  "hash": "df13eb489971bfa8",
+  "date": "2026-12-28"
  },
  "dragon-warrior-old-english": {
   "hash": "1786f3ff9a55aaa9",
@@ -1700,8 +1700,8 @@
   "date": "2026-12-08"
  },
  "fighting": {
-  "hash": "968dfb24ac906538",
-  "date": "2026-10-30"
+  "hash": "f58736a5f7524c59",
+  "date": "2026-12-28"
  },
  "fighting-game-community": {
   "hash": "f165b378b3eced07",
@@ -1816,8 +1816,8 @@
   "date": "2026-10-01"
  },
  "final-fight": {
-  "hash": "c286a7032b4a763e",
-  "date": "2026-12-08"
+  "hash": "a9f7c3ae7655bb48",
+  "date": "2026-12-28"
  },
  "final-fight-snes-censorship": {
   "hash": "99b55392f9ba24e9",
@@ -1836,8 +1836,8 @@
   "date": "2026-12-08"
  },
  "first-person-shooter": {
-  "hash": "ef69d7ea9beb9231",
-  "date": "2026-10-30"
+  "hash": "795e04689e2a72e7",
+  "date": "2026-12-28"
  },
  "fm-synthesis": {
   "hash": "09610fe9d4f261b9",
@@ -1868,8 +1868,8 @@
   "date": "2026-12-08"
  },
  "frame-rate": {
-  "hash": "4fa4aac984d3c5a8",
-  "date": "2026-12-08"
+  "hash": "cfc97d64488401cb",
+  "date": "2026-12-28"
  },
  "frank-cifaldi": {
   "hash": "dc5bf439a5df6242",
@@ -16824,8 +16824,8 @@
   "date": "2026-10-02"
  },
  "kusoge": {
-  "hash": "0d899a955a60bfbb",
-  "date": "2026-12-08"
+  "hash": "9c2bdb2af2e46f26",
+  "date": "2026-12-28"
  },
  "l-is-real-2401": {
   "hash": "818b2ef492a89d44",
@@ -16876,8 +16876,8 @@
   "date": "2026-12-08"
  },
  "legend-of-zelda-nes-manual": {
-  "hash": "99417b5047a2cf3f",
-  "date": "2026-12-08"
+  "hash": "a6b51765d20160d7",
+  "date": "2026-12-28"
  },
  "legend-of-zelda-nes-us": {
   "hash": "d70f6edf16d8ef18",
@@ -16904,8 +16904,8 @@
   "date": "2026-12-08"
  },
  "light-gun-shooter": {
-  "hash": "f0fe383c507e6423",
-  "date": "2026-10-30"
+  "hash": "e1d0218c9436481f",
+  "date": "2026-12-28"
  },
  "lincoln-spector": {
   "hash": "c34bf7bd727e17d5",
@@ -17324,8 +17324,8 @@
   "date": "2026-10-02"
  },
  "mmorpg": {
-  "hash": "49ac2eee35dab561",
-  "date": "2026-10-30"
+  "hash": "017f69c64cccd249",
+  "date": "2026-12-28"
  },
  "mobile-gaming-rise": {
   "hash": "1ea315a826c4fa01",
@@ -17572,8 +17572,8 @@
   "date": "2026-12-08"
  },
  "neo-geo-aes-import": {
-  "hash": "777a1f6c302813a2",
-  "date": "2026-12-08"
+  "hash": "7c4dce3dff6b79b7",
+  "date": "2026-12-28"
  },
  "neo-geo-aes-joystick": {
   "hash": "d1334d84afa7743f",
@@ -17608,8 +17608,8 @@
   "date": "2026-12-28"
  },
  "neo-geo-story": {
-  "hash": "ef06e34406cafe91",
-  "date": "2026-12-08"
+  "hash": "cf4d540af9eaa190",
+  "date": "2026-12-28"
  },
  "nes-advantage": {
   "hash": "aac06d6e9c46c8ca",
@@ -17976,8 +17976,8 @@
   "date": "2026-12-08"
  },
  "palette-swap": {
-  "hash": "bc9401a42513b650",
-  "date": "2026-12-08"
+  "hash": "21a3736ed7caf2c6",
+  "date": "2026-12-28"
  },
  "panel-de-pon-tetris-attack": {
   "hash": "b4d41a3ed1fc2a45",
@@ -18024,8 +18024,8 @@
   "date": "2026-11-27"
  },
  "peter-main": {
-  "hash": "fe91f8ebcb56208f",
-  "date": "2026-12-08"
+  "hash": "c79177dfbd92f9ea",
+  "date": "2026-12-28"
  },
  "peter-molyneux": {
   "hash": "b79d18e3df638642",
@@ -18080,8 +18080,8 @@
   "date": "2026-12-08"
  },
  "platformer": {
-  "hash": "dae6e898710f8306",
-  "date": "2026-10-30"
+  "hash": "683af30aabf12e2a",
+  "date": "2026-12-28"
  },
  "platformer-history": {
   "hash": "852f2ada93e9e085",
@@ -18192,8 +18192,8 @@
   "date": "2026-12-08"
  },
  "pokemon-epilepsy-1997": {
-  "hash": "9028eaf06d321109",
-  "date": "2026-10-01"
+  "hash": "b464603ef8783495",
+  "date": "2026-12-28"
  },
  "pokemon-franchise-sales": {
   "hash": "7b8f4094c6b68df9",
@@ -18292,8 +18292,8 @@
   "date": "2026-10-29"
  },
  "prince-of-persia": {
-  "hash": "abe1b0c877737dbf",
-  "date": "2026-12-08"
+  "hash": "b48f4cd130e854f3",
+  "date": "2026-12-28"
  },
  "procedural-generation": {
   "hash": "50633025e5f8043f",
@@ -18344,8 +18344,8 @@
   "date": "2026-12-08"
  },
  "puzzle": {
-  "hash": "830a21a188eb8a90",
-  "date": "2026-10-30"
+  "hash": "28e131b9702484a7",
+  "date": "2026-12-28"
  },
  "q-bert": {
   "hash": "cb4083c48e188f5a",
@@ -18408,8 +18408,8 @@
   "date": "2026-12-08"
  },
  "racing": {
-  "hash": "536723b21126ac2f",
-  "date": "2026-10-30"
+  "hash": "7f7f8e3d7b26e0c6",
+  "date": "2026-12-28"
  },
  "radiant-silvergun-import": {
   "hash": "3d55977063fee8f0",
@@ -18448,8 +18448,8 @@
   "date": "2026-10-02"
  },
  "real-time-strategy": {
-  "hash": "497abf5ab96f5c67",
-  "date": "2026-10-30"
+  "hash": "2510609bf9ab14b9",
+  "date": "2026-12-28"
  },
  "red-annihilation-quake-1997": {
   "hash": "baf34835c32d926a",
@@ -18516,8 +18516,8 @@
   "date": "2026-12-08"
  },
  "rhythm": {
-  "hash": "25f7b46a96465e71",
-  "date": "2026-10-30"
+  "hash": "284dcb2fad1613aa",
+  "date": "2026-12-28"
  },
  "richard-garriott": {
   "hash": "98224041940b4a33",
@@ -18588,8 +18588,8 @@
   "date": "2026-12-08"
  },
  "roguelike": {
-  "hash": "251fb215b01d37fc",
-  "date": "2026-12-08"
+  "hash": "4af15b2e071f7ad7",
+  "date": "2026-12-28"
  },
  "roguelike-randomness-design": {
   "hash": "35081e9dedc61d24",
@@ -18612,8 +18612,8 @@
   "date": "2026-12-08"
  },
  "rpg": {
-  "hash": "e19b778f3bdfe805",
-  "date": "2026-10-30"
+  "hash": "a4028379341fe79a",
+  "date": "2026-12-28"
  },
  "rpg-maker": {
   "hash": "f68d5273614f62e7",
@@ -18836,8 +18836,8 @@
   "date": "2026-12-08"
  },
  "segascope-3d-glasses": {
-  "hash": "5043e3461a37dc94",
-  "date": "2026-11-27"
+  "hash": "ed656616df18752b",
+  "date": "2026-12-28"
  },
  "segata-sanshiro": {
   "hash": "ea5227ae98d60fc4",
@@ -18908,12 +18908,12 @@
   "date": "2026-12-06"
  },
  "shmup": {
-  "hash": "3e1551c7f0d10e27",
-  "date": "2026-12-08"
+  "hash": "80feb2518980986e",
+  "date": "2026-12-28"
  },
  "shoot-em-up": {
-  "hash": "c22a89aab94f855d",
-  "date": "2026-10-30"
+  "hash": "745cfcb37219c560",
+  "date": "2026-12-28"
  },
  "shoot-em-up-grammar": {
   "hash": "40bf01aa6c3cc603",
@@ -18968,8 +18968,8 @@
   "date": "2026-11-26"
  },
  "simcity-snes-manual": {
-  "hash": "df9c7761645ca5f9",
-  "date": "2026-12-08"
+  "hash": "30173bd917f736bc",
+  "date": "2026-12-28"
  },
  "simon-belmont": {
   "hash": "bf6e221f7941856c",
@@ -18984,8 +18984,8 @@
   "date": "2026-10-29"
  },
  "simulation": {
-  "hash": "fafab516aee286eb",
-  "date": "2026-10-30"
+  "hash": "612beaeca51eed1c",
+  "date": "2026-12-28"
  },
  "sin-and-punishment-import": {
   "hash": "186a1c3f91e3d508",
@@ -19076,8 +19076,8 @@
   "date": "2026-12-28"
  },
  "snk": {
-  "hash": "e4eee58722c90313",
-  "date": "2026-11-26"
+  "hash": "a407dd34c5e0e770",
+  "date": "2026-12-28"
  },
  "snk-neo-geo-mvs": {
   "hash": "609d3e3e1444ddd0",
@@ -19196,8 +19196,8 @@
   "date": "2026-12-08"
  },
  "sonic-the-hedgehog-genesis": {
-  "hash": "972c1be9d6da7264",
-  "date": "2026-12-08"
+  "hash": "b920ebac46bf4e1b",
+  "date": "2026-12-28"
  },
  "sonic-the-hedgehog-manual": {
   "hash": "192f172a1ee81267",
@@ -19280,8 +19280,8 @@
   "date": "2026-12-08"
  },
  "sports": {
-  "hash": "c5f90ccf2af0f1d6",
-  "date": "2026-10-30"
+  "hash": "e4fda99b4275a86c",
+  "date": "2026-12-28"
  },
  "sprite": {
   "hash": "9a64f994945a414f",
@@ -19336,8 +19336,8 @@
   "date": "2026-12-08"
  },
  "star-wars-cockpit": {
-  "hash": "d79b186a89aa017b",
-  "date": "2026-12-08"
+  "hash": "54f731469d8d48e2",
+  "date": "2026-12-28"
  },
  "starcade-tv-show": {
   "hash": "9a37696b5446de1d",
@@ -19392,8 +19392,8 @@
   "date": "2026-10-01"
  },
  "strategy": {
-  "hash": "0e7ed4151e4e1d40",
-  "date": "2026-10-30"
+  "hash": "f1c54bdd0dff270c",
+  "date": "2026-12-28"
  },
  "strategy-guide-industry": {
   "hash": "2a90fdecc9c00cdb",
@@ -20324,8 +20324,8 @@
   "date": "2026-12-08"
  },
  "year-1971": {
-  "hash": "6ed2ba395458bb59",
-  "date": "2026-10-29"
+  "hash": "987435ccaa54f8ca",
+  "date": "2026-12-28"
  },
  "year-1972": {
   "hash": "7d82272338e30259",
@@ -20348,8 +20348,8 @@
   "date": "2026-10-29"
  },
  "year-1977": {
-  "hash": "cdf17dfa7fbd20b4",
-  "date": "2026-12-08"
+  "hash": "237812fe310a22f0",
+  "date": "2026-12-28"
  },
  "year-1978": {
   "hash": "f2a65c311a514b0b",
@@ -20368,20 +20368,20 @@
   "date": "2026-10-17"
  },
  "year-1982": {
-  "hash": "c28f2e48b5ffe98e",
-  "date": "2026-12-08"
+  "hash": "670adb720ec750fc",
+  "date": "2026-12-28"
  },
  "year-1983": {
-  "hash": "ff22c96721af55d2",
-  "date": "2026-12-08"
+  "hash": "8ea273e25a925b45",
+  "date": "2026-12-28"
  },
  "year-1984": {
   "hash": "4f03acf1d49b8359",
   "date": "2026-10-17"
  },
  "year-1985": {
-  "hash": "0bf4ba963eaf8c60",
-  "date": "2026-12-08"
+  "hash": "c6393e4cb2551cce",
+  "date": "2026-12-28"
  },
  "year-1986": {
   "hash": "2189ef7d3d4c4134",
@@ -20400,44 +20400,44 @@
   "date": "2026-12-08"
  },
  "year-1990": {
-  "hash": "862cbceb2e702e67",
-  "date": "2026-12-08"
+  "hash": "c05ca2418c020495",
+  "date": "2026-12-28"
  },
  "year-1991": {
-  "hash": "22c14ee8e5a7c05e",
-  "date": "2026-12-08"
+  "hash": "bb1af0ae230cc065",
+  "date": "2026-12-28"
  },
  "year-1992": {
-  "hash": "7c66148dec514d47",
-  "date": "2026-12-08"
+  "hash": "bb1792d2fc7d6451",
+  "date": "2026-12-28"
  },
  "year-1993": {
-  "hash": "6a10c66106ea5504",
-  "date": "2026-12-08"
+  "hash": "81bd664ad0608773",
+  "date": "2026-12-28"
  },
  "year-1994": {
-  "hash": "ee322ba4fc1c7972",
-  "date": "2026-12-08"
+  "hash": "9afcc3b528468f97",
+  "date": "2026-12-28"
  },
  "year-1995": {
-  "hash": "458db7d36cef1b39",
-  "date": "2026-12-08"
+  "hash": "11840739b180c7a8",
+  "date": "2026-12-28"
  },
  "year-1996": {
   "hash": "b3f4978a81cdddb3",
   "date": "2026-12-08"
  },
  "year-1997": {
-  "hash": "a3385259558059f3",
-  "date": "2026-12-08"
+  "hash": "94ae65ea8245af84",
+  "date": "2026-12-28"
  },
  "year-1998": {
   "hash": "050a04159a46e5d9",
   "date": "2026-12-08"
  },
  "year-1999": {
-  "hash": "52a2f95da5632334",
-  "date": "2026-12-08"
+  "hash": "527a51714ae728bc",
+  "date": "2026-12-28"
  },
  "year-2000": {
   "hash": "c88b28db347d58a4",

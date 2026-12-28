@@ -406,7 +406,7 @@ module.exports = [
   {
     id: 'star-wars-cockpit',
     sources: [
-      { title: 'Star Wars (1983 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)' },
+      { title: 'Star Wars (1983 video game)', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)' }, { title: 'Atari Star Wars: Arcade Cockpit Development', publisher: 'The Arcade Blogger', url: 'https://arcadeblogger.com/2017/06/16/atari-star-wars-arcade-cockpit-development/' },
     ],
     title: 'Star Wars (Deluxe Cockpit)',
     game: 'Star Wars',
@@ -414,7 +414,7 @@ module.exports = [
     year: 1983,
     artist: 'Mike Jang (industrial design)',
     era: 'Golden Age',
-    description: 'Atari\'s sit-down Star Wars cockpit enclosed the player in a machine styled after the Millennium Falcon, with a flight yoke, a 25-inch colour vector monitor, and side art of Darth Vader looming behind the Death Star.',
+    description: 'Atari\'s sit-down Star Wars cockpit enclosed the player in a machine with details borrowed from the Millennium Falcon, a flight yoke, a 25-inch colour vector monitor, and side art of Darth Vader looming behind the Death Star.',
     longDescription: 'Star Wars arrived in arcades in May 1983 in two configurations: 10,245 standard uprights and 2,450 deluxe sit-down cockpits, for a combined run of just under 13,000 units. It was Atari\'s top-selling arcade release of that year and topped the Play Meter chart for street locations in October 1983. But it is the cockpit version that has become legendary — a machine that did not merely display Star Wars but attempted to put the player inside it.\n\nThe cabinet was the work of industrial designer Mike Jang, whose sketches gave the cockpit its now-iconic look. Rather than simply enclosing the player in a box, Jang drew on the film\'s visual language directly: the plastic mouldings around the monitor carried hydraulic-ram detailing that echoed the ramp mechanisms of the Millennium Falcon, and the roof was built as an angled truss structure extending that same mechanical, lived-in aesthetic. Sitting inside it felt less like using an arcade machine than climbing into a piece of the film\'s hardware.\n\nThe artwork completed the illusion. The cockpit\'s side panels depicted Darth Vader with his red lightsaber looming behind the Death Star, with X-Wings and TIE fighters duelling across a star-filled galaxy, and the marquee carried a similar explosively colourful composition around the game\'s title. Inside, the control panel presented a flight yoke with four buttons — two triggers and two positioned for the thumbs — closely emulating the flight controls of Luke Skywalker\'s X-Wing, so that the physical act of playing mirrored the fiction on screen.\n\nCrucially, the cockpit version also delivered a superior game. Where the upright used a 19-inch Wells-Gardner monitor, the sit-down housed a 25-inch Amplifone colour vector display, and the larger screen dramatically amplified the impact of the game\'s glowing wireframe TIE fighters and Death Star trench. Enclosed, seated, gripping a yoke, surrounded by Vader and the Death Star, and staring into a huge vector display, the player got as close to piloting an X-Wing as 1983 technology could manage — which is precisely why the Star Wars cockpit remains one of the most coveted cabinets in collecting.',
     keyFacts: [
       'Released May 1983 in two forms: 10,245 uprights and 2,450 deluxe sit-down cockpits',
@@ -422,7 +422,7 @@ module.exports = [
       'Side art showed Darth Vader behind the Death Star amid X-Wing and TIE fighter combat',
       'The cockpit used a 25-inch Amplifone colour vector monitor versus the upright\'s 19-inch',
     ],
-    notableFor: 'Enclosing the player in a Millennium Falcon–inspired cockpit with a yoke and an oversized colour vector screen, the closest 1983 could come to flying an X-Wing.',
+    notableFor: 'Enclosing the player in a cockpit with Millennium Falcon details, a yoke and an oversized colour vector screen, the closest 1983 could come to flying an X-Wing.',
     sections: [
       {
         title: 'Designed Like a Piece of the Film',

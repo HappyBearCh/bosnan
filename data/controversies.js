@@ -82,7 +82,7 @@ module.exports = [
     era: '1990s',
     games: ['Doom', 'Quake', 'Wolfenstein 3D'],
     description: 'id Software\'s Doom became the focus of moral panic, congressional investigation, and sustained media blame following high-profile acts of violence, most catastrophically after the 1999 Columbine massacre.',
-    longDescription: 'Released in December 1993, Doom was installed on more computers than Windows 95 by mid-decade, making it the most widely played PC game of its era. Its first-person perspective, demon imagery, and relentless violent gameplay made it a lightning rod for critics of violent media. Following the Columbine High School shootings in April 1999 — carried out by two students who were documented Doom players — the game was cited in congressional testimony, parental advocacy campaigns, and mainstream press coverage as a training simulator for murder. The US military\'s use of modified Doom levels for combat desensitisation was invoked both for and against this reading. Research on causal links between violent game play and real-world violence has consistently failed to establish the connection that moral panic discourse assumed.',
+    longDescription: 'Released in December 1993, Doom was estimated to be installed on more computers than Windows 95 by late 1995, making it the most widely played PC game of its era. Its first-person perspective, demon imagery, and relentless violent gameplay made it a lightning rod for critics of violent media. Following the Columbine High School shootings in April 1999 — carried out by two students who were documented Doom players — the game was cited in congressional testimony, parental advocacy campaigns, and mainstream press coverage as a training simulator for murder. The US military\'s use of modified Doom levels for combat desensitisation was invoked both for and against this reading. Research on causal links between violent game play and real-world violence has consistently failed to establish the connection that moral panic discourse assumed.',
     outcome: 'No legislation directly restricting game content passed in the United States, though several states attempted game sale restrictions that were struck down as unconstitutional; the debate contributed to ongoing ESRB relevance and prompted the gaming industry to invest heavily in countering the narrative.',
     sections: [
       {
@@ -99,7 +99,7 @@ module.exports = [
       },
     ],
     keyFacts: [
-      'Doom was estimated to be installed on more PCs than Windows 95 by mid-1995',
+      'Doom was estimated to be installed on more PCs than Windows 95 by late 1995',
       'The Columbine shooters\' alleged custom Doom level modelled on their school was widely reported but not substantiated',
       'The US Marine Corps developed Marine Doom in 1996 as a squad tactics training tool',
       'The US Supreme Court ruled in Brown v. EMA (2011) that video games are protected speech',
@@ -219,7 +219,7 @@ module.exports = [
     era: '1990s',
     games: ['Pokémon (anime)'],
     description: 'A December 1997 episode of the Pokémon anime triggered photosensitive seizures in approximately 685 Japanese children, resulting in the temporary suspension of the series and new broadcast guidelines across Japanese television.',
-    longDescription: 'On 16 December 1997, the Pokémon anime broadcast episode 38, "Dennō Senshi Porygon" ("Electric Soldier Porygon"), which contained a sequence of rapidly alternating red and blue flashes during a simulated computer-world explosion. The sequence lasted approximately four seconds but was sufficient to trigger photosensitive epileptic episodes in an estimated 685 viewers, 150 of whom required hospitalisation. The incident was the largest mass seizure event ever linked to a television broadcast. TV Tokyo suspended the Pokémon anime immediately; the series did not return for four months, and when it did, the format included warnings about viewing distance and instructions to watch in a lit room. Porygon, the Pokémon featured in the episode, was effectively blacklisted from future anime episodes despite being entirely blameless for the animation decision.',
+    longDescription: 'On 16 December 1997, the Pokémon anime broadcast episode 38, "Dennō Senshi Porygon" ("Electric Soldier Porygon"), which contained a sequence of rapidly alternating red and blue flashes during a simulated computer-world explosion. The sequence lasted approximately four seconds but was sufficient to trigger photosensitive epileptic episodes in 685 viewers, who were taken to hospital by ambulance; 208 of them were admitted. The incident was the largest mass seizure event ever linked to a television broadcast. TV Tokyo suspended the Pokémon anime immediately; the series did not return for four months, and when it did, the format included warnings about viewing distance and instructions to watch in a lit room. Porygon, the Pokémon featured in the episode, was effectively blacklisted from future anime episodes despite being entirely blameless for the animation decision.',
     outcome: 'Japanese television broadcasters adopted new guidelines restricting the use of rapidly alternating high-contrast flashing in all programming; the Pokémon anime returned in April 1998 with modified production practices; Porygon never again appeared in an action role in the Pokémon anime.',
     sections: [
       {
@@ -237,7 +237,7 @@ module.exports = [
     ],
     keyFacts: [
       'Episode 38, "Dennō Senshi Porygon," aired on 16 December 1997 on TV Tokyo',
-      'Approximately 685 children sought medical treatment; around 150 were hospitalised',
+      '685 viewers were taken to hospital by ambulance, and 208 were admitted',
       'The offending sequence lasted approximately four seconds of red-blue alternation at ~12 flashes per second',
       'The Pokémon anime was suspended for four months following the incident',
       'Porygon, the episode\'s title character, was never featured in an action role in the anime again despite not causing the incident',

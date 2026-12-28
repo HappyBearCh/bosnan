@@ -185,7 +185,7 @@ module.exports = [
     year: 1989,
     era: '1990s',
     description: 'Final Fight\'s SNES port was the system\'s flagship launch-window title but arrived with one player character removed, two-player co-op absent, and significant content censored, making it a textbook case of the compromises demanded by both hardware limitations and Nintendo\'s content policies.',
-    longDescription: 'Capcom\'s Final Fight was a high-profile CPS-1 arcade brawler and its SNES conversion was heavily marketed by Nintendo as a showcase for the new console\'s power. However, the port shipped with Guy removed as a playable character (leaving only Haggar and Cody), the entire Industrial Area stage cut, two-player simultaneous mode absent despite the hardware supporting it, and several content changes made under Nintendo\'s content guidelines: the female enemies Poison and Roxy were replaced with male characters in the Western versions, and a stage where enemies drank from beer bottles was altered. The Sega CD version released in 1993 restored two-player co-op, all stages, and the original enemies, making it a significantly more complete game and demonstrating what the SNES version could have been. Subsequent Super NES releases — Final Fight Guy and Final Fight 2 — addressed some but not all of the original port\'s shortcomings.',
+    longDescription: 'Capcom\'s Final Fight was a high-profile CPS-1 arcade brawler and its SNES conversion was heavily marketed by Nintendo as a showcase for the new console\'s power. However, the port shipped with Guy removed as a playable character (leaving only Haggar and Cody), the entire Industrial Area stage cut, two-player simultaneous mode absent despite the hardware supporting it, and several content changes made under Nintendo\'s content guidelines: the female enemies Poison and Roxy were replaced with male characters in the Western versions, and a stage where enemies drank from beer bottles was altered. The Sega CD version released in 1993 restored Guy, two-player co-op and the missing stage, although its English version kept many of the same content changes, making it a significantly more complete game and demonstrating what the SNES version could have been. Subsequent Super NES releases — Final Fight Guy and Final Fight 2 — addressed some but not all of the original port\'s shortcomings.',
     versions: [
       {
         platform: 'SNES',
@@ -206,10 +206,10 @@ module.exports = [
         notes: 'The Sega CD version, published by Sega under licence, restored two-player simultaneous co-op, all six stages including the cut Industrial Area, and all three playable characters, making it the most complete home version of the game prior to modern re-releases. Load times from the CD medium were the primary complaint.',
       },
       {
-        platform: 'PC (DOS)',
-        year: 1993,
+        platform: 'Amiga / Atari ST',
+        year: 1991,
         quality: 'Acceptable',
-        notes: 'The PC port was a workmanlike conversion that required a fast 486 processor to run smoothly, with sound quality dependent on the player\'s sound card. It was unedited in content but received little attention given the stronger console versions.',
+        notes: 'U.S. Gold published conversions for the Amiga, Atari ST, Commodore 64, ZX Spectrum and Amstrad CPC in Europe in 1991, written by Creative Materials. None of these machines had hardware close to the CPS-1 arcade board.',
       },
     ],
     keyFacts: [
@@ -568,7 +568,7 @@ module.exports = [
       { platform: 'Apple II', year: 1989, quality: 'Historic', notes: 'The original, by Jordan Mechner. Rotoscoped animation traced from footage of his brother and from The Adventures of Robin Hood.' },
       { platform: 'MS-DOS', year: 1990, quality: 'Excellent', notes: 'The version most PC players know, with improved colour and sound; became the definitive version for many.' },
       { platform: 'SNES', year: 1992, quality: 'Excellent', notes: 'Substantially expanded with additional levels and enhanced audiovisuals while preserving the original\'s animation and physics.' },
-      { platform: 'Sega Genesis / Master System / Game Gear', year: 1992, quality: 'Variable', notes: 'A wide spread of console conversions of differing quality; the game ultimately reached a vast range of platforms.' },
+      { platform: 'Master System / Game Gear / Sega Genesis', year: 1992, quality: 'Variable', notes: 'The Master System and Game Gear versions came from Domark, and the Genesis version followed in early 1994, published by Tengen in the US and Domark in Europe.' },
     ],
     keyFacts: [
       'Designed and programmed by Jordan Mechner for the ageing Apple II in 1989',

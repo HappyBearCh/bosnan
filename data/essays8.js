@@ -141,13 +141,13 @@ module.exports = [
     title: 'Neo Geo: The Arcade-Perfect Home Console',
     subtitle: 'How SNK built the most powerful home console of its era, priced it for millionaires, and created a devoted following that has never entirely disappeared',
     category: 'history',
-    summary: 'The Neo Geo AES launched in 1990 at $649 with games priced at up to $200 each. By any conventional business logic, it should have failed immediately. Instead, it developed one of the most loyal user communities in gaming history, produced some of the finest 2D games ever made, and remained commercially viable for fifteen years.',
+    summary: 'The Neo Geo AES launched in Japan in 1990 and in the US in 1991, at $649, with games priced at up to $200 each. By any conventional business logic, it should have failed immediately. Instead, it developed one of the most loyal user communities in gaming history, produced some of the finest 2D games ever made, and remained commercially viable for fifteen years.',
     readTime: '12 min read',
     sections: [
       {
         title: 'The MVS and AES Strategy',
         html: `<p>SNK's Neo Geo originated as an arcade system — the Multi Video System, or MVS — designed for arcade operators who wanted to house multiple games in a single cabinet. The MVS used interchangeable ROM cartridges, allowing operators to swap game software without purchasing new hardware. The same cartridge format worked in both the MVS cabinet and the home AES console, meaning that every game released for the Neo Geo arcade system was also a potential home release. This architectural decision — identical hardware across arcade and home — was SNK's fundamental business proposition.</p>
-<p>The AES launched in Japan in April 1990 as a rental system, then moved to retail in the US in 1990 at $649.99. The controllers were premium-quality joystick units with large arcade-style buttons. The console itself was built to arcade standards of durability. Each game was sold at prices between $100 and $300, reflecting the actual cost of ROM production for cartridges that held hundreds of megabits of data — SNK advertised its 'Max 330 Mega' games — at a time when that much ROM was extraordinarily expensive. SNK was not gouging consumers; it was passing on the genuine cost of offering arcade-quality software in a home format.</p>`,
+<p>The AES launched in Japan in April 1990 as a rental system, then went on sale in the US in 1991 at $649.99. The controllers were premium-quality joystick units with large arcade-style buttons. The console itself was built to arcade standards of durability. Each game was sold at prices between $100 and $300, reflecting the actual cost of ROM production for cartridges that held hundreds of megabits of data — SNK advertised its 'Max 330 Mega' games — at a time when that much ROM was extraordinarily expensive. SNK was not gouging consumers; it was passing on the genuine cost of offering arcade-quality software in a home format.</p>`,
       },
       {
         title: 'The Fatal Fury and King of Fighters Lineage',

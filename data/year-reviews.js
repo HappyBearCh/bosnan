@@ -19,8 +19,8 @@ module.exports = [
       'Star Ship (Atari 2600)',
     ],
     topEvents: [
-      { title: 'Atari VCS Launches at $199', desc: 'Atari released the Video Computer System on 11 September 1977 with nine launch titles (Combat was the pack-in). The $199 price point was ambitious but accessible enough to move roughly 250,000 units in its first holiday season.' },
-      { title: 'Fairchild Channel F Faces Competition', desc: 'The Channel F, which debuted in 1976 as the first ROM-cartridge console, suddenly faced a better-funded and more aggressively marketed rival. It would be discontinued within two years.' },
+      { title: 'Atari VCS Launches at $199', desc: 'Atari released the Video Computer System on 11 September 1977 with nine launch titles (Combat was the pack-in). The $199 price point was ambitious but accessible enough to move somewhere between 250,000 and 400,000 units by the end of the year, depending on the source.' },
+      { title: 'Fairchild Channel F Faces Competition', desc: 'The Channel F, which debuted in 1976 as the first ROM-cartridge console, suddenly faced a better-funded and more aggressively marketed rival. Fairchild left the video game market in 1979 and sold the system to Zircon, which kept it going until 1983.' },
       { title: 'Warner Communications Acquires Atari', desc: 'Warner Communications finalised its acquisition of Atari for $28 million in 1976, and the capital injection fuelled the VCS launch campaign throughout 1977, giving Atari national TV advertising reach.' },
       { title: 'Pong Arcade Era Peaks', desc: 'Coin-operated Pong clones and dedicated home Pong consoles were still generating revenue in 1977, but the arrival of the VCS signalled the end of dedicated single-game hardware as the home standard.' },
       { title: 'Sears Partnership Amplifies Distribution', desc: 'Sears, Roebuck and Co. sold the VCS under the name "Sears Video Arcade," dramatically expanding retail reach beyond electronics speciality shops and giving Atari access to millions of catalogue customers.' },
@@ -29,7 +29,7 @@ module.exports = [
     sections: [
       {
         title: 'A Machine That Changed Everything',
-        html: '<p>When Atari shipped the Video Computer System in the autumn of 1977, the concept of a home games console that could play multiple games via swappable cartridges was not entirely new — Fairchild had launched the Channel F a year earlier — but Atari executed the idea at a scale and with a marketing budget that made it feel like an event. The VCS shipped with a pair of joysticks, a pair of paddle controllers, and a game called Combat that demonstrated two-player tank and dogfight modes. It was not a sophisticated product, but it was a compelling one.</p><p>The technical specifications of the VCS — a MOS Technology 6507 processor running at 1.19 MHz, 128 bytes of RAM, and a custom graphics chip called the Television Interface Adapter — forced programmers to race the electron beam of the television screen to draw graphics. This technique, called racing the beam, demanded extraordinary ingenuity from developers and became the source of many of the platform\'s most memorable visual tricks. The constraint was total but it was also clarifying: every line of code had to earn its place.</p><p>By Christmas 1977, Atari had sold approximately 250,000 units. The figure was modest by later standards, but it was enough to establish a beachhead, attract third-party interest, and convince Warner Communications that the acquisition of Atari had been a sound investment. The console business — and the culture of gaming that would grow up around it — had found its first durable foundation.</p>',
+        html: '<p>When Atari shipped the Video Computer System in the autumn of 1977, the concept of a home games console that could play multiple games via swappable cartridges was not entirely new — Fairchild had launched the Channel F a year earlier — but Atari executed the idea at a scale and with a marketing budget that made it feel like an event. The VCS shipped with a pair of joysticks, a pair of paddle controllers, and a game called Combat that demonstrated two-player tank and dogfight modes. It was not a sophisticated product, but it was a compelling one.</p><p>The technical specifications of the VCS — a MOS Technology 6507 processor running at 1.19 MHz, 128 bytes of RAM, and a custom graphics chip called the Television Interface Adapter — forced programmers to race the electron beam of the television screen to draw graphics. This technique, called racing the beam, demanded extraordinary ingenuity from developers and became the source of many of the platform\'s most memorable visual tricks. The constraint was total but it was also clarifying: every line of code had to earn its place.</p><p>Estimates of how many units Atari sold in 1977 range from 250,000 to 400,000. The figure was modest by later standards, but it was enough to establish a beachhead, attract third-party interest, and convince Warner Communications that the acquisition of Atari had been a sound investment. The console business — and the culture of gaming that would grow up around it — had found its first durable foundation.</p>',
       },
       {
         title: 'The Cartridge as the Product',
@@ -83,8 +83,8 @@ module.exports = [
     headline: 'The Great Crash: $3 Billion Evaporates and the Industry Resets',
     summary: 'The North American video game market collapsed catastrophically in 1983 and 1984, shedding an estimated $3 billion in revenue and nearly destroying the home console industry. The causes were structural — a flooded market, no quality control, and consumer loss of confidence — and the consequences were permanent. When the industry recovered, it did so under Japanese leadership and with a licensing regime designed to ensure the crash could never happen again.',
     topGames: [
-      'Donkey Kong (Atari 2600)',
-      'Pitfall II: Lost Caverns (Atari 2600)',
+      'Ms. Pac-Man (Atari 2600)',
+      'Centipede (Atari 2600)',
       'Mario Bros. (Arcade)',
       'Dragon\'s Lair (Arcade)',
       'Track & Field (Arcade)',
@@ -116,7 +116,7 @@ module.exports = [
     ],
     year: 1985,
     headline: 'Nintendo Revives the Console: Super Mario Bros. and the NES Change Everything',
-    summary: 'Nintendo launched the NES in New York City in October 1985 and, defying widespread industry scepticism, sold 50,000 units in time for Christmas. The pack-in title, Super Mario Bros., was unlike anything the home gaming market had previously seen: a vast, non-linear world of exploration, secrets, and escalating challenge. Within two years, the NES had done what virtually every analyst said was impossible — it had rebuilt the North American console market from zero.',
+    summary: 'Nintendo launched the NES in New York City in October 1985 and, defying widespread industry scepticism, sold 50,000 units in time for Christmas. Super Mario Bros. was unlike anything the home gaming market had previously seen: a long, smoothly scrolling adventure full of secrets, hidden shortcuts and escalating challenge. Within two years, the NES had done what virtually every analyst said was impossible — it had rebuilt the North American console market from zero.',
     topGames: [
       'Super Mario Bros. (NES)',
       'Duck Hunt (NES)',
@@ -128,9 +128,9 @@ module.exports = [
     ],
     topEvents: [
       { title: 'NES Launches in New York (October 1985)', desc: 'Nintendo released the NES in a limited New York launch in October 1985 with 17 titles. The company guaranteed unsold stock, removing retailer risk and securing shelf placement despite the lingering shadow of the 1983 crash.' },
-      { title: 'Super Mario Bros. Ships as Pack-In', desc: 'Super Mario Bros., designed by Shigeru Miyamoto and Takashi Tezuka, shipped as the pack-in title for the NES and established the side-scrolling platformer as the defining console genre of the decade.' },
+      { title: 'Super Mario Bros. Arrives', desc: 'Super Mario Bros., designed by Shigeru Miyamoto and Takashi Tezuka, came out in Japan in September 1985, was later packed in with the NES, and established the side-scrolling platformer as the defining console genre of the decade.' },
       { title: 'Nintendo Seal of Quality Introduced', desc: 'Nintendo implemented its licensing programme requiring all third-party developers to meet quality standards and limit their annual NES releases, directly addressing the shovelware problem that had destroyed Atari.' },
-      { title: 'Sega SG-1000 Reaches Japan', desc: 'Sega\'s SG-1000 console, launched in Japan on the same day as the Famicom in 1983, continued to underperform. Sega was already planning its successor, the Mark III (later the Master System), in response to the Famicom\'s dominance.' },
+      { title: 'Sega Replaces the SG-1000', desc: 'Sega\'s SG-1000 console, launched in Japan on the same day as the Famicom in 1983, continued to underperform. Its successor, the Mark III, went on sale in Japan on 20 October 1985 and later became the Master System abroad.' },
       { title: 'Commodore Amiga Launches', desc: 'Commodore launched the Amiga 1000 personal computer in July 1985 with graphics and audio capabilities that stunned the industry. It would become the dominant European home computer for gaming through the early 1990s.' },
     ],
     quote: '"Mario is more recognizable than Mickey Mouse." — consumer research study cited by Nintendo of America, 1990',
@@ -231,13 +231,13 @@ module.exports = [
       'The Legend of Zelda: A Link to the Past (SNES)',
       'Super Mario World (SNES)',
       'F-Zero (SNES)',
-      'Pilot Wings (SNES)',
+      'Pilotwings (SNES)',
       'Final Fantasy IV (SNES)',
     ],
     topEvents: [
       { title: 'SNES Launches in North America (August 1991)', desc: 'Nintendo launched the Super NES at $199 with Super Mario World included. It sold quickly, but the Genesis had a two-year head start and Sega was not conceding ground.' },
       { title: 'Sonic the Hedgehog Launches, Transforming the Console War', desc: 'Yuji Naka\'s Sonic the Hedgehog launched in June 1991 as the Genesis pack-in, replacing Altered Beast and giving Sega a mascot character whose speed and attitude directly contrasted with Nintendo\'s Mario.' },
-      { title: 'Street Fighter II Becomes the Highest-Grossing Arcade Game Since Pac-Man', desc: 'Capcom\'s Street Fighter II generated an estimated $2 billion in coin-op revenue within its first year, revitalising the arcade and setting the stage for the 16-bit fighting-game wars of 1992 and 1993.' },
+      { title: 'Street Fighter II Becomes the Highest-Grossing Arcade Game Since Pac-Man', desc: 'Capcom\'s Street Fighter II was the highest-grossing arcade game of 1991 in both Japan and the United States, revitalising the arcade and setting the stage for the 16-bit fighting-game wars of 1992 and 1993.' },
       { title: 'A Link to the Past Released in Japan (November 1991)', desc: 'The Legend of Zelda: A Link to the Past demonstrated what the SNES hardware could do with Miyamoto\'s design philosophy: a vast, detailed world, a dual-map system, and 16-bit graphics that made the NES\'s palette look archaic.' },
       { title: 'Game Boy Turns Two — Still Dominant', desc: 'Two years after launch, the Game Boy was still the dominant handheld despite competition from the Atari Lynx and Sega Game Gear. Its software library, anchored by Tetris and Super Mario Land, made colour screens an insufficient selling point for rivals.' },
     ],
@@ -266,7 +266,7 @@ module.exports = [
       'Wolfenstein 3D (PC)',
       'Super Mario Kart (SNES)',
       'Sonic the Hedgehog 2 (Genesis)',
-      'Street Fighter II: Champion Edition (Arcade/Genesis)',
+      'Street Fighter II: Champion Edition (Arcade)',
       'Kirby\'s Dream Land (Game Boy)',
       'Alone in the Dark (PC)',
     ],
@@ -285,7 +285,7 @@ module.exports = [
       },
       {
         title: 'Wolfenstein 3D and the Birth of the FPS',
-        html: '<p>id Software released Wolfenstein 3D through the shareware distribution model on 5 May 1992, and in doing so invented one of the most commercially important genres in the history of the medium. The game was a remake of the 1981 Apple II game Castle Wolfenstein, set in a Nazi fortress and starring OSS operative William "B.J." Blazkowicz. The gameplay was simple: navigate first-person corridors, shoot guards, collect ammunition and health, find the exit. The execution was revolutionary. John Carmack\'s raycasting engine rendered the game\'s world at high speed on hardware that had no 3D acceleration, using a technique that cast virtual rays from the player\'s position to calculate wall distances and draw the scene accordingly.</p><p>The shareware model — release the first of its six episodes free, sell the remaining chapters — was a distribution innovation as significant as the technical one. Players downloaded Wolfenstein 3D from bulletin boards and early internet services, played the free episode, and ordered the commercial version by mail. id Software sold tens of thousands of copies through this channel before major distribution became available, demonstrating that digital distribution could be commercially viable and establishing a consumer expectation — try before you buy — that the games industry has never fully abandoned. Steam\'s demo model, Epic\'s free-to-play offerings, and Xbox Game Pass trial periods all descend from Wolfenstein 3D\'s 1992 business model.</p><p>The gameplay itself established every convention that Doom would refine and that the genre has iterated on ever since: first-person perspective, WASD-equivalent movement, weapons collected from the environment, health pickup items, enemy AI that patrols and reacts to sound, level design that uses corridors and rooms to control pace and tension. These were not inevitable choices; they were specific design decisions that id made in 1992 and that the entire industry subsequently adopted as genre definitions. When players describe a game as feeling like an old-school shooter, they are describing a game that feels like Wolfenstein 3D.</p>',
+        html: '<p>id Software released Wolfenstein 3D through the shareware distribution model on 5 May 1992, and in doing so invented one of the most commercially important genres in the history of the medium. The game took its name and setting from the 1981 Apple II game Castle Wolfenstein, and starred the Allied spy William "B.J." Blazkowicz. The gameplay was simple: navigate first-person corridors, shoot guards, collect ammunition and health, find the exit. The execution was revolutionary. John Carmack\'s raycasting engine rendered the game\'s world at high speed on hardware that had no 3D acceleration, using a technique that cast virtual rays from the player\'s position to calculate wall distances and draw the scene accordingly.</p><p>The shareware model — release the first of its six episodes free, sell the remaining chapters — was a distribution innovation as significant as the technical one. Players downloaded Wolfenstein 3D from bulletin boards and early internet services, played the free episode, and ordered the commercial version by mail. id Software sold tens of thousands of copies through this channel before major distribution became available, demonstrating that digital distribution could be commercially viable and establishing a consumer expectation — try before you buy — that the games industry has never fully abandoned. Steam\'s demo model, Epic\'s free-to-play offerings, and Xbox Game Pass trial periods all descend from Wolfenstein 3D\'s 1992 business model.</p><p>The gameplay itself established every convention that Doom would refine and that the genre has iterated on ever since: first-person perspective, WASD-equivalent movement, weapons collected from the environment, health pickup items, enemy AI that patrols and reacts to sound, level design that uses corridors and rooms to control pace and tension. These were not inevitable choices; they were specific design decisions that id made in 1992 and that the entire industry subsequently adopted as genre definitions. When players describe a game as feeling like an old-school shooter, they are describing a game that feels like Wolfenstein 3D.</p>',
       },
     ],
   },
@@ -300,7 +300,7 @@ module.exports = [
     topGames: [
       'Doom (PC)',
       'Myst (PC)',
-      'The Secret of Mana (SNES)',
+      'Secret of Mana (SNES)',
       'Star Fox (SNES)',
       'Mortal Kombat (SNES/Genesis)',
       'Aladdin (Genesis)',
@@ -338,7 +338,7 @@ module.exports = [
       'Super Metroid (SNES)',
       'Final Fantasy VI (SNES)',
       'Sonic & Knuckles (Genesis)',
-      'Earthbound (SNES)',
+      'EarthBound (SNES)',
       'System Shock (PC)',
       'X-COM: UFO Defense (PC)',
     ],
@@ -346,7 +346,7 @@ module.exports = [
       { title: 'PlayStation Launches in Japan (December 1994)', desc: 'Sony Computer Entertainment launched the PlayStation on 3 December 1994 with Ridge Racer among a small set of launch titles. It sold 100,000 units on its first day and established Sony as an immediate force in the console market.' },
       { title: 'ESRB Founded in September 1994', desc: 'The Entertainment Software Rating Board was established in September 1994 following Congressional hearings on Mortal Kombat and Night Trap. Rating categories EC, K-A, T, M, and AO provided parents with content information and gave publishers political cover for mature titles.' },
       { title: 'Donkey Kong Country Uses SGI Rendering', desc: 'Rare\'s Donkey Kong Country, developed using Silicon Graphics workstations to pre-render 3D models as 2D sprites, launched in November 1994 and sold 9.3 million copies, demonstrating that the SNES still had commercial life.' },
-      { title: 'Sega Saturn Launches in Japan (November 1994)', desc: 'Sega\'s 32-bit Saturn launched in Japan on 22 November 1994 — a week ahead of the PlayStation and with a higher price of ¥44,800. Its dual-CPU architecture was powerful for 2D sprite work but difficult to program for 3D.' },
+      { title: 'Sega Saturn Launches in Japan (November 1994)', desc: 'Sega\'s 32-bit Saturn launched in Japan on 22 November 1994 — eleven days ahead of the PlayStation and with a higher price of ¥44,800. Its dual-CPU architecture was powerful for 2D sprite work but difficult to program for 3D.' },
       { title: 'Final Fantasy VI Becomes Square\'s SNES Masterpiece', desc: 'Square\'s Final Fantasy VI (released as Final Fantasy III in North America) debuted in Japan in April 1994 with an ensemble cast of 14 characters, operatic narrative ambition, and a score by Nobuo Uematsu widely considered the finest on the platform.' },
     ],
     quote: '',
@@ -357,7 +357,7 @@ module.exports = [
       },
       {
         title: 'The ESRB and the Maturation of the Industry',
-        html: '<p>The Entertainment Software Rating Board was established on 1 September 1994 as a direct response to Congressional pressure following the 1993 hearings on Mortal Kombat and Night Trap. The rating categories — Early Childhood, Kids to Adults, Teen, Mature, and Adults Only — were deliberately analogous to the film rating system with which American parents were already familiar. The ESRB required publishers to submit their games for review, display the rating prominently on packaging, and comply with advertising guidelines that restricted the marketing of Mature-rated games to adult audiences.</p><p>The industry\'s response was a complex mixture of genuine support and strategic acquiescence. Publishers who wanted to sell Mature-rated content — primarily violent action games and adult-themed titles — recognised that a credible rating system gave them legal and political cover. Nintendo, which had been caught between censoring the SNES version of Mortal Kombat (removing blood) and allowing it, was now freed from having to make unilateral content decisions. Retailers, who faced the most direct public pressure, now had a clear framework for age-restriction policies. The ESRB was, in effect, the industry solving its own political problem before Congress could impose a worse solution.</p><p>The long-term consequences of the ESRB were predominantly positive for the industry. The Mature rating created a commercially viable category for adult content that publishers had previously either self-censored or published with political risk. Games like System Shock and Doom had existed in grey areas; the ESRB clarified that they were products for adults, not children, and that this was acceptable. The industry that emerged from 1994 was one that had accepted responsibility for content labelling and, in doing so, had secured the right to produce content of any type. The creative expansion of the late 1990s — Planescape: Torment, Baldur\'s Gate, Grand Theft Auto — was possible only because the ESRB framework existed to label it appropriately.</p>',
+        html: '<p>The Entertainment Software Rating Board was established in September 1994 as a direct response to Congressional pressure following the 1993 hearings on Mortal Kombat and Night Trap. The rating categories — Early Childhood, Kids to Adults, Teen, Mature, and Adults Only — were deliberately analogous to the film rating system with which American parents were already familiar. The ESRB required publishers to submit their games for review, display the rating prominently on packaging, and comply with advertising guidelines that restricted the marketing of Mature-rated games to adult audiences.</p><p>The industry\'s response was a complex mixture of genuine support and strategic acquiescence. Publishers who wanted to sell Mature-rated content — primarily violent action games and adult-themed titles — recognised that a credible rating system gave them legal and political cover. Nintendo, which had been caught between censoring the SNES version of Mortal Kombat (removing blood) and allowing it, was now freed from having to make unilateral content decisions. Retailers, who faced the most direct public pressure, now had a clear framework for age-restriction policies. The ESRB was, in effect, the industry solving its own political problem before Congress could impose a worse solution.</p><p>The long-term consequences of the ESRB were predominantly positive for the industry. The Mature rating created a commercially viable category for adult content that publishers had previously either self-censored or published with political risk. Games like System Shock and Doom had existed in grey areas; the ESRB clarified that they were products for adults, not children, and that this was acceptable. The industry that emerged from 1994 was one that had accepted responsibility for content labelling and, in doing so, had secured the right to produce content of any type. The creative expansion of the late 1990s — Planescape: Torment, Baldur\'s Gate, Grand Theft Auto — was possible only because the ESRB framework existed to label it appropriately.</p>',
       },
     ],
   },
@@ -383,7 +383,7 @@ module.exports = [
       { title: 'Sega Saturn Surprise-Launches at $399 — and Loses', desc: 'Sega announced at E3 in May 1995 that the Saturn was already on sale that day at $399 — a decision that alienated retailers not included in the surprise launch and ceded the price battle to Sony before it had begun.' },
       { title: 'Nintendo 64 and Super Mario 64 Revealed at Shoshinkai', desc: 'Nintendo officially named its next-generation console the Nintendo 64 and demonstrated Super Mario 64 at the Shoshinkai exhibition in November 1995. The demonstration of full 3D movement in a Mario game was the most anticipated gaming moment of the year.' },
       { title: 'Windows 95 Launches, DirectX Follows', desc: 'Microsoft launched Windows 95 in August 1995 and released the first DirectX API weeks later; DirectX standardised hardware-accelerated graphics access across PC hardware and accelerated the transition to 3D gaming on the PC platform.' },
-      { title: 'Virtual Boy Launches and Fails', desc: 'Nintendo\'s Virtual Boy, a head-mounted display console using red LED arrays for pseudo-3D visuals, launched in North America in August 1995 and was discontinued by early 1996 after selling only 770,000 units worldwide.' },
+      { title: 'Virtual Boy Launches and Fails', desc: 'Nintendo\'s Virtual Boy, a tabletop console with an eyepiece and red LED arrays for pseudo-3D visuals, launched in North America in August 1995 and was discontinued by early 1996 after selling only 770,000 units worldwide.' },
     ],
     quote: '"$299." — Steve Race, Sony Computer Entertainment America, E3 1995',
     sections: [
@@ -465,7 +465,7 @@ module.exports = [
       },
       {
         title: 'GoldenEye and the Console FPS',
-        html: '<p>The received wisdom in 1997 was that first-person shooters did not work on consoles. Doom had been ported to SNES and the result was widely considered a failure. The analogue sticks being pioneered on the PlayStation DualShock and N64 controller were promising but untested. Rare\'s decision to adapt the GoldenEye 007 license into a first-person shooter was considered a risk by Nintendo, which had approved the project primarily because the Bond license was commercially valuable and Rare\'s output was reliably high quality. The result proved the received wisdom completely wrong.</p><p>GoldenEye 007 succeeded for several interlocking reasons. The single-player campaign, based on the film\'s locations and missions, was designed with genuine intelligence: enemy AI that responded to alarms, objectives that could be completed in multiple sequences, difficulty settings that added mission objectives rather than merely increasing enemy health. The stealth option — using silenced weapons, avoiding alarms — gave the game a layer of tactical choice that pure corridor shooters lacked. And the multiplayer mode, in which up to four players competed in splitscreen deathmatch across maps designed for close-quarters combat, turned the N64 into a social gaming device at university dorms and teen bedrooms across North America.</p><p>The four-player GoldenEye session became one of the defining social experiences of late-1990s gaming. The game sold 8 million copies on a platform with a smaller install base than the PlayStation, making it one of the highest attach-rate games in N64 history. It also established that the analogue stick was the correct input method for console first-person shooters — the dual-stick control scheme that every console FPS has used since was developed from the conventions GoldenEye established. Halo, which would launch in 2001 and define the genre for the following decade, was directly influenced by GoldenEye in both its single-player campaign structure and its multiplayer ambitions.</p>',
+        html: '<p>The received wisdom in 1997 was that first-person shooters did not work on consoles. Doom had been ported to SNES and the result was widely considered a failure. The analogue sticks being pioneered on the PlayStation DualShock and N64 controller were promising but untested. Rare\'s decision to adapt the GoldenEye 007 license into a first-person shooter was considered a risk by Nintendo, which had approved the project primarily because the Bond license was commercially valuable and Rare\'s output was reliably high quality. The result proved the received wisdom completely wrong.</p><p>GoldenEye 007 succeeded for several interlocking reasons. The single-player campaign, based on the film\'s locations and missions, was designed with genuine intelligence: enemy AI that responded to alarms, objectives that could be completed in multiple sequences, difficulty settings that added mission objectives rather than merely increasing enemy health. The stealth option — using silenced weapons, avoiding alarms — gave the game a layer of tactical choice that pure corridor shooters lacked. And the multiplayer mode, in which up to four players competed in splitscreen deathmatch across maps designed for close-quarters combat, turned the N64 into a social gaming device at university dorms and teen bedrooms across North America.</p><p>The four-player GoldenEye session became one of the defining social experiences of late-1990s gaming. The game sold 8 million copies on a platform with a smaller install base than the PlayStation, making it one of the highest attach-rate games in N64 history. It also established that the analogue stick was the correct input method for console first-person shooters — the dual-stick control scheme that every console FPS has used since was developed from the conventions GoldenEye established. Halo, which would launch in 2001 and define the genre for the following decade, followed a path that GoldenEye is widely credited with opening for shooters on consoles.</p>',
       },
     ],
   },
@@ -524,7 +524,7 @@ module.exports = [
     ],
     topEvents: [
       { title: 'Dreamcast Launches 9/9/99 in North America', desc: 'Sega launched the Dreamcast on 9 September 1999 — the date was a deliberate marketing choice — with a $199 price and $98.4 million in first-day sales, surpassing any previous gaming launch record. The built-in 56K modem was the first standard internet connectivity on a home console.' },
-      { title: 'EverQuest Creates the Modern MMORPG', desc: 'Sony Online Entertainment\'s EverQuest launched on 16 March 1999 and reached 400,000 subscribers within a year, demonstrating that persistent online worlds with subscription models could sustain a large player base and setting the template for World of Warcraft five years later.' },
+      { title: 'EverQuest Creates the Modern MMORPG', desc: 'Sony Online Entertainment\'s EverQuest launched on 16 March 1999 and had more subscribers than Ultima Online by the end of the year, demonstrating that persistent online worlds with subscription models could sustain a large player base and setting the template for World of Warcraft five years later.' },
       { title: 'Soulcalibur Receives Perfect Scores Across the Board', desc: 'Namco\'s Soulcalibur received a perfect 40/40 from Famitsu and perfect or near-perfect scores from every major publication, making it one of the most critically acclaimed games of the decade and the defining weapon-based fighting game.' },
       { title: 'Planescape: Torment Sets the Standard for RPG Writing', desc: 'Black Isle Studios\' Planescape: Torment launched in December 1999 with a narrative density and philosophical ambition unprecedented in a video game: 800,000 words of dialogue, a protagonist who is literally immortal, and a central question — "What can change the nature of a man?" — that the game genuinely engages with.' },
       { title: 'Tony Hawk\'s Pro Skater Changes Sports Games', desc: 'Neversoft\'s Tony Hawk\'s Pro Skater launched in September 1999 and was critically and commercially celebrated for its physics model, its open-level design, and its soundtrack — demonstrating that licensed sports games could achieve genuine design innovation rather than merely incremental annual updates.' },
@@ -547,7 +547,7 @@ module.exports = [
       { title: '1982 in video games', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/1982_in_video_games' },
     ],
     year: 1982,
-    headline: 'Eight Billion Quarters, and the Ground Giving Way',
+    headline: 'Eight Billion Dollars in Quarters, and the Ground Giving Way',
     summary: 'The arcade industry took in $8 billion in coins in 1982 — twice what the entire recorded music business earned and nearly three times Hollywood\'s box office. It was the peak of the golden age and the peak of the second console generation simultaneously. Pac-Man was the highest-grossing arcade game for the third consecutive year, the Atari 2600 was the best-selling home system, and the Commodore 64 arrived to become one of the best-selling computers ever made. It was also the year Atari shipped E.T. and its own botched 2600 Pac-Man, and the year its troubles began the slide that would break the industry within twelve months.',
     topGames: [
       'Pac-Man (Arcade)',
@@ -627,15 +627,15 @@ module.exports = [
         desc: 'Nintendo launched the Game Boy in Europe on 28 September, completing the handheld\'s rollout across the three major territories and extending the Tetris phenomenon to a new continent.',
       },
       {
-        title: 'Super Mario World Redefines the Pack-In',
-        desc: 'Bundled with the Super Famicom at launch, Super Mario World introduced Yoshi and a ninety-six-exit world map, establishing the standard by which every subsequent 16-bit platformer would be measured.',
+        title: 'Super Mario World Sets the Standard',
+        desc: 'One of only two launch games for the Super Famicom, alongside F-Zero, Super Mario World introduced Yoshi and a ninety-six-exit world map, establishing the standard by which every subsequent 16-bit platformer would be measured.',
       },
     ],
     quote: '"The first batch of 300,000 Super Famicom units sold out in hours."',
     sections: [
       {
         title: 'Two Nintendos at Once',
-        html: '<p>1990 is the year Nintendo ran two completely different businesses successfully at the same time, and the more impressive one was the less glamorous. The Super Famicom launch on 21 November was the event — 16-bit hardware, Super Mario World in the box, 300,000 units gone within hours, a demonstration of demand so total that it framed the entire coming console war. It is what the year is remembered for.</p><p>Meanwhile the Game Boy, a monochrome handheld already regarded as technically unambitious when it launched, shipped around five million units in 1990 and outsold every home console on earth. By early 1991 it had passed eight million cumulative. Nintendo had simultaneously proved that it could sell the most powerful thing it had ever made and the least powerful, and that the second was the larger business. The lesson — that hardware capability and commercial success are only loosely related — is one the industry has had to relearn roughly once a decade ever since.</p>',
+        html: '<p>1990 is the year Nintendo ran two completely different businesses successfully at the same time, and the more impressive one was the less glamorous. The Super Famicom launch on 21 November was the event — 16-bit hardware, Super Mario World on the shelf beside it, 300,000 units gone within hours, a demonstration of demand so total that it framed the entire coming console war. It is what the year is remembered for.</p><p>Meanwhile the Game Boy, a monochrome handheld already regarded as technically unambitious when it launched, shipped around five million units in 1990 and outsold every home console on earth. By early 1991 it had passed eight million cumulative. Nintendo had simultaneously proved that it could sell the most powerful thing it had ever made and the least powerful, and that the second was the larger business. The lesson — that hardware capability and commercial success are only loosely related — is one the industry has had to relearn roughly once a decade ever since.</p>',
       },
       {
         title: 'The Championship Cartridge',
@@ -988,7 +988,7 @@ module.exports = [
     topGames: ['Computer Space (Arcade)', 'Galaxy Game (Arcade)', 'Star Trek (Mainframe)', 'The Oregon Trail (Mainframe)'],
     topEvents: [
       { title: 'Computer Space (November–December)', desc: 'Nutting Associates shipped Nolan Bushnell and Ted Dabney\'s Computer Space to distributors as the first commercially available coin-operated video game, after testing a prototype at the Dutch Goose bar in Menlo Park in August.' },
-      { title: 'Galaxy Game at Stanford (November)', desc: 'Bill Pitts and Hugh Tuck placed the first Galaxy Game unit in Stanford University\'s Tresidder Union, charging 10 cents for a one-on-one game or 25 cents for three players. Only two units were ever built.' },
+      { title: 'Galaxy Game at Stanford (November)', desc: 'Bill Pitts and Hugh Tuck placed the first Galaxy Game unit in Stanford University\'s Tresidder Union, charging 10 cents for a one-on-one game or 25 cents for three games. Only two units were ever built.' },
       { title: 'Magnavox Tests a Home Console', desc: 'Magnavox licensed Ralph Baer and William Rusch\'s "Brown Box" patents from Sanders Associates in March and ran its first home-system test market in Grand Rapids, Michigan, in July — the product that became the Odyssey.' },
       { title: 'The Oregon Trail (December)', desc: 'Student teacher Don Rawitsch showed OREGON to his class at Jordan Junior High in Minneapolis on 3 December; it had been written with Paul Dillenberger and Bill Heinemann.' },
     ],

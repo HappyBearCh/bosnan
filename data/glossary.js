@@ -8,7 +8,7 @@ module.exports = [
     ],
     term: 'SHMUP',
     category: 'Genre',
-    definition: 'A contraction of "shoot \'em up," a SHMUP is a game in which the player controls a vehicle or character that moves through a field of enemy fire, shooting back to survive. The genre divides into vertical scrollers (Galaga, 1942), horizontal scrollers (R-Type, Gradius), and "bullet hell" or danmaku games (Touhou, Ikaruga), where the screen is flooded with elaborate patterns of projectiles that demand memorisation and precise movement.',
+    definition: 'A contraction of "shoot \'em up," a SHMUP is a game in which the player controls a vehicle or character that moves through a field of enemy fire, shooting back to survive. The genre divides into fixed shooters (Space Invaders, Galaga), vertical scrollers (Xevious, 1942), horizontal scrollers (R-Type, Gradius), and "bullet hell" or danmaku games (Touhou, Ikaruga), where the screen is flooded with elaborate patterns of projectiles that demand memorisation and precise movement.',
     examples: ['Galaga (1981)', 'R-Type (1987)', 'Ikaruga (2001)'],
   },
   {
@@ -329,7 +329,7 @@ module.exports = [
     term: 'Kusoge',
     category: 'Culture',
     definition: 'A Japanese compound word combining "kuso" (crap) and "ge" (short for "game"), meaning a game of exceptionally poor quality. Unlike a simple bad game, a kusoge typically has a quality so entertainingly terrible that it becomes worth experiencing ironically — a Japanese analogue to "so bad it\'s good." Famicom-era Japan produced a notable catalogue of rushed kusoge, and the term has been adopted by Western retro gaming communities. Certain kusoge, like Big Rigs: Over the Road Racing, have developed cult followings precisely because of their brokenness.',
-    examples: ['Bible Adventures (NES, 1990)', 'Big Rigs: Over the Road Racing (PC, 2003)', 'Takeshi no Chousenjou (Famicom, 1986)'],
+    examples: ['Bible Adventures (NES, 1991)', 'Big Rigs: Over the Road Racing (PC, 2003)', 'Takeshi no Chousenjou (Famicom, 1986)'],
   },
   {
     id: 'hidden-character',
@@ -650,7 +650,7 @@ module.exports = [
     definition: 'Reusing the same graphics with different colours to create a new character, enemy or item. Because older hardware drew sprites through colour palettes, changing the palette cost almost no memory, so palette-swapped enemies — a stronger blue version of a red monster — were everywhere in 8- and 16-bit games. Fighting games use the same technique to give two players the same character in different colours.',
     examples: [
       'Mortal Kombat (1992) — the ninja characters',
-      'Street Fighter II (1991) — alternate colours',
+      'Street Fighter II: Champion Edition (1992) — alternate colours',
       'Dragon Quest enemy variants',
     ],
   },
@@ -857,7 +857,7 @@ module.exports = [
     category: 'Technical',
     definition: 'How many times per second a game updates the image, measured in frames per second (fps). Most 8- and 16-bit games ran at 60 fps on NTSC televisions (50 on PAL) because their logic was tied to the display; many early 3D games ran at 30 fps or less because each frame took more work. Smooth, consistent frame rates matter most in fast action and fighting games.',
     examples: [
-      'Virtua Racing (1992) — 60 fps polygons',
+      'Virtua Racing (1992) — praised for its smooth polygon graphics',
       'Super Mario 64 (1996) — 30 fps',
       'PAL conversions running at 50 Hz',
     ],

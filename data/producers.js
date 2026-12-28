@@ -279,7 +279,6 @@ module.exports = [
       { title: 'Nintendo of America', publisher: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Nintendo_of_America' },
     ],
     name: 'Peter Main',
-    born: 1942,
     nationality: 'Canadian',
     role: 'Vice President of Marketing',
     company: 'Nintendo of America',
