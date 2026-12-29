@@ -3114,16 +3114,21 @@ const newestOf = (slug, list) => (list || []).reduce((m, e) => {
   return d > m ? d : m;
 }, '');
 function urlLastmod(p) {
-  const [slug, id] = p.split('/').filter(Boolean);
+  const [slug, id, sub] = p.split('/').filter(Boolean);
   let date = '';
   if (slug && id) {
     if (slug === 'years') date = newestOf('games', yearsIndex.get(Number(id)));
     else if (slug === 'decades') date = newestOf('games', decadesIndex.get(id));
+    else if (slug === 'platforms') date = newestOf('games', sub ? gamesForList(gameListByPath(p)) : platformGamesIndex.get(id));
     else date = entryLastmod(slug, { id });
   } else if (slug) {
-    date = slug === 'games' ? newestOf('games', games) : newestOf(slug, clDataBySlug.get(slug));
+    date = ['games', 'years', 'decades'].includes(slug) ? newestOf('games', games) : newestOf(slug, clDataBySlug.get(slug));
   }
-  return date || SITE_LASTMOD;
+  if (date) return date;
+  // The homepage and section index show the whole archive, and the A–Z pages
+  // list games; any other page has no recorded date, so it gets none.
+  if (p === '/' || p === '/browse') return SITE_LASTMOD;
+  return p.startsWith('/games/page/') ? newestOf('games', games) : '';
 }
 
 function buildSitemapCache() {
@@ -3139,11 +3144,9 @@ function buildSitemapCache() {
   <url>
     <loc>${base}${p}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>${p === '' ? '1.0' : '0.9'}</priority>
   </url>`).join('');
     // Game pages carry the archive's only first-party imagery — a screenshot
-    // per title, each already captioned. Declaring them as sitemap images is
+    // per title. Declaring them as sitemap images is
     // the one discovery path Google Images has, since a crawler otherwise has
     // to reach them through the lazy-loaded card grids.
     // The A–Z catalogue pages after the first; /games itself is a static URL.
@@ -3151,468 +3154,334 @@ function buildSitemapCache() {
   <url>
     <loc>${base}/games/page/${i + 2}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
   </url>`).join('');
     const gameUrls = games.filter(g => !gameContent(g).thin).map(g => `
   <url>
     <loc>${base}/games/${g.id}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>${gameImagePath(g) ? `
+    <lastmod>${today}</lastmod>${gameImagePath(g) ? `
     <image:image>
       <image:loc>${base}/${escapeXml(gameImagePath(g))}</image:loc>
-      <image:title>${escapeXml(`${g.title} (${g.year})`)}</image:title>
-      <image:caption>${escapeXml(`${g.title} — ${g.genre} for ${g.platform}, released ${g.year} by ${g.developer}.`)}</image:caption>
     </image:image>` : ''}
   </url>`).join('');
     const platformUrls = PLATFORMS.map(p => `
   <url>
     <loc>${base}/platforms/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const machineGenreUrls = GAME_LISTS.map(l => `
   <url>
     <loc>${base}${gameListPath(l)}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const genreUrls = GENRES.map(g => `
   <url>
     <loc>${base}/genres/${g.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const essayUrls = ESSAYS.map(e => `
   <url>
     <loc>${base}/essays/${e.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const developerUrls = DEVELOPERS.map(d => `
   <url>
     <loc>${base}/developers/${d.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const composerUrls = COMPOSERS.map(c => `
   <url>
     <loc>${base}/composers/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const franchiseUrls = FRANCHISES.map(f => `
   <url>
     <loc>${base}/franchises/${f.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const hardwareUrls = HARDWARE.map(hw => `
   <url>
     <loc>${base}/hardware/${hw.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const designerUrls = DESIGNERS.map(d => `
   <url>
     <loc>${base}/designers/${d.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const yearUrls = YEARS.filter(y => !isThinYear(y)).map(y => `
   <url>
     <loc>${base}/years/${y}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const regionalUrls = REGIONAL.map(r => `
   <url>
     <loc>${base}/regional/${r.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const publisherUrls = PUBLISHERS.map(p => `
   <url>
     <loc>${base}/publishers/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const arcadeBoardUrls = ARCADE_BOARDS.map(b => `
   <url>
     <loc>${base}/arcade-boards/${b.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const peripheralUrls = PERIPHERALS.map(p => `
   <url>
     <loc>${base}/peripherals/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const lostGameUrls = LOST_GAMES.filter(g => !CANONICAL_OVERRIDES.has(`/lost-games/${g.id}`)).map(g => `
   <url>
     <loc>${base}/lost-games/${g.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>`).join('');
     const decadeUrls = DECADES.map(d => `
   <url>
     <loc>${base}/decades/${encodeURIComponent(d)}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const magazineUrls = MAGAZINES.map(m => `
   <url>
     <loc>${base}/magazines/${m.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const boxArtUrls = BOX_ART.map(b => `
   <url>
     <loc>${base}/box-art/${b.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const portUrls = PORTS.map(p => `
   <url>
     <loc>${base}/ports/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const voiceActorUrls = VOICE_ACTORS.map(v => `
   <url>
     <loc>${base}/voice-actors/${v.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const pixelArtistUrls = PIXEL_ARTISTS.map(a => `
   <url>
     <loc>${base}/pixel-artists/${a.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const producerUrls = PRODUCERS.map(p => `
   <url>
     <loc>${base}/producers/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const collectionUrls = COLLECTIONS.map(c => `
   <url>
     <loc>${base}/collections/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const controversyUrls = CONTROVERSIES.map(c => `
   <url>
     <loc>${base}/controversies/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const failedConsoleUrls = FAILED_CONSOLES.map(c => `
   <url>
     <loc>${base}/failed-consoles/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const gameEngineUrls = GAME_ENGINES.map(e => `
   <url>
     <loc>${base}/game-engines/${e.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const soundChipUrls = SOUND_CHIPS.map(c => `
   <url>
     <loc>${base}/sound-chips/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const easterEggUrls = EASTER_EGGS.map(e => `
   <url>
     <loc>${base}/easter-eggs/${e.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const cheatCodeUrls = CHEAT_CODES.map(c => `
   <url>
     <loc>${base}/cheat-codes/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const sequelUrls = SEQUELS.map(s => `
   <url>
     <loc>${base}/sequels/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const romHackUrls = ROM_HACKS.map(r => `
   <url>
     <loc>${base}/rom-hacks/${r.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const adCampaignUrls = AD_CAMPAIGNS.map(a => `
   <url>
     <loc>${base}/ad-campaigns/${a.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const speedrunUrls = SPEEDRUNS.map(s => `
   <url>
     <loc>${base}/speedruns/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const criticUrls = CRITICS.map(c => `
   <url>
     <loc>${base}/critics/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const cancelledUrls = CANCELLED.map(c => `
   <url>
     <loc>${base}/cancelled/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const localizationUrls = LOCALIZATION.map(l => `
   <url>
     <loc>${base}/localization/${l.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const prototypeUrls = PROTOTYPES.map(p => `
   <url>
     <loc>${base}/prototypes/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const strategyGuideUrls = STRATEGY_GUIDES.map(g => `
   <url>
     <loc>${base}/strategy-guides/${g.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const cabinetArtUrls = CABINET_ART.map(c => `
   <url>
     <loc>${base}/cabinet-art/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const merchandiseUrls = MERCHANDISE.map(m => `
   <url>
     <loc>${base}/merchandise/${m.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const bootlegUrls = BOOTLEGS.map(b => `
   <url>
     <loc>${base}/bootlegs/${b.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const competitiveUrls = COMPETITIVE.map(c => `
   <url>
     <loc>${base}/competitive/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const endingUrls = ENDINGS.map(e => `
   <url>
     <loc>${base}/endings/${e.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const bossfightUrls = BOSSFIGHTS.map(b => `
   <url>
     <loc>${base}/bossfights/${b.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const soundtrackUrls = SOUNDTRACKS.map(s => `
   <url>
     <loc>${base}/soundtracks/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const manualUrls = MANUALS.map(m => `
   <url>
     <loc>${base}/manuals/${m.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const difficultyUrls = DIFFICULTY.map(d => `
   <url>
     <loc>${base}/difficulty/${d.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const characterUrls = CHARACTERS.map(c => `
   <url>
     <loc>${base}/characters/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const coverStoryUrls = COVER_STORIES.map(c => `
   <url>
     <loc>${base}/cover-stories/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const controllerUrls = CONTROLLERS.map(c => `
   <url>
     <loc>${base}/controllers/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const disappointmentUrls = DISAPPOINTMENTS.map(d => `
   <url>
     <loc>${base}/disappointments/${d.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const levelUrls = LEVELS.map(l => `
   <url>
     <loc>${base}/levels/${l.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const urbanLegendUrls = URBAN_LEGENDS.map(u => `
   <url>
     <loc>${base}/urban-legends/${u.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const glitchUrls = GLITCHES.map(g => `
   <url>
     <loc>${base}/glitches/${g.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const packagingUrls = PACKAGING.map(p => `
   <url>
     <loc>${base}/packaging/${p.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const multiplayerUrls = MULTIPLAYER.map(m => `
   <url>
     <loc>${base}/multiplayer/${m.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const comicUrls = COMICS.map(c => `
   <url>
     <loc>${base}/comics/${c.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const studioUrls = STUDIOS.map(s => `
   <url>
     <loc>${base}/studios/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const importUrls = IMPORTS.map(i => `
   <url>
     <loc>${base}/imports/${i.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const speedrunTechUrls = SPEEDRUN_TECHNIQUES.map(s => `
   <url>
     <loc>${base}/speedrun-techniques/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const famousBugUrls = FAMOUS_BUGS.map(b => `
   <url>
     <loc>${base}/famous-bugs/${b.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const retroRevivalUrls = RETRO_REVIVAL.map(r => `
   <url>
     <loc>${base}/retro-revival/${r.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const soundEffectUrls = SOUND_EFFECTS.map(s => `
   <url>
     <loc>${base}/sound-effects/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     const salesFigureUrls = SALES_FIGURES.map(s => `
   <url>
     <loc>${base}/sales-figures/${s.id}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>`).join('');
     // One 1,953-URL sitemap is valid but tells you nothing: Search Console
     // reports coverage per submitted sitemap, so a single file can only ever
@@ -3651,9 +3520,14 @@ function buildSitemapCache() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${body}
 </urlset>`;
 
-    // Swap the uniform date for each URL's own last-changed date.
-    const stamp = xml => xml.replace(/<loc>([^<]*)<\/loc>(\s*)<lastmod>[^<]*<\/lastmod>/g,
-      (m, loc, ws) => `<loc>${loc}</loc>${ws}<lastmod>${urlLastmod(loc.slice(base.length) || '/')}</lastmod>`);
+    // Swap the uniform date for each URL's own last-changed date, or drop the
+    // tag where that date isn't known: Google only trusts <lastmod> while it is
+    // consistently accurate. <changefreq>, <priority> and the image title and
+    // caption tags are left out on purpose, since Google ignores them.
+    const stamp = xml => xml.replace(/<loc>([^<]*)<\/loc>(\s*)<lastmod>[^<]*<\/lastmod>/g, (m, loc, ws) => {
+      const date = urlLastmod(loc.slice(base.length) || '/');
+      return `<loc>${loc}</loc>${date ? `${ws}<lastmod>${date}</lastmod>` : ''}`;
+    });
     const newestLastmod = xml => (xml.match(/<lastmod>[^<]*/g) || [])
       .map(t => t.slice(9)).reduce((m, d) => (d > m ? d : m), '') || today;
     for (const g of grouped) g[1] = stamp(g[1]);
